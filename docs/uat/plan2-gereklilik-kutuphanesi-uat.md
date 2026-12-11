@@ -10,6 +10,17 @@ SHT-OPS (Değ. 22.09.2026, 1158 madde, örneklem 116) de aynı döngüyle yükle
 
 ## Hazırlık
 
+0. Kodu ve veritabanını güncelleyin (Plan 2 yeni tablolar ve paketler getirir):
+
+```
+git pull
+npm install
+npx supabase migration up   # yerel: yeni migration'ları uygular, mevcut verileri ve hesapları korur
+# barındırılan Supabase: npx supabase db push
+```
+
+`regulation_revision_stats ... schema cache` hatası bu adımın atlandığını gösterir.
+
 1. Plan 1 UAT hesapları hazır olmalı (`yonetici@ornek.local`, `pilot@ornek.local`).
 2. Yöneticiye uyum yöneticisi rolü ekleyin (SQL Editor):
 
