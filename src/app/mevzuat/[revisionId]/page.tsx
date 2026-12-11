@@ -7,8 +7,10 @@ import { fetchAll } from "@/lib/supabase/fetch-all";
 import { AppNav } from "@/components/app-nav";
 import { formatDate } from "@/lib/format";
 import { withDepth } from "@/lib/regulations/tree";
+import { pendingSections } from "@/lib/regulations/sections";
 import { STATUS_LABEL, type RevisionStatus } from "@/lib/regulations/labels";
 import { RequirementItem, type RequirementView } from "../requirement-item";
+import { SuggestionPanel } from "../suggestion-panel";
 import { ActivateRevision, CompleteReview } from "../revision-actions";
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -16,6 +18,8 @@ const FILTERS = [
   { key: "inceleme", label: "İnceleme bekliyor" },
   { key: "uyumsuz", label: "Ajan: uyumsuz" },
   { key: "reddedilen", label: "Reddedildi" },
+  { key: "oneri", label: "Öneri bekliyor" },
+  { key: "uygulanmaz-onerilen", label: "Uygulanmaz önerilen" },
 ] as const;
 
 type Stats = {
@@ -41,8 +45,11 @@ type Stats = {
   applicability_open: number;
   added: number;
   modified: number;
+  applicability_suggested: number;
+  suggested_not_applicable: number;
 };
 
+type PendingRow = { id: string; ref: string; applicability: string; applicability_suggestion: string | null };
 type Row = Omit<RequirementView, "depth"> & { parent_id: string | null };
 
 async function RevisionContent({
@@ -68,7 +75,7 @@ async function RevisionContent({
       const data = await fetchAll<Row>((from, to) => {
         let query = supabase
           .from("requirements")
-          .select("id, parent_id, ref, heading, body, verification, verification_note, ai_check, ai_check_note, second_check, second_check_note, needs_human_review, applicability, applicability_note, change")
+          .select("id, parent_id, ref, heading, body, verification, verification_note, ai_check, ai_check_note, second_check, second_check_note, needs_human_review, applicability, applicability_note, applicability_suggestion, applicability_suggestion_note, change")
           .eq("revision_id", revisionId)
           .order("sort_order")
           .order("id");
@@ -79,6 +86,8 @@ async function RevisionContent({
             .or("ai_check.neq.match,second_check.is.null,second_check.neq.match");
         if (filter === "uyumsuz") query = query.eq("ai_check", "mismatch");
         if (filter === "reddedilen") query = query.eq("verification", "rejected");
+        if (filter === "oneri") query = query.eq("applicability", "undetermined").neq("verification", "rejected").not("applicability_suggestion", "is", null);
+        if (filter === "uygulanmaz-onerilen") query = query.eq("applicability", "undetermined").neq("verification", "rejected").eq("applicability_suggestion", "not_applicable");
         return query.range(from, to).returns<Row[]>();
       });
       return { data, error: null };
@@ -87,9 +96,32 @@ async function RevisionContent({
     }
   };
 
-  const [stats, items, editor, review] = await Promise.all([
+  // Bölüm paneli süzgeçten bağımsızdır: revizyonun onay bekleyen tüm önerileri.
+  const loadPending = async () => {
+    try {
+      const data = await fetchAll<PendingRow>((from, to) =>
+        supabase
+          .from("requirements")
+          .select("id, ref, applicability, applicability_suggestion")
+          .eq("revision_id", revisionId)
+          .eq("applicability", "undetermined")
+          .neq("verification", "rejected")
+          .not("applicability_suggestion", "is", null)
+          .order("sort_order")
+          .order("id")
+          .range(from, to)
+          .returns<PendingRow[]>(),
+      );
+      return { data, error: null };
+    } catch (e) {
+      return { data: null, error: { message: e instanceof Error ? e.message : String(e) } };
+    }
+  };
+
+  const [stats, items, pending, editor, review] = await Promise.all([
     supabase.from("regulation_revision_stats").select("*").eq("revision_id", revisionId).maybeSingle<Stats>(),
     loadItems(),
+    loadPending(),
     supabase.rpc("is_library_editor"),
     supabase
       .from("due_items")
@@ -100,8 +132,8 @@ async function RevisionContent({
       .eq("state", "open"),
   ]);
 
-  if (stats.error || items.error || editor.error || review.error) {
-    for (const r of [stats, items, editor, review]) if (r.error) console.error("revizyon sayfası sorgusu başarısız:", r.error.message);
+  if (stats.error || items.error || pending.error || editor.error || review.error) {
+    for (const r of [stats, items, pending, editor, review]) if (r.error) console.error("revizyon sayfası sorgusu başarısız:", r.error.message);
     return <p className="text-red-700">Mevzuat yüklenemedi, lütfen sayfayı yenileyin.</p>;
   }
   const s = stats.data;
@@ -113,6 +145,7 @@ async function RevisionContent({
   // Önceki revizyonla karşılaştırılmış (en az bir madde "Yeni" değil) ise değişiklik rozetleri gösterilir.
   const showChange = s.added < s.total;
   const rows = withDepth(items.data ?? []);
+  const sections = pendingSections(pending.data ?? []);
 
   const cards: [string, number][] = [
     ["Toplam", s.total],
@@ -124,6 +157,7 @@ async function RevisionContent({
     ["Reddedildi", s.rejected],
     ["Uygulanır", s.applicable],
     ["Karar bekliyor", s.applicability_open],
+    ["Öneri bekliyor", s.applicability_suggested],
   ];
 
   return (
@@ -154,7 +188,11 @@ async function RevisionContent({
         {(review.data ?? []).length > 0 && <CompleteReview revisionId={s.revision_id} />}
       </div>
 
-      <div className="mb-2 flex gap-3 text-sm">
+      {(sections.length > 0 || canDecide) && (
+        <SuggestionPanel revisionId={s.revision_id} sections={sections} canDecide={canDecide} />
+      )}
+
+      <div className="mb-2 flex flex-wrap gap-3 text-sm">
         <Link
           href={`/mevzuat/${s.revision_id}`}
           aria-current={filter ? undefined : "page"}

@@ -36,7 +36,7 @@ select throws_ok($$ insert into public.requirements (revision_id, parent_id, ref
   values ('d1000000-0000-0000-0000-000000000002', 'e1000000-0000-0000-0000-000000000001', 'Madde 1', 1, 'x') $$,
   '23514', null, 'üst madde aynı revizyonda olmalı');
 select throws_ok($$ update public.requirements set applicability = 'not_applicable' where id = 'e1000000-0000-0000-0000-000000000002' $$,
-  '23514', null, 'uygulanmaz kararı gerekçe ister');
+  '42501', null, 'servis rolü uygulanabilirlik kararı veremez (gerekçe kuralı 12 numaralı testte kullanıcıyla sınanır)');
 select throws_ok($$ insert into public.regulation_revisions (regulation_id, label, effective_on, source_path, status)
   values ('c1000000-0000-0000-0000-000000000001', 'Rev.Y', '2026-01-01', '/A000_Aeroglobe/10_Mevzuat/y.pdf', 'current') $$,
   '42501', null, 'revizyon doğrudan yürürlükte eklenemez');

@@ -1,0 +1,38 @@
+// Madde ref'inden bölüm anahtarı: uygulanabilirlik önerileri bölüm bazında toplu onaylanır. Saf işlev, veritabanına dokunmaz.
+export const MAIN_TEXT_SECTION = "Ana metin (maddeler)";
+
+export function sectionOf(ref: string): string {
+  const r = ref.trim();
+  if (/^(Ek\s+|Geçici\s+)?Madde(\s|$|\()/i.test(r)) return MAIN_TEXT_SECTION;
+  const annex = /^(Ek-[^\s(.]+)/i.exec(r);
+  if (annex) return annex[1];
+  // EASA tarzı kodlar: ilk iki noktalı bölüm (ORO.GEN.200(a) -> ORO.GEN, CAT.POL.A.105 -> CAT.POL).
+  const easa = /^([A-Z]{2,}[0-9]*)\.([A-Z][A-Z0-9-]*)(?=[.(\s]|$)/.exec(r);
+  if (easa) return `${easa[1]}.${easa[2]}`;
+  const head = r.split("(")[0].trim();
+  return head || r;
+}
+
+export type SectionSummary = {
+  key: string;
+  ids: string[]; // yalnız karar bekleyen ve önerisi olan satırlar
+  applicable: number;
+  notApplicable: number;
+};
+
+type SuggestionRow = { id: string; ref: string; applicability: string; applicability_suggestion: string | null };
+
+// Bölümleri ilk görüldükleri sırayla (belge sırası) döndürür; yalnız onay bekleyen önerisi olan bölümler.
+export function pendingSections(rows: SuggestionRow[]): SectionSummary[] {
+  const map = new Map<string, SectionSummary>();
+  for (const r of rows) {
+    if (r.applicability !== "undetermined" || !r.applicability_suggestion) continue;
+    const key = sectionOf(r.ref);
+    let s = map.get(key);
+    if (!s) map.set(key, (s = { key, ids: [], applicable: 0, notApplicable: 0 }));
+    s.ids.push(r.id);
+    if (r.applicability_suggestion === "not_applicable") s.notApplicable++;
+    else s.applicable++;
+  }
+  return [...map.values()];
+}

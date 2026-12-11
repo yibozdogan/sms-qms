@@ -1,0 +1,5800 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-OPS",
+  "revision_label": "Değ. 22.09.2026",
+  "content_sha256": "1af067b98447b4992401a6156c8d34076b1fc55dbfdf4e500978bea98ab5a65b",
+  "profile_version": "1",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Kapsam maddesi; uçakla CAT yapan işletici olarak kapsamdayız."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5(1)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Madde 5(2)",
+      "suggestion": "applicable",
+      "note": "Kısaltmalar; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5(3)",
+      "suggestion": "applicable",
+      "note": "Genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "applicable",
+      "note": "Ramp denetimleri TC-KZU için de uygulanır (SHY-RAMP)."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "applicable",
+      "note": "Başlık; CAT operasyonu nedeniyle kapsamdayız."
+    },
+    {
+      "ref": "Madde 7(1)",
+      "suggestion": "applicable",
+      "note": "CAT operasyonları Ek-3 (ORO) ve Ek-4 (CAT) kapsamında yürütülecek."
+    },
+    {
+      "ref": "Madde 7(2)",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B uçak/kompleks olmayan helikopter A-to-A hükmü; CL650 sınıf A."
+    },
+    {
+      "ref": "Madde 7(3)",
+      "suggestion": "applicable",
+      "note": "SPA'ya tabi operasyonlar (PBN, MNPS, RVSM, ETOPS) planlandığından uygulanır."
+    },
+    {
+      "ref": "Madde 7(4)",
+      "suggestion": "not_applicable",
+      "note": "Ticari olmayan kompleks motorlu (NCC) operasyonlar; Aeroglobe CAT işleticisi."
+    },
+    {
+      "ref": "Madde 7(5)",
+      "suggestion": "not_applicable",
+      "note": "Kompleks olmayan hava aracıyla ticari olmayan (NCO) operasyonlar kapsam dışı."
+    },
+    {
+      "ref": "Madde 7(6)",
+      "suggestion": "not_applicable",
+      "note": "Onaylı eğitim organizasyonlarına (SHY-1) yönelik; Aeroglobe ATO değil."
+    },
+    {
+      "ref": "Madde 7(7)",
+      "suggestion": "not_applicable",
+      "note": "Ticari özel operasyonlar (SPO) kapsam dışı; yalnız yolcu CAT yapılacak."
+    },
+    {
+      "ref": "Madde 7(8)",
+      "suggestion": "not_applicable",
+      "note": "Özel operasyonlarla bağlantılı uçuşlar (SPO/NCC/NCO) kapsam dışı."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "Başlık; istisnalar teyit amaçlı izlenir."
+    },
+    {
+      "ref": "Madde 8(1)",
+      "suggestion": "applicable",
+      "note": "Teyit gerekli: TC-KZU filoya girmeden önceki teslimat/ferry uçuşları SHY-21'e tabi olabilir."
+    },
+    {
+      "ref": "Madde 8(2)",
+      "suggestion": "not_applicable",
+      "note": "Kompleks motorlu olmayan uçak/helikopter istisnası; CL650 kompleks motorlu."
+    },
+    {
+      "ref": "Madde 8(3)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter PIS operasyonu istisnası; helikopter işletilmiyor."
+    },
+    {
+      "ref": "Madde 8(4)",
+      "suggestion": "not_applicable",
+      "note": "≤5.700 kg turboprop NCC istisnası; CL650 turbofan ve CAT."
+    },
+    {
+      "ref": "Madde 8(5)",
+      "suggestion": "not_applicable",
+      "note": "Eğitim kuruluşlarına turboprop istisnası; Aeroglobe eğitim kuruluşu değil."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "applicable",
+      "note": "AOC SHY-6A kapsamında düzenlenecek; doğrudan ilgili."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "applicable",
+      "note": "FTL gereklilikleri (SHT-FTL) uçuş ekibine uygulanır."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "applicable",
+      "note": "CL650 için MMEL'e dayalı MEL hazırlanıp onaylatılacak."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "OSD zorunlu unsurlarına ilişkin ekip eğitimi; teyit gerekli: kabin görevlisi taşınacaksa CC kısmı."
+    },
+    {
+      "ref": "Madde 13",
+      "suggestion": "applicable",
+      "note": "Teyit gerekli: işletici pilotlarıyla Seviye A bakım kontrol uçuşu yapılacaksa."
+    },
+    {
+      "ref": "Madde 14",
+      "suggestion": "applicable",
+      "note": "Yaptırım hükümleri işletici ve personele uygulanır."
+    },
+    {
+      "ref": "Madde 14(1)",
+      "suggestion": "applicable",
+      "note": "Yaptırım hükümleri işletici ve personele uygulanır."
+    },
+    {
+      "ref": "Madde 14(2)",
+      "suggestion": "applicable",
+      "note": "Kaptan pilot imtiyazlarına ilişkin yaptırım; işletici pilotlarına uygulanır."
+    },
+    {
+      "ref": "Madde 15",
+      "suggestion": "applicable",
+      "note": "Genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 15(1)",
+      "suggestion": "applicable",
+      "note": "Genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 15(2)",
+      "suggestion": "applicable",
+      "note": "Genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 16",
+      "suggestion": "applicable",
+      "note": "Yürürlük hükmü; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 17",
+      "suggestion": "applicable",
+      "note": "Yürütme hükmü; genel hüküm."
+    },
+    {
+      "ref": "Ek-1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(1)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(2)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(2a)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(2b)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(2c)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(3)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(3a)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(4)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(4a)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(4b)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(4)-2",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(5)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(6)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(7)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(8)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(9)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(10)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(11)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(12)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(12a)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(13)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(13a)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(14)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(15)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(15a)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(16)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(17)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(18)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(19)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(19a)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(19b)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(20)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(21)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(22)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(23)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(24)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(25)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(25a)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(25b)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(25c)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(26)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(27)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(28)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(29)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(30)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(30a)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(31)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(32)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(33)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(34)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(35)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(36)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(37)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(38)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(39)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(40a)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(40)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(41)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(41a)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(42)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(42a)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(42b)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(45)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(43)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(44)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(46)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(47)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(47c)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(48)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(49)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(50)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(51)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(52)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(53)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(54)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(55)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(56)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(57)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(58)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(59)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(60)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(61)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(62)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(62a)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(63)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(64)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(65)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(66)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(67)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(68)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(69)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(70)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(71)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(72)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(72a)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(72b)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(73)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(74)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(74a)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(75)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(76)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(77)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(78)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(79)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(80)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(81)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(82)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(83)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(83a)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(84)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(85)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(86)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(87)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(88)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(88a)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(88b)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(89)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(90)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(91)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(92)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(93)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(94)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(94a)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(94b)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(95)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(96)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(97)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(98)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(99)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(100)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(101)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(102)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(103)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(104)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(105)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(106)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(107)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(108)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(109)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(110)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(111)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(112)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(113)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(114)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(115)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(116)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(117)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(118)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(119)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(120)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(121)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(122)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(123)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(124)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(125)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(126)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(127)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(128)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(129)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(130)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(131)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(132)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(133)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(134)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(135)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(136)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(137)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(138)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(139)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(140)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(141)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(142)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(143)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(144)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(145)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(146)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(147)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(148)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(149)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(150)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(151)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(152)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(153)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(154)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(155)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(156)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(157)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(158)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(159)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(160)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(161)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(162)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(163)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(164)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(a)(165)",
+      "suggestion": "applicable",
+      "note": "Tanım; kapsamdaki CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Ek-1(b)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Ek-3",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki CAT uçak işletmesine uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.005",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki CAT uçak işletmesine uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.105",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki CAT uçak işletmesine uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.110",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki CAT uçak işletmesine uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.110(a)",
+      "suggestion": "applicable",
+      "note": "AOC sahibi CAT işleticisinin temel sorumluluğu; Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.110(b)",
+      "suggestion": "applicable",
+      "note": "AOC sahibi CAT işleticisinin temel sorumluluğu; Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.110(c)",
+      "suggestion": "applicable",
+      "note": "AOC sahibi CAT işleticisinin temel sorumluluğu; Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.110(d)",
+      "suggestion": "applicable",
+      "note": "AOC sahibi CAT işleticisinin temel sorumluluğu; Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.110(e)",
+      "suggestion": "applicable",
+      "note": "AOC sahibi CAT işleticisinin temel sorumluluğu; Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.110(f)",
+      "suggestion": "applicable",
+      "note": "AOC sahibi CAT işleticisinin temel sorumluluğu; Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.110(g)",
+      "suggestion": "applicable",
+      "note": "AOC sahibi CAT işleticisinin temel sorumluluğu; Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.110(h)",
+      "suggestion": "applicable",
+      "note": "AOC sahibi CAT işleticisinin temel sorumluluğu; Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.110(i)",
+      "suggestion": "applicable",
+      "note": "AOC sahibi CAT işleticisinin temel sorumluluğu; Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.110(j)",
+      "suggestion": "applicable",
+      "note": "DG onayı olmasa da DG eğitim programı zorunlu; Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.110(k)",
+      "suggestion": "not_applicable",
+      "note": "Gündüz VFR tek motorlu küçük uçak/helikopter istisnası; CL650 çok motorlu jet."
+    },
+    {
+      "ref": "ORO.GEN.115",
+      "suggestion": "applicable",
+      "note": "AOC başvurusu/sahipliği ile ilgili hüküm; SHY-6A kapsamında AOC alacak Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.120",
+      "suggestion": "applicable",
+      "note": "AOC başvurusu/sahipliği ile ilgili hüküm; SHY-6A kapsamında AOC alacak Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.125",
+      "suggestion": "applicable",
+      "note": "AOC başvurusu/sahipliği ile ilgili hüküm; SHY-6A kapsamında AOC alacak Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.130",
+      "suggestion": "applicable",
+      "note": "AOC başvurusu/sahipliği ile ilgili hüküm; SHY-6A kapsamında AOC alacak Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.135",
+      "suggestion": "applicable",
+      "note": "AOC başvurusu/sahipliği ile ilgili hüküm; SHY-6A kapsamında AOC alacak Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.140",
+      "suggestion": "applicable",
+      "note": "AOC başvurusu/sahipliği ile ilgili hüküm; SHY-6A kapsamında AOC alacak Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.150",
+      "suggestion": "applicable",
+      "note": "AOC başvurusu/sahipliği ile ilgili hüküm; SHY-6A kapsamında AOC alacak Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.155",
+      "suggestion": "applicable",
+      "note": "AOC başvurusu/sahipliği ile ilgili hüküm; SHY-6A kapsamında AOC alacak Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.160",
+      "suggestion": "applicable",
+      "note": "Olay raporlama (SHY-13/SHT-OLAY) tüm CAT işleticilerine uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.160(a)",
+      "suggestion": "applicable",
+      "note": "Olay raporlama (SHY-13/SHT-OLAY) tüm CAT işleticilerine uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.160(b)",
+      "suggestion": "applicable",
+      "note": "Olay raporlama (SHY-13/SHT-OLAY) tüm CAT işleticilerine uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.160(c)",
+      "suggestion": "applicable",
+      "note": "Olay raporlama (SHY-13/SHT-OLAY) tüm CAT işleticilerine uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.160(d)",
+      "suggestion": "applicable",
+      "note": "Olay raporlama (SHY-13/SHT-OLAY) tüm CAT işleticilerine uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.160(e)",
+      "suggestion": "applicable",
+      "note": "Olay raporlama (SHY-13/SHT-OLAY) tüm CAT işleticilerine uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.200",
+      "suggestion": "applicable",
+      "note": "Yönetim sistemi (SMS, uyum izleme) AOC için zorunlu; uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.205",
+      "suggestion": "applicable",
+      "note": "Dispatch ve MRO sözleşmeli; sözleşmeli faaliyet gözetimi uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.210",
+      "suggestion": "applicable",
+      "note": "Sorumlu Müdür ve sorumlu yöneticiler atanmalı; uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.215",
+      "suggestion": "applicable",
+      "note": "Tesis gerekliliği AOC sahibine uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.220",
+      "suggestion": "applicable",
+      "note": "Kayıt tutma sistemi AOC sahibine uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.310",
+      "suggestion": "applicable",
+      "note": "Teyit gerekli: TC-KZU başka işleticiye NCC/NCO/SPO için verilecekse uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.310(a)",
+      "suggestion": "applicable",
+      "note": "Teyit gerekli: TC-KZU başka işleticiye NCC/NCO/SPO için verilecekse uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.310(b)",
+      "suggestion": "applicable",
+      "note": "Teyit gerekli: TC-KZU başka işleticiye NCC/NCO/SPO için verilecekse uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.310(c)",
+      "suggestion": "applicable",
+      "note": "Teyit gerekli: TC-KZU başka işleticiye NCC/NCO/SPO için verilecekse uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.310(d)",
+      "suggestion": "applicable",
+      "note": "Teyit gerekli: TC-KZU başka işleticiye NCC/NCO/SPO için verilecekse uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.310(e)",
+      "suggestion": "applicable",
+      "note": "Teyit gerekli: TC-KZU başka işleticiye NCC/NCO/SPO için verilecekse uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.310(f)",
+      "suggestion": "not_applicable",
+      "note": "Yükümlülük uçağı NCC/SPO kapsamında kullanan diğer işleticiye aittir; Aeroglobe NCC/SPO yapmıyor."
+    },
+    {
+      "ref": "ORO.GEN.315",
+      "suggestion": "applicable",
+      "note": "Yer hizmetleri (self/3. taraf handling) ve gözetimi CAT işleticisine uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.315(a)",
+      "suggestion": "applicable",
+      "note": "Yer hizmetleri (self/3. taraf handling) ve gözetimi CAT işleticisine uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.315(b)",
+      "suggestion": "applicable",
+      "note": "Yer hizmetleri (self/3. taraf handling) ve gözetimi CAT işleticisine uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.315(c)",
+      "suggestion": "applicable",
+      "note": "Yer hizmetleri (self/3. taraf handling) ve gözetimi CAT işleticisine uygulanır."
+    },
+    {
+      "ref": "ORO.GEN.315(d)",
+      "suggestion": "applicable",
+      "note": "Yer hizmetleri (self/3. taraf handling) ve gözetimi CAT işleticisine uygulanır."
+    },
+    {
+      "ref": "ORO.AOC.100",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt bentler AOC başvurusunu düzenler, uygulanır."
+    },
+    {
+      "ref": "ORO.AOC.100(a)",
+      "suggestion": "applicable",
+      "note": "SHY-6A kapsamında AOC başvurusu (hedef 31.03.2027) için uygulanır."
+    },
+    {
+      "ref": "ORO.AOC.100(b)",
+      "suggestion": "applicable",
+      "note": "SHY-6A kapsamında AOC başvurusu (hedef 31.03.2027) için uygulanır."
+    },
+    {
+      "ref": "ORO.AOC.100(c)",
+      "suggestion": "applicable",
+      "note": "SHY-6A kapsamında AOC başvurusu (hedef 31.03.2027) için uygulanır."
+    },
+    {
+      "ref": "ORO.AOC.105",
+      "suggestion": "applicable",
+      "note": "İşletme şartları ve SPA imtiyazları (RVSM, NAT HLA, EDTO) için uygulanır."
+    },
+    {
+      "ref": "ORO.AOC.110",
+      "suggestion": "applicable",
+      "note": "Kiralama (SHT-KİRALAMA) hükümleri uçak kiralama düzenine uygulanır."
+    },
+    {
+      "ref": "ORO.AOC.115",
+      "suggestion": "applicable",
+      "note": "Teyit gerekli: kod paylaşımı planlanmıyorsa fiilen uygulanmaz."
+    },
+    {
+      "ref": "ORO.AOC.120",
+      "suggestion": "applicable",
+      "note": "Teyit gerekli: kabin görevlisi taşınacak ve eğitimi işletici verecekse uygulanır."
+    },
+    {
+      "ref": "ORO.AOC.120(a)",
+      "suggestion": "applicable",
+      "note": "Teyit gerekli: kabin görevlisi taşınacak ve eğitimi işletici verecekse uygulanır."
+    },
+    {
+      "ref": "ORO.AOC.120(b)",
+      "suggestion": "applicable",
+      "note": "Teyit gerekli: kabin görevlisi taşınacak ve eğitimi işletici verecekse uygulanır."
+    },
+    {
+      "ref": "ORO.AOC.120(c)",
+      "suggestion": "applicable",
+      "note": "Teyit gerekli: kabin görevlisi taşınacak ve eğitimi işletici verecekse uygulanır."
+    },
+    {
+      "ref": "ORO.AOC.125",
+      "suggestion": "applicable",
+      "note": "Teyit gerekli: TC-KZU ile NCC/bakım kontrol uçuşu gibi ticari olmayan uçuş yapılacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.AOC.130",
+      "suggestion": "not_applicable",
+      "note": "FDM 27.000 kg üstü uçaklar için; CL650 MTOM 21.863 kg."
+    },
+    {
+      "ref": "ORO.AOC.135",
+      "suggestion": "applicable",
+      "note": "Uçuş operasyon, ekip eğitimi, yer işletme ve CAMO sorumlu yöneticileri atanmalı; uygulanır."
+    },
+    {
+      "ref": "ORO.AOC.140",
+      "suggestion": "applicable",
+      "note": "Yer işletme ve operasyonel ana üs tesisleri AOC sahibine uygulanır."
+    },
+    {
+      "ref": "ORO.AOC.150",
+      "suggestion": "applicable",
+      "note": "El kitapları ve doküman kontrolü AOC sahibine uygulanır."
+    },
+    {
+      "ref": "ORO.DEC.100",
+      "suggestion": "not_applicable",
+      "note": "Bildirim NCC/SPO işleticileri içindir; Aeroglobe AOC sahibi CAT işleticisi."
+    },
+    {
+      "ref": "ORO.SPO.100",
+      "suggestion": "not_applicable",
+      "note": "Ticari özel operasyon (SPO) hükmü; Aeroglobe yalnız CAT yolcu taşımacılığı yapar."
+    },
+    {
+      "ref": "ORO.SPO.110",
+      "suggestion": "not_applicable",
+      "note": "Ticari özel operasyon (SPO) hükmü; Aeroglobe yalnız CAT yolcu taşımacılığı yapar."
+    },
+    {
+      "ref": "ORO.SPO.115",
+      "suggestion": "not_applicable",
+      "note": "Ticari özel operasyon (SPO) hükmü; Aeroglobe yalnız CAT yolcu taşımacılığı yapar."
+    },
+    {
+      "ref": "ORO.SPO.120",
+      "suggestion": "not_applicable",
+      "note": "Ticari özel operasyon (SPO) hükmü; Aeroglobe yalnız CAT yolcu taşımacılığı yapar."
+    },
+    {
+      "ref": "ORO.MLR.100",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; işletme el kitabı gereklilikleri uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.100(a)",
+      "suggestion": "applicable",
+      "note": "İşletme el kitabı (OM) hükmü AOC sahibine uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.100(b)",
+      "suggestion": "applicable",
+      "note": "İşletme el kitabı (OM) hükmü AOC sahibine uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.100(c)",
+      "suggestion": "applicable",
+      "note": "İşletme el kitabı (OM) hükmü AOC sahibine uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.100(d)",
+      "suggestion": "applicable",
+      "note": "İşletme el kitabı (OM) hükmü AOC sahibine uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.100(e)",
+      "suggestion": "applicable",
+      "note": "İşletme el kitabı (OM) hükmü AOC sahibine uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.100(f)",
+      "suggestion": "applicable",
+      "note": "İşletme el kitabı (OM) hükmü AOC sahibine uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.100(g)",
+      "suggestion": "applicable",
+      "note": "İşletme el kitabı (OM) hükmü AOC sahibine uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.100(h)",
+      "suggestion": "applicable",
+      "note": "İşletme el kitabı (OM) hükmü AOC sahibine uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.100(i)",
+      "suggestion": "applicable",
+      "note": "İşletme el kitabı (OM) hükmü AOC sahibine uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.100(j)",
+      "suggestion": "applicable",
+      "note": "İşletme el kitabı (OM) hükmü AOC sahibine uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.100(k)",
+      "suggestion": "applicable",
+      "note": "İşletme el kitabı (OM) hükmü AOC sahibine uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.101",
+      "suggestion": "applicable",
+      "note": "OM A/B/C/D yapısı CL650 CAT operasyonuna uygulanır (tek motor istisnası dışında)."
+    },
+    {
+      "ref": "ORO.MLR.105",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; CL650 için MMEL tabanlı MEL gereklidir, uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.105(a)",
+      "suggestion": "applicable",
+      "note": "CL650 MEL hazırlama/onay/uygulama hükmü; uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.105(b)",
+      "suggestion": "applicable",
+      "note": "CL650 MEL hazırlama/onay/uygulama hükmü; uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.105(c)",
+      "suggestion": "applicable",
+      "note": "CL650 MEL hazırlama/onay/uygulama hükmü; uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.105(d)",
+      "suggestion": "applicable",
+      "note": "CL650 MEL hazırlama/onay/uygulama hükmü; uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.105(e)",
+      "suggestion": "applicable",
+      "note": "CL650 MEL hazırlama/onay/uygulama hükmü; uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.105(f)",
+      "suggestion": "applicable",
+      "note": "CL650 MEL hazırlama/onay/uygulama hükmü; uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.105(g)",
+      "suggestion": "applicable",
+      "note": "CL650 MEL hazırlama/onay/uygulama hükmü; uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.105(h)",
+      "suggestion": "applicable",
+      "note": "CL650 MEL hazırlama/onay/uygulama hükmü; uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.105(i)",
+      "suggestion": "applicable",
+      "note": "CL650 MEL hazırlama/onay/uygulama hükmü; uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.105(j)",
+      "suggestion": "applicable",
+      "note": "CL650 MEL hazırlama/onay/uygulama hükmü; uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.110",
+      "suggestion": "applicable",
+      "note": "Uçuş kayıt defteri her uçuş için tutulmalı; uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.115",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; kayıt saklama süreleri uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.115(a)",
+      "suggestion": "applicable",
+      "note": "Kayıt saklama hükmü CAT işleticisine uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.115(b)",
+      "suggestion": "applicable",
+      "note": "Kayıt saklama hükmü CAT işleticisine uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.115(c)",
+      "suggestion": "applicable",
+      "note": "Kayıt saklama hükmü CAT işleticisine uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.115(d)",
+      "suggestion": "applicable",
+      "note": "Kayıt saklama hükmü CAT işleticisine uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.115(e)",
+      "suggestion": "applicable",
+      "note": "Kayıt saklama hükmü CAT işleticisine uygulanır."
+    },
+    {
+      "ref": "ORO.MLR.115(f)",
+      "suggestion": "applicable",
+      "note": "Kayıt saklama hükmü CAT işleticisine uygulanır."
+    },
+    {
+      "ref": "ORO.SEC.100",
+      "suggestion": "applicable",
+      "note": "Uçak kokpit güvenliği; CL650 kokpit kapısı varsa uygulanır."
+    },
+    {
+      "ref": "ORO.SEC.105",
+      "suggestion": "not_applicable",
+      "note": "Helikopter hükmü; Aeroglobe yalnız uçak işletir."
+    },
+    {
+      "ref": "ORO.FC.005",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki CAT uçak işletmesine uygulanır."
+    },
+    {
+      "ref": "ORO.FC.100",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; uçuş ekibi oluşumu iki pilotlu CL650 için uygulanır."
+    },
+    {
+      "ref": "ORO.FC.100(a)",
+      "suggestion": "applicable",
+      "note": "Uçuş ekibi oluşumu/lisans hükmü CL650 CAT operasyonuna uygulanır."
+    },
+    {
+      "ref": "ORO.FC.100(b)",
+      "suggestion": "applicable",
+      "note": "Uçuş ekibi oluşumu/lisans hükmü CL650 CAT operasyonuna uygulanır."
+    },
+    {
+      "ref": "ORO.FC.100(c)",
+      "suggestion": "applicable",
+      "note": "Uçuş ekibi oluşumu/lisans hükmü CL650 CAT operasyonuna uygulanır."
+    },
+    {
+      "ref": "ORO.FC.100(d)",
+      "suggestion": "applicable",
+      "note": "Uçuş ekibi oluşumu/lisans hükmü CL650 CAT operasyonuna uygulanır."
+    },
+    {
+      "ref": "ORO.FC.100(e)",
+      "suggestion": "applicable",
+      "note": "Yarı zamanlı pilot kullanılırsa diğer işletici görevleri izlenmeli; uygulanır."
+    },
+    {
+      "ref": "ORO.FC.100(f)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter iki pilot gereklilikleri; Aeroglobe yalnız uçak işletir."
+    },
+    {
+      "ref": "ORO.FC.105",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; kaptan pilot atanması uygulanır."
+    },
+    {
+      "ref": "ORO.FC.105(a)",
+      "suggestion": "applicable",
+      "note": "Kaptan pilot atama şartları CAT işleticisine uygulanır."
+    },
+    {
+      "ref": "ORO.FC.105(b)",
+      "suggestion": "applicable",
+      "note": "Kaptan pilot atama şartları CAT işleticisine uygulanır."
+    },
+    {
+      "ref": "ORO.FC.105(c)",
+      "suggestion": "applicable",
+      "note": "Rota/alan ve havaalanı yeterliliği (NAT dahil) CAT uçuşlarına uygulanır."
+    },
+    {
+      "ref": "ORO.FC.105(d)",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C uçak ve helikopter gündüz VFR istisnası; CL650 sınıf A."
+    },
+    {
+      "ref": "ORO.FC.110",
+      "suggestion": "not_applicable",
+      "note": "CL650 tasarımında ayrı uçuş mühendisi istasyonu yok; teyit gerekli: AFM."
+    },
+    {
+      "ref": "ORO.FC.115",
+      "suggestion": "applicable",
+      "note": "Uçuş ekibi eğitim/kontrol genel hükmü (Kısım 1); uygulanır."
+    },
+    {
+      "ref": "ORO.FC.120",
+      "suggestion": "applicable",
+      "note": "Uçuş ekibi eğitim/kontrol genel hükmü (Kısım 1); uygulanır."
+    },
+    {
+      "ref": "ORO.FC.125",
+      "suggestion": "applicable",
+      "note": "Uçuş ekibi eğitim/kontrol genel hükmü (Kısım 1); uygulanır."
+    },
+    {
+      "ref": "ORO.FC.130",
+      "suggestion": "applicable",
+      "note": "Uçuş ekibi eğitim/kontrol genel hükmü (Kısım 1); uygulanır."
+    },
+    {
+      "ref": "ORO.FC.135",
+      "suggestion": "applicable",
+      "note": "Uçuş ekibi eğitim/kontrol genel hükmü (Kısım 1); uygulanır."
+    },
+    {
+      "ref": "ORO.FC.140",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; teyit gerekli: filoda tek tip (CL650) kaldıkça fiilen sınırlı."
+    },
+    {
+      "ref": "ORO.FC.140(a)",
+      "suggestion": "applicable",
+      "note": "Teyit gerekli: birden fazla tip/varyant işletilirse uygulanır; şu an tek CL650."
+    },
+    {
+      "ref": "ORO.FC.140(b)",
+      "suggestion": "not_applicable",
+      "note": "Tek motorlu helikopter tip grupları; Aeroglobe yalnız uçak işletir."
+    },
+    {
+      "ref": "ORO.FC.140(c)",
+      "suggestion": "not_applicable",
+      "note": "SPO operasyonlarına özgü; Aeroglobe SPO yapmaz."
+    },
+    {
+      "ref": "ORO.FC.140(d)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter/VCA tip rotasyonu; Aeroglobe yalnız uçak işletir."
+    },
+    {
+      "ref": "ORO.FC.140(e)",
+      "suggestion": "applicable",
+      "note": "Teyit gerekli: birden fazla tip/varyant işletilirse uygulanır; şu an tek CL650."
+    },
+    {
+      "ref": "ORO.FC.145",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; eğitim/kontrol programları OM'de tanımlanmalı, uygulanır."
+    },
+    {
+      "ref": "ORO.FC.145(a)",
+      "suggestion": "applicable",
+      "note": "Eğitim programı, FSTD ve geçerlilik takibi hükmü CL650 ekibine uygulanır."
+    },
+    {
+      "ref": "ORO.FC.145(b)",
+      "suggestion": "applicable",
+      "note": "Eğitim programı, FSTD ve geçerlilik takibi hükmü CL650 ekibine uygulanır."
+    },
+    {
+      "ref": "ORO.FC.145(c)",
+      "suggestion": "applicable",
+      "note": "Eğitim programı, FSTD ve geçerlilik takibi hükmü CL650 ekibine uygulanır."
+    },
+    {
+      "ref": "ORO.FC.145(d)",
+      "suggestion": "applicable",
+      "note": "Eğitim programı, FSTD ve geçerlilik takibi hükmü CL650 ekibine uygulanır."
+    },
+    {
+      "ref": "ORO.FC.145(e)",
+      "suggestion": "applicable",
+      "note": "Eğitim programı, FSTD ve geçerlilik takibi hükmü CL650 ekibine uygulanır."
+    },
+    {
+      "ref": "ORO.FC.145(f)",
+      "suggestion": "applicable",
+      "note": "Eğitim programı, FSTD ve geçerlilik takibi hükmü CL650 ekibine uygulanır."
+    },
+    {
+      "ref": "ORO.FC.145(g)",
+      "suggestion": "applicable",
+      "note": "Eğitim programı, FSTD ve geçerlilik takibi hükmü CL650 ekibine uygulanır."
+    },
+    {
+      "ref": "ORO.FC.146",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; eğitim/kontrol personeli nitelikleri uygulanır."
+    },
+    {
+      "ref": "ORO.FC.146(a)",
+      "suggestion": "applicable",
+      "note": "Eğitmen/kontrol pilotu nitelikleri CL650 eğitimlerine uygulanır."
+    },
+    {
+      "ref": "ORO.FC.146(b)",
+      "suggestion": "applicable",
+      "note": "Eğitmen/kontrol pilotu nitelikleri CL650 eğitimlerine uygulanır."
+    },
+    {
+      "ref": "ORO.FC.146(c)",
+      "suggestion": "not_applicable",
+      "note": "İsteğe bağlı, GM onaylı EBT programı; ORO.FC.230 klasik yenileme esas alınır. Teyit gerekli: EBT planlanmıyorsa."
+    },
+    {
+      "ref": "ORO.FC.146(d)",
+      "suggestion": "not_applicable",
+      "note": "İsteğe bağlı, GM onaylı EBT programı; ORO.FC.230 klasik yenileme esas alınır. Teyit gerekli: EBT planlanmıyorsa."
+    },
+    {
+      "ref": "ORO.FC.146(e)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter, performans sınıfı B uçak ve VCA istisnası; CL650 sınıf A."
+    },
+    {
+      "ref": "ORO.FC.146(f)",
+      "suggestion": "not_applicable",
+      "note": "SPO ve tek motorlu küçük uçak istisnası; Aeroglobe kapsamı dışında."
+    },
+    {
+      "ref": "ORO.FC.146(g)",
+      "suggestion": "applicable",
+      "note": "Eğitmen/kontrol pilotu nitelikleri CL650 eğitimlerine uygulanır."
+    },
+    {
+      "ref": "ORO.FC.146(h)",
+      "suggestion": "applicable",
+      "note": "(g) kapsamında hat kontrolü yapan kaptan atanırsa GM bilgilendirilmeli; uygulanır."
+    },
+    {
+      "ref": "ORO.FC.200",
+      "suggestion": "applicable",
+      "note": "Turbojet CL650 IFR/gecede en az iki pilot; uygulanır."
+    },
+    {
+      "ref": "ORO.FC.A.201",
+      "suggestion": "applicable",
+      "note": "FL200 üstü uzun uçuşlarda görev değişimi (NAT) için uygulanır."
+    },
+    {
+      "ref": "ORO.FC.202",
+      "suggestion": "not_applicable",
+      "note": "Tek pilot IFR/gece operasyonu; CL650 iki pilotla işletilir."
+    },
+    {
+      "ref": "ORO.FC.202(a)",
+      "suggestion": "not_applicable",
+      "note": "Tek pilot IFR/gece operasyonu; CL650 iki pilotla işletilir."
+    },
+    {
+      "ref": "ORO.FC.202(b)",
+      "suggestion": "not_applicable",
+      "note": "Kasıtlı olarak boş bırakılmış; yükümlülük içermez."
+    },
+    {
+      "ref": "ORO.FC.202(c)",
+      "suggestion": "not_applicable",
+      "note": "Tek pilot IFR/gece operasyonu; CL650 iki pilotla işletilir."
+    },
+    {
+      "ref": "ORO.FC.202(d)",
+      "suggestion": "not_applicable",
+      "note": "Tek pilot IFR/gece operasyonu; CL650 iki pilotla işletilir."
+    },
+    {
+      "ref": "ORO.FC.202(e)",
+      "suggestion": "not_applicable",
+      "note": "Tek pilot IFR/gece operasyonu; CL650 iki pilotla işletilir."
+    },
+    {
+      "ref": "ORO.FC.205",
+      "suggestion": "applicable",
+      "note": "Kaptan pilot (komuta) eğitimi CAT uçak operasyonuna uygulanır."
+    },
+    {
+      "ref": "ORO.FC.215",
+      "suggestion": "applicable",
+      "note": "Temel CRM eğitimi uçuş ekibine uygulanır."
+    },
+    {
+      "ref": "ORO.FC.220",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; işletici dönüşüm eğitimi uygulanır."
+    },
+    {
+      "ref": "ORO.FC.220(a)",
+      "suggestion": "applicable",
+      "note": "İşletici dönüşüm eğitimi/kontrolü CL650 ekibine uygulanır."
+    },
+    {
+      "ref": "ORO.FC.220(b)",
+      "suggestion": "applicable",
+      "note": "İşletici dönüşüm eğitimi/kontrolü CL650 ekibine uygulanır."
+    },
+    {
+      "ref": "ORO.FC.220(c)",
+      "suggestion": "applicable",
+      "note": "İşletici dönüşüm eğitimi/kontrolü CL650 ekibine uygulanır."
+    },
+    {
+      "ref": "ORO.FC.220(d)",
+      "suggestion": "applicable",
+      "note": "İşletici dönüşüm eğitimi/kontrolü CL650 ekibine uygulanır."
+    },
+    {
+      "ref": "ORO.FC.220(e)",
+      "suggestion": "applicable",
+      "note": "İşletici dönüşüm eğitimi/kontrolü CL650 ekibine uygulanır."
+    },
+    {
+      "ref": "ORO.FC.220(f)",
+      "suggestion": "applicable",
+      "note": "Yeni AOC başvurusunda özel geçici dönüşüm kursu imkânı; uygulanır."
+    },
+    {
+      "ref": "ORO.FC.230",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; yenileme eğitimi ve kontrolü uygulanır."
+    },
+    {
+      "ref": "ORO.FC.230(a)",
+      "suggestion": "applicable",
+      "note": "Yenileme eğitimi/kontrol (OPC, hat kontrolü, CRM) CL650 ekibine uygulanır."
+    },
+    {
+      "ref": "ORO.FC.230(b)",
+      "suggestion": "applicable",
+      "note": "Yenileme eğitimi/kontrol (OPC, hat kontrolü, CRM) CL650 ekibine uygulanır."
+    },
+    {
+      "ref": "ORO.FC.230(c)",
+      "suggestion": "applicable",
+      "note": "Yenileme eğitimi/kontrol (OPC, hat kontrolü, CRM) CL650 ekibine uygulanır."
+    },
+    {
+      "ref": "ORO.FC.230(d)",
+      "suggestion": "applicable",
+      "note": "Yenileme eğitimi/kontrol (OPC, hat kontrolü, CRM) CL650 ekibine uygulanır."
+    },
+    {
+      "ref": "ORO.FC.230(e)",
+      "suggestion": "applicable",
+      "note": "Yenileme eğitimi/kontrol (OPC, hat kontrolü, CRM) CL650 ekibine uygulanır."
+    },
+    {
+      "ref": "ORO.FC.230(f)",
+      "suggestion": "applicable",
+      "note": "Yenileme eğitimi/kontrol (OPC, hat kontrolü, CRM) CL650 ekibine uygulanır."
+    },
+    {
+      "ref": "ORO.FC.230(g)",
+      "suggestion": "applicable",
+      "note": "Yenileme eğitimi/kontrol (OPC, hat kontrolü, CRM) CL650 ekibine uygulanır."
+    },
+    {
+      "ref": "ORO.FC.230(h)",
+      "suggestion": "applicable",
+      "note": "Yenileme eğitimi/kontrol (OPC, hat kontrolü, CRM) CL650 ekibine uygulanır."
+    },
+    {
+      "ref": "ORO.FC.231",
+      "suggestion": "not_applicable",
+      "note": "İsteğe bağlı, GM onaylı EBT programı; ORO.FC.230 klasik yenileme esas alınır. Teyit gerekli: EBT planlanmıyorsa."
+    },
+    {
+      "ref": "ORO.FC.231(a)",
+      "suggestion": "not_applicable",
+      "note": "İsteğe bağlı, GM onaylı EBT programı; ORO.FC.230 klasik yenileme esas alınır. Teyit gerekli: EBT planlanmıyorsa."
+    },
+    {
+      "ref": "ORO.FC.231(b)",
+      "suggestion": "not_applicable",
+      "note": "İsteğe bağlı, GM onaylı EBT programı; ORO.FC.230 klasik yenileme esas alınır. Teyit gerekli: EBT planlanmıyorsa."
+    },
+    {
+      "ref": "ORO.FC.231(c)",
+      "suggestion": "not_applicable",
+      "note": "İsteğe bağlı, GM onaylı EBT programı; ORO.FC.230 klasik yenileme esas alınır. Teyit gerekli: EBT planlanmıyorsa."
+    },
+    {
+      "ref": "ORO.FC.231(d)",
+      "suggestion": "not_applicable",
+      "note": "İsteğe bağlı, GM onaylı EBT programı; ORO.FC.230 klasik yenileme esas alınır. Teyit gerekli: EBT planlanmıyorsa."
+    },
+    {
+      "ref": "ORO.FC.231(e)",
+      "suggestion": "not_applicable",
+      "note": "İsteğe bağlı, GM onaylı EBT programı; ORO.FC.230 klasik yenileme esas alınır. Teyit gerekli: EBT planlanmıyorsa."
+    },
+    {
+      "ref": "ORO.FC.231(f)",
+      "suggestion": "not_applicable",
+      "note": "İsteğe bağlı, GM onaylı EBT programı; ORO.FC.230 klasik yenileme esas alınır. Teyit gerekli: EBT planlanmıyorsa."
+    },
+    {
+      "ref": "ORO.FC.231(g)",
+      "suggestion": "not_applicable",
+      "note": "İsteğe bağlı, GM onaylı EBT programı; ORO.FC.230 klasik yenileme esas alınır. Teyit gerekli: EBT planlanmıyorsa."
+    },
+    {
+      "ref": "ORO.FC.231(h)",
+      "suggestion": "not_applicable",
+      "note": "İsteğe bağlı, GM onaylı EBT programı; ORO.FC.230 klasik yenileme esas alınır. Teyit gerekli: EBT planlanmıyorsa."
+    },
+    {
+      "ref": "ORO.FC.231(i)",
+      "suggestion": "not_applicable",
+      "note": "İsteğe bağlı, GM onaylı EBT programı; ORO.FC.230 klasik yenileme esas alınır. Teyit gerekli: EBT planlanmıyorsa."
+    },
+    {
+      "ref": "ORO.FC.232",
+      "suggestion": "not_applicable",
+      "note": "İsteğe bağlı, GM onaylı EBT programı; ORO.FC.230 klasik yenileme esas alınır. Teyit gerekli: EBT planlanmıyorsa."
+    },
+    {
+      "ref": "ORO.FC.235",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; her iki koltukta görev nitelikleri uçaklara uygulanır."
+    },
+    {
+      "ref": "ORO.FC.235(a)",
+      "suggestion": "applicable",
+      "note": "Her iki pilot koltuğu eğitim/kontrol hükmü CL650 pilotlarına uygulanır."
+    },
+    {
+      "ref": "ORO.FC.235(b)",
+      "suggestion": "applicable",
+      "note": "Her iki pilot koltuğu eğitim/kontrol hükmü CL650 pilotlarına uygulanır."
+    },
+    {
+      "ref": "ORO.FC.235(c)",
+      "suggestion": "applicable",
+      "note": "Her iki pilot koltuğu eğitim/kontrol hükmü CL650 pilotlarına uygulanır."
+    },
+    {
+      "ref": "ORO.FC.235(d)",
+      "suggestion": "applicable",
+      "note": "Her iki pilot koltuğu eğitim/kontrol hükmü CL650 pilotlarına uygulanır."
+    },
+    {
+      "ref": "ORO.FC.235(e)",
+      "suggestion": "applicable",
+      "note": "Her iki pilot koltuğu eğitim/kontrol hükmü CL650 pilotlarına uygulanır."
+    },
+    {
+      "ref": "ORO.FC.235(f)",
+      "suggestion": "applicable",
+      "note": "Her iki pilot koltuğu eğitim/kontrol hükmü CL650 pilotlarına uygulanır."
+    },
+    {
+      "ref": "ORO.FC.235(g)",
+      "suggestion": "not_applicable",
+      "note": "Mülga hüküm; yükümlülük içermez."
+    },
+    {
+      "ref": "ORO.FC.236",
+      "suggestion": "not_applicable",
+      "note": "Helikopter pilotlarına özgü; Aeroglobe yalnız uçak işletir."
+    },
+    {
+      "ref": "ORO.FC.240",
+      "suggestion": "applicable",
+      "note": "Teyit gerekli: birden fazla tip/varyant işletilirse uygulanır; şu an tek CL650."
+    },
+    {
+      "ref": "ORO.FC.A.245",
+      "suggestion": "not_applicable",
+      "note": "İsteğe bağlı ATQP onayı deneyimli işletici gerektirir; yeni AOC için planlanmıyor. Teyit gerekli."
+    },
+    {
+      "ref": "ORO.FC.A.245(a)",
+      "suggestion": "not_applicable",
+      "note": "İsteğe bağlı ATQP onayı deneyimli işletici gerektirir; yeni AOC için planlanmıyor. Teyit gerekli."
+    },
+    {
+      "ref": "ORO.FC.A.245(b)",
+      "suggestion": "not_applicable",
+      "note": "İsteğe bağlı ATQP onayı deneyimli işletici gerektirir; yeni AOC için planlanmıyor. Teyit gerekli."
+    },
+    {
+      "ref": "ORO.FC.A.245(c)",
+      "suggestion": "not_applicable",
+      "note": "İsteğe bağlı ATQP onayı deneyimli işletici gerektirir; yeni AOC için planlanmıyor. Teyit gerekli."
+    },
+    {
+      "ref": "ORO.FC.A.245(d)",
+      "suggestion": "not_applicable",
+      "note": "İsteğe bağlı ATQP onayı deneyimli işletici gerektirir; yeni AOC için planlanmıyor. Teyit gerekli."
+    },
+    {
+      "ref": "ORO.FC.A.245(e)",
+      "suggestion": "not_applicable",
+      "note": "İsteğe bağlı ATQP onayı deneyimli işletici gerektirir; yeni AOC için planlanmıyor. Teyit gerekli."
+    },
+    {
+      "ref": "ORO.FC.A.245(f)",
+      "suggestion": "not_applicable",
+      "note": "İsteğe bağlı ATQP onayı deneyimli işletici gerektirir; yeni AOC için planlanmıyor. Teyit gerekli."
+    },
+    {
+      "ref": "ORO.FC.A.245(g)",
+      "suggestion": "not_applicable",
+      "note": "İsteğe bağlı ATQP onayı deneyimli işletici gerektirir; yeni AOC için planlanmıyor. Teyit gerekli."
+    },
+    {
+      "ref": "ORO.FC.A.250",
+      "suggestion": "not_applicable",
+      "note": "CPL(A) ile tek pilotlu uçakta kaptanlık; CL650 iki pilotlu."
+    },
+    {
+      "ref": "ORO.FC.A.250(a)",
+      "suggestion": "not_applicable",
+      "note": "CPL(A) ile tek pilotlu uçakta kaptanlık; CL650 iki pilotlu."
+    },
+    {
+      "ref": "ORO.FC.A.250(b)",
+      "suggestion": "not_applicable",
+      "note": "CPL(A) ile tek pilotlu uçakta kaptanlık; CL650 iki pilotlu."
+    },
+    {
+      "ref": "ORO.FC.H.250",
+      "suggestion": "not_applicable",
+      "note": "Helikopter CPL(H) hükmü; Aeroglobe yalnız uçak işletir."
+    },
+    {
+      "ref": "ORO.FC.320",
+      "suggestion": "not_applicable",
+      "note": "Kısım 3 ticari özel operasyon (SPO) hükmü; Aeroglobe SPO yapmaz."
+    },
+    {
+      "ref": "ORO.FC.325",
+      "suggestion": "not_applicable",
+      "note": "Kısım 3 ticari özel operasyon (SPO) hükmü; Aeroglobe SPO yapmaz."
+    },
+    {
+      "ref": "ORO.FC.330",
+      "suggestion": "not_applicable",
+      "note": "Kısım 3 ticari özel operasyon (SPO) hükmü; Aeroglobe SPO yapmaz."
+    },
+    {
+      "ref": "ORO.FC.400",
+      "suggestion": "not_applicable",
+      "note": "VCA ile IAM operasyonu hükmü; Aeroglobe CL650 uçak işletir."
+    },
+    {
+      "ref": "ORO.FC.415",
+      "suggestion": "not_applicable",
+      "note": "VCA ile IAM operasyonu hükmü; Aeroglobe CL650 uçak işletir."
+    },
+    {
+      "ref": "ORO.FC.420",
+      "suggestion": "not_applicable",
+      "note": "VCA ile IAM operasyonu hükmü; Aeroglobe CL650 uçak işletir."
+    },
+    {
+      "ref": "ORO.FC.430",
+      "suggestion": "not_applicable",
+      "note": "VCA ile IAM operasyonu hükmü; Aeroglobe CL650 uçak işletir."
+    },
+    {
+      "ref": "ORO.FC.430(a)",
+      "suggestion": "not_applicable",
+      "note": "VCA ile IAM operasyonu hükmü; Aeroglobe CL650 uçak işletir."
+    },
+    {
+      "ref": "ORO.FC.430(b)",
+      "suggestion": "not_applicable",
+      "note": "VCA ile IAM operasyonu hükmü; Aeroglobe CL650 uçak işletir."
+    },
+    {
+      "ref": "ORO.FC.430(c)",
+      "suggestion": "not_applicable",
+      "note": "VCA ile IAM operasyonu hükmü; Aeroglobe CL650 uçak işletir."
+    },
+    {
+      "ref": "ORO.FC.430(d)",
+      "suggestion": "not_applicable",
+      "note": "VCA ile IAM operasyonu hükmü; Aeroglobe CL650 uçak işletir."
+    },
+    {
+      "ref": "ORO.FC.430(e)",
+      "suggestion": "not_applicable",
+      "note": "VCA ile IAM operasyonu hükmü; Aeroglobe CL650 uçak işletir."
+    },
+    {
+      "ref": "ORO.FC.430(f)",
+      "suggestion": "not_applicable",
+      "note": "VCA ile IAM operasyonu hükmü; Aeroglobe CL650 uçak işletir."
+    },
+    {
+      "ref": "ORO.FC.440",
+      "suggestion": "not_applicable",
+      "note": "VCA ile IAM operasyonu hükmü; Aeroglobe CL650 uçak işletir."
+    },
+    {
+      "ref": "ORO.CC.005",
+      "suggestion": "applicable",
+      "note": "Kapsam hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.100",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.100(a)",
+      "suggestion": "not_applicable",
+      "note": "MOPSC>19 eşikli hüküm; CL650 MOPSC ≤19 (teyit gerekli: koltuk konfig.)."
+    },
+    {
+      "ref": "ORO.CC.100(b)",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.100(c)",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.100(d)",
+      "suggestion": "not_applicable",
+      "note": "MOPSC>19 eşikli hüküm; CL650 MOPSC ≤19 (teyit gerekli: koltuk konfig.)."
+    },
+    {
+      "ref": "ORO.CC.110",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.115",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.120",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.125",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.125(a)",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.125(b)",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.125(c)",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.125(d)",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.130",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.135",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.140",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.140(a)",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.140(b)",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.140(c)",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.140(d)",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.140(e)",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.145",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.200",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.205",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.205(a)",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.205(b)",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.205(c)",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.205(d)",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.210",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.215",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.250",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.CC.255",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi hükmü; teyit gerekli: kabin görevlisi taşınacaksa uygulanır."
+    },
+    {
+      "ref": "ORO.TC.100",
+      "suggestion": "not_applicable",
+      "note": "Teknik ekip HEMS/HHO/NVIS/VEMS içindir; Aeroglobe bu operasyonları yapmaz."
+    },
+    {
+      "ref": "ORO.TC.105",
+      "suggestion": "not_applicable",
+      "note": "Teknik ekip HEMS/HHO/NVIS/VEMS içindir; Aeroglobe bu operasyonları yapmaz."
+    },
+    {
+      "ref": "ORO.TC.110",
+      "suggestion": "not_applicable",
+      "note": "Teknik ekip HEMS/HHO/NVIS/VEMS içindir; Aeroglobe bu operasyonları yapmaz."
+    },
+    {
+      "ref": "ORO.TC.115",
+      "suggestion": "not_applicable",
+      "note": "Teknik ekip HEMS/HHO/NVIS/VEMS içindir; Aeroglobe bu operasyonları yapmaz."
+    },
+    {
+      "ref": "ORO.TC.120",
+      "suggestion": "not_applicable",
+      "note": "Teknik ekip HEMS/HHO/NVIS/VEMS içindir; Aeroglobe bu operasyonları yapmaz."
+    },
+    {
+      "ref": "ORO.TC.125",
+      "suggestion": "not_applicable",
+      "note": "Teknik ekip HEMS/HHO/NVIS/VEMS içindir; Aeroglobe bu operasyonları yapmaz."
+    },
+    {
+      "ref": "ORO.TC.130",
+      "suggestion": "not_applicable",
+      "note": "Teknik ekip HEMS/HHO/NVIS/VEMS içindir; Aeroglobe bu operasyonları yapmaz."
+    },
+    {
+      "ref": "ORO.TC.135",
+      "suggestion": "not_applicable",
+      "note": "Teknik ekip HEMS/HHO/NVIS/VEMS içindir; Aeroglobe bu operasyonları yapmaz."
+    },
+    {
+      "ref": "ORO.TC.140",
+      "suggestion": "not_applicable",
+      "note": "Teknik ekip HEMS/HHO/NVIS/VEMS içindir; Aeroglobe bu operasyonları yapmaz."
+    },
+    {
+      "ref": "ORO.FTL",
+      "suggestion": "applicable",
+      "note": "Uçuş/görev süresi sınırlamaları (SHT-FTL) CAT ekibine uygulanır."
+    },
+    {
+      "ref": "Ek-4",
+      "suggestion": "applicable",
+      "note": "Bölüm-CAT başlığı; Aeroglobe CAT/AOC işletmesine uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.100",
+      "suggestion": "applicable",
+      "note": "Genel hüküm (yetkili otorite SHGM); kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.100",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; ekip sorumlulukları CL650 ekibine uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.100(a)",
+      "suggestion": "applicable",
+      "note": "Ekip üyesi görev sorumlulukları tüm uçuş ekibine uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.100(b)",
+      "suggestion": "applicable",
+      "note": "Arıza/olay bildirimi yükümlülüğü tüm ekip üyelerine uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.100(c)",
+      "suggestion": "applicable",
+      "note": "Uçuşa elverişsizlik (sağlık, yorgunluk, psikoaktif) halleri tüm ekibe uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.105",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; sorumlu kaptan pilot sorumlulukları uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.105(a)",
+      "suggestion": "applicable",
+      "note": "Kaptan pilot sorumlulukları her CAT uçuşunda uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.105(b)",
+      "suggestion": "applicable",
+      "note": "Acil durumda kaptan yetkisi/raporu her uçuşta uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.105(c)",
+      "suggestion": "applicable",
+      "note": "CL650 ACAS II donanımlı; RA sonrası ACAS raporu uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.105(d)",
+      "suggestion": "applicable",
+      "note": "Kuş tehlikesi/çarpması bildirimi her uçuşta uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.105(e)",
+      "suggestion": "applicable",
+      "note": "Tehlikeli hava/uçuş koşulu ATS bildirimi her uçuşta uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.110",
+      "suggestion": "applicable",
+      "note": "Kaptan pilot yetkisinin uygulanmasını sağlama işletici yükümlülüğüdür."
+    },
+    {
+      "ref": "CAT.GEN.MPA.115",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi dışı personel kuralı; teyit gerekli: kabin görevlisi taşınacaksa tam uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.120",
+      "suggestion": "applicable",
+      "note": "Ortak dil şartı tüm ekip üyeleri için uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.124",
+      "suggestion": "applicable",
+      "note": "Hava aracı taksi prosedürleri CL650 için oluşturulmalıdır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.125",
+      "suggestion": "applicable",
+      "note": "Uçağa taksi yaptıracak kişilerin nitelik şartı CL650 için uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.130",
+      "suggestion": "not_applicable",
+      "note": "Helikopter hükmü; Aeroglobe yalnız CL650 uçak işletir, uygulanmaz."
+    },
+    {
+      "ref": "CAT.GEN.MPA.135",
+      "suggestion": "applicable",
+      "note": "Kokpite giriş kuralları iki pilotlu CL650 operasyonuna uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.140",
+      "suggestion": "applicable",
+      "note": "PED kullanım kısıtlaması yolcu taşıyan CL650 için uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.141",
+      "suggestion": "applicable",
+      "note": "Teyit gerekli: EFB kullanılacaksa (a) uygulanır; Tip B onayı AOC sonrası planlanırsa uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.145",
+      "suggestion": "applicable",
+      "note": "RCC'ler için acil durum/hayatta kalma teçhizatı listesi bulundurulmalıdır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.150",
+      "suggestion": "not_applicable",
+      "note": "30 üzeri yolcu koltuklu uçaklar için; CL650 MOPSC ≤19, uygulanmaz."
+    },
+    {
+      "ref": "CAT.GEN.MPA.155",
+      "suggestion": "applicable",
+      "note": "Savaş silahı/mühimmat taşıma kuralı ve prosedürü uygulanır (taşınmasa da politika gerekir)."
+    },
+    {
+      "ref": "CAT.GEN.MPA.160",
+      "suggestion": "applicable",
+      "note": "Av silahı taşıma bildirimi ve istif kuralları yolcu operasyonuna uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.161",
+      "suggestion": "not_applicable",
+      "note": "Helikopter hükmü; Aeroglobe yalnız CL650 uçak işletir, uygulanmaz."
+    },
+    {
+      "ref": "CAT.GEN.MPA.165",
+      "suggestion": "applicable",
+      "note": "Kişilerin yalnız yolcu/ekip bölümünde taşınması kuralı uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.170",
+      "suggestion": "applicable",
+      "note": "Psikoaktif madde etkisindeki kişilerin uçağa alınmaması uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.175",
+      "suggestion": "applicable",
+      "note": "Emniyetin tehlikeye atılması yasağı tüm operasyonlara uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.180",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; taşınacak belge/el kitapları her uçuşta uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.180(a)",
+      "suggestion": "applicable",
+      "note": "TC-KZU'da her uçuşta taşınacak belge, el kitabı ve bilgiler uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.180(b)",
+      "suggestion": "not_applicable",
+      "note": "Kompleks motorlu olmayan, gündüz VFR yerel uçuş muafiyeti; CL650 kompleks motorlu."
+    },
+    {
+      "ref": "CAT.GEN.MPA.180(c)",
+      "suggestion": "applicable",
+      "note": "Belge kaybı/çalınması halinde devam hükmü uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.185",
+      "suggestion": "applicable",
+      "note": "Uçuş bilgilerinin yerde muhafazası uygulanır (dışarıdan dispatch ile birlikte)."
+    },
+    {
+      "ref": "CAT.GEN.MPA.190",
+      "suggestion": "applicable",
+      "note": "Belgelerin otoriteye ibrazı kaptan pilot yükümlülüğü olarak uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.195",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; CL650 FDR/CVR kayıtlarının idaresi uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.195(a)",
+      "suggestion": "applicable",
+      "note": "Kaza/ciddi olay sonrası kayıtların 60 gün korunması uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.195(b)",
+      "suggestion": "applicable",
+      "note": "Uçuş kayıt cihazlarının operasyonel kontrolleri uygulanır (CAMO/SYK ile)."
+    },
+    {
+      "ref": "CAT.GEN.MPA.195(c)",
+      "suggestion": "applicable",
+      "note": "Kayıt cihazı veri/mesaj saklama yükümlülüğü uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.195(d)",
+      "suggestion": "applicable",
+      "note": "FDR ham veri dönüşüm belgelerinin saklanması uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.195(e)",
+      "suggestion": "applicable",
+      "note": "Korunan kayıtların SHGM kararına göre hazır tutulması uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.195(f)",
+      "suggestion": "applicable",
+      "note": "CVR/FDR kayıtlarının kullanım kısıtlamaları uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.200",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; DG eğitim/bildirim yükümlülükleri onaysız da uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.200(a)",
+      "suggestion": "applicable",
+      "note": "DG taşımada ICAO Teknik Talimatlar uyumu uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.200(b)",
+      "suggestion": "applicable",
+      "note": "DG onayı yok (varsayım); onaysız taşıma yasağı ve istisnalar uygulanır. Teyit gerekli: DG onayı."
+    },
+    {
+      "ref": "CAT.GEN.MPA.200(c)",
+      "suggestion": "applicable",
+      "note": "DG'nin sehven taşınmasını önleme prosedürü onaysız işleticiye de uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.200(d)",
+      "suggestion": "applicable",
+      "note": "Personele DG bilgisi sağlanması onaysız işleticiye de uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.200(e)",
+      "suggestion": "applicable",
+      "note": "DG kaza/olay ve beyan edilmemiş DG bildirimi uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.200(f)",
+      "suggestion": "applicable",
+      "note": "Yolculara DG bilgilendirmesi yolcu operasyonuna uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.200(g)",
+      "suggestion": "applicable",
+      "note": "Kabul noktalarında DG duyuruları; teyit gerekli: kargo/posta kabulü yapılacaksa kapsam."
+    },
+    {
+      "ref": "CAT.GEN.MPA.205",
+      "suggestion": "not_applicable",
+      "note": "Hava aracı izleme 27.000 kg/MOPSC>19 veya 45.500 kg üstü için; CL650 21.863 kg."
+    },
+    {
+      "ref": "CAT.GEN.MPA.210",
+      "suggestion": "not_applicable",
+      "note": "Kaza konum tespiti 27.000 kg/MOPSC>19 veya 45.500 kg üstü için; CL650 kapsam dışı."
+    },
+    {
+      "ref": "CAT.GEN.MPA.215",
+      "suggestion": "applicable",
+      "note": "Uçuş ekibi destek programı (peer support) tüm CAT işleticilerine uygulanır."
+    },
+    {
+      "ref": "CAT.GEN.MPA.220",
+      "suggestion": "applicable",
+      "note": "Self-handling yer hizmeti şartları; teyit gerekli: Aeroglobe self-handling yapacak mı."
+    },
+    {
+      "ref": "CAT.OP.MPA.100",
+      "suggestion": "applicable",
+      "note": "ATS kullanımı ve uçuş planı değişikliği şartları IFR operasyona uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.101",
+      "suggestion": "applicable",
+      "note": "Altimetre kontrol ve ayar prosedürleri CL650 operasyonuna uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.105",
+      "suggestion": "applicable",
+      "note": "Uygun havaalanı kullanımı uygulanır; (b) operasyon alanı kısmı CL650 için kullanılmaz."
+    },
+    {
+      "ref": "CAT.OP.MPA.106",
+      "suggestion": "not_applicable",
+      "note": "Mülga/boş bırakılmış hüküm; yürürlükte şart içermez."
+    },
+    {
+      "ref": "CAT.OP.MPA.107",
+      "suggestion": "applicable",
+      "note": "Uygun havaalanı belirleme kriterleri uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.110",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; havaalanı asgari limitleri IFR operasyona uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.110(a)",
+      "suggestion": "applicable",
+      "note": "Her kalkış/varış/yedek havaalanı için asgari limit belirleme uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.110(b)",
+      "suggestion": "applicable",
+      "note": "Asgari limit belirlemede dikkate alınacak hususlar uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.110(c)",
+      "suggestion": "applicable",
+      "note": "Asgari limit belirleme yöntemi OM'de yer almalıdır."
+    },
+    {
+      "ref": "CAT.OP.MPA.110(d)",
+      "suggestion": "applicable",
+      "note": "Asgari limit yöntemi ve değişiklikleri SHGM onayına tabidir."
+    },
+    {
+      "ref": "CAT.OP.MPA.110(e)",
+      "suggestion": "not_applicable",
+      "note": "Mülga/boş bırakılmış hüküm; yürürlükte şart içermez."
+    },
+    {
+      "ref": "CAT.OP.MPA.115",
+      "suggestion": "applicable",
+      "note": "Stabil yaklaşma/CDFA tekniği CL650 uçak operasyonuna uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.125",
+      "suggestion": "applicable",
+      "note": "Aletli kalkış ve yaklaşma prosedürlerinin kullanımı uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.126",
+      "suggestion": "applicable",
+      "note": "Temel RNAV/RNP (PBN) operasyonları planlanıyor; PBN şartları uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.130",
+      "suggestion": "applicable",
+      "note": "Uçaklar için gürültü azaltma prosedürleri CL650'ye uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.131",
+      "suggestion": "not_applicable",
+      "note": "Helikopter hükmü; Aeroglobe yalnız CL650 uçak işletir, uygulanmaz."
+    },
+    {
+      "ref": "CAT.OP.MPA.135",
+      "suggestion": "applicable",
+      "note": "Operasyon rotaları/alanları yeterliliği uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.136",
+      "suggestion": "not_applicable",
+      "note": "Tek motorlu uçak hükmü; CL650 çok motorlu, uygulanmaz."
+    },
+    {
+      "ref": "CAT.OP.MPA.137",
+      "suggestion": "not_applicable",
+      "note": "Helikopter hükmü; Aeroglobe yalnız CL650 uçak işletir, uygulanmaz."
+    },
+    {
+      "ref": "CAT.OP.MPA.140",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; ETOPS onayı olmayan iki motorlu uçak mesafe limiti CL650'ye uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.140(a)",
+      "suggestion": "applicable",
+      "note": "CL650 sınıf A, MOPSC ≤19: 120 dk (onayla 180 dk) limiti uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.140(b)",
+      "suggestion": "applicable",
+      "note": "OEI seyir hızı belirleme CL650 için uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.140(c)",
+      "suggestion": "applicable",
+      "note": "OEI seyir hızı ve azami mesafe OM'ye dahil edilmelidir."
+    },
+    {
+      "ref": "CAT.OP.MPA.140(d)",
+      "suggestion": "applicable",
+      "note": "180 dk onayı şartları; teyit gerekli: 180 dk/EDTO onayı talep edilecekse."
+    },
+    {
+      "ref": "CAT.OP.MPA.145",
+      "suggestion": "applicable",
+      "note": "Asgari uçuş irtifalarının tespiti tüm rota segmentleri için uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.150",
+      "suggestion": "not_applicable",
+      "note": "Mülga/boş bırakılmış hüküm; yürürlükte şart içermez."
+    },
+    {
+      "ref": "CAT.OP.MPA.151",
+      "suggestion": "not_applicable",
+      "note": "Mülga/boş bırakılmış hüküm; yürürlükte şart içermez."
+    },
+    {
+      "ref": "CAT.OP.MPA.155",
+      "suggestion": "applicable",
+      "note": "Özel durumlu yolcu (SCP) taşıma kuralları yolcu operasyonuna uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.160",
+      "suggestion": "applicable",
+      "note": "Bagaj/kargo yükleme prosedürleri yolcu operasyonuna uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.165",
+      "suggestion": "applicable",
+      "note": "Yolcu oturma prosedürleri yolcu operasyonuna uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.170",
+      "suggestion": "applicable",
+      "note": "Yolcu emniyet brifingi ve emniyet kartları uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.175",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; uçuş hazırlığı şartları uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.175(a)",
+      "suggestion": "applicable",
+      "note": "Her uçuş için operasyonel uçuş planı hazırlanması uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.175(b)",
+      "suggestion": "applicable",
+      "note": "Kaptan pilotun uçuş öncesi kontrolleri her uçuşta uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.175(c)",
+      "suggestion": "not_applicable",
+      "note": "Kompleks olmayan uçak/küçük helikopter VFR muafiyeti; CL650 IFR kompleks uçak."
+    },
+    {
+      "ref": "CAT.OP.MPA.177",
+      "suggestion": "applicable",
+      "note": "ATS uçuş planı sunulması/ikaz hizmeti bilgisi uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.180",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; uçaklar için yakıt/enerji planı uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.180(a)",
+      "suggestion": "applicable",
+      "note": "Yakıt/enerji planı oluşturma ve sürdürme yükümlülüğü uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.180(b)",
+      "suggestion": "applicable",
+      "note": "Yakıt planının içermesi gereken politikalar uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.180(c)",
+      "suggestion": "applicable",
+      "note": "Yakıt/enerji planı ve değişiklikleri SHGM ön onayına tabidir."
+    },
+    {
+      "ref": "CAT.OP.MPA.180(d)",
+      "suggestion": "applicable",
+      "note": "Münferit yakıt planı başvuru şartları; teyit gerekli: münferit plan talep edilecekse."
+    },
+    {
+      "ref": "CAT.OP.MPA.181",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; yakıt planlama ve yeniden planlama politikası uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.181(a)",
+      "suggestion": "applicable",
+      "note": "Yakıt planlama/yeniden planlama politikası oluşturma uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.181(b)",
+      "suggestion": "applicable",
+      "note": "Planlamada operasyon koşullarının dikkate alınması uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.181(c)",
+      "suggestion": "applicable",
+      "note": "Uçuş öncesi kullanılabilir yakıt hesabı bileşenleri uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.181(d)",
+      "suggestion": "applicable",
+      "note": "Uçuş sırasında yeniden planlama prosedürleri uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.182",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; uçaklar için havaalanı seçim politikası uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.182(a)",
+      "suggestion": "applicable",
+      "note": "Emniyetli iniş havaalanı mevcudiyeti planlaması uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.182(b)",
+      "suggestion": "applicable",
+      "note": "Kalkış yedek havaalanı seçimi şartları uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.182(c)",
+      "suggestion": "applicable",
+      "note": "Kalkış yedek havaalanı mesafe/kriterleri uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.182(d)",
+      "suggestion": "applicable",
+      "note": "IFR uçuşlarda varış yedek havaalanı seçimi uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.182(e)",
+      "suggestion": "applicable",
+      "note": "Meteorolojik kötüleşme için planlama emniyet marjları uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.182(f)",
+      "suggestion": "applicable",
+      "note": "Yaklaşma kabiliyeti kaybına karşı imkân temini IFR uçuşlara uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.185",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; uçuş sırasında yakıt yönetim politikası uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.185(a)",
+      "suggestion": "applicable",
+      "note": "Uçuş sırasında yakıt yönetimi prosedürleri uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.185(b)",
+      "suggestion": "applicable",
+      "note": "Gecikme bilgisi alma ve yakıt değerlendirmesi uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.185(c)",
+      "suggestion": "applicable",
+      "note": "MINIMUM FUEL anonsu kuralı uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.185(d)",
+      "suggestion": "applicable",
+      "note": "MAYDAY FUEL acil durum anonsu kuralı uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.186",
+      "suggestion": "not_applicable",
+      "note": "Mülga/boş bırakılmış hüküm; yürürlükte şart içermez."
+    },
+    {
+      "ref": "CAT.OP.MPA.190",
+      "suggestion": "not_applicable",
+      "note": "Helikopter hükmü; Aeroglobe yalnız CL650 uçak işletir, uygulanmaz."
+    },
+    {
+      "ref": "CAT.OP.MPA.191",
+      "suggestion": "not_applicable",
+      "note": "Helikopter hükmü; Aeroglobe yalnız CL650 uçak işletir, uygulanmaz."
+    },
+    {
+      "ref": "CAT.OP.MPA.191(a)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter hükmü; Aeroglobe yalnız CL650 uçak işletir, uygulanmaz."
+    },
+    {
+      "ref": "CAT.OP.MPA.191(b)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter hükmü; Aeroglobe yalnız CL650 uçak işletir, uygulanmaz."
+    },
+    {
+      "ref": "CAT.OP.MPA.191(c)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter hükmü; Aeroglobe yalnız CL650 uçak işletir, uygulanmaz."
+    },
+    {
+      "ref": "CAT.OP.MPA.191(d)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter hükmü; Aeroglobe yalnız CL650 uçak işletir, uygulanmaz."
+    },
+    {
+      "ref": "CAT.OP.MPA.191(e)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter hükmü; Aeroglobe yalnız CL650 uçak işletir, uygulanmaz."
+    },
+    {
+      "ref": "CAT.OP.MPA.192",
+      "suggestion": "not_applicable",
+      "note": "Helikopter hükmü; Aeroglobe yalnız CL650 uçak işletir, uygulanmaz."
+    },
+    {
+      "ref": "CAT.OP.MPA.195",
+      "suggestion": "not_applicable",
+      "note": "Helikopter hükmü; Aeroglobe yalnız CL650 uçak işletir, uygulanmaz."
+    },
+    {
+      "ref": "CAT.OP.MPA.200",
+      "suggestion": "applicable",
+      "note": "Özel yakıt ikmali (yolcu uçakta vb.); teyit gerekli: yapılacaksa SHGM ön onayı gerekir."
+    },
+    {
+      "ref": "CAT.OP.MPA.205",
+      "suggestion": "applicable",
+      "note": "Geri itme ve çekme prosedürleri CL650 yer operasyonuna uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.210",
+      "suggestion": "applicable",
+      "note": "Ekip üyelerinin istasyonlarda bulunması uygulanır; kabin kısmı kabin görevlisi taşınırsa."
+    },
+    {
+      "ref": "CAT.OP.MPA.215",
+      "suggestion": "applicable",
+      "note": "Uçaklar için kulaklık/boom mikrofon kullanımı uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.216",
+      "suggestion": "not_applicable",
+      "note": "Helikopter hükmü; Aeroglobe yalnız CL650 uçak işletir, uygulanmaz."
+    },
+    {
+      "ref": "CAT.OP.MPA.220",
+      "suggestion": "applicable",
+      "note": "Otomatik tahliye yardımcıları prosedürü; teyit gerekli: CL650'de bulunan donanım kapsamı."
+    },
+    {
+      "ref": "CAT.OP.MPA.225",
+      "suggestion": "applicable",
+      "note": "Koltuk, emniyet kemeri ve bağlama sistemleri kullanımı uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.230",
+      "suggestion": "applicable",
+      "note": "Kabin ve galley emniyete alınması CL650 yolcu kabinine uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.235",
+      "suggestion": "not_applicable",
+      "note": "Helikopter hükmü; Aeroglobe yalnız CL650 uçak işletir, uygulanmaz."
+    },
+    {
+      "ref": "CAT.OP.MPA.240",
+      "suggestion": "applicable",
+      "note": "Uçakta sigara içilmesi yasağı uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.245",
+      "suggestion": "applicable",
+      "note": "IFR uçuşlarda meteorolojik koşul şartları uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.246",
+      "suggestion": "applicable",
+      "note": "Uçaklar için IFR meteorolojik koşul şartları CL650'ye uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.247",
+      "suggestion": "not_applicable",
+      "note": "Helikopter hükmü; Aeroglobe yalnız CL650 uçak işletir, uygulanmaz."
+    },
+    {
+      "ref": "CAT.OP.MPA.250",
+      "suggestion": "applicable",
+      "note": "Yerde buz önleme/giderme prosedürleri uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.255",
+      "suggestion": "applicable",
+      "note": "Buzlanma koşullarında uçuş prosedürleri uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.260",
+      "suggestion": "applicable",
+      "note": "Yeterli yakıt/enerji ve yağ ile uçuşa başlama kuralı uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.265",
+      "suggestion": "applicable",
+      "note": "Kalkış koşullarının kaptan tarafından teyidi uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.270",
+      "suggestion": "applicable",
+      "note": "Asgari uçuş irtifalarına uyum uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.275",
+      "suggestion": "applicable",
+      "note": "Yolcu varken anormal durum simülasyonu yasağı uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.280",
+      "suggestion": "not_applicable",
+      "note": "Mülga/boş bırakılmış hüküm; yürürlükte şart içermez."
+    },
+    {
+      "ref": "CAT.OP.MPA.281",
+      "suggestion": "not_applicable",
+      "note": "Mülga/boş bırakılmış hüküm; yürürlükte şart içermez."
+    },
+    {
+      "ref": "CAT.OP.MPA.285",
+      "suggestion": "applicable",
+      "note": "İlave oksijen kullanımı basınçlı kabinli CL650'ye uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.290",
+      "suggestion": "applicable",
+      "note": "Yere yakınlık (TAWS/GPWS) tespitinde düzeltici eylem uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.295",
+      "suggestion": "applicable",
+      "note": "ACAS kullanımı ve ekip eğitimi CL650'ye uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.300",
+      "suggestion": "applicable",
+      "note": "Yaklaşma ve iniş koşulları kuralı uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.301",
+      "suggestion": "not_applicable",
+      "note": "Helikopter hükmü; Aeroglobe yalnız CL650 uçak işletir, uygulanmaz."
+    },
+    {
+      "ref": "CAT.OP.MPA.303",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; uçaklar için uçuş sırasında LDTA kontrolü uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.303(a)",
+      "suggestion": "applicable",
+      "note": "CS-25 sertifikalı sınıf A uçaklar için LDTA %115 kuralı CL650'ye uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.303(b)",
+      "suggestion": "applicable",
+      "note": "Performans sınıfı A uçaklar için LDTA kuralı CL650'ye uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.303(c)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.OP.MPA.303(d)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı C hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.OP.MPA.303(e)",
+      "suggestion": "applicable",
+      "note": "LDTA performans verisinin AFM'ye dayanması uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.303(f)",
+      "suggestion": "applicable",
+      "note": "LDTA performans bilgisi ve yöntemlerinin OM'de belirtilmesi uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.305",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; yaklaşmanın başlatılması ve sürdürülmesi uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.305(a)",
+      "suggestion": "applicable",
+      "note": "Uçaklar için VIS/RVR yaklaşma yasağı kuralı CL650'ye uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.305(b)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter hükmü; Aeroglobe yalnız CL650 uçak işletir, uygulanmaz."
+    },
+    {
+      "ref": "CAT.OP.MPA.305(c)",
+      "suggestion": "applicable",
+      "note": "DA/H-MDA/H'de görsel referans yoksa pas geçme kuralı uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.305(d)",
+      "suggestion": "applicable",
+      "note": "DA/H sonrası görsel referans kaybında pas geçme kuralı uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.305(e)",
+      "suggestion": "applicable",
+      "note": "RVR yoksa CMV kullanımı kuralı uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.305(f)",
+      "suggestion": "applicable",
+      "note": "Pist RVR değerlerinin kontrolü uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.310",
+      "suggestion": "applicable",
+      "note": "3D aletli yaklaşmada eşik geçiş yüksekliği prosedürü uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.311",
+      "suggestion": "applicable",
+      "note": "Pist frenleme durumu raporlaması uygulanır."
+    },
+    {
+      "ref": "CAT.OP.MPA.312",
+      "suggestion": "applicable",
+      "note": "EFVS 200 şartları; teyit gerekli: TC-KZU EFVS donanımlı ve EFVS 200 planlanıyorsa."
+    },
+    {
+      "ref": "CAT.OP.MPA.315",
+      "suggestion": "not_applicable",
+      "note": "Helikopter hükmü; Aeroglobe yalnız CL650 uçak işletir, uygulanmaz."
+    },
+    {
+      "ref": "CAT.OP.MPA.320",
+      "suggestion": "applicable",
+      "note": "Uçak kategorisi (VAT) belirleme CL650 için uygulanır."
+    },
+    {
+      "ref": "CAT.POL.A.100",
+      "suggestion": "applicable",
+      "note": "Performans sınıfına uygun işletme genel şartı CL650'ye uygulanır."
+    },
+    {
+      "ref": "CAT.POL.A.105",
+      "suggestion": "applicable",
+      "note": "Uçak performansı genel hükümleri (ağırlık vb.) uygulanır."
+    },
+    {
+      "ref": "CAT.POL.A.200",
+      "suggestion": "applicable",
+      "note": "Performans sınıfı A genel hükümleri CL650'ye uygulanır."
+    },
+    {
+      "ref": "CAT.POL.A.205",
+      "suggestion": "applicable",
+      "note": "Performans sınıfı A kalkış şartları CL650'ye uygulanır."
+    },
+    {
+      "ref": "CAT.POL.A.210",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; sınıf A kalkışta mânia kleransı uygulanır."
+    },
+    {
+      "ref": "CAT.POL.A.210(a)",
+      "suggestion": "applicable",
+      "note": "Net kalkış uçuş hattı mânia kleransı CL650'ye uygulanır."
+    },
+    {
+      "ref": "CAT.POL.A.210(b)",
+      "suggestion": "applicable",
+      "note": "Mânia kleransı hesabında dikkate alınacak hususlar uygulanır."
+    },
+    {
+      "ref": "CAT.POL.A.210(c)",
+      "suggestion": "applicable",
+      "note": "Mânia kleransı için uçuş rotası/acil prosedür şartı uygulanır."
+    },
+    {
+      "ref": "CAT.POL.A.215",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; sınıf A rota OEI şartları iki motorlu CL650'ye uygulanır."
+    },
+    {
+      "ref": "CAT.POL.A.215(a)",
+      "suggestion": "applicable",
+      "note": "Rota OEI net uçuş hattı verisi şartı uygulanır."
+    },
+    {
+      "ref": "CAT.POL.A.215(b)",
+      "suggestion": "applicable",
+      "note": "Rota OEI arazi/mânia kleransı şartı uygulanır."
+    },
+    {
+      "ref": "CAT.POL.A.215(c)",
+      "suggestion": "applicable",
+      "note": "OEI durumunda iniş havaalanına devam şartı uygulanır."
+    },
+    {
+      "ref": "CAT.POL.A.215(d)",
+      "suggestion": "applicable",
+      "note": "RNP5 altı seyrüseferde genişletilmiş marj şartı uygulanır."
+    },
+    {
+      "ref": "CAT.POL.A.220",
+      "suggestion": "not_applicable",
+      "note": "Üç veya daha fazla motorlu uçaklar için; CL650 iki motorlu, uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.220(a)",
+      "suggestion": "not_applicable",
+      "note": "Üç veya daha fazla motorlu uçaklar için; CL650 iki motorlu, uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.220(b)",
+      "suggestion": "not_applicable",
+      "note": "Üç veya daha fazla motorlu uçaklar için; CL650 iki motorlu, uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.220(c)",
+      "suggestion": "not_applicable",
+      "note": "Üç veya daha fazla motorlu uçaklar için; CL650 iki motorlu, uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.220(d)",
+      "suggestion": "not_applicable",
+      "note": "Üç veya daha fazla motorlu uçaklar için; CL650 iki motorlu, uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.220(e)",
+      "suggestion": "not_applicable",
+      "note": "Üç veya daha fazla motorlu uçaklar için; CL650 iki motorlu, uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.220(f)",
+      "suggestion": "not_applicable",
+      "note": "Üç veya daha fazla motorlu uçaklar için; CL650 iki motorlu, uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.225",
+      "suggestion": "applicable",
+      "note": "Sınıf A varış/yedek havaalanı iniş ağırlığı şartı uygulanır."
+    },
+    {
+      "ref": "CAT.POL.A.230",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; sınıf A kuru pist iniş şartları uygulanır."
+    },
+    {
+      "ref": "CAT.POL.A.230(a)",
+      "suggestion": "applicable",
+      "note": "Kuru pist iniş mesafesi şartı CL650'ye uygulanır."
+    },
+    {
+      "ref": "CAT.POL.A.230(b)",
+      "suggestion": "applicable",
+      "note": "Dik yaklaşma iniş verisi; teyit gerekli: dik yaklaşma (ör. LCY) planlanıyorsa."
+    },
+    {
+      "ref": "CAT.POL.A.230(c)",
+      "suggestion": "applicable",
+      "note": "Kısa iniş verisi; teyit gerekli: kısa iniş operasyonu planlanıyorsa."
+    },
+    {
+      "ref": "CAT.POL.A.230(d)",
+      "suggestion": "applicable",
+      "note": "İniş ağırlığı belirlemede rüzgâr/pist eğimi faktörleri uygulanır."
+    },
+    {
+      "ref": "CAT.POL.A.230(e)",
+      "suggestion": "applicable",
+      "note": "Sefere hazırlıkta en uygun/muhtemel pist şartı uygulanır."
+    },
+    {
+      "ref": "CAT.POL.A.230(f)",
+      "suggestion": "applicable",
+      "note": "Tek pistli varış havaalanı için yedek şartı uygulanır."
+    },
+    {
+      "ref": "CAT.POL.A.230(g)",
+      "suggestion": "applicable",
+      "note": "(e)(2) karşılanamadığında yedek havaalanı şartı uygulanır."
+    },
+    {
+      "ref": "CAT.POL.A.235",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; sınıf A ıslak/kirli pist iniş şartları uygulanır."
+    },
+    {
+      "ref": "CAT.POL.A.235(a)",
+      "suggestion": "applicable",
+      "note": "Islak pist iniş mesafesi şartı CL650'ye uygulanır."
+    },
+    {
+      "ref": "CAT.POL.A.235(b)",
+      "suggestion": "applicable",
+      "note": "Kirli pist iniş mesafesi şartı CL650'ye uygulanır."
+    },
+    {
+      "ref": "CAT.POL.A.235(c)",
+      "suggestion": "applicable",
+      "note": "Onaylı veride %15 artış istisnası uygulanır."
+    },
+    {
+      "ref": "CAT.POL.A.235(d)",
+      "suggestion": "applicable",
+      "note": "Islak/kirli pistte A.230 kriterlerinin uygulanması geçerlidir."
+    },
+    {
+      "ref": "CAT.POL.A.235(e)",
+      "suggestion": "applicable",
+      "note": "Sefere hazırlıkta ıslak/kirli pist koşulları uygulanır."
+    },
+    {
+      "ref": "CAT.POL.A.235(f)",
+      "suggestion": "applicable",
+      "note": "Kirli pist/rüzgâr bileşeni yedek havaalanı şartı uygulanır."
+    },
+    {
+      "ref": "CAT.POL.A.235(g)",
+      "suggestion": "applicable",
+      "note": "Islak/kirli pistte yedek havaalanı şartı uygulanır."
+    },
+    {
+      "ref": "CAT.POL.A.235(h)",
+      "suggestion": "applicable",
+      "note": "Belirlenen yedek havaalanının uyum şartları uygulanır."
+    },
+    {
+      "ref": "CAT.POL.A.240",
+      "suggestion": "applicable",
+      "note": "Artırılmış yatış açısı onayı; teyit gerekli: bu operasyon planlanıyorsa."
+    },
+    {
+      "ref": "CAT.POL.A.245",
+      "suggestion": "applicable",
+      "note": "Sınıf A dik yaklaşma onayı; teyit gerekli: dik yaklaşma (ör. LCY) planlanıyorsa."
+    },
+    {
+      "ref": "CAT.POL.A.250",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; sınıf A kısa iniş onayı; teyit gerekli: planlanıyorsa."
+    },
+    {
+      "ref": "CAT.POL.A.250(a)",
+      "suggestion": "applicable",
+      "note": "Kısa iniş SHGM ön onayı; teyit gerekli: kısa iniş operasyonu planlanıyorsa."
+    },
+    {
+      "ref": "CAT.POL.A.250(b)",
+      "suggestion": "applicable",
+      "note": "Kısa iniş onay belgeleri; teyit gerekli: kısa iniş operasyonu planlanıyorsa."
+    },
+    {
+      "ref": "CAT.POL.A.255",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; azaltılmış iniş mesafesi onayı; teyit gerekli: planlanıyorsa."
+    },
+    {
+      "ref": "CAT.POL.A.255(a)",
+      "suggestion": "applicable",
+      "note": "MOPSC ≤19 tarifesiz CAT için %80 LDA; teyit gerekli: AFM ifadesi ve onay planı."
+    },
+    {
+      "ref": "CAT.POL.A.255(b)",
+      "suggestion": "applicable",
+      "note": "Azaltılmış iniş mesafesi onay belgeleri; teyit gerekli: onay talep edilecekse."
+    },
+    {
+      "ref": "CAT.POL.A.300",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.305",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.310",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.310(a)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.310(b)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.310(c)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.310(d)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.310(e)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.315",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.320",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.325",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.330",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.330(a)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.330(b)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.330(c)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.330(d)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.330(e)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.330(f)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.330(g)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.335",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.340",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.340(a)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.340(b)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.345",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.350",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.350(a)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.350(b)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.355",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.355(a)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.355(b)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı B hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.400",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı C hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.400(a)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı C hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.400(b)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı C hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.400(c)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; performans sınıfı C hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.400(d)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; CAT.POL.A Bölüm 4 (performans sınıfı C) hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.405",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; CAT.POL.A Bölüm 4 (performans sınıfı C) hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.405(a)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; CAT.POL.A Bölüm 4 (performans sınıfı C) hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.405(b)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; CAT.POL.A Bölüm 4 (performans sınıfı C) hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.405(c)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; CAT.POL.A Bölüm 4 (performans sınıfı C) hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.405(d)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; CAT.POL.A Bölüm 4 (performans sınıfı C) hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.405(e)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; CAT.POL.A Bölüm 4 (performans sınıfı C) hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.405(f)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; CAT.POL.A Bölüm 4 (performans sınıfı C) hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.405(g)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; CAT.POL.A Bölüm 4 (performans sınıfı C) hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.410",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; CAT.POL.A Bölüm 4 (performans sınıfı C) hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.415",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; CAT.POL.A Bölüm 4 (performans sınıfı C) hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.420",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; CAT.POL.A Bölüm 4 (performans sınıfı C) hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.420(a)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; CAT.POL.A Bölüm 4 (performans sınıfı C) hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.420(b)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; CAT.POL.A Bölüm 4 (performans sınıfı C) hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.420(c)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; CAT.POL.A Bölüm 4 (performans sınıfı C) hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.420(d)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; CAT.POL.A Bölüm 4 (performans sınıfı C) hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.420(e)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; CAT.POL.A Bölüm 4 (performans sınıfı C) hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.420(f)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; CAT.POL.A Bölüm 4 (performans sınıfı C) hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.420(g)",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; CAT.POL.A Bölüm 4 (performans sınıfı C) hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.425",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; CAT.POL.A Bölüm 4 (performans sınıfı C) hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.430",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; CAT.POL.A Bölüm 4 (performans sınıfı C) hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.A.435",
+      "suggestion": "not_applicable",
+      "note": "CL650 performans sınıfı A uçak; CAT.POL.A Bölüm 4 (performans sınıfı C) hükmü uygulanmaz."
+    },
+    {
+      "ref": "CAT.POL.H.100",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.105",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.105(a)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.105(b)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.105(c)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.110",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.110(a)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.110(b)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.110(c)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.200",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.205",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.210",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.215",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.215(a)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.215(b)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.215(c)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.220",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.225",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.225(a)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.225(b)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.225(c)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.225(d)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.300",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.305",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.310",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.315",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.320",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.325",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.325(a)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.325(b)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.325(c)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.325(d)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.325(e)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.400",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.405",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.410",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.415",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.H.420",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.POL.MAB.100",
+      "suggestion": "applicable",
+      "note": "Ağırlık-denge/yükleme genel hükmü; CL650 CAT operasyonuna uygulanır."
+    },
+    {
+      "ref": "CAT.POL.MAB.100(a)",
+      "suggestion": "applicable",
+      "note": "Yükleme, ağırlık ve CG'nin AFM/OM sınırları içinde tutulması CL650 için uygulanır."
+    },
+    {
+      "ref": "CAT.POL.MAB.100(b)",
+      "suggestion": "applicable",
+      "note": "TC-KZU işletmeye alınmadan ve 4 yılda bir tartılmalı (bireysel ağırlık); CAMO takibinde uygulanır."
+    },
+    {
+      "ref": "CAT.POL.MAB.100(c)",
+      "suggestion": "applicable",
+      "note": "Tartım üretici veya onaylı bakım kuruluşunca (sözleşmeli MRO) yapılmalı; uygulanır."
+    },
+    {
+      "ref": "CAT.POL.MAB.100(d)",
+      "suggestion": "applicable",
+      "note": "Kuru operasyon ağırlığının (DOW) belirlenmesi CL650 için uygulanır."
+    },
+    {
+      "ref": "CAT.POL.MAB.100(e)",
+      "suggestion": "applicable",
+      "note": "Yolcu/bagaj trafik yükü ağırlığının tespiti (standart veya gerçek ağırlık) uygulanır."
+    },
+    {
+      "ref": "CAT.POL.MAB.100(f)",
+      "suggestion": "applicable",
+      "note": "Diğer yük kalemleri için standart ağırlık kullanımı GM ispatına bağlı; seçilirse uygulanır."
+    },
+    {
+      "ref": "CAT.POL.MAB.100(g)",
+      "suggestion": "applicable",
+      "note": "Yakıt yükü ağırlığı yoğunluk yöntemiyle belirlenmeli; OM'de tanımlanır, uygulanır."
+    },
+    {
+      "ref": "CAT.POL.MAB.100(h)",
+      "suggestion": "applicable",
+      "note": "Yüklemenin nitelikli personel gözetiminde ve W&B verisiyle tutarlı yapılması uygulanır."
+    },
+    {
+      "ref": "CAT.POL.MAB.100(i)",
+      "suggestion": "applicable",
+      "note": "Zemin mukavemeti, bagaj bölmesi ve koltuk limitlerine uyum CL650 için uygulanır (helikopter kısmı hariç)."
+    },
+    {
+      "ref": "CAT.POL.MAB.100(j)",
+      "suggestion": "applicable",
+      "note": "W&B ilke ve yöntemleri OM-A/B'de yer almalı; uygulanır."
+    },
+    {
+      "ref": "CAT.POL.MAB.105",
+      "suggestion": "applicable",
+      "note": "Ağırlık-denge verileri ve belgeleri genel hükmü; uygulanır."
+    },
+    {
+      "ref": "CAT.POL.MAB.105(a)",
+      "suggestion": "applicable",
+      "note": "Her uçuş öncesi load sheet hazırlanması ve kaptan onayı uygulanır."
+    },
+    {
+      "ref": "CAT.POL.MAB.105(b)",
+      "suggestion": "applicable",
+      "note": "Bilgisayarlı W&B sistemi kullanılırsa veri bütünlüğü doğrulanmalı; teyit gerekli: kullanılan W&B aracı."
+    },
+    {
+      "ref": "CAT.POL.MAB.105(c)",
+      "suggestion": "applicable",
+      "note": "Yükleme sorumlusu ve kaptanın W&B belgesini imza/eşdeğer yolla teyidi uygulanır."
+    },
+    {
+      "ref": "CAT.POL.MAB.105(d)",
+      "suggestion": "applicable",
+      "note": "Son dakika değişikliği (LMC) prosedürü OM'de belirlenmeli; uygulanır."
+    },
+    {
+      "ref": "CAT.POL.MAB.110",
+      "suggestion": "applicable",
+      "note": "Yük kontrol süreci ve prosedürleri OM'ye dahil edilmeli; uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.100",
+      "suggestion": "applicable",
+      "note": "Alet ve teçhizat genel hükmü; CL650 uçağına uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.100(a)",
+      "suggestion": "applicable",
+      "note": "Gerekli alet/teçhizatın uçuşa elverişlilik onayı CL650 için uygulanır (CAMO kontrolü)."
+    },
+    {
+      "ref": "CAT.IDE.A.100(b)",
+      "suggestion": "applicable",
+      "note": "Gerekli olmayan ama taşınan teçhizat (ör. PED/EFB) şartları uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.100(c)",
+      "suggestion": "applicable",
+      "note": "Teçhizatın ekip istasyonundan erişilebilirliği CL650 kokpitine uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.100(d)",
+      "suggestion": "applicable",
+      "note": "Göstergelerin ekip görüş hattından okunabilirliği uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.100(e)",
+      "suggestion": "applicable",
+      "note": "Acil durum teçhizatının kolay erişilebilirliği uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.105",
+      "suggestion": "applicable",
+      "note": "Gayrifaal teçhizatla uçuş MEL'e bağlı; işletici MEL'i gerekli, uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.110",
+      "suggestion": "applicable",
+      "note": "Yedek sigorta şartı CL650 için uygulanır (devre kesici tasarımı teyit gerekli)."
+    },
+    {
+      "ref": "CAT.IDE.A.115",
+      "suggestion": "applicable",
+      "note": "Gündüz/gece işletim ışıkları; gece operasyonu yapılacağından uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.120",
+      "suggestion": "applicable",
+      "note": "MTOM 21.863 kg > 5.700 kg; ön cam silme/yağış giderme teçhizatı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.125",
+      "suggestion": "applicable",
+      "note": "Gündüz VFR teçhizat şartı; uçak teçhizatı IFR'ı da kapsar, VFR yapılırsa uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.130",
+      "suggestion": "applicable",
+      "note": "IFR/gece operasyonu yapılacağından uçuş ve seyrüsefer aletleri şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.130(a)",
+      "suggestion": "applicable",
+      "note": "IFR/gece için temel uçuş göstergeleri CL650'de bulunmalı; uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.130(b)",
+      "suggestion": "applicable",
+      "note": "İki barometrik altimetre şartı IFR operasyonuna uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.130(c)",
+      "suggestion": "applicable",
+      "note": "Uçuş aletleri güç yetersizliği göstergesi şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.130(d)",
+      "suggestion": "applicable",
+      "note": "Pitot ısıtma (buzlanma/yoğuşma önleme) şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.130(e)",
+      "suggestion": "applicable",
+      "note": "Pitot ısıtma arıza ikazı; CofA 1999 sonrası/MCTOM>5.700 kg CL650'ye uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.130(f)",
+      "suggestion": "applicable",
+      "note": "CL650 turbofan, pervaneli ≤5.700 kg değil; iki bağımsız statik sistem şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.130(g)",
+      "suggestion": "not_applicable",
+      "note": "Yalnız MCTOM ≤5.700 kg pervaneli uçaklar için; CL650 turbofan 21.863 kg, uygulanmaz."
+    },
+    {
+      "ref": "CAT.IDE.A.130(h)",
+      "suggestion": "applicable",
+      "note": "İki pilotlu operasyon; ikinci pilot için ayrı göstergeler şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.130(i)",
+      "suggestion": "applicable",
+      "note": "MCTOM > 5.700 kg; yedek durum (standby attitude) göstergesi şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.130(j)",
+      "suggestion": "applicable",
+      "note": "Gece operasyonu için aydınlatılabilir harita tutacağı şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.135",
+      "suggestion": "not_applicable",
+      "note": "Tek pilotlu IFR için; Aeroglobe iki pilotlu ekiple işletir, uygulanmaz."
+    },
+    {
+      "ref": "CAT.IDE.A.140",
+      "suggestion": "applicable",
+      "note": "CL650 turbojet (turbofan) uçak; irtifa ikaz sistemi şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.150",
+      "suggestion": "applicable",
+      "note": "Türbin motorlu, MCTOM > 5.700 kg; Sınıf A TAWS şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.155",
+      "suggestion": "applicable",
+      "note": "Türbin motorlu, MCTOM > 5.700 kg; ACAS II şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.160",
+      "suggestion": "applicable",
+      "note": "Basınçlı/MCTOM > 5.700 kg uçak, gece/IMC operasyonu; meteoroloji radarı şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.165",
+      "suggestion": "applicable",
+      "note": "Gece buzlanma koşullarında operasyon olası; buz tespit/aydınlatma şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.170",
+      "suggestion": "applicable",
+      "note": "Birden fazla uçuş ekibiyle işletilir; uçuş ekibi interkom şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.175",
+      "suggestion": "not_applicable",
+      "note": "MCTOM > 15.000 kg VE MOPSC > 19 şartı; CL650 MOPSC ≤ 19, uygulanmaz (teyit gerekli: MOPSC)."
+    },
+    {
+      "ref": "CAT.IDE.A.180",
+      "suggestion": "not_applicable",
+      "note": "Yalnız MOPSC > 19 uçaklar için; CL650 MOPSC ≤ 19, uygulanmaz (teyit gerekli: MOPSC)."
+    },
+    {
+      "ref": "CAT.IDE.A.185",
+      "suggestion": "applicable",
+      "note": "MCTOM > 5.700 kg; CVR şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.185(a)",
+      "suggestion": "applicable",
+      "note": "MCTOM 21.863 kg > 5.700 kg; CVR teçhiz şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.185(b)",
+      "suggestion": "applicable",
+      "note": "CVR kayıt süresi geçiş hükmü; CVR kapasitesi CAMO'ca doğrulanmalı, uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.185(c)",
+      "suggestion": "applicable",
+      "note": "27.000 kg altı CL650 için 'diğer durumlar' kapsamında son 2 saat kayıt şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.185(d)",
+      "suggestion": "applicable",
+      "note": "CVR'nin manyetik bant/tel dışı ortama kaydı şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.185(e)",
+      "suggestion": "applicable",
+      "note": "CVR'nin kaydedeceği ses kanalları şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.185(f)",
+      "suggestion": "applicable",
+      "note": "CVR başlatma/durdurma mantığı şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.185(g)",
+      "suggestion": "applicable",
+      "note": "CVR'nin motor çalıştırma öncesi erken kayda başlaması şartı (CofA tarihine bağlı) uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.185(h)",
+      "suggestion": "applicable",
+      "note": "CVR su altı yer belirleme cihazı (ULB) şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.185(i)",
+      "suggestion": "not_applicable",
+      "note": "Yalnız MCTOM > 27.000 kg ve CofA ≥ 05.09.2022 uçaklar için; CL650 21.863 kg, uygulanmaz."
+    },
+    {
+      "ref": "CAT.IDE.A.190",
+      "suggestion": "applicable",
+      "note": "MCTOM > 5.700 kg; FDR şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.190(a)",
+      "suggestion": "applicable",
+      "note": "CofA 1990 sonrası, MCTOM > 5.700 kg; dijital FDR şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.190(b)",
+      "suggestion": "applicable",
+      "note": "27.000 kg altı uçak için FDR parametre ve 25 saat kayıt şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.190(c)",
+      "suggestion": "applicable",
+      "note": "FDR verilerinin ekip göstergeleriyle bağdaşımı şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.190(d)",
+      "suggestion": "applicable",
+      "note": "FDR başlatma/durdurma mantığı şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.190(e)",
+      "suggestion": "applicable",
+      "note": "FDR su altı yer belirleme cihazı şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.191",
+      "suggestion": "not_applicable",
+      "note": "Yalnız CAT.IDE.A.190(a) kapsamı dışındaki uçaklar için; CL650 FDR'a tabi, uygulanmaz."
+    },
+    {
+      "ref": "CAT.IDE.A.195",
+      "suggestion": "applicable",
+      "note": "Veri bağlantısı kaydı; CofA ≥ 08.04.2014 ve datalink varsa uygulanır (teyit gerekli: TC-KZU CofA/CPDLC)."
+    },
+    {
+      "ref": "CAT.IDE.A.195(a)",
+      "suggestion": "applicable",
+      "note": "TC-KZU CofA 2014 sonrası ve CPDLC/datalink donanımlıysa uygulanır; teyit gerekli: CofA tarihi."
+    },
+    {
+      "ref": "CAT.IDE.A.195(b)",
+      "suggestion": "applicable",
+      "note": "Datalink kaydı dijital yöntem şartı; A.195(a) kapsamındaysa uygulanır (teyit gerekli)."
+    },
+    {
+      "ref": "CAT.IDE.A.195(c)",
+      "suggestion": "applicable",
+      "note": "Datalink kayıt süresi şartı; A.195(a) kapsamındaysa uygulanır (teyit gerekli)."
+    },
+    {
+      "ref": "CAT.IDE.A.195(d)",
+      "suggestion": "applicable",
+      "note": "Datalink kaydedici su altı yer belirleme şartı; kapsamdaysa uygulanır (teyit gerekli)."
+    },
+    {
+      "ref": "CAT.IDE.A.195(e)",
+      "suggestion": "applicable",
+      "note": "Datalink kaydedici başlatma/durdurma mantığı; kapsamdaysa uygulanır (teyit gerekli)."
+    },
+    {
+      "ref": "CAT.IDE.A.200",
+      "suggestion": "applicable",
+      "note": "CVR/FDR şartının kombine kayıt cihazıyla karşılanması seçeneği; CL650 için uygulanabilir."
+    },
+    {
+      "ref": "CAT.IDE.A.205",
+      "suggestion": "applicable",
+      "note": "Koltuk, emniyet kemeri ve çocuk emniyet sistemleri şartı yolcu taşıyan CL650'ye uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.205(a)",
+      "suggestion": "applicable",
+      "note": "Yolcu/ekip koltukları, kemerler ve çocuk emniyet sistemi şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.205(b)",
+      "suggestion": "applicable",
+      "note": "Üst gövde emniyet sistemli kemer şartı uygulanır; kabin ekibi koltuğu kısmı için teyit gerekli: kabin görevlisi taşınacaksa."
+    },
+    {
+      "ref": "CAT.IDE.A.210",
+      "suggestion": "applicable",
+      "note": "Kokpitten tüm yolcu koltukları görünmüyorsa kemer/sigara işareti şartı CL650'ye uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.215",
+      "suggestion": "applicable",
+      "note": "İç kapı/perde şartları uygulanır; (a) kokpit kapısı kilidi MOPSC > 19 için olduğundan hariç."
+    },
+    {
+      "ref": "CAT.IDE.A.220",
+      "suggestion": "applicable",
+      "note": "Yolcu koltuğu 0-100 için 1 ilk yardım çantası şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.225",
+      "suggestion": "not_applicable",
+      "note": "Yalnız MOPSC > 30 uçaklar için; CL650 MOPSC ≤ 19, uygulanmaz."
+    },
+    {
+      "ref": "CAT.IDE.A.230",
+      "suggestion": "applicable",
+      "note": "Asgari kabin ekibi gereken operasyonlar için; teyit gerekli: kabin görevlisi taşınacaksa/zorunluysa."
+    },
+    {
+      "ref": "CAT.IDE.A.235",
+      "suggestion": "applicable",
+      "note": "CL650 basınçlı, FL410'a kadar sertifikalı; takviye oksijen şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.235(a)",
+      "suggestion": "applicable",
+      "note": "10.000 ft üzeri basınçlı uçak; Tablo 1'e uygun oksijen teçhizatı şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.235(b)",
+      "suggestion": "applicable",
+      "note": "25.000 ft üzeri operasyon; uçuş ekibi hızlı takılan maske ve yolcu oksijeni şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.235(c)",
+      "suggestion": "applicable",
+      "note": "25.000 ft üzeri operasyonda yolcu oksijen dağıtım ünitelerinin otomatik açılması şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.235(d)",
+      "suggestion": "applicable",
+      "note": "Dağıtım ünitelerinin koltuk sayısından %10 fazla olması şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.235(e)",
+      "suggestion": "not_applicable",
+      "note": "25.000 ft üzeri için sertifikalı olmayan uçaklara özgü; CL650 FL410'a sertifikalı, uygulanmaz."
+    },
+    {
+      "ref": "CAT.IDE.A.235(f)",
+      "suggestion": "applicable",
+      "note": "Tablo 1 oksijen miktarı hesap esası (10 dk alçalma + 20 dk) uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.235(g)",
+      "suggestion": "applicable",
+      "note": "Tablo 1 oksijen miktarı hesap esası (110 dk) uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.235(h)",
+      "suggestion": "applicable",
+      "note": "Tablo 1 3. satır oksijen miktarı hesap esası uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.240",
+      "suggestion": "not_applicable",
+      "note": "Basınçsız uçaklar için; CL650 basınçlı kabinli, uygulanmaz."
+    },
+    {
+      "ref": "CAT.IDE.A.245",
+      "suggestion": "applicable",
+      "note": "Tüm basınçlı uçaklar için ekip koruyucu solunum teçhizatı (PBE) şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.250",
+      "suggestion": "applicable",
+      "note": "Kokpit ve kabin portatif yangın söndürücü şartı uygulanır (MOPSC'ye göre adet)."
+    },
+    {
+      "ref": "CAT.IDE.A.255",
+      "suggestion": "applicable",
+      "note": "MCTOM > 5.700 kg; kokpitte balta veya levye şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.260",
+      "suggestion": "applicable",
+      "note": "Gövdede müdahale noktası işaretlenecekse Şekil 1'e uygunluk şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.265",
+      "suggestion": "applicable",
+      "note": "Çıkış eşiği 1,83 m üzerindeyse tahliye aracı gerekir; teyit gerekli: CL650 kapı/çıkış eşik yüksekliği."
+    },
+    {
+      "ref": "CAT.IDE.A.270",
+      "suggestion": "not_applicable",
+      "note": "Yalnız MOPSC > 60 uçaklar için megafon; CL650 MOPSC ≤ 19, uygulanmaz."
+    },
+    {
+      "ref": "CAT.IDE.A.275",
+      "suggestion": "applicable",
+      "note": "Acil durum aydınlatma ve işaretleme şartı CL650'ye uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.275(a)",
+      "suggestion": "applicable",
+      "note": "MOPSC > 9 ise bağımsız güçlü acil aydınlatma; teyit gerekli: MOPSC (varsayım 10–12)."
+    },
+    {
+      "ref": "CAT.IDE.A.275(b)",
+      "suggestion": "not_applicable",
+      "note": "Yalnız MOPSC > 19 uçaklar için; CL650 MOPSC ≤ 19, uygulanmaz."
+    },
+    {
+      "ref": "CAT.IDE.A.275(c)",
+      "suggestion": "applicable",
+      "note": "MOPSC ≤ 19, EASA TC'li uçaklar için; teyit gerekli: CL650 EASA TCDS ve MOPSC."
+    },
+    {
+      "ref": "CAT.IDE.A.275(d)",
+      "suggestion": "applicable",
+      "note": "MOPSC ≤ 19, EASA TC'siz uçaklar için; teyit gerekli: CL650 TC esası ((c) ile birbirini dışlar)."
+    },
+    {
+      "ref": "CAT.IDE.A.275(e)",
+      "suggestion": "applicable",
+      "note": "MOPSC ≤ 9 ve gece işletilen uçaklar için; teyit gerekli: MOPSC (varsayım 10–12 ise uygulanmaz)."
+    },
+    {
+      "ref": "CAT.IDE.A.280",
+      "suggestion": "applicable",
+      "note": "MOPSC ≤ 19 uçaklar için (b) kapsamında ELT şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.285",
+      "suggestion": "applicable",
+      "note": "Su üzerinden uçuş (Kuzey Atlantik dahil) teçhizat şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.285(a)",
+      "suggestion": "applicable",
+      "note": "Kıyıdan 50 NM üzeri su üstü uçuşlarda can yeleği şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.285(b)",
+      "suggestion": "applicable",
+      "note": "Can yeleklerinde elektrikli aydınlatma şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.285(c)",
+      "suggestion": "not_applicable",
+      "note": "Deniz uçaklarına (seaplane) özgü; CL650 kara uçağı, uygulanmaz."
+    },
+    {
+      "ref": "CAT.IDE.A.285(d)",
+      "suggestion": "applicable",
+      "note": "Kuzey Atlantik/uzun su üstü uçuşlarında can salı vb. teçhizat şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.285(e)",
+      "suggestion": "applicable",
+      "note": "Uzun su üstü uçuşlarında can salı, ELT(S) ve hayatta kalma teçhizatı şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.285(f)",
+      "suggestion": "not_applicable",
+      "note": "MCTOM > 27.000 kg ve MOPSC > 19 veya > 45.500 kg uçaklar için ULD; CL650 kapsam dışı."
+    },
+    {
+      "ref": "CAT.IDE.A.305",
+      "suggestion": "applicable",
+      "note": "Arama-kurtarmanın zor olduğu bölgeler (ör. Kuzey Atlantik) üzerinden uçuşta uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.325",
+      "suggestion": "applicable",
+      "note": "Her uçuş ekibi üyesi için boom/boğaz mikrofonlu kulaklık şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.330",
+      "suggestion": "applicable",
+      "note": "Hava sahası gereği telsiz ve 121.5 MHz haberleşme şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.335",
+      "suggestion": "applicable",
+      "note": "IFR operasyonu; her ekip üyesi için ses kanalı seçme paneli şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.340",
+      "suggestion": "applicable",
+      "note": "Görsel nirengili VFR teçhizat şartı; VFR yapılırsa uygulanır (teyit gerekli: VFR operasyonu)."
+    },
+    {
+      "ref": "CAT.IDE.A.345",
+      "suggestion": "applicable",
+      "note": "IFR operasyonu; hava sahasına uygun COM/NAV/SUR teçhizatı (RNAV, RVSM, NAT HLA) uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.350",
+      "suggestion": "applicable",
+      "note": "Basınç irtifası raporlayan SSR transponder (Mod S/ADS-B) şartı uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.A.355",
+      "suggestion": "applicable",
+      "note": "FMS vb. havacılık veritabanlarının kalite ve güncelliğinin yönetimi uygulanır."
+    },
+    {
+      "ref": "CAT.IDE.H.100",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.100(a)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.100(b)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.100(c)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.100(d)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.100(e)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.105",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.115",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.125",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.130",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.130(a)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.130(b)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.130(c)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.130(d)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.130(e)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.130(f)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.130(g)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.130(h)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.130(i)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.135",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.145",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.160",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.165",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.170",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.175",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.180",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.185",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.185(a)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.185(b)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.185(c)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.185(d)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.185(e)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.185(f)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.185(g)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.190",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.190(a)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.190(b)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.190(c)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.190(d)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.190(e)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.191",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.195",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.195(a)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.195(b)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.195(c)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.195(d)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.195(e)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.200",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.205",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.210",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.220",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.240",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.250",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.260",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.270",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.275",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.280",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.290",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.295",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.300",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.305",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.315",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.320",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.325",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.330",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.335",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.340",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.345",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.350",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "CAT.IDE.H.355",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; Aeroglobe yalnız CL650 uçak işletir, helikopter yok."
+    },
+    {
+      "ref": "Ek-5",
+      "suggestion": "applicable",
+      "note": "SPA başlığı; RVSM, NAT HLA, EDTO onayları planlandığından uygulanır."
+    },
+    {
+      "ref": "SPA.GEN.100",
+      "suggestion": "applicable",
+      "note": "SPA onaylarında yetkili otorite SHGM; planlanan onaylar için geçerli."
+    },
+    {
+      "ref": "SPA.GEN.105",
+      "suggestion": "applicable",
+      "note": "RVSM/MNPS/EDTO özel onay başvuruları bu usule göre yapılacak."
+    },
+    {
+      "ref": "SPA.GEN.110",
+      "suggestion": "applicable",
+      "note": "Onaylanan SPA imtiyazları AOC işletme şartlarında yer alacak."
+    },
+    {
+      "ref": "SPA.GEN.115",
+      "suggestion": "applicable",
+      "note": "Özel onay koşullarındaki değişiklikler için ön onay gerekir."
+    },
+    {
+      "ref": "SPA.GEN.120",
+      "suggestion": "applicable",
+      "note": "Özel onayların geçerliliğinin devamı şartlarına uyulacak."
+    },
+    {
+      "ref": "SPA.PBN.100",
+      "suggestion": "not_applicable",
+      "note": "Yalnız RNP AR APCH ve helikopter RNP 0.3 onayı; teyit gerekli: RNP AR planlanmıyor varsayımı."
+    },
+    {
+      "ref": "SPA.PBN.105",
+      "suggestion": "not_applicable",
+      "note": "RNP AR onay başvurusu planlanmıyor; teyit gerekli: RNP AR yok varsayımı."
+    },
+    {
+      "ref": "SPA.MNPS.100",
+      "suggestion": "applicable",
+      "note": "NAT HLA (MNPS) onayı planlanıyor; Kuzey Atlantik operasyonu var."
+    },
+    {
+      "ref": "SPA.MNPS.105",
+      "suggestion": "applicable",
+      "note": "NAT HLA (MNPS) onay başvurusu için kanıtlar sunulacak."
+    },
+    {
+      "ref": "SPA.RVSM.100",
+      "suggestion": "applicable",
+      "note": "RVSM onayı planlanıyor; CL650 FL290-410 aralığında işletilecek."
+    },
+    {
+      "ref": "SPA.RVSM.105",
+      "suggestion": "applicable",
+      "note": "RVSM onay başvurusu için kanıtlar sunulacak."
+    },
+    {
+      "ref": "SPA.RVSM.110",
+      "suggestion": "applicable",
+      "note": "TC-KZU RVSM teçhizat gerekliliklerini karşılamalı."
+    },
+    {
+      "ref": "SPA.RVSM.115",
+      "suggestion": "applicable",
+      "note": "RVSM yükseklik koruma hatalarının raporlanması gerekir."
+    },
+    {
+      "ref": "SPA.LVO.100",
+      "suggestion": "not_applicable",
+      "note": "LVO/operasyonel kredi onayı planlanmıyor; teyit gerekli: LVO planlanmıyor varsayımı."
+    },
+    {
+      "ref": "SPA.LVO.105",
+      "suggestion": "not_applicable",
+      "note": "LVO/operasyonel kredi onayı planlanmıyor; teyit gerekli: LVO planlanmıyor varsayımı."
+    },
+    {
+      "ref": "SPA.LVO.110",
+      "suggestion": "not_applicable",
+      "note": "LVO/operasyonel kredi onayı planlanmıyor; teyit gerekli: LVO planlanmıyor varsayımı."
+    },
+    {
+      "ref": "SPA.LVO.115",
+      "suggestion": "not_applicable",
+      "note": "LVO/operasyonel kredi onayı planlanmıyor; teyit gerekli: LVO planlanmıyor varsayımı."
+    },
+    {
+      "ref": "SPA.LVO.120",
+      "suggestion": "not_applicable",
+      "note": "LVO/operasyonel kredi onayı planlanmıyor; teyit gerekli: LVO planlanmıyor varsayımı."
+    },
+    {
+      "ref": "SPA.LVO.125",
+      "suggestion": "not_applicable",
+      "note": "LVO/operasyonel kredi onayı planlanmıyor; teyit gerekli: LVO planlanmıyor varsayımı."
+    },
+    {
+      "ref": "SPA.LVO.130",
+      "suggestion": "not_applicable",
+      "note": "LVO/operasyonel kredi onayı planlanmıyor; teyit gerekli: LVO planlanmıyor varsayımı."
+    },
+    {
+      "ref": "SPA.ETOPS.100",
+      "suggestion": "applicable",
+      "note": "İki motorlu CL650 ile EDTO onayı planlanıyor."
+    },
+    {
+      "ref": "SPA.ETOPS.105",
+      "suggestion": "applicable",
+      "note": "EDTO/ETOPS onay başvurusu için kanıtlar sunulacak."
+    },
+    {
+      "ref": "SPA.ETOPS.110",
+      "suggestion": "applicable",
+      "note": "EDTO operasyonunda yol boyu yedek havaalanı kriterleri uygulanır."
+    },
+    {
+      "ref": "SPA.ETOPS.115",
+      "suggestion": "applicable",
+      "note": "EDTO yol boyu yedek havaalanı planlama limitleri uygulanır."
+    },
+    {
+      "ref": "SPA.DG.100",
+      "suggestion": "not_applicable",
+      "note": "DG taşıma onayı alınmıyor; teyit gerekli: DG onayı yok varsayımı (CAT DG eğitim/bildirim ayrıca uygulanır)."
+    },
+    {
+      "ref": "SPA.DG.105",
+      "suggestion": "not_applicable",
+      "note": "DG taşıma onayı alınmıyor; teyit gerekli: DG onayı yok varsayımı (CAT DG eğitim/bildirim ayrıca uygulanır)."
+    },
+    {
+      "ref": "SPA.DG.110",
+      "suggestion": "not_applicable",
+      "note": "DG taşıma onayı alınmıyor; teyit gerekli: DG onayı yok varsayımı (CAT DG eğitim/bildirim ayrıca uygulanır)."
+    },
+    {
+      "ref": "SPA.NVIS.100",
+      "suggestion": "not_applicable",
+      "note": "NVIS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.NVIS.110",
+      "suggestion": "not_applicable",
+      "note": "NVIS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.NVIS.110(a)",
+      "suggestion": "not_applicable",
+      "note": "NVIS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.NVIS.110(b)",
+      "suggestion": "not_applicable",
+      "note": "NVIS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.NVIS.110(c)",
+      "suggestion": "not_applicable",
+      "note": "NVIS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.NVIS.110(d)",
+      "suggestion": "not_applicable",
+      "note": "NVIS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.NVIS.110(e)",
+      "suggestion": "not_applicable",
+      "note": "NVIS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.NVIS.110(f)",
+      "suggestion": "not_applicable",
+      "note": "NVIS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.NVIS.120",
+      "suggestion": "not_applicable",
+      "note": "NVIS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.NVIS.130",
+      "suggestion": "not_applicable",
+      "note": "NVIS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.NVIS.130(a)",
+      "suggestion": "not_applicable",
+      "note": "NVIS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.NVIS.130(b)",
+      "suggestion": "not_applicable",
+      "note": "NVIS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.NVIS.130(c)",
+      "suggestion": "not_applicable",
+      "note": "NVIS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.NVIS.130(d)",
+      "suggestion": "not_applicable",
+      "note": "NVIS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.NVIS.130(e)",
+      "suggestion": "not_applicable",
+      "note": "NVIS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.NVIS.130(f)",
+      "suggestion": "not_applicable",
+      "note": "NVIS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.NVIS.140",
+      "suggestion": "not_applicable",
+      "note": "NVIS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HHO.100",
+      "suggestion": "not_applicable",
+      "note": "Helikopter vinç (HHO) operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HHO.110",
+      "suggestion": "not_applicable",
+      "note": "Helikopter vinç (HHO) operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HHO.115",
+      "suggestion": "not_applicable",
+      "note": "Helikopter vinç (HHO) operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HHO.125",
+      "suggestion": "not_applicable",
+      "note": "Helikopter vinç (HHO) operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HHO.130",
+      "suggestion": "not_applicable",
+      "note": "Helikopter vinç (HHO) operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HHO.130(a)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter vinç (HHO) operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HHO.130(b)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter vinç (HHO) operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HHO.130(c)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter vinç (HHO) operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HHO.130(d)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter vinç (HHO) operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HHO.130(e)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter vinç (HHO) operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HHO.130(f)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter vinç (HHO) operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HHO.135",
+      "suggestion": "not_applicable",
+      "note": "Helikopter vinç (HHO) operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HHO.140",
+      "suggestion": "not_applicable",
+      "note": "Helikopter vinç (HHO) operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.100",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.105",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.110",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.110(a)",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.110(b)",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.110(c)",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.110(d)",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.110(e)",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.110(f)",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.110(g)",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.110(h)",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.110(i)",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.115",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.120",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.125",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.125(a)",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.125(b)",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.125(c)",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.125(d)",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.130",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.130(a)",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.130(b)",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.130(c)",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.130(d)",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.130(e)",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.130(f)",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.130(g)",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.135",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.140",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.145",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.150",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.151",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HEMS.155",
+      "suggestion": "not_applicable",
+      "note": "HEMS helikopter operasyonu; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.100",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.105",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.110",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.110(a)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.110(b)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.115",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.120",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.120(a)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.120(b)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.125",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.125(a)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.125(b)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.125(c)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.125(d)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.125(e)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.125(f)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.125(g)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.130",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.135",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.140",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.145",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.150",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.155",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.160",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.160(a)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.160(b)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.160(c)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.165",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.165(a)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.165(b)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.165(c)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.165(d)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.165(e)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.165(f)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.165(g)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.165(h)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.165(i)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.170",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.170(a)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.170(b)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.HOFO.170(c)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter offshore operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.SET-IMC.100",
+      "suggestion": "not_applicable",
+      "note": "Tek motorlu türbin uçak IMC; CL650 çok motorlu."
+    },
+    {
+      "ref": "SPA.SET-IMC.105",
+      "suggestion": "not_applicable",
+      "note": "Tek motorlu türbin uçak IMC; CL650 çok motorlu."
+    },
+    {
+      "ref": "SPA.SET-IMC.105(a)",
+      "suggestion": "not_applicable",
+      "note": "Tek motorlu türbin uçak IMC; CL650 çok motorlu."
+    },
+    {
+      "ref": "SPA.SET-IMC.105(b)",
+      "suggestion": "not_applicable",
+      "note": "Tek motorlu türbin uçak IMC; CL650 çok motorlu."
+    },
+    {
+      "ref": "SPA.SET-IMC.105(c)",
+      "suggestion": "not_applicable",
+      "note": "Tek motorlu türbin uçak IMC; CL650 çok motorlu."
+    },
+    {
+      "ref": "SPA.SET-IMC.105(d)",
+      "suggestion": "not_applicable",
+      "note": "Tek motorlu türbin uçak IMC; CL650 çok motorlu."
+    },
+    {
+      "ref": "SPA.SET-IMC.105(e)",
+      "suggestion": "not_applicable",
+      "note": "Tek motorlu türbin uçak IMC; CL650 çok motorlu."
+    },
+    {
+      "ref": "SPA.SET-IMC.110",
+      "suggestion": "not_applicable",
+      "note": "Tek motorlu türbin uçak IMC; CL650 çok motorlu."
+    },
+    {
+      "ref": "SPA.SET-IMC.110(a)",
+      "suggestion": "not_applicable",
+      "note": "Tek motorlu türbin uçak IMC; CL650 çok motorlu."
+    },
+    {
+      "ref": "SPA.SET-IMC.110(b)",
+      "suggestion": "not_applicable",
+      "note": "Tek motorlu türbin uçak IMC; CL650 çok motorlu."
+    },
+    {
+      "ref": "SPA.SET-IMC.110(c)",
+      "suggestion": "not_applicable",
+      "note": "Tek motorlu türbin uçak IMC; CL650 çok motorlu."
+    },
+    {
+      "ref": "SPA.SET-IMC.110(d)",
+      "suggestion": "not_applicable",
+      "note": "Tek motorlu türbin uçak IMC; CL650 çok motorlu."
+    },
+    {
+      "ref": "SPA.SET-IMC.110(e)",
+      "suggestion": "not_applicable",
+      "note": "Tek motorlu türbin uçak IMC; CL650 çok motorlu."
+    },
+    {
+      "ref": "SPA.SET-IMC.110(f)",
+      "suggestion": "not_applicable",
+      "note": "Tek motorlu türbin uçak IMC; CL650 çok motorlu."
+    },
+    {
+      "ref": "SPA.SET-IMC.110(g)",
+      "suggestion": "not_applicable",
+      "note": "Tek motorlu türbin uçak IMC; CL650 çok motorlu."
+    },
+    {
+      "ref": "SPA.SET-IMC.110(h)",
+      "suggestion": "not_applicable",
+      "note": "Tek motorlu türbin uçak IMC; CL650 çok motorlu."
+    },
+    {
+      "ref": "SPA.SET-IMC.110(i)",
+      "suggestion": "not_applicable",
+      "note": "Tek motorlu türbin uçak IMC; CL650 çok motorlu."
+    },
+    {
+      "ref": "SPA.SET-IMC.110(j)",
+      "suggestion": "not_applicable",
+      "note": "Tek motorlu türbin uçak IMC; CL650 çok motorlu."
+    },
+    {
+      "ref": "SPA.SET-IMC.110(k)",
+      "suggestion": "not_applicable",
+      "note": "Tek motorlu türbin uçak IMC; CL650 çok motorlu."
+    },
+    {
+      "ref": "SPA.SET-IMC.110(l)",
+      "suggestion": "not_applicable",
+      "note": "Tek motorlu türbin uçak IMC; CL650 çok motorlu."
+    },
+    {
+      "ref": "SPA.EFB.100",
+      "suggestion": "not_applicable",
+      "note": "EFB Tip B onayı şimdilik yok; AOC sonrası onay planlanırsa uygulanır."
+    },
+    {
+      "ref": "SPA.PINS-VFR.100",
+      "suggestion": "not_applicable",
+      "note": "Helikopter PinS VFR operasyonu; helikopter işletilmiyor."
+    },
+    {
+      "ref": "SPA.VEMS.100",
+      "suggestion": "not_applicable",
+      "note": "VCA ile IAM/VEMS operasyonu; Aeroglobe yalnız uçak işletiyor."
+    },
+    {
+      "ref": "SPA.VEMS.110",
+      "suggestion": "not_applicable",
+      "note": "VCA ile IAM/VEMS operasyonu; Aeroglobe yalnız uçak işletiyor."
+    },
+    {
+      "ref": "SPA.VEMS.115",
+      "suggestion": "not_applicable",
+      "note": "VCA ile IAM/VEMS operasyonu; Aeroglobe yalnız uçak işletiyor."
+    },
+    {
+      "ref": "SPA.VEMS.120",
+      "suggestion": "not_applicable",
+      "note": "VCA ile IAM/VEMS operasyonu; Aeroglobe yalnız uçak işletiyor."
+    },
+    {
+      "ref": "SPA.VEMS.125",
+      "suggestion": "not_applicable",
+      "note": "VCA ile IAM/VEMS operasyonu; Aeroglobe yalnız uçak işletiyor."
+    },
+    {
+      "ref": "SPA.VEMS.130",
+      "suggestion": "not_applicable",
+      "note": "VCA ile IAM/VEMS operasyonu; Aeroglobe yalnız uçak işletiyor."
+    },
+    {
+      "ref": "SPA.VEMS.130(a)",
+      "suggestion": "not_applicable",
+      "note": "VCA ile IAM/VEMS operasyonu; Aeroglobe yalnız uçak işletiyor."
+    },
+    {
+      "ref": "SPA.VEMS.130(b)",
+      "suggestion": "not_applicable",
+      "note": "VCA ile IAM/VEMS operasyonu; Aeroglobe yalnız uçak işletiyor."
+    },
+    {
+      "ref": "SPA.VEMS.130(c)",
+      "suggestion": "not_applicable",
+      "note": "VCA ile IAM/VEMS operasyonu; Aeroglobe yalnız uçak işletiyor."
+    },
+    {
+      "ref": "SPA.VEMS.130(d)",
+      "suggestion": "not_applicable",
+      "note": "VCA ile IAM/VEMS operasyonu; Aeroglobe yalnız uçak işletiyor."
+    },
+    {
+      "ref": "SPA.VEMS.130(e)",
+      "suggestion": "not_applicable",
+      "note": "VCA ile IAM/VEMS operasyonu; Aeroglobe yalnız uçak işletiyor."
+    },
+    {
+      "ref": "SPA.VEMS.135",
+      "suggestion": "not_applicable",
+      "note": "VCA ile IAM/VEMS operasyonu; Aeroglobe yalnız uçak işletiyor."
+    },
+    {
+      "ref": "SPA.VEMS.145",
+      "suggestion": "not_applicable",
+      "note": "VCA ile IAM/VEMS operasyonu; Aeroglobe yalnız uçak işletiyor."
+    },
+    {
+      "ref": "SPA.VEMS.150",
+      "suggestion": "not_applicable",
+      "note": "VCA ile IAM/VEMS operasyonu; Aeroglobe yalnız uçak işletiyor."
+    },
+    {
+      "ref": "SPA.VEMS.155",
+      "suggestion": "not_applicable",
+      "note": "VCA ile IAM/VEMS operasyonu; Aeroglobe yalnız uçak işletiyor."
+    }
+  ]
+}

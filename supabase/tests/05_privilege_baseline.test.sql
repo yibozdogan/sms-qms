@@ -50,7 +50,7 @@ select is(
 select is(
   (select array_agg(distinct proname::text order by proname::text) from app_functions
     where has_function_privilege('authenticated', oid, 'EXECUTE')),
-  array['has_role', 'is_aal2', 'is_active_user', 'is_library_editor', 'is_manager', 'my_due_counts'],
+  array['accept_applicability_suggestions', 'accept_applicability_suggestions_by_ids', 'has_role', 'is_aal2', 'is_active_user', 'is_library_editor', 'is_manager', 'my_due_counts'],
   'authenticated yalnızca izinli yardımcı fonksiyonları çalıştırabilir'
 );
 select is(

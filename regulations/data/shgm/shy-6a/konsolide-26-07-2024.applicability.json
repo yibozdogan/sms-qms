@@ -1,0 +1,530 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHY-6A",
+  "revision_label": "Konsolide 26.07.2024",
+  "content_sha256": "885dc1c82c0a2ec35edf751b48dd7b4e419647a393e36d092d5e6bfba96e0dd5",
+  "profile_version": "1",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "Şirket sözleşmesi tescil edilip Ticaret Sicil Gazetesi sureti SHGM'ye sunulmalı."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "applicable",
+      "note": "Koltuk kapasitesi 20'den az; anonim veya limited şirket olabilir."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "not_applicable",
+      "note": "Yalnız kargo veya 20+ koltuklu yolcu işletmelerine ait; CL650 hava taksi (≤19)."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "Ticari merkez Türkiye'de olmalı."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "applicable",
+      "note": "Pay yapısı (%51 nama yazılı, TC vatandaşı kontrolü) şartları uygulanır."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "applicable",
+      "note": "Ön izin/ruhsat sonrası pay devirlerinde SHGM izni gerekli."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "applicable",
+      "note": "SHGM dolaylı pay sahipliğini tespit edebilir; ortaklık yapısı belgelenmeli."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "Birleşme/devir/bölünme işlemlerinde SHGM izni gerekli."
+    },
+    {
+      "ref": "Madde 13",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 13(1)",
+      "suggestion": "applicable",
+      "note": "Kurucu ortak ve temsile yetkili yönetici nitelik şartları uygulanır."
+    },
+    {
+      "ref": "Madde 13(2)",
+      "suggestion": "applicable",
+      "note": "Yönetim kurulu değişiklikleri 14 gün içinde SHGM'ye bildirilmeli."
+    },
+    {
+      "ref": "Madde 13(3)",
+      "suggestion": "applicable",
+      "note": "Aykırılıklar SHGM'nin verdiği sürede giderilmeli."
+    },
+    {
+      "ref": "Madde 13(4)",
+      "suggestion": "applicable",
+      "note": "Borsada işlem görme halinde uygulanır; teyit gerekli: halka açıklık yok ise etkisiz."
+    },
+    {
+      "ref": "Madde 14",
+      "suggestion": "applicable",
+      "note": "Personel istihdamı, eğitim, uçuşa elverişlilik ve mevzuata uygunluk sorumluluğu."
+    },
+    {
+      "ref": "Madde 15",
+      "suggestion": "not_applicable",
+      "note": "Tarifeli/tarifesiz 20+ koltuklu havayolu işletmeleri; Aeroglobe hava taksi (≤19)."
+    },
+    {
+      "ref": "Madde 16",
+      "suggestion": "not_applicable",
+      "note": "Yalnız tarifesiz havayolu (100+ koltuk) işletmeleri; Aeroglobe hava taksi."
+    },
+    {
+      "ref": "Madde 16(1)",
+      "suggestion": "not_applicable",
+      "note": "100+ koltuklu uçaklarla tarifesiz havayolu şartları; Aeroglobe hava taksi."
+    },
+    {
+      "ref": "Madde 16(2)",
+      "suggestion": "not_applicable",
+      "note": "Madde 16 havayolu işletmelerinin tarifeli talebi; Aeroglobe hava taksi."
+    },
+    {
+      "ref": "Madde 17",
+      "suggestion": "not_applicable",
+      "note": "Yalnız yük taşıyan işletmeler; Aeroglobe yolcu taşıyan hava taksi."
+    },
+    {
+      "ref": "Madde 18",
+      "suggestion": "applicable",
+      "note": "Hava taksi: en az 1 kayıtlı uçak ve 150.000 USD ödenmiş sermaye şartı."
+    },
+    {
+      "ref": "Madde 19",
+      "suggestion": "applicable",
+      "note": "Ortak mali hükümler (sigorta, 3 aylık gider, fizibilite, 24 ay mali güç); (d) teminat yalnız md.15/16."
+    },
+    {
+      "ref": "Madde 20",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 20(1)",
+      "suggestion": "applicable",
+      "note": "Sorumlu müdür, kalite/emniyet ve sorumlu yöneticiler atanmalı; ≤19 koltuk birleştirme imkânı."
+    },
+    {
+      "ref": "Madde 20(2)",
+      "suggestion": "applicable",
+      "note": "Ekip planlama, OCC, performans, mali konular sorumluları; kabin/kargo kısmı teyit gerekli."
+    },
+    {
+      "ref": "Madde 21",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 21(1)",
+      "suggestion": "applicable",
+      "note": "Sorumlu müdür ve sorumlu yönetici personel nitelik şartları uygulanır."
+    },
+    {
+      "ref": "Madde 21(2)",
+      "suggestion": "applicable",
+      "note": "Yönetici nitelikleri lisans/sertifikalarla belgelenmeli."
+    },
+    {
+      "ref": "Madde 21(3)",
+      "suggestion": "applicable",
+      "note": "Yöneticilerin mevzuat ve işletme el kitabına hâkimiyeti sağlanmalı."
+    },
+    {
+      "ref": "Madde 22",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 22(1)",
+      "suggestion": "applicable",
+      "note": "Yeterli lisanslı uçuş ekibi, teknik personel ve uçuş harekât personeli istihdamı gerekli."
+    },
+    {
+      "ref": "Madde 22(2)",
+      "suggestion": "applicable",
+      "note": "Yabancı personel için çalışma izni gerekli; vatandaşlık çoğunluğu şartı 20+ koltukta."
+    },
+    {
+      "ref": "Madde 22(3)",
+      "suggestion": "applicable",
+      "note": "Yabancı uçuş ekibi/teknik personel SHGM mevzuat sınavı şartı uygulanır."
+    },
+    {
+      "ref": "Madde 22(4)",
+      "suggestion": "applicable",
+      "note": "Yurt dışı operasyonlarda yabancı personel izinleri SHGM'ce değerlendirilir."
+    },
+    {
+      "ref": "Madde 22(5)",
+      "suggestion": "applicable",
+      "note": "Kabin ekibinin Türk vatandaşı olması; teyit gerekli: kabin görevlisi taşınacaksa."
+    },
+    {
+      "ref": "Madde 22(6)",
+      "suggestion": "applicable",
+      "note": "Başka işletme pilotu çalıştırma imkânı; kullanılırsa SHGM düzenlemesi uygulanır."
+    },
+    {
+      "ref": "Madde 22(7)",
+      "suggestion": "applicable",
+      "note": "Uçucu personel FTL düzenlemesi işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 23",
+      "suggestion": "not_applicable",
+      "note": "İnceleme komisyonunun teşkili otorite yükümlülüğüdür."
+    },
+    {
+      "ref": "Madde 24",
+      "suggestion": "not_applicable",
+      "note": "Komisyon çalışma esasları otorite iç usulüdür."
+    },
+    {
+      "ref": "Madde 25",
+      "suggestion": "not_applicable",
+      "note": "Komisyon toplanma/karar usulü otorite iç usulüdür."
+    },
+    {
+      "ref": "Madde 26",
+      "suggestion": "applicable",
+      "note": "Komisyonun değerlendirme kriterleri; başvuru dosyası bu kriterlere göre hazırlanmalı."
+    },
+    {
+      "ref": "Madde 27",
+      "suggestion": "applicable",
+      "note": "Ruhsat aşamaları AOC başvuru planına esas alınmalı."
+    },
+    {
+      "ref": "Madde 28",
+      "suggestion": "applicable",
+      "note": "Hava taksi başvurusu Ek-2 bilgi ve belgeleriyle yapılır."
+    },
+    {
+      "ref": "Madde 29",
+      "suggestion": "applicable",
+      "note": "Başvuru toplantısında detaylı brifing sunulmalı."
+    },
+    {
+      "ref": "Madde 30",
+      "suggestion": "applicable",
+      "note": "Kabul edilen başvuru formu 2 ay geçerli; ön izin için ön şart."
+    },
+    {
+      "ref": "Madde 31",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 31(1)",
+      "suggestion": "applicable",
+      "note": "Ön izin Ek-2 belgelerinin sunulmasıyla başlar."
+    },
+    {
+      "ref": "Madde 31(2)",
+      "suggestion": "applicable",
+      "note": "Eksiklik bildirimleri işletmece giderilmeli."
+    },
+    {
+      "ref": "Madde 31(3)",
+      "suggestion": "applicable",
+      "note": "Ön izin 6 ay geçerli; süre içinde asıl ruhsat dosyası sunulmalı."
+    },
+    {
+      "ref": "Madde 31(4)",
+      "suggestion": "applicable",
+      "note": "Hava taksi ön izni Genel Müdür onayıyla yürürlüğe girer."
+    },
+    {
+      "ref": "Madde 32",
+      "suggestion": "applicable",
+      "note": "OM A-D, CAME, MEL, bakım programı, güvenlik planı vb. sunulmalı; (g) 20+ koltuk için."
+    },
+    {
+      "ref": "Madde 33",
+      "suggestion": "applicable",
+      "note": "Asıl ruhsat dosyası (Ek-3) ve tüm alanları kapsayan iç denetim gerekli."
+    },
+    {
+      "ref": "Madde 34",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 34(1)",
+      "suggestion": "applicable",
+      "note": "Denetleme aşamasında tesis/teçhizat yeterliği kontrol edilir; hazırlık gerekli."
+    },
+    {
+      "ref": "Madde 34(2)",
+      "suggestion": "applicable",
+      "note": "SHGM bulguları düzeltilmeli; iç denetim yetersizse kalite yöneticisi değişebilir."
+    },
+    {
+      "ref": "Madde 34(3)",
+      "suggestion": "applicable",
+      "note": "Denetimde her türlü kolaylık ve belge sunumu zorunlu."
+    },
+    {
+      "ref": "Madde 34(4)",
+      "suggestion": "applicable",
+      "note": "Finans, kalite, emniyet, dispeç vb. birimler denetlenir; kabin hizmetleri teyit gerekli."
+    },
+    {
+      "ref": "Madde 35",
+      "suggestion": "applicable",
+      "note": "Değerlendirme aşaması işletmenin ruhsat sürecini etkiler."
+    },
+    {
+      "ref": "Madde 36",
+      "suggestion": "applicable",
+      "note": "Hava taksi ruhsatı Genel Müdür onayıyla; ruhsat süresiz, şartlar sürdükçe geçerli."
+    },
+    {
+      "ref": "Madde 37",
+      "suggestion": "applicable",
+      "note": "SHY-M (CAMO/sürekli uçuşa elverişlilik) gereklilikleri sağlanmalı."
+    },
+    {
+      "ref": "Madde 38",
+      "suggestion": "applicable",
+      "note": "SHGM'nin operasyon usul ve esasları (SHT-OPS vb.) uygulanır."
+    },
+    {
+      "ref": "Madde 39",
+      "suggestion": "applicable",
+      "note": "Tüm personel için eğitim ve kontrol programları el kitaplarında yer almalı."
+    },
+    {
+      "ref": "Madde 40",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 40(1)",
+      "suggestion": "applicable",
+      "note": "Operasyon ve bakımdan bağımsız denetimli kalite sistemi kurulmalı."
+    },
+    {
+      "ref": "Madde 40(2)",
+      "suggestion": "applicable",
+      "note": "Operasyon öncesi SMS zorunlu; FDM kısmı MTOM 21.863 kg (<27.000 kg) nedeniyle uygulanmaz."
+    },
+    {
+      "ref": "Madde 40(3)",
+      "suggestion": "not_applicable",
+      "note": "FDM/FODA zorunluluğu 27.000 kg üstü; CL650 MTOM 21.863 kg (gönüllü FDM hariç)."
+    },
+    {
+      "ref": "Madde 40(4)",
+      "suggestion": "applicable",
+      "note": "Kalite ve SMS bütünleşik/bağımsız tesis edilmeli."
+    },
+    {
+      "ref": "Madde 40(5)",
+      "suggestion": "applicable",
+      "note": "Ruhsattan sonra 2 yıl içinde TSE/ISO/CEN kalite güvence belgesi alınmalı."
+    },
+    {
+      "ref": "Madde 40(6)",
+      "suggestion": "not_applicable",
+      "note": "IOSA yalnız tarifeli seferli işletmeler için; hava taksi tarifesiz (tarifeli başlarsa uygulanır)."
+    },
+    {
+      "ref": "Madde 41",
+      "suggestion": "applicable",
+      "note": "RVSM, MNPS, EDTO, RNAV/RNP için SHGM izni gerekli; DG onayı yoksa DG taşınamaz."
+    },
+    {
+      "ref": "Madde 42",
+      "suggestion": "applicable",
+      "note": "Uçak kiralama/kiraya verme SHGM düzenlemesine tabi."
+    },
+    {
+      "ref": "Madde 43",
+      "suggestion": "applicable",
+      "note": "SHGM inceleme yetkisi; işletme talep edilen bilgi/belgeyi sunmakla yükümlü."
+    },
+    {
+      "ref": "Madde 44",
+      "suggestion": "applicable",
+      "note": "İşletme SHGM haberli/habersiz denetimlerine tabidir."
+    },
+    {
+      "ref": "Madde 45",
+      "suggestion": "applicable",
+      "note": "Mali tablolar SHGM'ye sunulmalı; ödenmiş sermaye tamamen yitirilmemeli."
+    },
+    {
+      "ref": "Madde 46",
+      "suggestion": "applicable",
+      "note": "Bakım ve teknik denetimler ulusal/uluslararası mevzuata göre yapılır."
+    },
+    {
+      "ref": "Madde 47",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 47(1)",
+      "suggestion": "applicable",
+      "note": "Kurallara uymayan işletmeye idari yaptırım uygulanır."
+    },
+    {
+      "ref": "Madde 47(2)",
+      "suggestion": "applicable",
+      "note": "Personel belge/lisanslarının askı/iptali işletme personeline uygulanır."
+    },
+    {
+      "ref": "Madde 47(3)",
+      "suggestion": "applicable",
+      "note": "Asgari gereklilik kaybında 6 ay süre ve ruhsat iptali hükmü uygulanır."
+    },
+    {
+      "ref": "Madde 47(4)",
+      "suggestion": "applicable",
+      "note": "Emniyet sakıncasında uçuş durdurma ve 3 ay süre hükmü uygulanır."
+    },
+    {
+      "ref": "Madde 47(5)",
+      "suggestion": "applicable",
+      "note": "Koşul kaybında 3 ay süre ve askı/iptal hükmü uygulanır."
+    },
+    {
+      "ref": "Madde 47(6)",
+      "suggestion": "applicable",
+      "note": "Yanlış/yanıltıcı bilgi halinde suç duyurusu hükmü uygulanır."
+    },
+    {
+      "ref": "Madde 48",
+      "suggestion": "applicable",
+      "note": "ICAO/EASA standart değişiklikleri takip edilip uyum sağlanmalı."
+    },
+    {
+      "ref": "Madde 49",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 50",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Ek Madde 1",
+      "suggestion": "applicable",
+      "note": "Küresel salgında hava taksi işletmeleri için süre uzatımı/muafiyet imkânı."
+    },
+    {
+      "ref": "Geçici Madde 1",
+      "suggestion": "not_applicable",
+      "note": "2013 öncesi mevcut/ön izinli işletmelere geçiş hükmü; yeni başvuran Aeroglobe'a uygulanmaz."
+    },
+    {
+      "ref": "Geçici Madde 2",
+      "suggestion": "not_applicable",
+      "note": "2013 öncesi mevcut/ön izinli işletmelere geçiş hükmü; yeni başvuran Aeroglobe'a uygulanmaz."
+    },
+    {
+      "ref": "Geçici Madde 2(1)",
+      "suggestion": "not_applicable",
+      "note": "2013 öncesi mevcut/ön izinli işletmelere geçiş hükmü; yeni başvuran Aeroglobe'a uygulanmaz."
+    },
+    {
+      "ref": "Geçici Madde 2(2)",
+      "suggestion": "not_applicable",
+      "note": "2013 öncesi mevcut/ön izinli işletmelere geçiş hükmü; yeni başvuran Aeroglobe'a uygulanmaz."
+    },
+    {
+      "ref": "Geçici Madde 2(3)",
+      "suggestion": "not_applicable",
+      "note": "2013 öncesi mevcut/ön izinli işletmelere geçiş hükmü; yeni başvuran Aeroglobe'a uygulanmaz."
+    },
+    {
+      "ref": "Geçici Madde 2(4)",
+      "suggestion": "not_applicable",
+      "note": "Teminat mektubu geçişi 2013'teki işletmeler ve md.15/16 havayolları içindir."
+    },
+    {
+      "ref": "Geçici Madde 2(5)",
+      "suggestion": "not_applicable",
+      "note": "2013 öncesi mevcut/ön izinli işletmelere geçiş hükmü; yeni başvuran Aeroglobe'a uygulanmaz."
+    },
+    {
+      "ref": "Geçici Madde 2(6)",
+      "suggestion": "not_applicable",
+      "note": "2016 değişikliğine uyum için iki yıllık geçiş süresi dolmuş; mevcut işletmelere aitti."
+    },
+    {
+      "ref": "Geçici Madde 2(7)",
+      "suggestion": "not_applicable",
+      "note": "2020 öncesi Form-4 onaylarına ilişkin geçiş hükmü; yeni başvuruya uygulanmaz."
+    },
+    {
+      "ref": "Geçici Madde 3",
+      "suggestion": "not_applicable",
+      "note": "2019–2020 mali tablolarına ilişkin geçici muafiyet; süresi geçmiş."
+    },
+    {
+      "ref": "Geçici Madde 4",
+      "suggestion": "not_applicable",
+      "note": "Olağanüstü hal muafiyet hükümleri; yetki süresi 1/1/2023'te dolmuş."
+    },
+    {
+      "ref": "Geçici Madde 4(1)",
+      "suggestion": "not_applicable",
+      "note": "Komisyonun muafiyet yetkisi 1/1/2023'te sona ermiş."
+    },
+    {
+      "ref": "Geçici Madde 4(2)",
+      "suggestion": "not_applicable",
+      "note": "20+ koltuk pilot vatandaşlık şartı geçişi; 31/12/2024'te dolmuş ve hava taksiye uygulanmaz."
+    },
+    {
+      "ref": "Madde 51",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 52",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    }
+  ]
+}
