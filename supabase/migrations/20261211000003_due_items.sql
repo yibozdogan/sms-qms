@@ -36,6 +36,29 @@ begin
   return new;
 end $$;
 
+-- Yönetici olmayan sorumlu yalnızca kendi kaydında state'i open -> done yapabilir;
+-- vade uzatma/iptal/devretme yönetici onayı gerektirir. auth.uid() null (migration/service) ise atlanır.
+create or replace function public.due_items_owner_guard()
+returns trigger language plpgsql security invoker set search_path = public, pg_temp as $$
+begin
+  if auth.uid() is null or public.is_manager() then
+    return new;
+  end if;
+  if new.kind is distinct from old.kind
+     or new.title is distinct from old.title
+     or new.source_table is distinct from old.source_table
+     or new.source_id is distinct from old.source_id
+     or new.owner_id is distinct from old.owner_id
+     or new.due_date is distinct from old.due_date
+     or (new.state is distinct from old.state and not (old.state = 'open' and new.state = 'done'))
+  then
+    raise exception 'Yalnızca yönetici vade, sorumlu veya içerik değiştirebilir' using errcode = '42501';
+  end if;
+  return new;
+end $$;
+
+create trigger due_items_owner_guard before update on public.due_items
+  for each row execute function public.due_items_owner_guard();
 create trigger due_items_completion before update on public.due_items
   for each row execute function public.due_items_completion();
 create trigger due_items_insert_guard before insert on public.due_items
@@ -44,6 +67,7 @@ create trigger due_items_insert_guard before insert on public.due_items
 select public.enable_server_timestamps('public.due_items');
 select public.enable_audit('public.due_items');
 
+-- current_date, 20261211000001 migrasyonunda ayarlanan veritabanı saat dilimine (Europe/Istanbul) bağlıdır.
 create view public.due_items_status with (security_invoker = true) as
 select d.*,
   case
@@ -61,6 +85,8 @@ returns table (status text, n bigint) language sql stable security invoker set s
   where owner_id = auth.uid() and state = 'open'
   group by status;
 $$;
+
+revoke all on public.due_items_status from anon;
 
 alter table public.due_items enable row level security;
 revoke all on public.due_items from anon;

@@ -1,12 +1,15 @@
 begin;
-select plan(9);
+select plan(15);
 
 insert into auth.users (id, email) values
   ('22222222-2222-2222-2222-222222222222', 'pilot@test.local'),
-  ('33333333-3333-3333-3333-333333333333', 'staff@test.local');
+  ('33333333-3333-3333-3333-333333333333', 'staff@test.local'),
+  ('55555555-5555-5555-5555-555555555555', 'mgr@test.local');
 insert into public.profiles (id, full_name, email) values
   ('22222222-2222-2222-2222-222222222222', 'Pilot', 'pilot@test.local'),
-  ('33333333-3333-3333-3333-333333333333', 'Staff', 'staff@test.local');
+  ('33333333-3333-3333-3333-333333333333', 'Staff', 'staff@test.local'),
+  ('55555555-5555-5555-5555-555555555555', 'Manager', 'mgr@test.local');
+insert into public.user_roles (user_id, role) values ('55555555-5555-5555-5555-555555555555', 'safety_manager');
 
 insert into public.due_items (kind, title, source_table, source_id, owner_id, due_date, state) values
   ('action', 'gecikmiş',   'x', gen_random_uuid(), '22222222-2222-2222-2222-222222222222', current_date - 1, 'open'),
@@ -42,6 +45,11 @@ select is(
 select is((select n::int from public.my_due_counts() where status = 'overdue'), 1, 'gecikmiş sayısı 1');
 select throws_ok($$ delete from public.due_items $$, '42501', null, 'vadeli iş silinemez');
 
+select throws_ok($$ update public.due_items set due_date = current_date + 30 where title = 'gecikmiş' $$, '42501', null, 'sorumlu vade tarihini değiştiremez');
+select throws_ok($$ update public.due_items set state = 'cancelled' where title = 'gecikmiş' $$, '42501', null, 'sorumlu işi iptal edemez');
+select throws_ok($$ update public.due_items set owner_id = '33333333-3333-3333-3333-333333333333' where title = 'gecikmiş' $$, '42501', null, 'sorumlu işi başkasına devredemez');
+select lives_ok($$ update public.due_items set state = 'done' where title = 'zamanında' $$, 'sorumlu işi tamamlandı olarak işaretleyebilir');
+
 select set_config('request.jwt.claims', '{"sub":"33333333-3333-3333-3333-333333333333"}', true);
 select is((select count(*)::int from public.due_items), 0, 'başkasının vadeli işini göremez');
 select throws_ok(
@@ -49,6 +57,10 @@ select throws_ok(
      values ('action', 'x', 'x', gen_random_uuid(), '33333333-3333-3333-3333-333333333333', current_date) $$,
   '42501', null, 'yönetici olmayan vadeli iş oluşturamaz'
 );
+
+select set_config('request.jwt.claims', '{"sub":"55555555-5555-5555-5555-555555555555"}', true);
+select is((select count(*)::int from public.due_items), 5, 'yönetici tüm vadeli işleri görür');
+select lives_ok($$ update public.due_items set due_date = current_date + 30 where title = 'gecikmiş' $$, 'yönetici vade tarihini değiştirebilir');
 
 select * from finish();
 rollback;
