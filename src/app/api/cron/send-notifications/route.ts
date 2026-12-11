@@ -5,8 +5,6 @@ import { ResendSender } from "@/lib/notifications/resend-sender";
 import { createServiceClient } from "@/lib/supabase/service";
 import { requireEnv } from "@/lib/env";
 
-export const dynamic = "force-dynamic";
-
 export async function GET(request: Request) {
   const given = Buffer.from(request.headers.get("authorization") ?? "");
   const expected = Buffer.from(`Bearer ${requireEnv("CRON_SECRET")}`);
