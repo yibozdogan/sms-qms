@@ -62,6 +62,7 @@ npm run build
   (iki adımlı doğrulama veritabanında da zorunludur).
 - SECURITY DEFINER fonksiyonlar `set search_path = public, pg_temp` kullanır ve şema adlarını açıkça yazar;
   EXECUTE hakkı `public, anon, authenticated, service_role`'dan alınıp yalnızca gereken role verilir.
+- RLS'in kullandığı yardımcı fonksiyonlar `public` dışındaki bir şemadaysa açıkça `GRANT EXECUTE` gerekir (küresel varsayılan EXECUTE iptali fail-closed çalışır).
 - Değişiklikler yeni migration dosyasıyla yapılır; uygulanmış migration düzenlenmez.
 
 ## Yayına alma kontrol listesi
@@ -79,6 +80,10 @@ npm run build
 - [ ] **PITR veya günlük yedekler** açık; geri yükleme prosedürü: `docs/operasyon/geri-yukleme-ve-tehdit-modeli.md`.
 - [ ] **KVKK kararı** (veri yerleşimi, açık rıza/aydınlatma, veri işleyen sözleşmesi) verildi ve kayda alındı.
 - [ ] Auth > URL Configuration: Site URL ve izinli yönlendirme adresleri `APP_URL` ile uyumlu.
+
+### Personel çıkışı
+
+- [ ] Personel ayrıldığında: profili pasif yap VE Auth kullanıcısını yasakla (Supabase Dashboard → Authentication → Ban user, ya da `auth.admin.updateUserById(id, { ban_duration: '876000h' })`).
 
 ### Vercel
 

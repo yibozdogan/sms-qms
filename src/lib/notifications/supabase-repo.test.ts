@@ -8,7 +8,7 @@ type Call = [string, ...unknown[]];
 function fakeDb(result: { data: unknown; error: unknown } = { data: [], error: null }) {
   const calls: Call[] = [];
   const builder: Record<string, unknown> = {};
-  for (const m of ["from", "select", "is", "lt", "or", "order", "limit"]) {
+  for (const m of ["from", "select", "eq", "is", "lt", "or", "order", "limit"]) {
     builder[m] = (...args: unknown[]) => { calls.push([m, ...args]); return builder; };
   }
   builder.returns = () => Promise.resolve(result);
@@ -26,6 +26,7 @@ describe("SupabaseNotificationRepo.fetchPending", () => {
   it("gönderilmemiş, deneme sınırı altındaki satırları (attempts, id) sırasıyla ister", async () => {
     const { db, calls } = fakeDb();
     await new SupabaseNotificationRepo(db).fetchPending(50);
+    expect(calls).toContainEqual(["eq", "due_items.state", "open"]);
     expect(calls).toContainEqual(["is", "sent_at", null]);
     expect(calls).toContainEqual(["lt", "attempts", MAX_ATTEMPTS]);
     const orders = calls.filter((c) => c[0] === "order").map((c) => c[1]);
@@ -43,7 +44,7 @@ describe("SupabaseNotificationRepo.fetchPending", () => {
 
   it("satırları PendingNotification biçimine çevirir", async () => {
     const { db } = fakeDb({
-      data: [{ id: 7, reason: "overdue", due_items: { title: "CAP", due_date: "2026-12-01" }, profiles: { full_name: "Pilot", email: "p@test.local" } }],
+      data: [{ id: 7, reason: "overdue", due_items: { title: "CAP", due_date: "2026-12-01", state: "open" }, profiles: { full_name: "Pilot", email: "p@test.local" } }],
       error: null,
     });
     expect(await new SupabaseNotificationRepo(db).fetchPending(10)).toEqual([

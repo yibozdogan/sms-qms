@@ -71,7 +71,7 @@ async function TasksContent() {
                 <td className="py-2">{i.title}</td>
                 <td>{formatDate(i.due_date)}</td>
                 <td><span className={`rounded px-2 py-1 ${STATUS_CLASS[i.status]}`}>{STATUS_LABEL[i.status] ?? i.status}</span></td>
-                <td className="py-2"><CompleteButton id={i.id} /></td>
+                <td className="py-2">{i.kind === "action" ? <CompleteButton id={i.id} /> : null}</td>
               </tr>
             ))}
           </tbody>

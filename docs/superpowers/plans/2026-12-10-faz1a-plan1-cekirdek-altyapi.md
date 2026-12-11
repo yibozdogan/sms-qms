@@ -25,6 +25,7 @@
 - Her yeni iş tablosu `enable_audit()` ile audit'e bağlanır; `created_at` / `updated_at` taşıyan tablolar ayrıca `enable_server_timestamps()` ile bağlanır.
 - Her yeni tabloya `to authenticated` RESTRICTIVE `is_aal2()` politikası eklenir: `create policy <tablo>_aal2 on public.<tablo> as restrictive for all to authenticated using (public.is_aal2()) with check (public.is_aal2());`. MFA yalnızca proxy'de değil veritabanında da zorunludur.
 - SECURITY DEFINER fonksiyonlar `set search_path = public, pg_temp` kullanır ve şema adlarını açıkça yazar. Yeni fonksiyonların EXECUTE hakkı `public, anon, authenticated, service_role`'dan açıkça alınır (Supabase bu rollere açık GRANT verir, `from public` yetmez) ve yalnızca gereken role verilir. `anon` hiçbir public tabloya/fonksiyona erişemez; `anon`/`authenticated` TRIGGER/TRUNCATE/REFERENCES yetkisi taşımaz (`supabase/tests/05_privilege_baseline.test.sql` bu tabanı doğrular).
+- Kapatma kaynağı olan iş türleri (revision_approval, read_ack, training, cap) sonraki planlarda kaynak iş akışından kapatılır; 'Tamamlandı' düğmesi yalnız 'action' için gösterilir.
 - Kayıt (signup) kapalıdır; `auth.users` eklemesi `handle_new_user()` ile **pasif** profil açar, admin aktifleştirir.
 
 ## Plan 1 son inceleme sonrası arayüzler (sonraki planlar bunları kullanır)

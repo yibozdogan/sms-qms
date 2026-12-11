@@ -4,7 +4,7 @@ import { MAX_ATTEMPTS, istanbulToday, type NotificationRepo, type PendingNotific
 type Row = {
   id: number;
   reason: NotificationReason;
-  due_items: { title: string; due_date: string } | null;
+  due_items: { title: string; due_date: string; state: string } | null;
   profiles: { full_name: string; email: string } | null;
 };
 
@@ -14,7 +14,8 @@ export class SupabaseNotificationRepo implements NotificationRepo {
   async fetchPending(limit: number): Promise<PendingNotification[]> {
     const { data, error } = await this.db
       .from("notifications")
-      .select("id, reason, due_items(title, due_date), profiles!notifications_recipient_id_fkey(full_name, email)")
+      .select("id, reason, due_items!inner(title, due_date, state), profiles!notifications_recipient_id_fkey(full_name, email)")
+      .eq("due_items.state", "open")
       .is("sent_at", null)
       .lt("attempts", MAX_ATTEMPTS)
       // Günü geçmiş "7 gün kaldı"/"bugün" hatırlatmaları gönderilmez; gecikme ve eskalasyon gönderilir.

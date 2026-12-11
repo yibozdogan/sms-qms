@@ -1,5 +1,5 @@
 begin;
-select plan(17);
+select plan(18);
 
 -- Eklentilere ait (ör. pgTAP) fonksiyonlar hariç, public şemasındaki uygulama fonksiyonları.
 create temporary view app_functions as
@@ -25,6 +25,12 @@ select is(
   (select array_agg(relname::text order by relname) from app_relations
     where has_table_privilege('anon', oid, 'TRUNCATE') or has_table_privilege('authenticated', oid, 'TRUNCATE')),
   null, 'anon ve authenticated hiçbir public tabloyu TRUNCATE edemez'
+);
+select is(
+  (select array_agg(relname::text order by relname) from app_relations
+    where current_setting('server_version_num')::int >= 170000
+      and (has_table_privilege('anon', oid, 'MAINTAIN') or has_table_privilege('authenticated', oid, 'MAINTAIN'))),
+  null, 'anon ve authenticated hiçbir public tabloda MAINTAIN yetkisine sahip değil (PG17+; eski sürümde geçerli değil)'
 );
 select is(
   (select array_agg(relname::text order by relname) from app_relations

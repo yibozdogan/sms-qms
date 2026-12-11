@@ -14,10 +14,13 @@ export async function completeDueItem(_prev: CompleteState, formData: FormData):
   if (typeof id !== "string" || !UUID.test(id)) return { error: FAILED };
 
   const supabase = await createClient();
+  const { data: { user } } = await supabase.auth.getUser();
+  if (!user) return { error: FAILED };
   const { data, error } = await supabase
     .from("due_items")
     .update({ state: "done" })
     .eq("id", id)
+    .eq("owner_id", user.id)
     .eq("state", "open")
     .select("id");
 
