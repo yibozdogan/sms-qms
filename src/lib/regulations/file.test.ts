@@ -51,6 +51,30 @@ describe("validateRegulationFile", () => {
     if (!r.ok) expect(r.errors).toContain("revision.source_path /A000_Aeroglobe/10_Mevzuat/ ile başlamalı");
   });
 
+  it("kaynak yolunda '..' yol bölümünü reddeder", () => {
+    const f = clone();
+    f.revision.source_path = "/A000_Aeroglobe/10_Mevzuat/../../x.pdf";
+    const r = validateRegulationFile(f);
+    expect(r.ok).toBe(false);
+    if (!r.ok) expect(r.errors).toEqual(["revision.source_path '..' yol bölümü içeremez"]);
+  });
+
+  it("başında veya sonunda boşluk olan ref'i reddeder", () => {
+    const f = clone();
+    f.requirements.push({ ref: " Madde 7", body: "x" });
+    const r = validateRegulationFile(f);
+    expect(r.ok).toBe(false);
+    if (!r.ok) expect(r.errors).toContain("requirements[3]: ref başında veya sonunda boşluk olamaz");
+  });
+
+  it("başında veya sonunda boşluk olan parent_ref'i reddeder", () => {
+    const f = clone();
+    f.requirements.push({ ref: "Madde 6", body: "x", parent_ref: "Madde 5 " });
+    const r = validateRegulationFile(f);
+    expect(r.ok).toBe(false);
+    if (!r.ok) expect(r.errors).toContain("requirements[3]: parent_ref başında veya sonunda boşluk olamaz");
+  });
+
   it("tekrar eden referansı ve ileriye dönük üst maddeyi bildirir", () => {
     const f = clone();
     f.requirements.push({ ref: "Madde 1", body: "tekrar" });

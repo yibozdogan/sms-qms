@@ -71,10 +71,11 @@ function fnv1a(text: string): number {
 // Ajanın uyumlu bulduğu maddelerden insan incelemesine gidecek örneklem. Tohum revizyon id'sidir; betik
 // yeniden çalıştırılsa da aynı maddeler seçilir.
 export function selectSample(refs: string[], seed: string, rate = SAMPLE_RATE, min = SAMPLE_MIN): string[] {
-  const size = Math.min(refs.length, Math.max(min, Math.ceil(refs.length * rate)));
-  return refs
+  const unique = [...new Set(refs)];
+  const size = Math.min(unique.length, Math.max(min, Math.ceil(unique.length * rate)));
+  return unique
     .map((ref) => ({ ref, h: fnv1a(`${seed}:${ref}`) }))
-    .sort((a, b) => a.h - b.h || a.ref.localeCompare(b.ref))
+    .sort((a, b) => a.h - b.h || (a.ref < b.ref ? -1 : a.ref > b.ref ? 1 : 0))
     .slice(0, size)
     .map((x) => x.ref);
 }

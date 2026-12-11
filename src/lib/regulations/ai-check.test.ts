@@ -79,6 +79,20 @@ describe("selectSample", () => {
     expect(selectSample(many, "rev-1")).not.toEqual(selectSample(many, "rev-2"));
   });
 
+  it("girdideki tekrar eden referansları tekilleştirir", () => {
+    const dup = [...many, ...many];
+    const s = selectSample(dup, "rev");
+    expect(s).toHaveLength(10);
+    expect(new Set(s).size).toBe(s.length);
+    const small = selectSample(["Madde 1", "Madde 1", "Madde 2", "Madde 2"], "rev");
+    expect(small.sort()).toEqual(["Madde 1", "Madde 2"]);
+  });
+
+  it("eşit karma değerinde sıralamayı kod birimi karşılaştırmasıyla yapar", () => {
+    // "rev" tohumunda aynı karma değerine sahip iki madde; localeCompare ve < farklı sonuç verir.
+    expect(selectSample(["Madde aLNFwl", "Madde Qgpene"], "rev")).toEqual(["Madde Qgpene", "Madde aLNFwl"]);
+  });
+
   it("yalnızca verilen maddelerden seçer", () => {
     for (const ref of selectSample(many, "x")) expect(many).toContain(ref);
   });

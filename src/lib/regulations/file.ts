@@ -69,6 +69,8 @@ export function validateRegulationFile(raw: unknown): ValidationResult {
     }
     if (!isText(revision.source_path) || !revision.source_path.startsWith(SOURCE_PREFIX)) {
       errors.push(`revision.source_path ${SOURCE_PREFIX} ile başlamalı`);
+    } else if (revision.source_path.split("/").includes("..")) {
+      errors.push("revision.source_path '..' yol bölümü içeremez");
     }
   }
 
@@ -83,8 +85,11 @@ export function validateRegulationFile(raw: unknown): ValidationResult {
         return;
       }
       if (r.heading !== undefined && typeof r.heading !== "string") errors.push(`${at}: heading metin olmalı`);
+      if (r.ref !== r.ref.trim()) errors.push(`${at}: ref başında veya sonunda boşluk olamaz`);
       if (seen.has(r.ref)) errors.push(`${at}: '${r.ref}' tekrar ediyor`);
-      if (r.parent_ref !== undefined && (!isText(r.parent_ref) || !seen.has(r.parent_ref))) {
+      if (typeof r.parent_ref === "string" && r.parent_ref !== r.parent_ref.trim()) {
+        errors.push(`${at}: parent_ref başında veya sonunda boşluk olamaz`);
+      } else if (r.parent_ref !== undefined && (!isText(r.parent_ref) || !seen.has(r.parent_ref))) {
         errors.push(`${at}: parent_ref '${String(r.parent_ref)}' daha önce tanımlanmış bir madde olmalı`);
       }
       seen.add(r.ref);
