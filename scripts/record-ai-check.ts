@@ -1,5 +1,6 @@
 import { readFile } from "node:fs/promises";
 import { createServiceClient } from "@/lib/supabase/service";
+import { fetchAll } from "@/lib/supabase/fetch-all";
 import { contentHash, selectSample, validateAiCheckFile } from "@/lib/regulations/ai-check";
 
 function fail(message: string): never {
@@ -36,9 +37,9 @@ async function main() {
   if (!revision) fail(`Revizyon bulunamadı: ${String(head.revision_label)}`);
   if (revision.status !== "draft") fail("Ajan kontrolü yalnızca taslak revizyona yazılabilir");
 
-  const { data: rows, error: qErr } = await db.from("requirements").select("id, ref, body").eq("revision_id", revision.id);
-  if (qErr) fail(qErr.message);
-  const requirements = rows ?? [];
+  const requirements = await fetchAll<{ id: string; ref: string; body: string }>((from, to) =>
+    db.from("requirements").select("id, ref, body").eq("revision_id", revision.id).order("sort_order").order("id").range(from, to),
+  ).catch((e: Error) => fail(e.message));
 
   const parsed = validateAiCheckFile(raw, requirements.map((r) => r.ref));
   if (!parsed.ok) fail(`Dosya geçersiz:\n  - ${parsed.errors.join("\n  - ")}`);

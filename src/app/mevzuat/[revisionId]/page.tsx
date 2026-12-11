@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { io } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
+import { fetchAll } from "@/lib/supabase/fetch-all";
 import { AppNav } from "@/components/app-nav";
 import { formatDate } from "@/lib/format";
 import { withDepth } from "@/lib/regulations/tree";
@@ -61,18 +62,29 @@ async function RevisionContent({
   const { data: { user } } = await supabase.auth.getUser();
   if (!user) redirect("/login");
 
-  let query = supabase
-    .from("requirements")
-    .select("id, parent_id, ref, heading, body, verification, verification_note, ai_check, ai_check_note, needs_human_review, applicability, applicability_note, change")
-    .eq("revision_id", revisionId)
-    .order("sort_order");
-  if (filter === "inceleme") query = query.eq("needs_human_review", true).eq("verification", "unverified");
-  if (filter === "uyumsuz") query = query.eq("ai_check", "mismatch");
-  if (filter === "reddedilen") query = query.eq("verification", "rejected");
+  const loadItems = async () => {
+    try {
+      const data = await fetchAll<Row>((from, to) => {
+        let query = supabase
+          .from("requirements")
+          .select("id, parent_id, ref, heading, body, verification, verification_note, ai_check, ai_check_note, needs_human_review, applicability, applicability_note, change")
+          .eq("revision_id", revisionId)
+          .order("sort_order")
+          .order("id");
+        if (filter === "inceleme") query = query.eq("needs_human_review", true).eq("verification", "unverified");
+        if (filter === "uyumsuz") query = query.eq("ai_check", "mismatch");
+        if (filter === "reddedilen") query = query.eq("verification", "rejected");
+        return query.range(from, to).returns<Row[]>();
+      });
+      return { data, error: null };
+    } catch (e) {
+      return { data: null, error: { message: e instanceof Error ? e.message : String(e) } };
+    }
+  };
 
   const [stats, items, editor, review] = await Promise.all([
     supabase.from("regulation_revision_stats").select("*").eq("revision_id", revisionId).maybeSingle<Stats>(),
-    query.returns<Row[]>(),
+    loadItems(),
     supabase.rpc("is_library_editor"),
     supabase
       .from("due_items")
