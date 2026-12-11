@@ -35,9 +35,10 @@ on conflict do nothing;
 ```
 npm run import:regulation -- regulations/fixtures/ornek-talimat-rev0.json
 npm run record:ai-check -- regulations/fixtures/ornek-talimat-rev0.ai-check.json
-for f in regulations/data/shgm/*/*.json; do case "$f" in *.ai-check.json|*.second-check.json) ;; *) npm run import:regulation -- "$f";; esac; done
+for f in regulations/data/shgm/*/*.json; do case "$f" in *.ai-check.json|*.second-check.json|*.applicability.json) ;; *) npm run import:regulation -- "$f";; esac; done
 for f in regulations/data/shgm/*/*.ai-check.json; do npm run record:ai-check -- "$f"; done
 for f in regulations/data/shgm/*/*.second-check.json; do npm run record:second-check -- "$f"; done
+for f in regulations/data/shgm/*/*.applicability.json; do npm run record:applicability -- "$f"; done
 ```
 
 Örneklem maddeleri insan yerine ikinci bir bağımsız ajanla kontrol edilir; insan yalnızca revizyonu yürürlüğe alır (ikinci ajan uyumsuz bulursa madde insana kalır).
@@ -67,6 +68,10 @@ Kontrol dosyaları `content_sha256` ile kontrol edilen metne bağlıdır; `recor
 | 17 | Pilot olarak (gizli pencere) **Mevzuat** | Liste ve maddeler görünür; hiçbir düzenleme düğmesi/formu yok | | | |
 | 18 | Pilot olarak **Çıkış** | /login sayfasına döner; /mevzuat adresi tekrar /login'e yönlendirir | | | |
 | 19 | Her gerçek mevzuatta (SHT-OPS dahil) "2. ajan kontrolü" kartını ve 2. ajan rozetlerini gör, sonra **Yürürlüğe al** | İnceleme bekliyor 0 olduğu için düğme etkin; 5 mevzuat Yürürlükte. İkinci ajan bir maddeyi uyumsuz bulsaydı o madde "İnceleme bekliyor"da kalır ve insan kararı gerekirdi | | | |
+| 20 | Uygulanabilirlik önerisi yüklü bir revizyonda (`record:applicability` çalıştırılmış) sayfayı aç | "Uygulanabilirlik önerileri" paneli bölüm başına "öneri bekleyen: X; uygulanır Y / uygulanmaz Z" gösterir; maddelerde "Öneri: uygulanır/uygulanmaz" rozeti ve gerekçe görünür; "Öneri bekliyor" kartı sayıyla uyuşur | | | |
+| 21 | "Uygulanmaz önerilen" süzgecini aç, bir maddeyi elle **Uygulanır** yapıp Kaydet | Liste yalnız uygulanmaz önerilen, karar bekleyen maddeleri gösterir; elle verilen karar kaydedilir, madde süzgeçten ve panel sayısından düşer | | | |
+| 22 | Bir bölümde **Bölümü onayla** | "N madde karara bağlandı"; o bölüm panelden kalkar, maddeler önerilen karar ve gerekçeyle "Uygulanır/Uygulanmaz" olur; adım 21'deki elle karar değişmez | | | |
+| 23 | **Tüm önerileri onayla (N)** | Kalan öneriler karara bağlanır, düğme pasifleşir ("Onay bekleyen öneri yok"); bir maddeyi tek tek "Karar bekliyor"a geri alıp tekrar karar verebilirsiniz | | | |
 
 **Temizlik (yerel):** `npx supabase db reset`.
 

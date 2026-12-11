@@ -65,14 +65,16 @@ npm run import:regulation -- <dosya.json> --replace       # taslağı yeniden y�
 npm run stamp:ai-check -- <dosya.ai-check.json> <mevzuat.json>  # kontrol dosyasını metnin parmak iziyle damgala
 npm run record:ai-check -- <dosya.ai-check.json>          # doğrulama ajanının sonuçlarını kaydet
 npm run record:second-check -- <dosya.second-check.json>  # örneklemin ikinci ajan sonuçlarını kaydet
+npm run record:applicability -- <dosya.applicability.json>  # ajanın uygulanabilirlik önerilerini kaydet
 ```
 
 Tüm çekirdek mevzuatı yerel veritabanına yüklemek için:
 
 ```bash
-for f in regulations/data/shgm/*/*.json; do case "$f" in *.ai-check.json|*.second-check.json) ;; *) npm run import:regulation -- "$f";; esac; done
+for f in regulations/data/shgm/*/*.json; do case "$f" in *.ai-check.json|*.second-check.json|*.applicability.json) ;; *) npm run import:regulation -- "$f";; esac; done
 for f in regulations/data/shgm/*/*.ai-check.json; do npm run record:ai-check -- "$f"; done
 for f in regulations/data/shgm/*/*.second-check.json; do npm run record:second-check -- "$f"; done
+for f in regulations/data/shgm/*/*.applicability.json; do npm run record:applicability -- "$f"; done
 ```
 
 İş akışı: içe aktarılan her madde **ajan bekliyor** durumunda başlar. Bağımsız bir doğrulama ajanı her maddeyi
@@ -85,6 +87,8 @@ edilmiş madde yokken "Yürürlüğe al" pasiftir). Yeni revizyon yürürlüğe 
 yöneticisine gözden geçirme işi açılır. Yürürlüğe alınmış revizyonun metni değiştirilemez.
 
 Örneklem seçimi `content_sha256` ile deterministiktir; örneklem maddeleri insan yerine ikinci bir bağımsız ajanla kontrol edilir (`record:second-check`); insan yalnızca revizyonu "Yürürlüğe al" ile yürürlüğe alır, ikinci ajan uyumsuz bulursa o madde insan incelemesine kalır.
+Uygulanabilirlik önerisi: bir ajan, işletme profiline (`regulations/profile/aeroglobe.md`) göre her madde için "uygulanır / uygulanmaz" önerisini ve kısa gerekçesini yazar (`record:applicability`); öneri karar değildir, madde onaylanana kadar "Karar bekliyor" kalır. Uyum yöneticisi önerileri mevzuat ekranındaki "Uygulanabilirlik önerileri" panelinden bölüm bazında ("Bölümü onayla") ya da tümünü birden onaylar; "Uygulanmaz önerilen" süzgeciyle dışlamaları önce tarayabilir ve tek tek değiştirebilir. Toplu onay yalnız karar bekleyen maddeleri etkiler, verilmiş insan kararını ezmez.
+
 Elle uygulama senaryoları: `docs/uat/plan2-gereklilik-kutuphanesi-uat.md`.
 
 ## Veritabanı kuralları (özet)

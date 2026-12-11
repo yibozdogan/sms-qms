@@ -29,6 +29,8 @@ export type RequirementView = {
   needs_human_review: boolean;
   applicability: Applicability;
   applicability_note: string | null;
+  applicability_suggestion: Exclude<Applicability, "undetermined"> | null;
+  applicability_suggestion_note: string | null;
   change: Change;
   depth: number;
 };
@@ -92,6 +94,16 @@ export function RequirementItem({
         <p className="mt-1 text-xs text-orange-800">2. ajan notu: {item.second_check_note}</p>
       )}
       {item.verification_note && <p className="mt-1 text-xs text-slate-600">Doğrulama notu: {item.verification_note}</p>}
+      {item.applicability === "undetermined" && item.applicability_suggestion && (
+        <p className="mt-1 text-xs text-slate-600">
+          <span
+            className={`mr-1 rounded px-2 py-0.5 ${item.applicability_suggestion === "applicable" ? "bg-sky-50 text-sky-800" : "bg-amber-50 text-amber-800"}`}
+          >
+            Öneri: {item.applicability_suggestion === "applicable" ? "uygulanır" : "uygulanmaz"}
+          </span>
+          {item.applicability_suggestion_note}
+        </p>
+      )}
       {item.applicability_note && <p className="mt-1 text-xs text-slate-600">Uygulanabilirlik gerekçesi: {item.applicability_note}</p>}
 
       {canVerify && (

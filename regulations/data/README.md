@@ -15,6 +15,9 @@ Kaynak dosyalar Dropbox'taki `/A000_Aeroglobe/10_Mevzuat/` klasöründedir (her 
    yeniden yapılıp yeniden damgalanmalıdır.
 4. Örneklem maddeleri (örneklem tohumu `content_sha256`, her veritabanında aynı) insan yerine **ikinci bir bağımsız ajan** tarafından kontrol edilir; sonuç
    `npm run record:second-check -- <dosya.second-check.json>` ile kaydedilir, insan yalnızca revizyonu yürürlüğe alır.
+5. Uygulanabilirlik: bir ajan işletme profiline (`regulations/profile/aeroglobe.md`) göre her madde için öneri (`applicable` / `not_applicable`) ve kısa Türkçe gerekçe yazar
+   (`<dosya>.applicability.json`, `profile_version` ile); `npm run record:applicability -- <dosya.applicability.json>` ile kaydedilir. Öneri karar değildir: insan mevzuat ekranından
+   bölüm bazında ya da toplu onaylar, tek tek değiştirebilir.
 
 ## Yeniden üretme
 
