@@ -64,6 +64,7 @@ npm run import:regulation -- <dosya.json>                 # taslak revizyon olar
 npm run import:regulation -- <dosya.json> --replace       # taslağı yeniden yükle
 npm run stamp:ai-check -- <dosya.ai-check.json> <mevzuat.json>  # kontrol dosyasını metnin parmak iziyle damgala
 npm run record:ai-check -- <dosya.ai-check.json>          # doğrulama ajanının sonuçlarını kaydet
+npm run record:second-check -- <dosya.second-check.json>  # örneklemin ikinci ajan sonuçlarını kaydet
 ```
 
 Tüm çekirdek mevzuatı yerel veritabanına yüklemek için:
@@ -71,6 +72,7 @@ Tüm çekirdek mevzuatı yerel veritabanına yüklemek için:
 ```bash
 for f in regulations/data/shgm/*/*.json; do case "$f" in *.ai-check.json) ;; *) npm run import:regulation -- "$f";; esac; done
 for f in regulations/data/shgm/*/*.ai-check.json; do npm run record:ai-check -- "$f"; done
+for f in regulations/data/shgm/*/*.second-check.json; do npm run record:second-check -- "$f"; done
 ```
 
 İş akışı: içe aktarılan her madde **ajan bekliyor** durumunda başlar. Bağımsız bir doğrulama ajanı her maddeyi
@@ -81,6 +83,8 @@ maddelerden %10'luk örneklem (revizyon başına en az 3) **inceleme bekliyor** 
 belirler ve revizyonu tek onayla yürürlüğe alır (ajan kontrolü veya inceleme bekleyen madde varken ya da hiç kabul
 edilmiş madde yokken "Yürürlüğe al" pasiftir). Yeni revizyon yürürlüğe girince önceki revizyon "eski" olur ve uyum
 yöneticisine gözden geçirme işi açılır. Yürürlüğe alınmış revizyonun metni değiştirilemez.
+
+Örneklem seçimi `content_sha256` ile deterministiktir; örneklem maddeleri insan yerine ikinci bir bağımsız ajanla kontrol edilir (`record:second-check`); insan yalnızca revizyonu "Yürürlüğe al" ile yürürlüğe alır, ikinci ajan uyumsuz bulursa o madde insan incelemesine kalır.
 Elle uygulama senaryoları: `docs/uat/plan2-gereklilik-kutuphanesi-uat.md`.
 
 ## Veritabanı kuralları (özet)

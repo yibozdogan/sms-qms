@@ -4,7 +4,7 @@ import { validateRegulationFile } from "@/lib/regulations/file";
 
 async function collect(target: string): Promise<string[]> {
   const info = await stat(target);
-  if (info.isFile()) return target.endsWith(".json") && !target.endsWith(".ai-check.json") ? [target] : [];
+  if (info.isFile()) return target.endsWith(".json") && !target.endsWith(".ai-check.json") && !target.endsWith(".second-check.json") ? [target] : [];
   const entries = await readdir(target, { withFileTypes: true });
   const nested = await Promise.all(entries.map((e) => collect(path.join(target, e.name))));
   return nested.flat();

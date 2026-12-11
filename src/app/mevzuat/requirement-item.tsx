@@ -24,6 +24,8 @@ export type RequirementView = {
   verification_note: string | null;
   ai_check: AiCheck;
   ai_check_note: string | null;
+  second_check: Exclude<AiCheck, "pending"> | null;
+  second_check_note: string | null;
   needs_human_review: boolean;
   applicability: Applicability;
   applicability_note: string | null;
@@ -57,13 +59,22 @@ export function RequirementItem({
     setReason(value === item.applicability ? (item.applicability_note ?? "") : "");
   }
 
+  // Kapalı inceleme: ilk ve ikinci ajan uyumlu (insan doğrulaması ayrıca kapatır). Sayfadaki süzgeç ve görünümle aynı kural.
+  const reviewOpen =
+    item.needs_human_review && item.verification === "unverified" && !(item.ai_check === "match" && item.second_check === "match");
+
   return (
     <li className="border-b py-4" style={{ marginLeft: `${item.depth * 1.5}rem` }}>
       <div className="flex flex-wrap items-center gap-2">
         <span className="font-semibold">{item.ref}</span>
         {item.heading && <span className="text-slate-700">{item.heading}</span>}
         <span className={`rounded px-2 py-0.5 text-xs ${AI_CHECK_CLASS[item.ai_check]}`}>{AI_CHECK_LABEL[item.ai_check]}</span>
-        {item.needs_human_review && item.verification === "unverified" ? (
+        {item.second_check && (
+          <span className={`rounded px-2 py-0.5 text-xs ${AI_CHECK_CLASS[item.second_check]}`}>
+            2. ajan: {item.second_check === "match" ? "uyumlu" : "uyumsuz"}
+          </span>
+        )}
+        {reviewOpen ? (
           <span className="rounded bg-purple-100 px-2 py-0.5 text-xs text-purple-800">İnceleme bekliyor</span>
         ) : (
           item.verification !== "unverified" && (
@@ -77,6 +88,9 @@ export function RequirementItem({
       </div>
       <p className="mt-2 whitespace-pre-wrap text-sm">{item.body}</p>
       {item.ai_check_note && <p className="mt-1 text-xs text-orange-800">Ajan notu: {item.ai_check_note}</p>}
+      {item.second_check === "mismatch" && item.second_check_note && (
+        <p className="mt-1 text-xs text-orange-800">2. ajan notu: {item.second_check_note}</p>
+      )}
       {item.verification_note && <p className="mt-1 text-xs text-slate-600">Doğrulama notu: {item.verification_note}</p>}
       {item.applicability_note && <p className="mt-1 text-xs text-slate-600">Uygulanabilirlik gerekçesi: {item.applicability_note}</p>}
 

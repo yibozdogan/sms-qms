@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { contentHash, selectSample, validateAiCheckFile } from "./ai-check";
+import { contentHash, selectSample, validateAiCheckFile, validateSecondCheckFile } from "./ai-check";
 
 const refs = ["Madde 1", "Madde 2", "Madde 2(1)", "Madde 3"];
 const valid = {
@@ -131,5 +131,90 @@ describe("selectSample", () => {
 
   it("yalnızca verilen maddelerden seçer", () => {
     for (const ref of selectSample(many, "x")) expect(many).toContain(ref);
+  });
+});
+
+describe("validateSecondCheckFile", () => {
+  const existing = ["Madde 1", "Madde 2", "Madde 3"];
+  const second = {
+    authority_code: "SHGM",
+    regulation_code: "SHT-ORNEK",
+    revision_label: "Rev.0",
+    checker: "ikinci ajan",
+    content_sha256: "b".repeat(64),
+    results: [
+      { ref: "Madde 1", result: "match" },
+      { ref: "Madde 3", result: "mismatch", note: "Kaynakta farklı" },
+    ],
+  };
+  const copy = () => JSON.parse(JSON.stringify(second));
+
+  it("geçerli dosyayı kabul eder (örneklem kapsamı betikte denetlenir)", () => {
+    const r = validateSecondCheckFile(second, existing);
+    expect(r.ok).toBe(true);
+    if (r.ok) expect(r.value.results).toHaveLength(2);
+  });
+
+  it("nesne olmayan girdiyi reddeder", () => {
+    expect(validateSecondCheckFile(null, existing).ok).toBe(false);
+    expect(validateSecondCheckFile([], existing).ok).toBe(false);
+  });
+
+  it("zorunlu alanlar eksikse reddeder", () => {
+    for (const key of ["authority_code", "regulation_code", "revision_label", "checker"]) {
+      const f = copy();
+      delete f[key];
+      const r = validateSecondCheckFile(f, existing);
+      expect(r.ok).toBe(false);
+      if (!r.ok) expect(r.errors).toContain("authority_code, regulation_code, revision_label ve checker zorunlu");
+    }
+  });
+
+  it("content_sha256 biçimini denetler", () => {
+    for (const bad of [undefined, "abc", "B".repeat(64)]) {
+      const f = copy();
+      f.content_sha256 = bad;
+      expect(validateSecondCheckFile(f, existing).ok).toBe(false);
+    }
+  });
+
+  it("results liste olmalı", () => {
+    const f = copy();
+    f.results = "yok";
+    expect(validateSecondCheckFile(f, existing).ok).toBe(false);
+  });
+
+  it("result değeri match | mismatch olmalı", () => {
+    const f = copy();
+    f.results[0].result = "pending";
+    const r = validateSecondCheckFile(f, existing);
+    expect(r.ok).toBe(false);
+    if (!r.ok) expect(r.errors[0]).toContain("results[0]");
+  });
+
+  it("uyumsuz sonuç için not zorunlu", () => {
+    const f = copy();
+    delete f.results[1].note;
+    const r = validateSecondCheckFile(f, existing);
+    expect(r.ok).toBe(false);
+    if (!r.ok) expect(r.errors).toContain("results[1]: uyumsuz sonuç için note zorunlu");
+    f.results[1].note = "   ";
+    expect(validateSecondCheckFile(f, existing).ok).toBe(false);
+  });
+
+  it("tekrar eden ref'i reddeder", () => {
+    const f = copy();
+    f.results.push({ ref: "Madde 1", result: "match" });
+    const r = validateSecondCheckFile(f, existing);
+    expect(r.ok).toBe(false);
+    if (!r.ok) expect(r.errors).toContain("results[2]: 'Madde 1' tekrar ediyor");
+  });
+
+  it("revizyonda olmayan ref'i reddeder", () => {
+    const f = copy();
+    f.results[0].ref = "Madde 99";
+    const r = validateSecondCheckFile(f, existing);
+    expect(r.ok).toBe(false);
+    if (!r.ok) expect(r.errors).toContain("results[0]: 'Madde 99' bu revizyonda yok");
   });
 });

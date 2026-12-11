@@ -1,6 +1,6 @@
 # Ayrıştırılmış mevzuat (Faz 1a)
 
-Her dosya `src/lib/regulations/file.ts` biçimindedir; yanındaki `*.ai-check.json` bağımsız doğrulama ajanının çıktısıdır.
+Her dosya `src/lib/regulations/file.ts` biçimindedir; yanındaki `*.ai-check.json` bağımsız doğrulama ajanının, `*.second-check.json` örneklemi kontrol eden ikinci ajanın çıktısıdır.
 Kaynak dosyalar Dropbox'taki `/A000_Aeroglobe/10_Mevzuat/` klasöründedir (her JSON'da `revision.source_path`).
 
 ## Nasıl üretildi
@@ -13,6 +13,8 @@ Kaynak dosyalar Dropbox'taki `/A000_Aeroglobe/10_Mevzuat/` klasöründedir (her 
    `content_sha256` parmak izini ekledi (kodlar, etiket ve ref listesi uyuşmalı); sonuçlar `npm run record:ai-check`
    ile kaydedildi, o da parmak izi veritabanındaki metinle uyuşmazsa reddeder. Mevzuat JSON'u değişirse kontrol
    yeniden yapılıp yeniden damgalanmalıdır.
+4. Örneklem maddeleri (örneklem tohumu `content_sha256`, her veritabanında aynı) insan yerine **ikinci bir bağımsız ajan** tarafından kontrol edilir; sonuç
+   `npm run record:second-check -- <dosya.second-check.json>` ile kaydedilir, insan yalnızca revizyonu yürürlüğe alır.
 
 ## Yeniden üretme
 

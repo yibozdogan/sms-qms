@@ -24,7 +24,7 @@
 - Kütüphane düzenleyicileri: `admin`, `accountable_manager`, `compliance_manager` (`is_library_editor()`). Diğer aktif kullanıcılar yalnızca okur.
 - Doğrulama iki katmanlıdır (Yusuf'un 11.12.2026 kararı; spec Bölüm 3.2 güncellendi):
   - **Ajan kontrolü** (`ai_check`: `pending` / `match` / `mismatch`): ayrıştıran ajandan bağımsız bir doğrulama ajanı her maddeyi kaynakla karşılaştırır. Yalnızca servis rolü (oturumsuz, `auth.uid()` boş) yazar; kullanıcı değiştiremez. `mismatch` gerekçe ister ve maddeyi otomatik olarak insan incelemesine (`needs_human_review = true`) gönderir.
-  - **Örneklem:** `match` maddelerin %10'u (revizyon başına en az 3, deterministik, tohum = revizyon id) da insan incelemesine gönderilir.
+  - **Örneklem:** `match` maddelerin %10'u (revizyon başına en az 3, deterministik, tohum = kontrol dosyasının content_sha256 değeri; örneklem ikinci bağımsız ajanca kontrol edilir, insan yalnızca revizyonu yürürlüğe alır) da insan incelemesine gönderilir.
   - **İnsan doğrulaması** (`verification`): yalnızca oturum açmış kişi (`auth.uid()` dolu) yapar. İçe aktarılan her madde `unverified` ve `ai_check = pending` başlar.
   - **Kabul edilmiş madde** = insan tarafından `verified` VEYA (`ai_check = match` ve `verification <> rejected`).
   - Kayıtta revizyonu yürürlüğe alan kişi (`activated_by`) revizyonun insan onayıdır.

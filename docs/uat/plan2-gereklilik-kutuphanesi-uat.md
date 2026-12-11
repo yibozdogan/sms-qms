@@ -26,7 +26,10 @@ npm run import:regulation -- regulations/fixtures/ornek-talimat-rev0.json
 npm run record:ai-check -- regulations/fixtures/ornek-talimat-rev0.ai-check.json
 for f in regulations/data/shgm/*/*.json; do case "$f" in *.ai-check.json) ;; *) npm run import:regulation -- "$f";; esac; done
 for f in regulations/data/shgm/*/*.ai-check.json; do npm run record:ai-check -- "$f"; done
+for f in regulations/data/shgm/*/*.second-check.json; do npm run record:second-check -- "$f"; done
 ```
+
+Örneklem maddeleri insan yerine ikinci bir bağımsız ajanla kontrol edilir; insan yalnızca revizyonu yürürlüğe alır (ikinci ajan uyumsuz bulursa madde insana kalır).
 
 Kontrol dosyaları `content_sha256` ile kontrol edilen metne bağlıdır; `record:ai-check` metin farklıysa reddeder. Mevzuat JSON'u değişir ve doğrulama ajanı yeniden çalıştırılırsa, `record`tan önce damgalayın: `npm run stamp:ai-check -- <dosya.ai-check.json> <mevzuat.json>`.
 
