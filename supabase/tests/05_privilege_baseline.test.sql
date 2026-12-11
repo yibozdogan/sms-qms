@@ -50,7 +50,7 @@ select is(
 select is(
   (select array_agg(distinct proname::text order by proname::text) from app_functions
     where has_function_privilege('authenticated', oid, 'EXECUTE')),
-  array['has_role', 'is_aal2', 'is_active_user', 'is_manager', 'my_due_counts'],
+  array['has_role', 'is_aal2', 'is_active_user', 'is_library_editor', 'is_manager', 'my_due_counts'],
   'authenticated yalnızca izinli yardımcı fonksiyonları çalıştırabilir'
 );
 select is(
@@ -58,7 +58,8 @@ select is(
     where has_function_privilege('service_role', oid, 'EXECUTE')
       and proname in ('enable_audit', 'enable_server_timestamps', 'set_server_timestamps', 'audit_trigger',
                       'audit_log_immutable', 'audit_log_insert_guard', 'due_items_completion',
-                      'due_items_insert_guard', 'due_items_owner_guard', 'handle_new_user')),
+                      'due_items_insert_guard', 'due_items_owner_guard', 'handle_new_user',
+                      'requirements_guard', 'requirements_delete_guard', 'regulation_revisions_guard')),
   null, 'service_role şema/tetikleyici fonksiyonlarını çalıştıramaz'
 );
 
