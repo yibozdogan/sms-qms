@@ -73,6 +73,52 @@ export function validateAiCheckFile(raw: unknown, expectedRefs: string[]): AiChe
   return { ok: true, value: raw as unknown as AiCheckFile };
 }
 
+export type SecondCheckFile = {
+  authority_code: string;
+  regulation_code: string;
+  revision_label: string;
+  checker: string;
+  content_sha256: string;
+  results: AiCheckResult[];
+};
+
+export type SecondCheckValidation = { ok: true; value: SecondCheckFile } | { ok: false; errors: string[] };
+
+// İkinci ajanın örneklem sonuçları. Hangi maddelerin kapsanması gerektiği (needs_human_review ve ai_check = match)
+// veritabanından bilinir ve betikte denetlenir; burada yalnızca biçim ve ref'lerin revizyonda varlığı denetlenir.
+export function validateSecondCheckFile(raw: unknown, existingRefs: string[]): SecondCheckValidation {
+  if (!isObject(raw)) return { ok: false, errors: ["Dosya bir JSON nesnesi olmalı"] };
+  const errors: string[] = [];
+
+  if (!isText(raw.authority_code) || !isText(raw.regulation_code) || !isText(raw.revision_label) || !isText(raw.checker)) {
+    errors.push("authority_code, regulation_code, revision_label ve checker zorunlu");
+  }
+  if (typeof raw.content_sha256 !== "string" || !/^[0-9a-f]{64}$/.test(raw.content_sha256)) {
+    errors.push("content_sha256 zorunlu (64 karakterlik küçük harf onaltılık)");
+  }
+
+  const existing = new Set(existingRefs);
+  const seen = new Set<string>();
+  if (!Array.isArray(raw.results)) {
+    errors.push("results bir liste olmalı");
+  } else {
+    raw.results.forEach((r: unknown, i) => {
+      const at = `results[${i}]`;
+      if (!isObject(r) || !isText(r.ref) || (r.result !== "match" && r.result !== "mismatch")) {
+        errors.push(`${at}: ref ve result (match | mismatch) zorunlu`);
+        return;
+      }
+      if (r.result === "mismatch" && !isText(r.note)) errors.push(`${at}: uyumsuz sonuç için note zorunlu`);
+      if (!existing.has(r.ref)) errors.push(`${at}: '${r.ref}' bu revizyonda yok`);
+      if (seen.has(r.ref)) errors.push(`${at}: '${r.ref}' tekrar ediyor`);
+      seen.add(r.ref);
+    });
+  }
+
+  if (errors.length > 0) return { ok: false, errors };
+  return { ok: true, value: raw as unknown as SecondCheckFile };
+}
+
 // FNV-1a 32 bit: küçük, bağımlılıksız ve deterministik; güvenlik amacı yoktur.
 function fnv1a(text: string): number {
   let h = 0x811c9dc5;
@@ -83,8 +129,8 @@ function fnv1a(text: string): number {
   return h >>> 0;
 }
 
-// Ajanın uyumlu bulduğu maddelerden insan incelemesine gidecek örneklem. Tohum revizyon id'sidir; betik
-// yeniden çalıştırılsa da aynı maddeler seçilir.
+// Ajanın uyumlu bulduğu maddelerden insan incelemesine gidecek örneklem. Tohum kontrol dosyasının content_sha256 değeridir
+// (metnin parmak izi); böylece aynı metin her veritabanında ve her çalıştırmada aynı örneklemi verir.
 export function selectSample(refs: string[], seed: string, rate = SAMPLE_RATE, min = SAMPLE_MIN): string[] {
   const unique = [...new Set(refs)];
   const size = Math.min(unique.length, Math.max(min, Math.ceil(unique.length * rate)));

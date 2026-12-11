@@ -1,0 +1,29 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-SMS",
+  "revision_label": "Değ. 1 (01.11.2015)",
+  "content_sha256": "2df3950eaaf79934e851cddc1fd629d6ba35b1865552917717e3da6c07399cf2",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "Madde 5(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-5(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-5(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 14",
+      "result": "match"
+    }
+  ]
+}

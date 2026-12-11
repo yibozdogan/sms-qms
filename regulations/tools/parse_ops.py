@@ -6,7 +6,7 @@ from parse import parse as parse_articles, tidy, LIMIT
 
 WATERMARK = {"5", "38", "70", "06", "3-", "53", "87", "00", "63", "-5"}
 EK = re.compile(r'^EK-(\d+)$')
-SECTION = re.compile(r'^(ALT ?BÖLÜM|KISIM|BÖLÜM)\b')
+SECTION = re.compile(r'^(ALT ?BÖLÜM|ALT ?KISIM|KISIM|BÖLÜM)\b')
 TR = 'abcçdefgğhıijklmnoöprsştuüvyz'
 LAT = 'abcdefghijklmnopqrstuvwxyz'
 SUB = re.compile(r'^([a-zçğıöşü])\s?[\)\.]')

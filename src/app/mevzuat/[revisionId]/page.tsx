@@ -35,6 +35,7 @@ type Stats = {
   ai_pending: number;
   ai_mismatch: number;
   review_open: number;
+  second_checked: number;
   accepted: number;
   applicable: number;
   applicability_open: number;
@@ -67,11 +68,15 @@ async function RevisionContent({
       const data = await fetchAll<Row>((from, to) => {
         let query = supabase
           .from("requirements")
-          .select("id, parent_id, ref, heading, body, verification, verification_note, ai_check, ai_check_note, needs_human_review, applicability, applicability_note, change")
+          .select("id, parent_id, ref, heading, body, verification, verification_note, ai_check, ai_check_note, second_check, second_check_note, needs_human_review, applicability, applicability_note, change")
           .eq("revision_id", revisionId)
           .order("sort_order")
           .order("id");
-        if (filter === "inceleme") query = query.eq("needs_human_review", true).eq("verification", "unverified");
+        if (filter === "inceleme") query = query
+            .eq("needs_human_review", true)
+            .eq("verification", "unverified")
+            // Kapalı inceleme: ilk ve ikinci ajan ikisi de uyumlu. Geri kalan her şey açıktır (second_check boş dahil).
+            .or("ai_check.neq.match,second_check.is.null,second_check.neq.match");
         if (filter === "uyumsuz") query = query.eq("ai_check", "mismatch");
         if (filter === "reddedilen") query = query.eq("verification", "rejected");
         return query.range(from, to).returns<Row[]>();
@@ -113,6 +118,7 @@ async function RevisionContent({
     ["Toplam", s.total],
     ["Ajan bekliyor", s.ai_pending],
     ["Ajan: uyumsuz", s.ai_mismatch],
+    ["2. ajan kontrolü", s.second_checked],
     ["İnceleme bekliyor", s.review_open],
     ["Kabul edildi", s.accepted],
     ["Reddedildi", s.rejected],

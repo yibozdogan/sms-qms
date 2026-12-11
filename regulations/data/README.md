@@ -1,6 +1,6 @@
 # Ayrıştırılmış mevzuat (Faz 1a)
 
-Her dosya `src/lib/regulations/file.ts` biçimindedir; yanındaki `*.ai-check.json` bağımsız doğrulama ajanının çıktısıdır.
+Her dosya `src/lib/regulations/file.ts` biçimindedir; yanındaki `*.ai-check.json` bağımsız doğrulama ajanının, `*.second-check.json` örneklemi kontrol eden ikinci ajanın çıktısıdır.
 Kaynak dosyalar Dropbox'taki `/A000_Aeroglobe/10_Mevzuat/` klasöründedir (her JSON'da `revision.source_path`).
 
 ## Nasıl üretildi
@@ -13,6 +13,8 @@ Kaynak dosyalar Dropbox'taki `/A000_Aeroglobe/10_Mevzuat/` klasöründedir (her 
    `content_sha256` parmak izini ekledi (kodlar, etiket ve ref listesi uyuşmalı); sonuçlar `npm run record:ai-check`
    ile kaydedildi, o da parmak izi veritabanındaki metinle uyuşmazsa reddeder. Mevzuat JSON'u değişirse kontrol
    yeniden yapılıp yeniden damgalanmalıdır.
+4. Örneklem maddeleri (örneklem tohumu `content_sha256`, her veritabanında aynı) insan yerine **ikinci bir bağımsız ajan** tarafından kontrol edilir; sonuç
+   `npm run record:second-check -- <dosya.second-check.json>` ile kaydedilir, insan yalnızca revizyonu yürürlüğe alır.
 
 ## Yeniden üretme
 
@@ -55,3 +57,4 @@ Ara temiz metinler (`<kod>.txt`) ham klasörün bir üstüne yazılır.
 - PDF'te sayfalara serpiştirilmiş filigran rakamları (5, 38, 70, 06, 3-, 53, 87, 00, 63, -5) ve "N / 378" sayfa numaraları atıldı. Kaynaktaki "0R0.FC.400" başlığı "ORO.FC.400" olarak okundu.
 - Kaynak tuhaflığı: ORO.FC.415 gövdesi kaynakta ORO.FC.400 paragrafının tekrarıdır; JSON kaynağı aynen izler.
 - Doğrulama 5 parçalı yapıldı (her parça ayrı bağımsız ajan) ve sonuçlar tek kontrol dosyasında birleştirildi. Üç turda ajanların bulduğu hatalar düzeltildi: sütun sırası (`-layout` ile çözüldü), satıra yapışan filigran, iki satıra taşan başlıklar, gövdeye karışan bölüm başlıkları, sırası bozuk tanımlar (45, 43, 44), tireli kural kodları (SPA.SET-IMC, SPA.PINS-VFR). Son turda 1158/1158 uyumlu.
+- İkinci ajan örneklem kontrolünde, 6 maddenin sonuna bir sonraki "ALT KISIM …" başlığının karıştığını buldu (CAT.POL.A.105, A.255(b), A.355(b), H.110(c), H.225(d), H.325(e)). Ayrıştırıcı düzeltildi, bu maddeler yeniden doğrulandı.
