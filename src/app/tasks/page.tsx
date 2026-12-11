@@ -1,6 +1,7 @@
 import { Suspense } from "react";
 import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
+import { CompleteButton } from "./complete-button";
 
 const STATUS_LABEL: Record<string, string> = {
   overdue: "Gecikmiş",
@@ -62,7 +63,7 @@ async function TasksContent() {
       {items && items.length > 0 ? (
         <table className="w-full text-left text-sm">
           <thead>
-            <tr className="border-b"><th className="py-2">İş</th><th>Vade</th><th>Durum</th></tr>
+            <tr className="border-b"><th className="py-2">İş</th><th>Vade</th><th>Durum</th><th></th></tr>
           </thead>
           <tbody>
             {items.map((i) => (
@@ -70,6 +71,7 @@ async function TasksContent() {
                 <td className="py-2">{i.title}</td>
                 <td>{formatDate(i.due_date)}</td>
                 <td><span className={`rounded px-2 py-1 ${STATUS_CLASS[i.status]}`}>{STATUS_LABEL[i.status] ?? i.status}</span></td>
+                <td className="py-2"><CompleteButton id={i.id} /></td>
               </tr>
             ))}
           </tbody>
