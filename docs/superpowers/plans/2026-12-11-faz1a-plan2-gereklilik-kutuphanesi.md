@@ -2,9 +2,9 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Otorite → Mevzuat → Revizyon → Madde yapısında, otoriteden bağımsız bir gereklilik kütüphanesi kurmak; Claude'un ayrıştırdığı maddeleri içe aktarmak; her maddenin bir insan tarafından doğrulanmasını, uygulanabilirlik (düzenleyici profil) kararını ve revizyon değişikliğinde gözden geçirme işini sağlamak; 5 çekirdek SHGM mevzuatını sisteme yüklemek.
+**Goal:** Otorite → Mevzuat → Revizyon → Madde yapısında, otoriteden bağımsız bir gereklilik kütüphanesi kurmak; Claude'un ayrıştırdığı maddeleri içe aktarmak; her maddeyi bağımsız bir doğrulama ajanına kaynakla karşılaştırtmak, uyumsuzları ve bir örneklemi insan incelemesine göndermek, revizyonu insan onayıyla yürürlüğe almak; uygulanabilirlik (düzenleyici profil) kararını ve revizyon değişikliğinde gözden geçirme işini sağlamak; 5 çekirdek SHGM mevzuatını sisteme yüklemek.
 
-**Architecture:** İş kuralları Plan 1'deki gibi veritabanındadır: doğrulama alanlarını tetikleyici doldurur, yürürlükteki revizyonun metni kilitlenir, revizyon yalnızca tüm maddeleri karara bağlanınca yürürlüğe alınır ve önceki revizyon otomatik olarak "eski" olur. Yeni revizyon yürürlüğe girdiğinde Plan 1'in vade motoruna `regulation_review` işi düşer. Ayrıştırılmış mevzuat, sürümlenen JSON dosyalarıdır (`regulations/data/`); saf TypeScript doğrulayıcı ve fark hesabı Vitest ile test edilir, içe aktarma betiği servis rolüyle çalışır. Ekrandaki tüm sayılar tek bir görünümden (`regulation_revision_stats`) gelir.
+**Architecture:** İş kuralları Plan 1'deki gibi veritabanındadır: ajan kontrolü (`ai_check`) yalnızca servis rolüyle yazılır, insan doğrulamasını (`verification`) yalnızca oturum açmış kişi yapar; yürürlükteki revizyonun metni kilitlenir; revizyon yalnızca ajan kontrolü bitmiş ve insan incelemesi gereken maddeler karara bağlanmışken, bir insan tarafından yürürlüğe alınır ve önceki revizyon otomatik olarak "eski" olur. Yeni revizyon yürürlüğe girdiğinde Plan 1'in vade motoruna `regulation_review` işi düşer. Ayrıştırılmış mevzuat ve ajan kontrol sonuçları sürümlenen JSON dosyalarıdır (`regulations/data/`); saf TypeScript doğrulayıcılar, fark hesabı ve örneklem seçimi Vitest ile test edilir, içe aktarma ve kontrol kaydı betikleri servis rolüyle çalışır. Ekrandaki tüm sayılar tek bir görünümden (`regulation_revision_stats`) gelir.
 
 **Tech Stack:** Plan 1 ile aynı (Next.js 16.5 App Router, React 19, Supabase CLI v3 + Postgres + pgTAP, Vitest 5, Tailwind 4). Yeni geliştirme bağımlılığı: `tsx` (betikleri çalıştırmak için).
 
@@ -22,9 +22,14 @@
 - `anon` hiçbir yeni tabloya, görünüme veya fonksiyona erişemez. `authenticated` için DELETE ve TRUNCATE kaldırılır; kütüphanede kayıt silinmez (tek istisna: servis rolü taslak revizyonun maddelerini yeniden içe aktarma için silebilir).
 - SECURITY DEFINER fonksiyonlar `set search_path = public, pg_temp` kullanır. Yeni fonksiyonların EXECUTE hakkı `public, anon, authenticated, service_role`'dan açıkça alınır, yalnızca gereken role verilir. `supabase/tests/05_privilege_baseline.test.sql` izin listesi güncellenir.
 - Kütüphane düzenleyicileri: `admin`, `accountable_manager`, `compliance_manager` (`is_library_editor()`). Diğer aktif kullanıcılar yalnızca okur.
-- Bir madde yalnızca oturum açmış bir insan (`auth.uid()` dolu) tarafından doğrulanabilir veya reddedilebilir. Servis rolü, SQL Editor ve içe aktarma betiği doğrulama yapamaz. İçe aktarılan her madde `unverified` başlar.
+- Doğrulama iki katmanlıdır (Yusuf'un 11.12.2026 kararı; spec Bölüm 3.2 güncellendi):
+  - **Ajan kontrolü** (`ai_check`: `pending` / `match` / `mismatch`): ayrıştıran ajandan bağımsız bir doğrulama ajanı her maddeyi kaynakla karşılaştırır. Yalnızca servis rolü (oturumsuz, `auth.uid()` boş) yazar; kullanıcı değiştiremez. `mismatch` gerekçe ister ve maddeyi otomatik olarak insan incelemesine (`needs_human_review = true`) gönderir.
+  - **Örneklem:** `match` maddelerin %10'u (revizyon başına en az 3, deterministik, tohum = revizyon id) da insan incelemesine gönderilir.
+  - **İnsan doğrulaması** (`verification`): yalnızca oturum açmış kişi (`auth.uid()` dolu) yapar. İçe aktarılan her madde `unverified` ve `ai_check = pending` başlar.
+  - **Kabul edilmiş madde** = insan tarafından `verified` VEYA (`ai_check = match` ve `verification <> rejected`).
+  - Kayıtta revizyonu yürürlüğe alan kişi (`activated_by`) revizyonun insan onayıdır.
 - Ret ve "uygulanmaz" kararı gerekçe (not) olmadan kaydedilemez.
-- Revizyon durumları: `draft → current → superseded`. Yürürlüğe alma yalnızca hiç `unverified` madde kalmadığında ve en az bir `verified` madde varken yapılır. Yürürlükteki/eski revizyonun bilgileri ve madde metinleri değiştirilemez; uygulanabilirlik kararı yürürlükteki revizyonda değiştirilebilir.
+- Revizyon durumları: `draft → current → superseded`. Yürürlüğe alma yalnızca oturum açmış kişi tarafından, `ai_check = pending` madde kalmadığında, insan incelemesi gereken (`needs_human_review`) her madde `verified` veya `rejected` olduğunda ve en az bir kabul edilmiş madde varken yapılır. Yürürlükteki/eski revizyonun bilgileri ve madde metinleri değiştirilemez; uygulanabilirlik kararı yürürlükteki revizyonda değiştirilebilir.
 - Kaynak dosya yolu `/A000_Aeroglobe/10_Mevzuat/` ile başlar (Dropbox resmi kaynak).
 - Next.js 16: veri okuyan Server Component içerikleri `<Suspense>` içinde durur ve Supabase çağrısından önce `await io()` (`import { io } from "next/cache"`) çağırır; `params` / `searchParams` da Suspense içindeki bileşende `await` edilir. `export const dynamic` kullanılmaz. `tsc` öncesi `npx next typegen` çalıştırılır.
 - Ekrandaki her sayaç `regulation_revision_stats` görünümünden gelir; istemci tarafında sayım yapılmaz.
@@ -36,9 +41,10 @@ sms-qms/
 ├── package.json                                          + tsx, import:regulation, validate:regulations
 ├── regulations/
 │   ├── fixtures/ornek-talimat-rev0.json, ornek-talimat-rev1.json   betik denemesi için
-│   └── data/shgm/<kod>/<revizyon>.json                   ayrıştırılmış çekirdek mevzuat (Task 6)
+│   └── data/shgm/<kod>/<revizyon>.json (+ .ai-check.json) ayrıştırılmış çekirdek mevzuat ve ajan kontrolü (Task 6)
 ├── scripts/
 │   ├── import-regulation.ts                              JSON → veritabanı (servis rolü)
+│   ├── record-ai-check.ts                                ajan kontrol sonuçları + örneklem → veritabanı
 │   └── validate-regulations.ts                           klasördeki tüm JSON'ları doğrular
 ├── supabase/
 │   ├── migrations/
@@ -55,6 +61,7 @@ sms-qms/
     │   ├── db-error.ts (+ db-error.test.ts)              kullanıcıya gösterilecek hata metni
     │   └── regulations/
     │       ├── file.ts (+ file.test.ts)                  JSON doğrulayıcı, fark hesabı
+    │       ├── ai-check.ts (+ ai-check.test.ts)          ajan kontrol dosyası doğrulayıcı, örneklem seçimi
     │       ├── tree.ts (+ tree.test.ts)                  madde girinti derinliği
     │       └── labels.ts                                 Türkçe etiketler
     ├── components/app-nav.tsx                            üst menü + çıkış
@@ -83,10 +90,10 @@ sms-qms/
 **Interfaces:**
 - Consumes (Plan 1): `has_role(app_role)`, `is_aal2()`, `is_active_user()`, `enable_audit(regclass)`, `enable_server_timestamps(regclass)`, `profiles`, `due_kind` enum.
 - Produces:
-  - Enumlar: `regulation_kind ('yonetmelik','talimat','genelge','diger')`, `regulation_phase ('faz_1a','faz_1b','faz_2','kapsam_disi')`, `revision_status ('draft','current','superseded')`, `verification_status ('unverified','verified','rejected')`, `applicability ('undetermined','applicable','not_applicable')`, `requirement_change ('new','modified','unchanged')`; `due_kind` + `'regulation_review'`.
-  - Tablolar: `authorities(id, code, name)`, `regulations(id, authority_id, code, title, kind, phase, applicability, applicability_note)`, `regulation_revisions(id, regulation_id, label, published_on, effective_on, source_path, status, activated_at, activated_by)`, `requirements(id, revision_id, parent_id, ref, sort_order, heading, body, predecessor_id, change, verification, verification_note, verified_by, verified_at, applicability, applicability_note)`; hepsinde `created_at`, `updated_at`.
+  - Enumlar: `regulation_kind ('yonetmelik','talimat','genelge','diger')`, `regulation_phase ('faz_1a','faz_1b','faz_2','kapsam_disi')`, `revision_status ('draft','current','superseded')`, `verification_status ('unverified','verified','rejected')`, `ai_check_status ('pending','match','mismatch')`, `applicability ('undetermined','applicable','not_applicable')`, `requirement_change ('new','modified','unchanged')`; `due_kind` + `'regulation_review'`.
+  - Tablolar: `authorities(id, code, name)`, `regulations(id, authority_id, code, title, kind, phase, applicability, applicability_note)`, `regulation_revisions(id, regulation_id, label, published_on, effective_on, source_path, status, activated_at, activated_by)`, `requirements(id, revision_id, parent_id, ref, sort_order, heading, body, predecessor_id, change, verification, verification_note, verified_by, verified_at, ai_check, ai_check_note, ai_checker, ai_checked_at, needs_human_review, applicability, applicability_note)`; hepsinde `created_at`, `updated_at`.
   - `is_library_editor() → boolean` (authenticated çalıştırabilir).
-  - Görünüm `regulation_revision_stats` (security_invoker): `revision_id, regulation_id, authority_code, code, title, kind, phase, regulation_applicability, label, status, published_on, effective_on, source_path, total, verified, unverified, rejected, applicable, applicability_open, added, modified`.
+  - Görünüm `regulation_revision_stats` (security_invoker): `revision_id, regulation_id, authority_code, code, title, kind, phase, regulation_applicability, label, status, published_on, effective_on, source_path, total, verified, unverified, rejected, ai_pending, ai_match, ai_mismatch, review_required, review_open, accepted, applicable, applicability_open, added, modified`.
 
 - [ ] **Step 1: Enum değerini ayrı migration'da ekle**
 
@@ -105,7 +112,7 @@ alter type public.due_kind add value if not exists 'regulation_review';
 
 ```sql
 begin;
-select plan(22);
+select plan(26);
 set local timezone = 'Europe/Istanbul';
 
 insert into auth.users (id, email) values
@@ -146,6 +153,13 @@ select throws_ok($$ update public.requirements set applicability = 'not_applicab
 select throws_ok($$ insert into public.regulation_revisions (regulation_id, label, effective_on, source_path, status)
   values ('c1000000-0000-0000-0000-000000000001', 'Rev.Y', '2026-01-01', '/A000_Aeroglobe/10_Mevzuat/y.pdf', 'current') $$,
   '42501', null, 'revizyon doğrudan yürürlükte eklenemez');
+select throws_ok($$ update public.requirements set ai_check = 'mismatch', ai_checker = 'test-ajan' where id = 'e1000000-0000-0000-0000-000000000002' $$,
+  '23514', null, 'uyumsuz ajan kontrolü gerekçe ister');
+select lives_ok($$ update public.requirements set ai_check = 'mismatch', ai_checker = 'test-ajan', ai_check_note = 'Kaynakta ikinci cümle eksik'
+  where id = 'e1000000-0000-0000-0000-000000000002' $$, 'servis rolü ajan kontrolünü yazar');
+select ok((select needs_human_review and ai_checked_at is not null from public.requirements where id = 'e1000000-0000-0000-0000-000000000002'),
+  'uyumsuz madde otomatik olarak insan incelemesine gider');
+update public.requirements set ai_check = 'match', ai_checker = 'test-ajan' where id = 'e1000000-0000-0000-0000-000000000001';
 
 set local role authenticated;
 select set_config('request.jwt.claims', '{"sub":"a1000000-0000-0000-0000-000000000001","role":"authenticated","aal":"aal2"}', true);
@@ -153,6 +167,8 @@ select lives_ok($$ update public.requirements set verification = 'verified' wher
   'uyum yöneticisi maddeyi doğrular');
 select ok((select verified_by = 'a1000000-0000-0000-0000-000000000001' and verified_at is not null
   from public.requirements where id = 'e1000000-0000-0000-0000-000000000001'), 'doğrulayan ve sunucu zamanı kaydedilir');
+select throws_ok($$ update public.requirements set ai_check = 'match', ai_checker = 'kullanici' where id = 'e1000000-0000-0000-0000-000000000002' $$,
+  '42501', null, 'kullanıcı ajan kontrolünü değiştiremez');
 select throws_ok($$ update public.requirements set verification = 'rejected' where id = 'e1000000-0000-0000-0000-000000000002' $$,
   '23514', null, 'ret gerekçe ister');
 select lives_ok($$ update public.requirements set verification = 'rejected', verification_note = 'Ayrıştırma hatası: iki madde birleşmiş'
@@ -160,10 +176,12 @@ select lives_ok($$ update public.requirements set verification = 'rejected', ver
 select lives_ok($$ update public.requirements set body = 'Düzeltilmiş birinci madde metni' where id = 'e1000000-0000-0000-0000-000000000001' $$,
   'taslakta madde metni düzeltilebilir');
 select ok((select verification = 'unverified' and verified_by is null and verified_at is null
-  from public.requirements where id = 'e1000000-0000-0000-0000-000000000001'), 'metin değişince doğrulama sıfırlanır');
-select results_eq($$ select total::int, verified::int, unverified::int, rejected::int
+                  and ai_check = 'pending' and ai_checked_at is null and not needs_human_review
+  from public.requirements where id = 'e1000000-0000-0000-0000-000000000001'), 'metin değişince insan doğrulaması ve ajan kontrolü sıfırlanır');
+select results_eq($$ select total::int, verified::int, unverified::int, rejected::int,
+                          ai_pending::int, ai_mismatch::int, review_open::int, accepted::int
   from public.regulation_revision_stats where revision_id = 'd1000000-0000-0000-0000-000000000001' $$,
-  $$ values (2, 0, 1, 1) $$, 'sayaçlar madde durumlarıyla birebir aynı');
+  $$ values (2, 0, 1, 1, 1, 1, 0, 0) $$, 'sayaçlar madde durumlarıyla birebir aynı');
 select throws_ok($$ delete from public.requirements where id = 'e1000000-0000-0000-0000-000000000002' $$,
   '42501', null, 'kullanıcı madde silemez');
 select lives_ok($$ insert into public.regulations (authority_id, code, title, kind, phase)
@@ -217,6 +235,7 @@ create type public.regulation_kind as enum ('yonetmelik', 'talimat', 'genelge', 
 create type public.regulation_phase as enum ('faz_1a', 'faz_1b', 'faz_2', 'kapsam_disi');
 create type public.revision_status as enum ('draft', 'current', 'superseded');
 create type public.verification_status as enum ('unverified', 'verified', 'rejected');
+create type public.ai_check_status as enum ('pending', 'match', 'mismatch');
 create type public.applicability as enum ('undetermined', 'applicable', 'not_applicable');
 create type public.requirement_change as enum ('new', 'modified', 'unchanged');
 
@@ -274,6 +293,11 @@ create table public.requirements (
   verification_note text,
   verified_by uuid references public.profiles(id),
   verified_at timestamptz,
+  ai_check public.ai_check_status not null default 'pending',
+  ai_check_note text,
+  ai_checker text,
+  ai_checked_at timestamptz,
+  needs_human_review boolean not null default false,
   applicability public.applicability not null default 'undetermined',
   applicability_note text,
   created_at timestamptz not null default now(),
@@ -282,6 +306,8 @@ create table public.requirements (
   unique (revision_id, sort_order),
   check ((predecessor_id is null) = (change = 'new')),
   check (verification <> 'rejected' or nullif(btrim(verification_note), '') is not null),
+  check (ai_check <> 'mismatch' or nullif(btrim(ai_check_note), '') is not null),
+  check (ai_check = 'pending' or nullif(btrim(ai_checker), '') is not null),
   check (applicability <> 'not_applicable' or nullif(btrim(applicability_note), '') is not null)
 );
 create index requirements_revision_order on public.requirements (revision_id, sort_order);
@@ -294,8 +320,9 @@ $$;
 revoke execute on function public.is_library_editor() from public, anon, authenticated, service_role;
 grant execute on function public.is_library_editor() to authenticated;
 
--- Madde kuralları: taslak dışına ekleme yok, yürürlükteki metin kilitli, doğrulamayı yalnız insan yapar,
--- metin değişirse doğrulama sıfırlanır, üst madde aynı revizyonda, önceki madde aynı mevzuatın başka revizyonunda.
+-- Madde kuralları: taslak dışına ekleme yok, yürürlükteki metin ve doğrulama kilitli, ajan kontrolünü yalnız servis
+-- rolü (oturumsuz) yazar, insan doğrulamasını yalnız oturum açmış kişi yapar, metin değişirse her iki kontrol sıfırlanır,
+-- üst madde aynı revizyonda, önceki madde aynı mevzuatın başka revizyonunda.
 create or replace function public.requirements_guard()
 returns trigger language plpgsql set search_path = public, pg_temp as $$
 declare
@@ -311,6 +338,11 @@ begin
     new.verification_note := null;
     new.verified_by := null;
     new.verified_at := null;
+    new.ai_check := 'pending';
+    new.ai_check_note := null;
+    new.ai_checker := null;
+    new.ai_checked_at := null;
+    new.needs_human_review := false;
   else
     if new.revision_id is distinct from old.revision_id then
       raise exception 'Madde başka revizyona taşınamaz' using errcode = '42501';
@@ -320,30 +352,54 @@ begin
          is distinct from (old.ref, old.body, old.heading, old.parent_id, old.sort_order, old.predecessor_id, old.change) then
         raise exception 'Yürürlükteki veya eski revizyonun madde metni değiştirilemez' using errcode = '42501';
       end if;
-      if (new.verification, new.verification_note) is distinct from (old.verification, old.verification_note) then
+      if (new.verification, new.verification_note, new.ai_check, new.ai_check_note, new.ai_checker, new.needs_human_review)
+         is distinct from (old.verification, old.verification_note, old.ai_check, old.ai_check_note, old.ai_checker, old.needs_human_review) then
         raise exception 'Yürürlüğe alınmış revizyonda doğrulama değiştirilemez' using errcode = '42501';
       end if;
     end if;
 
     if (new.ref, new.body, new.heading) is distinct from (old.ref, old.body, old.heading) then
+      -- Metin değişti: ajan kontrolü ve insan doğrulaması yeniden yapılır.
       new.verification := 'unverified';
       new.verification_note := null;
       new.verified_by := null;
       new.verified_at := null;
-    elsif new.verification is distinct from old.verification then
-      if new.verification = 'unverified' then
-        new.verified_by := null;
-        new.verified_at := null;
-      else
-        if auth.uid() is null then
-          raise exception 'Madde yalnızca oturum açmış bir kişi tarafından doğrulanabilir' using errcode = '42501';
-        end if;
-        new.verified_by := auth.uid();
-        new.verified_at := now();
-      end if;
+      new.ai_check := 'pending';
+      new.ai_check_note := null;
+      new.ai_checker := null;
+      new.ai_checked_at := null;
+      new.needs_human_review := false;
     else
-      new.verified_by := old.verified_by;
-      new.verified_at := old.verified_at;
+      if (new.ai_check, new.ai_check_note, new.ai_checker, new.needs_human_review)
+         is distinct from (old.ai_check, old.ai_check_note, old.ai_checker, old.needs_human_review) then
+        if auth.uid() is not null then
+          raise exception 'Ajan kontrolü kullanıcı tarafından değiştirilemez' using errcode = '42501';
+        end if;
+        if new.ai_check = 'mismatch' then
+          new.needs_human_review := true;
+        end if;
+      end if;
+      if new.ai_check is distinct from old.ai_check then
+        new.ai_checked_at := case when new.ai_check = 'pending' then null else now() end;
+      else
+        new.ai_checked_at := old.ai_checked_at;
+      end if;
+
+      if new.verification is distinct from old.verification then
+        if new.verification = 'unverified' then
+          new.verified_by := null;
+          new.verified_at := null;
+        else
+          if auth.uid() is null then
+            raise exception 'Madde yalnızca oturum açmış bir kişi tarafından doğrulanabilir' using errcode = '42501';
+          end if;
+          new.verified_by := auth.uid();
+          new.verified_at := now();
+        end if;
+      else
+        new.verified_by := old.verified_by;
+        new.verified_at := old.verified_at;
+      end if;
     end if;
   end if;
 
@@ -457,8 +513,17 @@ select
   count(q.id) filter (where q.verification = 'verified') as verified,
   count(q.id) filter (where q.verification = 'unverified') as unverified,
   count(q.id) filter (where q.verification = 'rejected') as rejected,
-  count(q.id) filter (where q.verification = 'verified' and q.applicability = 'applicable') as applicable,
-  count(q.id) filter (where q.verification = 'verified' and q.applicability = 'undetermined') as applicability_open,
+  count(q.id) filter (where q.ai_check = 'pending') as ai_pending,
+  count(q.id) filter (where q.ai_check = 'match') as ai_match,
+  count(q.id) filter (where q.ai_check = 'mismatch') as ai_mismatch,
+  count(q.id) filter (where q.needs_human_review) as review_required,
+  count(q.id) filter (where q.needs_human_review and q.verification = 'unverified') as review_open,
+  count(q.id) filter (where q.verification = 'verified'
+                        or (q.ai_check = 'match' and q.verification <> 'rejected')) as accepted,
+  count(q.id) filter (where (q.verification = 'verified' or (q.ai_check = 'match' and q.verification <> 'rejected'))
+                        and q.applicability = 'applicable') as applicable,
+  count(q.id) filter (where (q.verification = 'verified' or (q.ai_check = 'match' and q.verification <> 'rejected'))
+                        and q.applicability = 'undetermined') as applicability_open,
   count(q.id) filter (where q.change = 'new') as added,
   count(q.id) filter (where q.change = 'modified') as modified
 from public.regulation_revisions rv
@@ -491,7 +556,7 @@ revoke all on public.regulation_revision_stats from anon;
 - [ ] **Step 6: Testleri çalıştır**
 
 Run: `npx supabase db reset && npm run test:db`
-Expected: PASS, 9 dosya. (Plan 1'in 135 testi + 22 yeni test.)
+Expected: PASS, 9 dosya. (Plan 1'in 135 testi + 26 yeni test.)
 
 - [ ] **Step 7: Commit**
 
@@ -512,7 +577,7 @@ git commit -m "feat(mevzuat): gereklilik kütüphanesi şeması, doğrulama kura
 **Interfaces:**
 - Consumes: Task 1 tabloları ve `regulation_revisions_guard`; Plan 1 `due_items`.
 - Produces:
-  - `regulation_revisions` üzerinde `status: draft → current` güncellemesi yürürlüğe almadır. Önceki `current` revizyon aynı işlemde `superseded` olur; `activated_at`, `activated_by` sunucu tarafından yazılır.
+  - `regulation_revisions` üzerinde `status: draft → current` güncellemesi yürürlüğe almadır (yalnız oturum açmış kişi; ajan kontrolü bitmiş, `needs_human_review` maddeler karara bağlanmış, en az bir kabul edilmiş madde). Önceki `current` revizyon aynı işlemde `superseded` olur; `activated_at`, `activated_by` sunucu tarafından yazılır.
   - Aynı mevzuatın önceden yürürlükte revizyonu varsa: `due_items` satırı (`kind = 'regulation_review'`, `source_table = 'regulation_revisions'`, `source_id = <yeni revizyon id>`, `due_date = greatest(effective_on, bugün + 14)`), sahibi her aktif `compliance_manager`; yoksa her aktif `accountable_manager`; ikisi de yoksa yürürlüğe alma `P0001` ile reddedilir.
   - Bu iş, revizyon ekranındaki "İncelemeyi tamamla" düğmesiyle kapanır (Task 5).
 
@@ -522,7 +587,7 @@ git commit -m "feat(mevzuat): gereklilik kütüphanesi şeması, doğrulama kura
 
 ```sql
 begin;
-select plan(17);
+select plan(18);
 set local timezone = 'Europe/Istanbul';
 
 insert into auth.users (id, email) values
@@ -549,12 +614,16 @@ insert into public.requirements (id, revision_id, ref, sort_order, body) values
   ('e2000000-0000-0000-0000-000000000002', 'd2000000-0000-0000-0000-000000000001', 'Madde 2', 2, 'İki'),
   ('e2000000-0000-0000-0000-000000000005', 'd2000000-0000-0000-0000-000000000003', 'Madde 1', 1, 'Yedek bir'),
   ('e2000000-0000-0000-0000-000000000006', 'd2000000-0000-0000-0000-000000000004', 'Madde 1', 1, 'Yedek bir (değişti)');
+update public.requirements set ai_check = 'match', ai_checker = 'test-ajan'
+ where id in ('e2000000-0000-0000-0000-000000000001', 'e2000000-0000-0000-0000-000000000005', 'e2000000-0000-0000-0000-000000000006');
+update public.requirements set ai_check = 'mismatch', ai_checker = 'test-ajan', ai_check_note = 'Metin kaynakla uyuşmuyor'
+ where id = 'e2000000-0000-0000-0000-000000000002';
 
 set local role authenticated;
 select set_config('request.jwt.claims', '{"sub":"a2000000-0000-0000-0000-000000000001","role":"authenticated","aal":"aal2"}', true);
 
 select throws_ok($$ update public.regulation_revisions set status = 'current' where id = 'd2000000-0000-0000-0000-000000000001' $$,
-  '23514', null, 'doğrulanmamış madde varken revizyon yürürlüğe alınamaz');
+  '23514', null, 'insan incelemesi bekleyen madde varken revizyon yürürlüğe alınamaz');
 update public.requirements set verification = 'verified' where revision_id = 'd2000000-0000-0000-0000-000000000001';
 select lives_ok($$ update public.regulation_revisions set status = 'current' where id = 'd2000000-0000-0000-0000-000000000001' $$,
   'tüm maddeler doğrulanınca revizyon yürürlüğe alınır');
@@ -584,9 +653,14 @@ insert into public.requirements (id, revision_id, ref, sort_order, body, predece
 select throws_ok($$ insert into public.requirements (revision_id, ref, sort_order, body, predecessor_id, change)
   values ('d2000000-0000-0000-0000-000000000002', 'Madde 9', 9, 'x', 'e2000000-0000-0000-0000-000000000005', 'modified') $$,
   '23514', null, 'önceki madde aynı mevzuatın başka revizyonunda olmalı');
-update public.requirements set verification = 'verified' where revision_id = 'd2000000-0000-0000-0000-000000000002';
+select throws_ok($$ update public.regulation_revisions set status = 'current' where id = 'd2000000-0000-0000-0000-000000000002' $$,
+  '23514', null, 'ajan kontrolü bitmeden revizyon yürürlüğe alınamaz');
+reset role;
+update public.requirements set ai_check = 'match', ai_checker = 'test-ajan' where revision_id = 'd2000000-0000-0000-0000-000000000002';
+set local role authenticated;
+select set_config('request.jwt.claims', '{"sub":"a2000000-0000-0000-0000-000000000001","role":"authenticated","aal":"aal2"}', true);
 select lives_ok($$ update public.regulation_revisions set status = 'current' where id = 'd2000000-0000-0000-0000-000000000002' $$,
-  'yeni revizyon yürürlüğe alınır');
+  'ajan kontrolü uyumlu maddelerle yeni revizyon insan onayıyla yürürlüğe alınır');
 select results_eq($$ select label, status::text from public.regulation_revisions
   where regulation_id = 'c2000000-0000-0000-0000-000000000001' order by label $$,
   $$ values ('Rev.0', 'superseded'), ('Rev.1', 'current') $$, 'önceki revizyon otomatik olarak eski olur');
@@ -598,8 +672,6 @@ select throws_ok($$ update public.regulation_revisions set status = 'current' wh
 
 -- Uyum yöneticisi yoksa sorumlu müdür; yürürlük tarihi geçmişse vade bugün + 14.
 select set_config('request.jwt.claims', '{"sub":"a2000000-0000-0000-0000-000000000002","role":"authenticated","aal":"aal2"}', true);
-update public.requirements set verification = 'verified'
- where revision_id in ('d2000000-0000-0000-0000-000000000003', 'd2000000-0000-0000-0000-000000000004');
 update public.regulation_revisions set status = 'current' where id = 'd2000000-0000-0000-0000-000000000003';
 reset role;
 delete from public.user_roles where user_id = 'a2000000-0000-0000-0000-000000000001';
@@ -617,9 +689,9 @@ insert into public.requirements (id, revision_id, ref, sort_order, body, predece
   values ('e2000000-0000-0000-0000-000000000007', 'd2000000-0000-0000-0000-000000000005', 'Madde 1', 1, 'Yedek bir (yine)', 'e2000000-0000-0000-0000-000000000006', 'modified');
 reset role;
 delete from public.user_roles where user_id = 'a2000000-0000-0000-0000-000000000002';
+update public.requirements set ai_check = 'match', ai_checker = 'test-ajan' where id = 'e2000000-0000-0000-0000-000000000007';
 set local role authenticated;
 select set_config('request.jwt.claims', '{"sub":"a2000000-0000-0000-0000-000000000003","role":"authenticated","aal":"aal2"}', true);
-update public.requirements set verification = 'verified' where id = 'e2000000-0000-0000-0000-000000000007';
 select throws_ok($$ update public.regulation_revisions set status = 'current' where id = 'd2000000-0000-0000-0000-000000000005' $$,
   'P0001', null, 'gözden geçirecek aktif yönetici yoksa revizyon yürürlüğe alınamaz');
 reset role;
@@ -643,8 +715,9 @@ Expected: `10_revision_activation.test.sql` FAIL (Task 1 guard'ı tüm durum ge�
 create or replace function public.regulation_revisions_guard()
 returns trigger language plpgsql set search_path = public, pg_temp as $$
 declare
+  pending_count integer;
   open_count integer;
-  verified_count integer;
+  accepted_count integer;
 begin
   if tg_op = 'INSERT' then
     if new.status <> 'draft' then
@@ -669,15 +742,19 @@ begin
       if auth.uid() is null then
         raise exception 'Revizyonu yalnızca oturum açmış bir kişi yürürlüğe alabilir' using errcode = '42501';
       end if;
-      select count(*) filter (where verification = 'unverified'),
-             count(*) filter (where verification = 'verified')
-        into open_count, verified_count
+      select count(*) filter (where ai_check = 'pending'),
+             count(*) filter (where needs_human_review and verification = 'unverified'),
+             count(*) filter (where verification = 'verified' or (ai_check = 'match' and verification <> 'rejected'))
+        into pending_count, open_count, accepted_count
         from public.requirements where revision_id = new.id;
-      if open_count > 0 then
-        raise exception 'Doğrulanmamış % madde var; revizyon yürürlüğe alınamaz', open_count using errcode = '23514';
+      if pending_count > 0 then
+        raise exception 'Ajan kontrolü bitmemiş % madde var; revizyon yürürlüğe alınamaz', pending_count using errcode = '23514';
       end if;
-      if verified_count = 0 then
-        raise exception 'Doğrulanmış madde olmadan revizyon yürürlüğe alınamaz' using errcode = '23514';
+      if open_count > 0 then
+        raise exception 'İnsan incelemesi bekleyen % madde var; revizyon yürürlüğe alınamaz', open_count using errcode = '23514';
+      end if;
+      if accepted_count = 0 then
+        raise exception 'Kabul edilmiş madde olmadan revizyon yürürlüğe alınamaz' using errcode = '23514';
       end if;
       update public.regulation_revisions set status = 'superseded'
        where regulation_id = new.regulation_id and status = 'current' and id <> new.id;
@@ -764,11 +841,13 @@ git commit -m "feat(mevzuat): revizyonu yürürlüğe alma ve gözden geçirme i
 
 ---
 
-### Task 3: Ayrıştırma dosya biçimi, doğrulayıcı ve fark hesabı
+### Task 3: Ayrıştırma ve ajan kontrol dosyaları, fark hesabı, örneklem
 
 **Files:**
 - Create: `src/lib/regulations/file.ts`, `src/lib/regulations/file.test.ts`
+- Create: `src/lib/regulations/ai-check.ts`, `src/lib/regulations/ai-check.test.ts`
 - Create: `regulations/fixtures/ornek-talimat-rev0.json`, `regulations/fixtures/ornek-talimat-rev1.json`
+- Create: `regulations/fixtures/ornek-talimat-rev0.ai-check.json`, `regulations/fixtures/ornek-talimat-rev1.ai-check.json`
 
 **Interfaces:**
 - Produces (Task 4 ve Task 6 kullanır):
@@ -779,6 +858,10 @@ git commit -m "feat(mevzuat): revizyonu yürürlüğe alma ve gözden geçirme i
   - `type PreviousRequirement = { id: string; ref: string; body: string }`
   - `type PlannedRequirement = RequirementInput & { predecessor_id: string | null; change: "new" | "modified" | "unchanged" }`
   - `normalizeBody(s: string): string`, `planRequirements(previous, next): PlannedRequirement[]`, `removedRefs(previous, next): string[]`
+  - `type AiCheckResult = { ref: string; result: "match" | "mismatch"; note?: string }`
+  - `type AiCheckFile = { authority_code: string; regulation_code: string; revision_label: string; checker: string; missing_refs: string[]; results: AiCheckResult[] }`
+  - `validateAiCheckFile(raw: unknown, expectedRefs: string[]): { ok: true; value: AiCheckFile } | { ok: false; errors: string[] }`
+  - `SAMPLE_RATE = 0.1`, `SAMPLE_MIN = 3`, `selectSample(refs: string[], seed: string, rate?, min?): string[]` (deterministik; aynı tohum ve küme → aynı seçim, girdi sırasından bağımsız)
 
 - [ ] **Step 1: Başarısız testi yaz**
 
@@ -1064,31 +1147,255 @@ export function removedRefs(previous: PreviousRequirement[], next: RequirementIn
 }
 ```
 
-- [ ] **Step 5: Testleri çalıştır**
+- [ ] **Step 5: Ajan kontrol dosyası ve örneklem için başarısız testi yaz**
 
-Run: `npx vitest run src/lib/regulations/file.test.ts`
-Expected: PASS (10 test).
+Ajan kontrol dosyası (`<revizyon>.ai-check.json`), ayrıştıran ajandan bağımsız doğrulama ajanının çıktısıdır: her madde için `match` / `mismatch` (+ gerekçe) ve kaynakta olup dosyada olmayan maddeler (`missing_refs`).
 
-- [ ] **Step 6: Commit**
+`src/lib/regulations/ai-check.test.ts`:
+
+```ts
+import { describe, expect, it } from "vitest";
+import { selectSample, validateAiCheckFile } from "./ai-check";
+
+const refs = ["Madde 1", "Madde 2", "Madde 2(1)", "Madde 3"];
+const valid = {
+  authority_code: "SHGM",
+  regulation_code: "SHT-ORNEK",
+  revision_label: "Rev.0",
+  checker: "doğrulama ajanı",
+  missing_refs: [],
+  results: [
+    { ref: "Madde 1", result: "match" },
+    { ref: "Madde 2", result: "match" },
+    { ref: "Madde 2(1)", result: "match" },
+    { ref: "Madde 3", result: "mismatch", note: "Kaynakta on yıl yazıyor" },
+  ],
+};
+
+function clone() {
+  return JSON.parse(JSON.stringify(valid));
+}
+
+describe("validateAiCheckFile", () => {
+  it("geçerli dosyayı kabul eder", () => {
+    expect(validateAiCheckFile(valid, refs).ok).toBe(true);
+  });
+
+  it("uyumsuz sonuç gerekçe ister", () => {
+    const f = clone();
+    delete f.results[3].note;
+    const r = validateAiCheckFile(f, refs);
+    expect(r.ok).toBe(false);
+    if (!r.ok) expect(r.errors).toContain("results[3]: uyumsuz sonuç için note zorunlu");
+  });
+
+  it("eksik, fazla ve tekrar eden maddeleri bildirir", () => {
+    const f = clone();
+    f.results[0].ref = "Madde 9";
+    f.results.push({ ref: "Madde 2", result: "match" });
+    const r = validateAiCheckFile(f, refs);
+    expect(r.ok).toBe(false);
+    if (!r.ok) {
+      expect(r.errors).toContain("results[0]: 'Madde 9' bu revizyonda yok");
+      expect(r.errors).toContain("results[4]: 'Madde 2' tekrar ediyor");
+      expect(r.errors).toContain("'Madde 1' için sonuç yok");
+    }
+  });
+
+  it("zorunlu alanları ve missing_refs listesini denetler", () => {
+    const f = clone();
+    f.checker = "";
+    f.missing_refs = "Madde 4";
+    const r = validateAiCheckFile(f, refs);
+    expect(r.ok).toBe(false);
+    if (!r.ok) {
+      expect(r.errors).toContain("authority_code, regulation_code, revision_label ve checker zorunlu");
+      expect(r.errors).toContain("missing_refs metin listesi olmalı");
+    }
+  });
+});
+
+describe("selectSample", () => {
+  const many = Array.from({ length: 100 }, (_, i) => `Madde ${i + 1}`);
+
+  it("%10 seçer, en az 3, en fazla küme boyutu", () => {
+    expect(selectSample(many, "rev")).toHaveLength(10);
+    expect(selectSample(many.slice(0, 5), "rev")).toHaveLength(3);
+    expect(selectSample(many.slice(0, 2), "rev")).toHaveLength(2);
+    expect(selectSample([], "rev")).toEqual([]);
+  });
+
+  it("aynı tohumla aynı seçimi yapar, girdi sırasından etkilenmez", () => {
+    const a = selectSample(many, "rev-1");
+    const b = selectSample([...many].reverse(), "rev-1");
+    expect(b).toEqual(a);
+  });
+
+  it("farklı tohum farklı seçim üretir", () => {
+    expect(selectSample(many, "rev-1")).not.toEqual(selectSample(many, "rev-2"));
+  });
+
+  it("yalnızca verilen maddelerden seçer", () => {
+    for (const ref of selectSample(many, "x")) expect(many).toContain(ref);
+  });
+});
+```
+
+- [ ] **Step 6: Testin başarısız olduğunu doğrula**
+
+Run: `npx vitest run src/lib/regulations/ai-check.test.ts`
+Expected: FAIL (`Cannot find module './ai-check'`).
+
+- [ ] **Step 7: Ajan kontrol modülünü yaz**
+
+`src/lib/regulations/ai-check.ts`:
+
+```ts
+// Bağımsız doğrulama ajanının sonuç dosyası ve insan incelemesi örneklemi. Veritabanına dokunmaz.
+
+export type AiCheckResult = { ref: string; result: "match" | "mismatch"; note?: string };
+
+export type AiCheckFile = {
+  authority_code: string;
+  regulation_code: string;
+  revision_label: string;
+  checker: string;
+  missing_refs: string[];
+  results: AiCheckResult[];
+};
+
+export type AiCheckValidation = { ok: true; value: AiCheckFile } | { ok: false; errors: string[] };
+
+export const SAMPLE_RATE = 0.1;
+export const SAMPLE_MIN = 3;
+
+function isObject(v: unknown): v is Record<string, unknown> {
+  return typeof v === "object" && v !== null && !Array.isArray(v);
+}
+
+function isText(v: unknown): v is string {
+  return typeof v === "string" && v.trim() !== "";
+}
+
+export function validateAiCheckFile(raw: unknown, expectedRefs: string[]): AiCheckValidation {
+  if (!isObject(raw)) return { ok: false, errors: ["Dosya bir JSON nesnesi olmalı"] };
+  const errors: string[] = [];
+
+  if (!isText(raw.authority_code) || !isText(raw.regulation_code) || !isText(raw.revision_label) || !isText(raw.checker)) {
+    errors.push("authority_code, regulation_code, revision_label ve checker zorunlu");
+  }
+  if (!Array.isArray(raw.missing_refs) || !raw.missing_refs.every((r) => typeof r === "string")) {
+    errors.push("missing_refs metin listesi olmalı");
+  }
+
+  const expected = new Set(expectedRefs);
+  const seen = new Set<string>();
+  if (!Array.isArray(raw.results)) {
+    errors.push("results bir liste olmalı");
+  } else {
+    raw.results.forEach((r: unknown, i) => {
+      const at = `results[${i}]`;
+      if (!isObject(r) || !isText(r.ref) || (r.result !== "match" && r.result !== "mismatch")) {
+        errors.push(`${at}: ref ve result (match | mismatch) zorunlu`);
+        return;
+      }
+      if (r.result === "mismatch" && !isText(r.note)) errors.push(`${at}: uyumsuz sonuç için note zorunlu`);
+      if (!expected.has(r.ref)) errors.push(`${at}: '${r.ref}' bu revizyonda yok`);
+      if (seen.has(r.ref)) errors.push(`${at}: '${r.ref}' tekrar ediyor`);
+      seen.add(r.ref);
+    });
+    for (const ref of expectedRefs) if (!seen.has(ref)) errors.push(`'${ref}' için sonuç yok`);
+  }
+
+  if (errors.length > 0) return { ok: false, errors };
+  return { ok: true, value: raw as unknown as AiCheckFile };
+}
+
+// FNV-1a 32 bit: küçük, bağımlılıksız ve deterministik; güvenlik amacı yoktur.
+function fnv1a(text: string): number {
+  let h = 0x811c9dc5;
+  for (const ch of text) {
+    h ^= ch.codePointAt(0) ?? 0;
+    h = Math.imul(h, 0x01000193) >>> 0;
+  }
+  return h >>> 0;
+}
+
+// Ajanın uyumlu bulduğu maddelerden insan incelemesine gidecek örneklem. Tohum revizyon id'sidir; betik
+// yeniden çalıştırılsa da aynı maddeler seçilir.
+export function selectSample(refs: string[], seed: string, rate = SAMPLE_RATE, min = SAMPLE_MIN): string[] {
+  const size = Math.min(refs.length, Math.max(min, Math.ceil(refs.length * rate)));
+  return refs
+    .map((ref) => ({ ref, h: fnv1a(`${seed}:${ref}`) }))
+    .sort((a, b) => a.h - b.h || a.ref.localeCompare(b.ref))
+    .slice(0, size)
+    .map((x) => x.ref);
+}
+```
+
+`regulations/fixtures/ornek-talimat-rev0.ai-check.json`:
+
+```json
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-ORNEK",
+  "revision_label": "Rev.0",
+  "checker": "doğrulama ajanı (deneme)",
+  "missing_refs": [],
+  "results": [
+    { "ref": "Madde 1", "result": "match" },
+    { "ref": "Madde 2", "result": "match" },
+    { "ref": "Madde 2(1)", "result": "match" },
+    { "ref": "Madde 3", "result": "mismatch", "note": "Kaynakta saklama süresi on yıl yazıyor; dosyada beş yıl." }
+  ]
+}
+```
+
+`regulations/fixtures/ornek-talimat-rev1.ai-check.json`:
+
+```json
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-ORNEK",
+  "revision_label": "Rev.1",
+  "checker": "doğrulama ajanı (deneme)",
+  "missing_refs": [],
+  "results": [
+    { "ref": "Madde 1", "result": "match" },
+    { "ref": "Madde 2", "result": "match" },
+    { "ref": "Madde 2(1)", "result": "match" },
+    { "ref": "Madde 4", "result": "match" }
+  ]
+}
+```
+
+- [ ] **Step 8: Testleri çalıştır**
+
+Run: `npx vitest run src/lib/regulations`
+Expected: PASS (18 test: file 10, ai-check 8).
+
+- [ ] **Step 9: Commit**
 
 ```bash
-git add src/lib/regulations/file.ts src/lib/regulations/file.test.ts regulations/fixtures
-git commit -m "feat(mevzuat): ayrıştırma dosya biçimi, doğrulayıcı ve revizyon farkı"
+git add src/lib/regulations/file.ts src/lib/regulations/file.test.ts src/lib/regulations/ai-check.ts src/lib/regulations/ai-check.test.ts regulations/fixtures
+git commit -m "feat(mevzuat): ayrıştırma ve ajan kontrol dosya biçimleri, revizyon farkı, örneklem"
 ```
 
 ---
 
-### Task 4: İçe aktarma ve doğrulama betikleri
+### Task 4: İçe aktarma, ajan kontrol kaydı ve doğrulama betikleri
 
 **Files:**
-- Modify: `package.json` (devDependency `tsx`, iki script)
+- Modify: `package.json` (devDependency `tsx`, üç script)
 - Create: `scripts/import-regulation.ts`
+- Create: `scripts/record-ai-check.ts`
 - Create: `scripts/validate-regulations.ts`
 
 **Interfaces:**
-- Consumes: Task 3 `validateRegulationFile`, `planRequirements`, `removedRefs`; Plan 1 `createServiceClient()` (`src/lib/supabase/service.ts`); Task 1 tabloları.
+- Consumes: Task 3 `validateRegulationFile`, `planRequirements`, `removedRefs`, `validateAiCheckFile`, `selectSample`; Plan 1 `createServiceClient()` (`src/lib/supabase/service.ts`); Task 1 tabloları.
 - Produces:
   - `npm run validate:regulations -- <klasör veya dosya>`: her JSON'u doğrular; hata varsa çıkış kodu 1.
+  - `npm run record:ai-check -- <dosya.ai-check.json>`: taslak revizyonun her maddesine ajan sonucunu (`ai_check`, `ai_check_note`, `ai_checker`) yazar; `mismatch` maddeleri ve `match` maddelerden `selectSample(matchRefs, revisionId)` örneklemini `needs_human_review = true` yapar. `missing_refs` doluysa hiçbir şey yazmadan reddeder.
   - `npm run import:regulation -- <dosya.json> [--replace]`: otoriteyi ve mevzuatı yoksa oluşturur, revizyonu **taslak** olarak ekler, maddeleri sırayla (önce üst madde) ekler; önceki yürürlükteki revizyona göre `predecessor_id` ve `change` alanlarını doldurur. Aynı etiketli revizyon taslaksa yalnızca `--replace` ile maddeleri silip yeniden yükler; yürürlükteyse reddeder.
 
 - [ ] **Step 1: tsx bağımlılığını ve scriptleri ekle**
@@ -1099,7 +1406,8 @@ Run: `npm install --save-dev tsx`
 
 ```json
     "validate:regulations": "tsx scripts/validate-regulations.ts",
-    "import:regulation": "tsx --env-file=.env.local scripts/import-regulation.ts"
+    "import:regulation": "tsx --env-file=.env.local scripts/import-regulation.ts",
+    "record:ai-check": "tsx --env-file=.env.local scripts/record-ai-check.ts"
 ```
 
 - [ ] **Step 2: Doğrulama betiğini yaz**
@@ -1299,13 +1607,93 @@ async function main() {
   console.log(`✓ ${rows.length} madde yüklendi: ${count("new")} yeni, ${count("modified")} değişmiş, ${count("unchanged")} aynı`);
   const removed = removedRefs(previous, data.requirements);
   if (removed.length > 0) console.log(`  yeni revizyonda bulunmayan maddeler: ${removed.join(", ")}`);
-  console.log("  Maddeler doğrulanmamış durumda. Uygulamada Mevzuat ekranından doğrulayın.");
+  console.log("  Maddeler ajan kontrolü bekliyor. Doğrulama ajanının sonucunu npm run record:ai-check ile kaydedin.");
 }
 
 main();
 ```
 
-- [ ] **Step 5: Betiği yerel veritabanında dene**
+- [ ] **Step 5: Ajan kontrol kaydı betiğini yaz**
+
+`scripts/record-ai-check.ts`:
+
+```ts
+import { readFile } from "node:fs/promises";
+import { createServiceClient } from "@/lib/supabase/service";
+import { selectSample, validateAiCheckFile } from "@/lib/regulations/ai-check";
+
+function fail(message: string): never {
+  console.error(`✗ ${message}`);
+  process.exit(1);
+}
+
+async function main() {
+  const file = process.argv.slice(2).find((a) => !a.startsWith("--"));
+  if (!file) fail("Kullanım: npm run record:ai-check -- <dosya.ai-check.json>");
+  const raw: unknown = JSON.parse(await readFile(file, "utf8"));
+  if (typeof raw !== "object" || raw === null) fail("Dosya bir JSON nesnesi olmalı");
+  const head = raw as Record<string, unknown>;
+  const db = createServiceClient();
+
+  const { data: authority, error: aErr } = await db.from("authorities").select("id").eq("code", String(head.authority_code)).maybeSingle();
+  if (aErr) fail(aErr.message);
+  if (!authority) fail(`Otorite bulunamadı: ${String(head.authority_code)}`);
+  const { data: regulation, error: rErr } = await db
+    .from("regulations")
+    .select("id")
+    .eq("authority_id", authority.id)
+    .eq("code", String(head.regulation_code))
+    .maybeSingle();
+  if (rErr) fail(rErr.message);
+  if (!regulation) fail(`Mevzuat bulunamadı: ${String(head.regulation_code)}`);
+  const { data: revision, error: vErr } = await db
+    .from("regulation_revisions")
+    .select("id, status")
+    .eq("regulation_id", regulation.id)
+    .eq("label", String(head.revision_label))
+    .maybeSingle();
+  if (vErr) fail(vErr.message);
+  if (!revision) fail(`Revizyon bulunamadı: ${String(head.revision_label)}`);
+  if (revision.status !== "draft") fail("Ajan kontrolü yalnızca taslak revizyona yazılabilir");
+
+  const { data: rows, error: qErr } = await db.from("requirements").select("id, ref").eq("revision_id", revision.id);
+  if (qErr) fail(qErr.message);
+  const requirements = rows ?? [];
+
+  const parsed = validateAiCheckFile(raw, requirements.map((r) => r.ref));
+  if (!parsed.ok) fail(`Dosya geçersiz:\n  - ${parsed.errors.join("\n  - ")}`);
+  const check = parsed.value;
+  if (check.missing_refs.length > 0) {
+    fail(`Ajan kaynakta olup dosyada olmayan maddeler buldu: ${check.missing_refs.join(", ")}. ` +
+      "Ayrıştırmayı düzeltip --replace ile yeniden içe aktarın, sonra kontrolü tekrarlayın.");
+  }
+
+  const idByRef = new Map(requirements.map((r) => [r.ref, r.id]));
+  const matches = check.results.filter((r) => r.result === "match").map((r) => r.ref);
+  const sample = new Set(selectSample(matches, revision.id));
+
+  for (const r of check.results) {
+    const { error } = await db
+      .from("requirements")
+      .update({
+        ai_check: r.result,
+        ai_check_note: r.note ?? null,
+        ai_checker: check.checker,
+        needs_human_review: r.result === "mismatch" || sample.has(r.ref),
+      })
+      .eq("id", idByRef.get(r.ref));
+    if (error) fail(`${r.ref}: ${error.message}`);
+  }
+
+  const mismatches = check.results.length - matches.length;
+  console.log(`✓ ${check.results.length} madde: ${matches.length} uyumlu, ${mismatches} uyumsuz; örneklem ${sample.size}`);
+  console.log(`  İnsan incelemesi gereken: ${mismatches + sample.size} madde. Mevzuat ekranında "İnceleme bekliyor" filtresiyle açın.`);
+}
+
+main();
+```
+
+- [ ] **Step 6: Betikleri yerel veritabanında dene**
 
 Run:
 ```bash
@@ -1313,27 +1701,29 @@ npx supabase db reset
 npm run import:regulation -- regulations/fixtures/ornek-talimat-rev0.json
 npm run import:regulation -- regulations/fixtures/ornek-talimat-rev0.json
 npm run import:regulation -- regulations/fixtures/ornek-talimat-rev0.json --replace
+npm run record:ai-check -- regulations/fixtures/ornek-talimat-rev0.ai-check.json
 ```
 Expected:
 1. `+ otorite SHGM`, `+ mevzuat SHT-ORNEK`, `+ revizyon Rev.0 (taslak)`, `✓ 4 madde yüklendi: 4 yeni, 0 değişmiş, 0 aynı`
 2. `✗ SHT-ORNEK Rev.0 taslağı var. Yeniden yüklemek için --replace ekleyin.` (çıkış kodu 1)
 3. `~ taslak Rev.0 yeniden yükleniyor`, `✓ 4 madde yüklendi: 4 yeni, 0 değişmiş, 0 aynı`
+4. `✓ 4 madde: 3 uyumlu, 1 uyumsuz; örneklem 3`, `İnsan incelemesi gereken: 4 madde.`
 
-Sonra doğrula: `docker exec -i supabase_db_sms-qms psql -U postgres -tAc "select count(*), count(*) filter (where verification = 'unverified') from public.requirements"`
-Expected: `4|4`.
+Sonra doğrula: `docker exec -i supabase_db_sms-qms psql -U postgres -tAc "select count(*), count(*) filter (where ai_check = 'pending'), count(*) filter (where needs_human_review), count(*) filter (where verification = 'unverified') from public.requirements"`
+Expected: `4|0|4|4`.
 
-(Rev.1 farkı Task 5'teki elle kontrol ve UAT'de, Rev.0 arayüzden yürürlüğe alındıktan sonra denenir.)
+(Rev.1 farkı ve kontrolü Task 5'teki elle kontrolde, Rev.0 arayüzden yürürlüğe alındıktan sonra denenir.)
 
-- [ ] **Step 6: Tip kontrolü**
+- [ ] **Step 7: Tip kontrolü**
 
 Run: `npx next typegen && npx tsc --noEmit`
 Expected: hata yok.
 
-- [ ] **Step 7: Commit**
+- [ ] **Step 8: Commit**
 
 ```bash
-git add package.json package-lock.json scripts/import-regulation.ts scripts/validate-regulations.ts
-git commit -m "feat(mevzuat): içe aktarma ve doğrulama betikleri"
+git add package.json package-lock.json scripts/import-regulation.ts scripts/record-ai-check.ts scripts/validate-regulations.ts
+git commit -m "feat(mevzuat): içe aktarma, ajan kontrol kaydı ve doğrulama betikleri"
 ```
 
 ---
@@ -1486,12 +1876,19 @@ export const VERIFICATION_CLASS = {
   verified: "bg-green-100 text-green-800",
   rejected: "bg-red-100 text-red-800",
 } as const;
+export const AI_CHECK_LABEL = { pending: "Ajan bekliyor", match: "Ajan: uyumlu", mismatch: "Ajan: uyumsuz" } as const;
+export const AI_CHECK_CLASS = {
+  pending: "bg-slate-100 text-slate-700",
+  match: "bg-emerald-50 text-emerald-800",
+  mismatch: "bg-orange-100 text-orange-800",
+} as const;
 export const APPLICABILITY_LABEL = { undetermined: "Karar bekliyor", applicable: "Uygulanır", not_applicable: "Uygulanmaz" } as const;
 export const STATUS_LABEL = { draft: "Taslak", current: "Yürürlükte", superseded: "Eski" } as const;
 export const CHANGE_LABEL = { new: "Yeni", modified: "Değişti", unchanged: "Aynı" } as const;
 export const PHASE_LABEL = { faz_1a: "Faz 1a", faz_1b: "Faz 1b", faz_2: "Faz 2", kapsam_disi: "Kapsam dışı" } as const;
 
 export type Verification = keyof typeof VERIFICATION_LABEL;
+export type AiCheck = keyof typeof AI_CHECK_LABEL;
 export type Applicability = keyof typeof APPLICABILITY_LABEL;
 export type RevisionStatus = keyof typeof STATUS_LABEL;
 export type Change = keyof typeof CHANGE_LABEL;
@@ -1687,10 +2084,13 @@ export async function completeReview(_prev: ActionState, formData: FormData): Pr
 import { useActionState } from "react";
 import { setApplicability, setVerification, type ActionState } from "./actions";
 import {
+  AI_CHECK_CLASS,
+  AI_CHECK_LABEL,
   APPLICABILITY_LABEL,
   CHANGE_LABEL,
   VERIFICATION_CLASS,
   VERIFICATION_LABEL,
+  type AiCheck,
   type Applicability,
   type Change,
   type Verification,
@@ -1703,6 +2103,9 @@ export type RequirementView = {
   body: string;
   verification: Verification;
   verification_note: string | null;
+  ai_check: AiCheck;
+  ai_check_note: string | null;
+  needs_human_review: boolean;
   applicability: Applicability;
   applicability_note: string | null;
   change: Change;
@@ -1732,13 +2135,21 @@ export function RequirementItem({
       <div className="flex flex-wrap items-center gap-2">
         <span className="font-semibold">{item.ref}</span>
         {item.heading && <span className="text-slate-700">{item.heading}</span>}
-        <span className={`rounded px-2 py-0.5 text-xs ${VERIFICATION_CLASS[item.verification]}`}>
-          {VERIFICATION_LABEL[item.verification]}
-        </span>
+        <span className={`rounded px-2 py-0.5 text-xs ${AI_CHECK_CLASS[item.ai_check]}`}>{AI_CHECK_LABEL[item.ai_check]}</span>
+        {item.needs_human_review && item.verification === "unverified" ? (
+          <span className="rounded bg-purple-100 px-2 py-0.5 text-xs text-purple-800">İnceleme bekliyor</span>
+        ) : (
+          item.verification !== "unverified" && (
+            <span className={`rounded px-2 py-0.5 text-xs ${VERIFICATION_CLASS[item.verification]}`}>
+              {VERIFICATION_LABEL[item.verification]}
+            </span>
+          )
+        )}
         {showChange && <span className="rounded bg-slate-100 px-2 py-0.5 text-xs">{CHANGE_LABEL[item.change]}</span>}
         <span className="rounded bg-blue-50 px-2 py-0.5 text-xs text-blue-800">{APPLICABILITY_LABEL[item.applicability]}</span>
       </div>
       <p className="mt-2 whitespace-pre-wrap text-sm">{item.body}</p>
+      {item.ai_check_note && <p className="mt-1 text-xs text-orange-800">Ajan notu: {item.ai_check_note}</p>}
       {item.verification_note && <p className="mt-1 text-xs text-slate-600">Doğrulama notu: {item.verification_note}</p>}
       {item.applicability_note && <p className="mt-1 text-xs text-slate-600">Uygulanabilirlik gerekçesi: {item.applicability_note}</p>}
 
@@ -1798,15 +2209,28 @@ import { activateRevision, completeReview, type ActionState } from "./actions";
 
 const initial: ActionState = { error: null };
 
-export function ActivateRevision({ revisionId, unverified }: { revisionId: string; unverified: number }) {
+export function ActivateRevision({
+  revisionId,
+  aiPending,
+  reviewOpen,
+}: {
+  revisionId: string;
+  aiPending: number;
+  reviewOpen: number;
+}) {
   const [state, action, pending] = useActionState(activateRevision, initial);
   return (
     <form action={action} className="flex flex-col items-start gap-1">
       <input type="hidden" name="revisionId" value={revisionId} />
-      <button type="submit" disabled={pending || unverified > 0} className="rounded bg-slate-900 px-3 py-1 text-white disabled:opacity-50">
+      <button
+        type="submit"
+        disabled={pending || aiPending > 0 || reviewOpen > 0}
+        className="rounded bg-slate-900 px-3 py-1 text-white disabled:opacity-50"
+      >
         {pending ? "Kaydediliyor…" : "Yürürlüğe al"}
       </button>
-      {unverified > 0 && <p className="text-xs text-slate-600">Önce {unverified} madde doğrulanmalı veya reddedilmeli.</p>}
+      {aiPending > 0 && <p className="text-xs text-slate-600">{aiPending} madde ajan kontrolü bekliyor.</p>}
+      {reviewOpen > 0 && <p className="text-xs text-slate-600">Önce incelemedeki {reviewOpen} madde doğrulanmalı veya reddedilmeli.</p>}
       {state.error && <p role="alert" className="text-xs text-red-700">{state.error}</p>}
     </form>
   );
@@ -1850,8 +2274,9 @@ type Row = {
   status: RevisionStatus;
   effective_on: string;
   total: number;
-  verified: number;
-  unverified: number;
+  ai_pending: number;
+  review_open: number;
+  accepted: number;
   applicable: number;
   applicability_open: number;
 };
@@ -1865,7 +2290,7 @@ async function LibraryContent() {
 
   const { data, error } = await supabase
     .from("regulation_revision_stats")
-    .select("revision_id, authority_code, code, title, phase, label, status, effective_on, total, verified, unverified, applicable, applicability_open")
+    .select("revision_id, authority_code, code, title, phase, label, status, effective_on, total, ai_pending, review_open, accepted, applicable, applicability_open")
     .neq("status", "superseded")
     .order("code")
     .order("label")
@@ -1882,8 +2307,9 @@ async function LibraryContent() {
       <thead>
         <tr className="border-b">
           <th className="py-2">Mevzuat</th><th>Faz</th><th>Revizyon</th><th>Yürürlük</th>
-          <th className="text-right">Madde</th><th className="text-right">Doğrulandı</th>
-          <th className="text-right">Bekliyor</th><th className="text-right">Uygulanır</th><th className="text-right">Karar bekliyor</th>
+          <th className="text-right">Madde</th><th className="text-right">Ajan bekliyor</th>
+          <th className="text-right">İnceleme bekliyor</th><th className="text-right">Kabul</th>
+          <th className="text-right">Uygulanır</th><th className="text-right">Karar bekliyor</th>
         </tr>
       </thead>
       <tbody>
@@ -1897,8 +2323,9 @@ async function LibraryContent() {
             <td>{r.label} <span className="text-xs text-slate-600">({STATUS_LABEL[r.status]})</span></td>
             <td>{formatDate(r.effective_on)}</td>
             <td className="text-right">{r.total}</td>
-            <td className="text-right">{r.verified}</td>
-            <td className="text-right">{r.unverified}</td>
+            <td className="text-right">{r.ai_pending}</td>
+            <td className="text-right">{r.review_open}</td>
+            <td className="text-right">{r.accepted}</td>
             <td className="text-right">{r.applicable}</td>
             <td className="text-right">{r.applicability_open}</td>
           </tr>
@@ -1934,12 +2361,16 @@ import { createClient } from "@/lib/supabase/server";
 import { AppNav } from "@/components/app-nav";
 import { formatDate } from "@/lib/format";
 import { withDepth } from "@/lib/regulations/tree";
-import { STATUS_LABEL, VERIFICATION_LABEL, type RevisionStatus, type Verification } from "@/lib/regulations/labels";
+import { STATUS_LABEL, type RevisionStatus } from "@/lib/regulations/labels";
 import { RequirementItem, type RequirementView } from "../requirement-item";
 import { ActivateRevision, CompleteReview } from "../revision-actions";
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
-const FILTERS: Verification[] = ["unverified", "verified", "rejected"];
+const FILTERS = [
+  { key: "inceleme", label: "İnceleme bekliyor" },
+  { key: "uyumsuz", label: "Ajan: uyumsuz" },
+  { key: "reddedilen", label: "Reddedildi" },
+] as const;
 
 type Stats = {
   revision_id: string;
@@ -1955,6 +2386,10 @@ type Stats = {
   verified: number;
   unverified: number;
   rejected: number;
+  ai_pending: number;
+  ai_mismatch: number;
+  review_open: number;
+  accepted: number;
   applicable: number;
   applicability_open: number;
   added: number;
@@ -1975,7 +2410,7 @@ async function RevisionContent({
   const { revisionId } = await params;
   const { durum } = await searchParams;
   if (!UUID.test(revisionId)) notFound();
-  const filter = FILTERS.find((f) => f === durum) ?? null;
+  const filter = FILTERS.find((f) => f.key === durum)?.key ?? null;
 
   const supabase = await createClient();
   const { data: { user } } = await supabase.auth.getUser();
@@ -1983,10 +2418,12 @@ async function RevisionContent({
 
   let query = supabase
     .from("requirements")
-    .select("id, parent_id, ref, heading, body, verification, verification_note, applicability, applicability_note, change")
+    .select("id, parent_id, ref, heading, body, verification, verification_note, ai_check, ai_check_note, needs_human_review, applicability, applicability_note, change")
     .eq("revision_id", revisionId)
     .order("sort_order");
-  if (filter) query = query.eq("verification", filter);
+  if (filter === "inceleme") query = query.eq("needs_human_review", true).eq("verification", "unverified");
+  if (filter === "uyumsuz") query = query.eq("ai_check", "mismatch");
+  if (filter === "reddedilen") query = query.eq("verification", "rejected");
 
   const [stats, items, editor, review] = await Promise.all([
     supabase.from("regulation_revision_stats").select("*").eq("revision_id", revisionId).maybeSingle<Stats>(),
@@ -2017,8 +2454,10 @@ async function RevisionContent({
 
   const cards: [string, number][] = [
     ["Toplam", s.total],
-    ["Doğrulandı", s.verified],
-    ["Bekliyor", s.unverified],
+    ["Ajan bekliyor", s.ai_pending],
+    ["Ajan: uyumsuz", s.ai_mismatch],
+    ["İnceleme bekliyor", s.review_open],
+    ["Kabul edildi", s.accepted],
     ["Reddedildi", s.rejected],
     ["Uygulanır", s.applicable],
     ["Karar bekliyor", s.applicability_open],
@@ -2036,7 +2475,7 @@ async function RevisionContent({
         <p className="mt-1 break-all text-xs text-slate-500">Kaynak: Dropbox {s.source_path}</p>
       </div>
 
-      <div className="mb-6 grid grid-cols-3 gap-3 md:grid-cols-6">
+      <div className="mb-6 grid grid-cols-2 gap-3 md:grid-cols-4">
         {cards.map(([label, n]) => (
           <div key={label} className="rounded bg-slate-100 p-3">
             <div className="text-xs">{label}</div>
@@ -2046,15 +2485,21 @@ async function RevisionContent({
       </div>
 
       <div className="mb-6 flex flex-wrap gap-4">
-        {isEditor && s.status === "draft" && <ActivateRevision revisionId={s.revision_id} unverified={s.unverified} />}
+        {isEditor && s.status === "draft" && (
+          <ActivateRevision revisionId={s.revision_id} aiPending={s.ai_pending} reviewOpen={s.review_open} />
+        )}
         {(review.data ?? []).length > 0 && <CompleteReview revisionId={s.revision_id} />}
       </div>
 
       <div className="mb-2 flex gap-3 text-sm">
         <Link href={`/mevzuat/${s.revision_id}`} className={filter ? "hover:underline" : "font-semibold"}>Tümü</Link>
         {FILTERS.map((f) => (
-          <Link key={f} href={`/mevzuat/${s.revision_id}?durum=${f}`} className={filter === f ? "font-semibold" : "hover:underline"}>
-            {VERIFICATION_LABEL[f]}
+          <Link
+            key={f.key}
+            href={`/mevzuat/${s.revision_id}?durum=${f.key}`}
+            className={filter === f.key ? "font-semibold" : "hover:underline"}
+          >
+            {f.label}
           </Link>
         ))}
       </div>
@@ -2095,19 +2540,20 @@ export default function RevisionPage({ params, searchParams }: PageProps<"/mevzu
 - [ ] **Step 10: Tüm birim testleri, tip kontrolü ve derleme**
 
 Run: `npm test && npx next typegen && npx tsc --noEmit && npm run build`
-Expected: tüm Vitest testleri PASS (Plan 1'in 27 + Task 3'ün 10 + bu görevin 7 = 44); tsc hatasız; build başarılı, `/mevzuat` ve `/mevzuat/[revisionId]` rotaları listelenir.
+Expected: tüm Vitest testleri PASS (Plan 1'in 27 + Task 3'ün 18 + bu görevin 7 = 52); tsc hatasız; build başarılı, `/mevzuat` ve `/mevzuat/[revisionId]` rotaları listelenir.
 
 - [ ] **Step 11: Elle kontrol (geliştirme sunucusu)**
 
-Yerelde MFA'lı bir `compliance_manager` kullanıcısıyla (Plan 1 UAT'deki yönetici hesabına `compliance_manager` rolü ekleyerek) ve Task 4'te içe aktarılan `SHT-ORNEK Rev.0` ile:
+Yerelde MFA'lı bir `compliance_manager` kullanıcısıyla (Plan 1 UAT'deki yönetici hesabına `compliance_manager` rolü ekleyerek) ve Task 4'te içe aktarılıp ajan kontrolü kaydedilmiş `SHT-ORNEK Rev.0` ile:
 
-1. `npm run dev`, `/mevzuat` → SHT-ORNEK Rev.0 satırı, Madde 4, Bekliyor 4.
-2. Satıra tıkla → 4 madde, `Madde 2(1)` girintili; "Yürürlüğe al" pasif, "Önce 4 madde doğrulanmalı…" yazısı.
-3. Bir maddeyi gerekçesiz reddet → "Ret için gerekçe yazın."
-4. Dört maddeyi doğrula → sayaçlar Doğrulandı 4 / Bekliyor 0; "Yürürlüğe al" → durum Yürürlükte, doğrulama düğmeleri kaybolur.
-5. Terminalde `npm run import:regulation -- regulations/fixtures/ornek-talimat-rev1.json` → `✓ 4 madde yüklendi: 1 yeni, 1 değişmiş, 2 aynı`, `yeni revizyonda bulunmayan maddeler: Madde 3`.
-6. Rev.1'i doğrulayıp yürürlüğe al → Rev.0 listeden kalkar; Görevlerim'de "SHT-ORNEK Rev.1 yürürlüğe alındı…" işi görünür; Rev.1 sayfasında "İncelemeyi tamamla" → iş kapanır.
-7. Geliştirme sunucusu terminalinde `Error:` satırı olmadığını kontrol et (Next.js prerender uyarıları dahil).
+1. `npm run dev`, `/mevzuat` → SHT-ORNEK Rev.0 satırı: Madde 4, Ajan bekliyor 0, İnceleme bekliyor 4, Kabul 3.
+2. Satıra tıkla → 4 madde, `Madde 2(1)` girintili; Madde 3'te "Ajan: uyumsuz" ve ajan notu; "Yürürlüğe al" pasif, "Önce incelemedeki 4 madde…" yazısı.
+3. Madde 3'ü gerekçesiz reddet → "Ret için gerekçe yazın." Gerekçeyle reddet; diğer üçünü doğrula → İnceleme bekliyor 0, Kabul 3, Reddedildi 1.
+4. "Yürürlüğe al" → durum Yürürlükte, doğrulama düğmeleri kaybolur.
+5. Terminalde `npm run import:regulation -- regulations/fixtures/ornek-talimat-rev1.json` → `✓ 4 madde yüklendi: 1 yeni, 1 değişmiş, 2 aynı`, `yeni revizyonda bulunmayan maddeler: Madde 3`. Rev.1 sayfasında "Ajan bekliyor 4", "Yürürlüğe al" pasif.
+6. `npm run record:ai-check -- regulations/fixtures/ornek-talimat-rev1.ai-check.json` → `4 uyumlu, 0 uyumsuz; örneklem 3`. Örneklemdeki 3 maddeyi doğrula; 4. madde (örneklem dışı) doğrulanmadan "Kabul" sayılır; "Yürürlüğe al" → Rev.0 listeden kalkar.
+7. Görevlerim'de "SHT-ORNEK Rev.1 yürürlüğe alındı…" işi görünür; Rev.1 sayfasında "İncelemeyi tamamla" → iş kapanır.
+8. Geliştirme sunucusu terminalinde `Error:` satırı olmadığını kontrol et (Next.js prerender uyarıları dahil).
 
 - [ ] **Step 12: Commit**
 
@@ -2118,9 +2564,9 @@ git commit -m "feat(mevzuat): mevzuat listesi, madde doğrulama ve yürürlüğe
 
 ---
 
-### Task 6: 5 çekirdek mevzuatın ayrıştırılması (kontrolcü görevi)
+### Task 6: 5 çekirdek mevzuatın ayrıştırılması ve ajan doğrulaması (kontrolcü görevi)
 
-Bu görev **Dropbox erişimi gerektirir** ve kodlama alt ajanına değil, oturumu yöneten Claude'a (kontrolcü) aittir. Çıktısı veri dosyalarıdır; doğruluğunu Yusuf/Compliance Manager uygulamada madde madde onaylar (spec Bölüm 7: "her madde insan onayından geçmeden doğrulandı sayılmaz").
+Bu görev **Dropbox erişimi gerektirir** ve kodlama alt ajanına değil, oturumu yöneten Claude'a (kontrolcü) aittir. Çıktısı veri dosyalarıdır. Ayrıştırmayı kontrolcü yapar; doğrulamayı ayrıştırmanın bağlamını görmeyen **ayrı bir doğrulama ajanı** yapar (her mevzuat için yeni bir alt ajan). Uyumsuz maddeler ve örneklem uygulamada Yusuf/Compliance Manager incelemesine düşer; revizyonu yürürlüğe alma insan onayıdır (spec Bölüm 3.2 ve 7, 11.12.2026 güncellemesi).
 
 **Files:**
 - Create: `regulations/data/shgm/shy-sms/<etiket>.json`
@@ -2128,6 +2574,7 @@ Bu görev **Dropbox erişimi gerektirir** ve kodlama alt ajanına değil, oturum
 - Create: `regulations/data/shgm/sht-uyumluluk-izleme/<etiket>.json`
 - Create: `regulations/data/shgm/shy-6a/<etiket>.json`
 - Create: `regulations/data/shgm/sht-ops/<etiket>.json`
+- Create: her JSON'un yanında `<etiket>.ai-check.json` (doğrulama ajanının çıktısı)
 - Create: `regulations/data/README.md`
 
 **Kaynaklar (Dropbox, `/A000_Aeroglobe/10_Mevzuat/`):**
@@ -2150,15 +2597,22 @@ Hepsi `"phase": "faz_1a"`, `"authority": { "code": "SHGM", "name": "Sivil Havac�
 5. Metin kaynağa sadık kalır: özetlenmez, düzeltilmez. Okunamayan veya belirsiz yerler `body` içinde `[OKUNAMADI]` ile işaretlenir ve README'de listelenir.
 6. `effective_on` ve `published_on` belgenin kendisinden (RG tarihi / yürürlük maddesi) alınır; SHY-6A için konsolide metnin son değişiklik tarihi (2024-07-26) `published_on`, `label` = `"Konsolide 26.07.2024"`. SHT-OPS için `label` = `"Değ. 22.09.2026"`, metin değişiklik işlenmiş hâlidir.
 
-- [ ] **Step 1:** Her kaynağı Dropbox'tan oku (`mcp__Dropbox__fetch`), yukarıdaki kurallarla JSON'a dönüştür, dosyalara yaz.
+- [ ] **Step 1:** Her kaynağı Dropbox'tan oku (`mcp__Dropbox__fetch`), yukarıdaki kurallarla JSON'a dönüştür, dosyalara yaz. Kaynak metni de doğrulama ajanına verilmek üzere `/tmp/mevzuat-kaynak/<kod>.txt` olarak kaydet (depoya eklenmez).
 - [ ] **Step 2:** `npm run validate:regulations -- regulations/data` → `5 dosya, 0 hatalı`.
-- [ ] **Step 3:** Örnekleme kontrolü: her dosyadan rastgele 5 maddeyi kaynak metinle karşılaştır; madde sayısını kaynağın son madde numarasıyla karşılaştır (eksik madde olmamalı). Sonuçları README'ye "Ayrıştırma kontrolü" başlığıyla yaz.
-- [ ] **Step 4:** Yerel veritabanına yükle: her dosya için `npm run import:regulation -- <dosya>`; `/mevzuat` ekranında 5 satır, hepsi Taslak.
-- [ ] **Step 5:** Commit
+- [ ] **Step 3:** Yerel veritabanına yükle: her dosya için `npm run import:regulation -- <dosya>`; `/mevzuat` ekranında 5 satır, hepsi Taslak, "Ajan bekliyor" = madde sayısı.
+- [ ] **Step 4: Bağımsız doğrulama ajanı.** Her mevzuat için **yeni** bir alt ajan çalıştır (ayrıştırmayı yapan oturumun bağlamı verilmez). Ajana yalnızca şunlar verilir: kaynak metin dosyası, ayrıştırılmış JSON ve şu talimat:
+
+  > Sen bağımsız bir mevzuat doğrulayıcısısın. Kaynak metni ve ayrıştırılmış JSON'u karşılaştır. JSON'daki her `ref` için: madde numarası doğru, `body` kaynaktaki metinle aynı (yalnızca satır sonu/boşluk farkı kabul), metin eksik/fazla/başka maddeyle birleşmiş veya bölünmüş değil, `parent_ref` doğru ise `match`; aksi hâlde `mismatch` ve `note` içinde farkı somut olarak yaz (ör. "2. fıkranın son cümlesi eksik"). `[OKUNAMADI]` işareti taşıyan madde her zaman `mismatch`tir. Kaynakta olup JSON'da olmayan madde/ek numaralarını `missing_refs` listesine yaz. Çıktı yalnızca şu biçimde JSON olsun: `{ "authority_code": "SHGM", "regulation_code": "...", "revision_label": "...", "checker": "<model adı> bağımsız doğrulama ajanı", "missing_refs": [], "results": [{ "ref": "...", "result": "match" }, { "ref": "...", "result": "mismatch", "note": "..." }] }`. Hiçbir maddeyi atlama.
+
+  Çıktıyı `regulations/data/shgm/<kod>/<etiket>.ai-check.json` olarak kaydet.
+- [ ] **Step 5:** `missing_refs` dolu çıkan mevzuatta ayrıştırmayı düzelt, `npm run import:regulation -- <dosya> --replace` ile yeniden yükle ve Step 4'ü o mevzuat için yeni bir ajanla tekrarla.
+- [ ] **Step 6:** Her kontrol dosyası için `npm run record:ai-check -- <dosya.ai-check.json>`; çıktıdaki uyumlu/uyumsuz/örneklem sayılarını README'ye "Ajan doğrulaması" tablosu olarak yaz (mevzuat, madde, uyumlu, uyumsuz, örneklem, insan incelemesi toplamı).
+- [ ] **Step 7:** Uyumsuz maddelerin ajan notlarını oku. Açık bir ayrıştırma hatasıysa (ajan haklı) JSON'u düzelt, `--replace` ile yeniden yükle ve Step 4–6'yı o mevzuat için tekrarla; ajan hatalıysa JSON'a dokunma, README'ye not düş: bu maddeler uygulamada Yusuf'un incelemesine gider.
+- [ ] **Step 8:** Commit
 
 ```bash
 git add regulations/data
-git commit -m "data(mevzuat): 5 çekirdek SHGM mevzuatının ayrıştırılmış metni"
+git commit -m "data(mevzuat): 5 çekirdek SHGM mevzuatı ve bağımsız ajan doğrulaması"
 ```
 
 ---
@@ -2192,35 +2646,38 @@ select id, 'compliance_manager'::app_role from public.profiles where email = 'yo
 on conflict do nothing;
 ```
 
-3. Terminalde örnek ve çekirdek mevzuatı yükleyin:
+3. Terminalde örnek ve çekirdek mevzuatı yükleyin ve ajan kontrol sonuçlarını kaydedin:
 
 ```
 npm run import:regulation -- regulations/fixtures/ornek-talimat-rev0.json
-for f in regulations/data/shgm/*/*.json; do npm run import:regulation -- "$f"; done
+npm run record:ai-check -- regulations/fixtures/ornek-talimat-rev0.ai-check.json
+for f in regulations/data/shgm/*/*.json; do case "$f" in *.ai-check.json) ;; *) npm run import:regulation -- "$f";; esac; done
+for f in regulations/data/shgm/*/*.ai-check.json; do npm run record:ai-check -- "$f"; done
 ```
 
 ## Senaryolar
 
 | # | Senaryo | Beklenen | Sonuç (Geçti/Kaldı) | Not | Kanıt |
 |---|---|---|---|---|---|
-| 1 | Yönetici olarak üst menüden **Mevzuat** | 6 satır (SHT-ORNEK + 5 çekirdek), hepsi Taslak; Bekliyor = Madde sayısı | | | |
-| 2 | SHT-ORNEK satırına tıkla | 4 madde; `Madde 2(1)` girintili; "Yürürlüğe al" pasif | | | |
-| 3 | Bir maddeyi gerekçesiz **Reddet** | "Ret için gerekçe yazın." | | | |
-| 4 | Madde 3'ü gerekçeyle reddet, diğer üçünü **Doğrula** | Sayaçlar: Doğrulandı 3, Bekliyor 0, Reddedildi 1 | | | |
-| 5 | SQL Editor: `select ref, verification, verified_by = (select id from profiles where email='yonetici@ornek.local') as ben, verified_at is not null from requirements r join regulation_revisions v on v.id = r.revision_id join regulations g on g.id = v.regulation_id where g.code = 'SHT-ORNEK' order by sort_order;` | Doğrulanan/reddedilen satırlarda `ben = true`, zaman dolu | | | |
-| 6 | SQL Editor: `update requirements set verification = 'verified' where verification = 'unverified';` | "Madde yalnızca oturum açmış bir kişi tarafından doğrulanabilir" hatası | | | |
+| 1 | Yönetici olarak üst menüden **Mevzuat** | 6 satır (SHT-ORNEK + 5 çekirdek), hepsi Taslak; "Ajan bekliyor" 0; "İnceleme bekliyor" README'deki ajan doğrulaması tablosuyla aynı | | | |
+| 2 | SHT-ORNEK satırına tıkla | 4 madde; `Madde 2(1)` girintili; Madde 3 "Ajan: uyumsuz" ve ajan notu görünür; İnceleme bekliyor 4; "Yürürlüğe al" pasif | | | |
+| 3 | SQL Editor: `update requirements set verification = 'verified' where verification = 'unverified';` | "Madde yalnızca oturum açmış bir kişi tarafından doğrulanabilir" hatası | | | |
+| 4 | Madde 3'ü gerekçesiz **Reddet** | "Ret için gerekçe yazın." | | | |
+| 5 | Madde 3'ü gerekçeyle reddet, diğer üçünü **Doğrula** | Sayaçlar: İnceleme bekliyor 0, Kabul edildi 3, Reddedildi 1 | | | |
+| 6 | SQL Editor: `select ref, ai_check, needs_human_review, verification, verified_by = (select id from profiles where email='yonetici@ornek.local') as ben from requirements r join regulation_revisions v on v.id = r.revision_id join regulations g on g.id = v.regulation_id where g.code = 'SHT-ORNEK' order by sort_order;` | Ajan sonuçları dosyayla aynı; incelenen satırlarda `ben = true` | | | |
 | 7 | Madde 1 için uygulanabilirlik "Uygulanmaz", gerekçesiz Kaydet | "Uygulanmaz kararı için gerekçe yazın." | | | |
 | 8 | Gerekçe yazıp kaydet; Madde 2'yi "Uygulanır" yap | Rozetler değişir; listede Uygulanır 1 | | | |
 | 9 | **Yürürlüğe al** | Durum "Yürürlükte"; doğrulama düğmeleri kaybolur; uygulanabilirlik formu kalır | | | |
 | 10 | SQL Editor: `update requirements set body = 'x' where ref = 'Madde 1' and revision_id = (select id from regulation_revisions where label = 'Rev.0' and regulation_id = (select id from regulations where code = 'SHT-ORNEK'));` | "Yürürlükteki veya eski revizyonun madde metni değiştirilemez" | | | |
 | 11 | Terminal: `npm run import:regulation -- regulations/fixtures/ornek-talimat-rev1.json` | "4 madde yüklendi: 1 yeni, 1 değişmiş, 2 aynı"; "bulunmayan maddeler: Madde 3" | | | |
-| 12 | Rev.1 sayfası | Rozetler: Madde 1 Aynı, Madde 2 Değişti, Madde 2(1) Aynı, Madde 4 Yeni | | | |
-| 13 | Rev.1'in tüm maddelerini doğrula, **Yürürlüğe al** | Mevzuat listesinde SHT-ORNEK Rev.1 (Yürürlükte); Rev.0 listede yok | | | |
-| 14 | **Görevlerim** | "SHT-ORNEK Rev.1 yürürlüğe alındı: …" işi, vade = Rev.1 yürürlük tarihi veya bugün + 14 (hangisi geç ise) | | | |
-| 15 | Rev.1 sayfasında **İncelemeyi tamamla** | Düğme kaybolur; Görevlerim'den iş düşer | | | |
-| 16 | Pilot olarak (gizli pencere) **Mevzuat** | Liste ve maddeler görünür; hiçbir düzenleme düğmesi/formu yok | | | |
-| 17 | Pilot olarak **Çıkış** | /login sayfasına döner; /mevzuat adresi tekrar /login'e yönlendirir | | | |
-| 18 | 5 çekirdek mevzuatın her birinde 5 rastgele maddeyi Dropbox'taki kaynakla karşılaştır | Metin birebir; eksik/fazla madde yok (`regulations/data/README.md` kontrol notuyla tutarlı) | | | |
+| 12 | Rev.1 sayfası | Rozetler: Madde 1 Aynı, Madde 2 Değişti, Madde 2(1) Aynı, Madde 4 Yeni; "Ajan bekliyor 4"; "Yürürlüğe al" pasif | | | |
+| 13 | Terminal: `npm run record:ai-check -- regulations/fixtures/ornek-talimat-rev1.ai-check.json` | "4 uyumlu, 0 uyumsuz; örneklem 3"; sayfada İnceleme bekliyor 3 | | | |
+| 14 | Örneklemdeki 3 maddeyi doğrula, **Yürürlüğe al** | Örneklem dışındaki madde doğrulanmadan kabul sayılır; listede SHT-ORNEK Rev.1 (Yürürlükte), Rev.0 listede yok | | | |
+| 15 | **Görevlerim** | "SHT-ORNEK Rev.1 yürürlüğe alındı: …" işi; vade = Rev.1 yürürlük tarihi veya bugün + 14 (hangisi geç ise) | | | |
+| 16 | Rev.1 sayfasında **İncelemeyi tamamla** | Düğme kaybolur; Görevlerim'den iş düşer | | | |
+| 17 | Pilot olarak (gizli pencere) **Mevzuat** | Liste ve maddeler görünür; hiçbir düzenleme düğmesi/formu yok | | | |
+| 18 | Pilot olarak **Çıkış** | /login sayfasına döner; /mevzuat adresi tekrar /login'e yönlendirir | | | |
+| 19 | Çekirdek mevzuatın her birinde "İnceleme bekliyor" filtresindeki maddeleri Dropbox kaynağıyla karşılaştırıp doğrula/reddet, sonra **Yürürlüğe al** | 5 çekirdek mevzuat Yürürlükte; ret gerekçeleri kayıtlı | | | |
 
 **Temizlik (yerel):** `npx supabase db reset`.
 
@@ -2241,18 +2698,21 @@ Ayrıştırılmış mevzuat `regulations/data/<otorite>/<kod>/<revizyon>.json` d
 npm run validate:regulations -- regulations/data          # tüm dosyaları doğrula
 npm run import:regulation -- <dosya.json>                 # taslak revizyon olarak yükle
 npm run import:regulation -- <dosya.json> --replace       # taslağı yeniden yükle
+npm run record:ai-check -- <dosya.ai-check.json>          # doğrulama ajanının sonuçlarını kaydet
 ```
 
-İş akışı: içe aktarılan her madde **doğrulanmamış** başlar. Uyum yöneticisi (veya admin / sorumlu müdür)
-Mevzuat ekranında maddeleri doğrular veya gerekçeyle reddeder, uygulanabilirliği belirler ve revizyonu yürürlüğe alır.
-Yeni revizyon yürürlüğe girince önceki revizyon "eski" olur ve uyum yöneticisine gözden geçirme işi açılır.
-Yürürlüğe alınmış revizyonun metni değiştirilemez.
+İş akışı: içe aktarılan her madde **ajan bekliyor** durumunda başlar. Bağımsız bir doğrulama ajanı her maddeyi
+kaynak metinle karşılaştırır ve sonucu `record:ai-check` ile kaydedilir. Uyumsuz bulunan maddeler ve uyumlu
+maddelerden %10'luk örneklem (revizyon başına en az 3) **inceleme bekliyor** olarak işaretlenir. Uyum yöneticisi
+(veya admin / sorumlu müdür) Mevzuat ekranında yalnızca bunları doğrular veya gerekçeyle reddeder, uygulanabilirliği
+belirler ve revizyonu tek onayla yürürlüğe alır. Yeni revizyon yürürlüğe girince önceki revizyon "eski" olur ve uyum
+yöneticisine gözden geçirme işi açılır. Yürürlüğe alınmış revizyonun metni değiştirilemez.
 ````
 
 - [ ] **Step 3: Tam doğrulama**
 
 Run: `npx supabase db reset && npm run test:db && npm test && npx next typegen && npx tsc --noEmit && npm run build`
-Expected: 10 pgTAP dosyası PASS; Vitest 44 test PASS; tsc ve build hatasız.
+Expected: 10 pgTAP dosyası PASS; Vitest 52 test PASS; tsc ve build hatasız.
 
 - [ ] **Step 4: Commit**
 
