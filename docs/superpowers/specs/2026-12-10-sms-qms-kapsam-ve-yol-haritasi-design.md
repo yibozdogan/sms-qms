@@ -49,7 +49,7 @@ Seçim gerekçesi: Faz 2 ve ürünleşme yolu açık kalır; Prism/Centrik/Safej
 - **Faz 1a çekirdek mevzuat:** SHY-SMS, SHT-SMS, SHT-UYUMLULUK İZLEME, SHY-6A (konsolide, son değ. RG 26.07.2024), SHT-OPS (22.09.2026 değişikliğiyle).
 - **Faz 1b ek mevzuat:** SHT-DENETİM, SHT-FTL-HG, SHT-18, SHT-APAM, SHY OLAY.
 - **Kapsam dışı (CAMO alanı):** SHY-CA, SHT-CAM, UED genelgeleri.
-- Madde ayrıştırma Claude ile yapılır, her madde Yusuf veya Compliance Manager tarafından doğrulanır.
+- Madde ayrıştırma Claude ile yapılır. Bağımsız bir doğrulama ajanı her maddeyi kaynak metinle karşılaştırır; uyumsuzlar ve uyumlu maddelerden %10'luk örneklem (revizyon başına en az 3) Yusuf veya Compliance Manager tarafından incelenir. Revizyonu yürürlüğe almak insan onayıdır.
 
 ### 3.3 Documentation
 - El kitapları (OM-A/B/C/D, SMM, CMM ve diğerleri) Word/PDF olarak yüklenir. Faz 1'de uygulama içi içerik editörü yoktur.
@@ -141,7 +141,7 @@ Takvimin asıl belirleyicileri kod yazımı değil; Yusuf'un onayları, mevzuat 
 | Tek kişiye bağımlılık | Kod GitHub'da, dokümante ve testli |
 | **KVKK / veri yeri (açık karar)** | AB'de barındırma için yurt dışı aktarım şartları değerlendirilecek; gerekirse Türkiye'de barındırma seçeneği açık tutulur. Hafta 1 bitmeden karar verilmeli. |
 | SHGM'nin yazılımı kabulü | UAT kayıtları ve değişmez audit log denetim öncesi sunulur |
-| Mevzuat ayrıştırma hataları | Her madde insan onayından geçmeden "doğrulandı" sayılmaz |
+| Mevzuat ayrıştırma hataları | Her madde bağımsız ajanla kaynağa karşı kontrol edilir; uyumsuzlar + örneklem insan incelemesinden geçer; yürürlüğe alma insan onayıdır |
 
 ## 8. Sonraki adım
 Bu doküman onaylandıktan sonra Faz 1a için ayrıntılı uygulama planı (writing-plans) hazırlanacak. Her modül kendi plan ve geliştirme döngüsüyle ilerleyecek.

@@ -54,6 +54,35 @@ npx next typegen && npx tsc --noEmit
 npm run build
 ```
 
+## Mevzuat (gereklilik kütüphanesi)
+
+Ayrıştırılmış mevzuat `regulations/data/<otorite>/<kod>/<revizyon>.json` dosyalarındadır (ör. `regulations/data/shgm/shy-6a/konsolide-26-07-2024.json`). Biçim ve kurallar: `src/lib/regulations/file.ts`, ayrıştırma notları ve ajan doğrulama sonuçları: `regulations/data/README.md`. Bu sürümde 4 çekirdek SHGM mevzuatı (SHY-SMS, SHT-SMS, SHT-UYUMLULUK İZLEME, SHY-6A; 217 madde) yüklüdür; SHT-OPS ayrı bir adımda eklenecektir. Veriler `regulations/tools/` altındaki betiklerle (`parse.py`, `build.py`) kaynak belgelerden üretilmiş, doğrulama ajanı talimatı örneği aynı klasördedir.
+
+```bash
+npm run validate:regulations -- regulations/data          # tüm dosyaları doğrula
+npm run import:regulation -- <dosya.json>                 # taslak revizyon olarak yükle
+npm run import:regulation -- <dosya.json> --replace       # taslağı yeniden yükle
+npm run stamp:ai-check -- <dosya.ai-check.json> <mevzuat.json>  # kontrol dosyasını metnin parmak iziyle damgala
+npm run record:ai-check -- <dosya.ai-check.json>          # doğrulama ajanının sonuçlarını kaydet
+```
+
+Tüm çekirdek mevzuatı yerel veritabanına yüklemek için:
+
+```bash
+for f in regulations/data/shgm/*/*.json; do case "$f" in *.ai-check.json) ;; *) npm run import:regulation -- "$f";; esac; done
+for f in regulations/data/shgm/*/*.ai-check.json; do npm run record:ai-check -- "$f"; done
+```
+
+İş akışı: içe aktarılan her madde **ajan bekliyor** durumunda başlar. Bağımsız bir doğrulama ajanı her maddeyi
+kaynak metinle karşılaştırır; ajan dosyayı yazınca `stamp:ai-check` kontrol dosyasına baktığı metnin `content_sha256`
+parmak izini ekler ve sonuç `record:ai-check` ile kaydedilir (parmak izi veritabanındaki metinle uyuşmazsa kayıt reddedilir). Uyumsuz bulunan maddeler ve uyumlu
+maddelerden %10'luk örneklem (revizyon başına en az 3) **inceleme bekliyor** olarak işaretlenir. Uyum yöneticisi
+(veya admin / sorumlu müdür) Mevzuat ekranında yalnızca bunları doğrular veya gerekçeyle reddeder, uygulanabilirliği
+belirler ve revizyonu tek onayla yürürlüğe alır (ajan kontrolü veya inceleme bekleyen madde varken ya da hiç kabul
+edilmiş madde yokken "Yürürlüğe al" pasiftir). Yeni revizyon yürürlüğe girince önceki revizyon "eski" olur ve uyum
+yöneticisine gözden geçirme işi açılır. Yürürlüğe alınmış revizyonun metni değiştirilemez.
+Elle uygulama senaryoları: `docs/uat/plan2-gereklilik-kutuphanesi-uat.md`.
+
 ## Veritabanı kuralları (özet)
 
 - Her yeni iş tablosu `select public.enable_audit('public.<tablo>');` ile audit'e bağlanır;

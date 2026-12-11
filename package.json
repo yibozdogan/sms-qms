@@ -9,7 +9,11 @@
     "lint": "eslint",
     "test": "vitest run",
     "test:watch": "vitest",
-    "test:db": "supabase test db"
+    "test:db": "supabase test db",
+    "validate:regulations": "tsx scripts/validate-regulations.ts",
+    "import:regulation": "tsx --env-file=.env.local scripts/import-regulation.ts",
+    "stamp:ai-check": "tsx scripts/stamp-ai-check.ts",
+    "record:ai-check": "tsx --env-file=.env.local scripts/record-ai-check.ts"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",
@@ -27,6 +31,7 @@
     "eslint-config-next": "16.5.1",
     "supabase": "^3.6.0",
     "tailwindcss": "4.3.3",
+    "tsx": "^4.23.15",
     "typescript": "^5",
     "vitest": "^5.1.2"
   }

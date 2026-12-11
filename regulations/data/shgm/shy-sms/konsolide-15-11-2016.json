@@ -1,0 +1,105 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "SHY-SMS",
+    "title": "Sivil Havacılıkta Emniyet Yönetim Sistemi Yönetmeliği",
+    "kind": "yonetmelik",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "Konsolide 15.11.2016",
+    "published_on": "2016-11-15",
+    "effective_on": "2016-11-15",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.1_Yönetmelikler/10.1.5_Emniyet (SMS)/SHY-SMS Emniyet Yönetim Sistemi/SHY-SMS_Resmi_Gazete_16.112016.pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Amaç",
+      "body": "MADDE 1 – (1) Bu Yönetmeliğin amacı; sivil havacılık sektöründe emniyet yönetim\nsistemine ilişkin usul ve esasları düzenlemektir."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Kapsam",
+      "body": "MADDE 2 – (Değişik:RG-15/11/2016-29889)\n(1) Bu Yönetmelik, 14/10/1983 tarihli ve 2920 sayılı Türk Sivil Havacılık Kanununa göre\nyetkilendirilen; hava seyrüsefer hizmet sağlayıcıları, havaalanı işletmecileri, terminal\nişletmecileri, hava taşıyıcılarına en az yolcu trafik, yük kontrol ve haberleşme ile ramp hizmeti\nveren yer hizmetleri kuruluşları, ikram üretim ve servis hizmeti veren yer hizmetleri kuruluşları,\nhava araçlarına hizmet veren akaryakıt kuruluşları, ticari hava taşıma işletmeleri, tip intibak\neğitim organizasyonları, uçuş eğitim organizasyonları, onaylı bakım kuruluşları, F bakım\nkuruluşları, hava aracı bakım eğitimi kuruluşları, onaylı havacılık tıp merkezleri ve tasarım ve\nüretim kuruluşlarını kapsar."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Dayanak",
+      "body": "MADDE 3 – (1) Bu Yönetmelik, 14/10/1983 tarihli ve 2920 sayılı Türk Sivil Havacılık\nKanunu ile 10/11/2005 tarihli ve 5431 sayılı Sivil Havacılık Genel Müdürlüğü Teşkilat ve\nGörevleri Hakkında Kanuna dayanılarak hazırlanmıştır."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Tanımlar ve kısaltmalar",
+      "body": "Tanımlar ve kısaltmalar"
+    },
+    {
+      "ref": "Madde 4(1)",
+      "parent_ref": "Madde 4",
+      "body": "(1) Bu Yönetmelikte geçen;\na) Adil kültür: Emniyet kültürü ile değişmeli olarak kullanılan, insanların emniyetle ilgili\nbilgileri güven içinde paylaşabildikleri ve paylaşmak için teşvik edildikleri ve\nödüllendirildikleri, kabul edilebilir ve edilemez davranışlar arasındaki ilkesel ayrımın bilinir\nhale getirildiği, emniyetli düşünmeyi, sorgulamayı, rehavete karşı direnci, kişisel sorumluluğu\nve kurum içi otokontrolü kapsayan bir yaklaşımı,\nb) Emniyet: Kabul edilemez risk hasarının giderilmesi amacıyla gerekli önlemlerin\nalınmasını,\nc) Emniyet güvencesi: Kabul edilebilir veya tolere edilebilir emniyet düzeyine\nulaşabilmek için bir ürün, hizmet, organizasyon ya da sisteme yeterli güveni sağlayacak tüm\nplanlı ve sistematik faaliyetleri,\nç) Emniyet kültürü: Temel öğeler olarak öğrenmenin, bilgilenmenin, raporlamanın teşvik\nedilmesinin, uyumlu ve adil olunmasının operasyonel emniyeti sağlayacağını ve geliştireceğini\nkabul eden davranış biçimini,\nd) Emniyet politikası: Kabul edilebilir veya tolere edilebilir emniyetin başarılması için\norganizasyonun temel yaklaşımının ifadesini,\ne) Emniyet risk yönetimi: Risklerin tanımlanarak, analizlerin yapılması, bertaraf edilmesi\nveya kabul edilebilir bir seviyeye getirilmesini sağlayan yönetim sistemini,\nf) Emniyet teşviki: Organizasyon içerisinde gerekli eğitim ve öğretim desteği ile etkin\niletişim kanalları vasıtasıyla tüm personelin emniyet yönetim sistemine katılımını artırıcı\nmetotları,\n\ng) Emniyet yöneticisi: Organizasyon içerisinde operasyonel bağımsızlığı bulunan, üst\nyönetici pozisyonunda gerekli derecede emniyet konularında otorite sağlayan ve direkt olarak\nsorumlu müdüre bağlı yöneticiyi,\nğ) Emniyet yönetim sistemi: Kabul edilebilir veya tolere edilebilir emniyetin sağlanması\namacıyla organizasyon tarafından yerine getirilen, emniyet yönetim faaliyetleri olarak\ntanımlanan sistematik ve kesin yaklaşımı,\nh) ESARR: Avrupa Hava Seyrüsefer Emniyeti Teşkilatının emniyet düzenleme\ngerekliliklerini,\nı) EUROCONTROL: Avrupa Hava Seyrüsefer Emniyeti Teşkilatını,\ni) Genel Müdür: Sivil Havacılık Genel Müdürünü,\nj) Genel Müdürlük: Sivil Havacılık Genel Müdürlüğünü,\nk) ICAO: Uluslararası Sivil Havacılık Örgütünü,\nl) (Değişik:RG-15/11/2016-29889) İşletme: Türk Sivil Havacılık Kanununa göre\nyetkilendirilen; hava seyrüsefer hizmet sağlayıcıları, havaalanı işletmecileri, terminal\nişletmecileri, hava taşıyıcılarına en az yolcu trafik, yük kontrol ve haberleşme ile ramp hizmeti\nveren yer hizmetleri kuruluşları, ikram üretim ve servis hizmeti veren yer hizmetleri kuruluşları,\nhava araçlarına hizmet veren akaryakıt kuruluşları, ticari hava taşıma işletmeleri, tip intibak\neğitim organizasyonları, uçuş eğitim organizasyonları, onaylı bakım kuruluşları, F bakım\nkuruluşları, hava aracı bakım eğitimi kuruluşları, onaylı havacılık tıp merkezleri ve tasarım ve\nüretim kuruluşlarını,\nm) Risk: İnsanların, donanımın ya da yapıların zarar görmesi, kaynakların\nkaybedilmesine neden olma ya da daha önceden tanımlanmış bir işlevin yerine getirilmesini\nengelleme ihtimalinin olasılık ve etkinin derecesi olarak ölçülmesini,\nn) SMS: Emniyet yönetim sistemini,\no) Tehlike: İnsanların, donanımın ya da yapıların zarar görmesi, kaynakların\nkaybedilmesine neden olma ya da daha önceden tanımlanmış bir işlevin yerine getirilmesini\nengelleme potansiyeline sahip durum, nesne ya da faaliyeti,\nifade eder."
+    },
+    {
+      "ref": "Madde 4(2)",
+      "parent_ref": "Madde 4",
+      "body": "(2) Bu Yönetmelikte yer almayan tanımlar için, ICAO Doküman 9859 ve\nEUROCONTROL ESARR-3’ün son revizyonunda, bunlarda olmaması halinde ilgili mevzuat\nhükümlerinde ve Türkiye’nin üyesi bulunduğu uluslararası sivil havacılık kuruluşları tarafından\nyayımlanan diğer dokümanlarda belirtilen tanımlar esas alınır."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "Emniyet yönetim sistemi",
+      "body": "MADDE 5 – (1) İşletmeler bu Yönetmelik hükümlerine göre emniyet yönetim sistemini\nkurar.\n(2) Emniyet yönetim sistemi ile işletmeler tarafından kabul edilebilir operasyonel emniyet\nseviyesinde faaliyet gösterilmesi ve buna uygun emniyet kültürü ile adil kültürün oluşturulması\nsağlanır.\n(3) Emniyet yönetim sistemi; gerekli organizasyonel yapıları, sorumlulukları, emniyet\npolitikaları ve prosedürlerini de kapsayacak biçimde, emniyetin koordineli ve sağlıklı bir\nşekilde yürütülmesini temin etmek için tüm unsurları ile uyumlu ve organize bir şekilde\nişletmeler tarafından tesis edilir.\n(4) Emniyet yönetim sistemi, emniyeti koordineli bir şekilde idare etmek için tüm\norganizasyon gerekliliklerini karşılayabilecek bir yapıda kurulur.\n\n(5) Emniyet yönetim sistemi, doğmuş veya doğabilecek tehlikeleri ve risk unsurlarını\nbelirleyerek, söz konusu tehlikeleri ve riskleri bertaraf eden veya asgari düzeye indirgeyen\noperasyonel risk yönetim sistemi olarak kullanılır."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "Emniyet yönetim sistemi bileşenleri",
+      "body": "MADDE 6 – (1) İşletmeler tarafından oluşturulacak olan emniyet yönetim sistemi, ICAO\nDoküman 9859’a göre aşağıda tanımlanan dört ana bileşeni ihtiva eder:\na) Emniyet politikaları ve hedefleri.\nb) Emniyet risk yönetimi.\nc) Emniyet güvencesi.\nç) Emniyet teşviki.\n(2) Emniyet yönetim sistemi kurmakla yükümlü işletmeler, SMS kapsamını yürütmekte\noldukları faaliyetlerin karmaşıklığına ve büyüklüğüne, türüne ve karşılaşabilecekleri\ntehlikelere, risklere ve organizasyonlarının ölçeğine uygun şekilde oluşturur."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "Emniyet politikaları ve hedefleri",
+      "body": "MADDE 7 – (1) İşletmeler, emniyet yönetim sistemine yönelik emniyet politikalarını ve\nhedeflerini belirler. Emniyet politikaları ve hedefleri aşağıdakileri kapsar.\na) Yönetimin taahhüdü ve sorumluluğu.\nb) Yönetici personelin emniyet sorumlulukları.\nc) Emniyet yöneticisinin atanması.\nç) SMS uygulama planı.\nd) Acil durum eylem planının koordinasyonu.\ne) Dokümantasyon."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "Emniyet risk yönetimi",
+      "body": "MADDE 8 – (1) Emniyet yönetim sistemi içerisinde işletmeler, emniyet risk yönetimine\nilişkin olarak aşağıdaki süreçleri belirler.\na) Tehlike ve risk belirleme süreçleri.\nb) Risk değerlendirme, kontrol ve azaltma süreçleri."
+    },
+    {
+      "ref": "Madde 9",
+      "heading": "Emniyet güvencesi",
+      "body": "MADDE 9 – (1) Emniyet yönetim sistemi içerisinde işletmeler, emniyet güvencesine\nilişkin olarak aşağıdaki gereklilikleri belirler.\na) Emniyet standartlarının belirlenmesi ve tanımlanması.\nb) Emniyet performansının izlenmesi, ölçülmesi, iyileştirilmesi ve takibi.\nc) Değişiklik yönetimi.\nç) SMS’nin sürekli iyileştirilmesi."
+    },
+    {
+      "ref": "Madde 10",
+      "heading": "Emniyet teşviki",
+      "body": "MADDE 10 – (1) Emniyet yönetim sistemi içerisinde işletmeler, emniyet teşvikine\nilişkin olarak aşağıdaki gereklilikleri sağlar.\na) Eğitim ve öğretim.\nb) Emniyet iletişimi."
+    },
+    {
+      "ref": "Madde 11",
+      "heading": "Küçük işletmeler",
+      "body": "MADDE 11 – (1) Yirmi ve daha az personelin çalıştığı küçük ölçekli işletmeler; işletme\nfaaliyetleri, gereksinimleri ve organizasyon yapılarına uygun şekilde emniyet yönetim sistemi\nkurar."
+    },
+    {
+      "ref": "Madde 12",
+      "heading": "Sorumluluk",
+      "body": "MADDE 12 – (1) Bu Yönetmelikte yer alan kuralların yerine getirilerek uçuş emniyet\nyönetim sisteminin kurulmasından ve uygulanmasından işletmeler ve işletmelerde görevli tüm\npersonel sorumludur."
+    },
+    {
+      "ref": "Madde 13",
+      "heading": "İdari yaptırımlar",
+      "body": "MADDE 13 – (1) Bu Yönetmelikte belirtilen kurallara uymayan işletmelere ve ilgili\npersonele Türk Sivil Havacılık Kanununda yer alan idari yaptırımlar ile ilgili diğer mevzuatta\nyer alan idari yaptırımlar uygulanır."
+    },
+    {
+      "ref": "Madde 14",
+      "heading": "Yürürlük",
+      "body": "MADDE 14 – (1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer."
+    },
+    {
+      "ref": "Madde 15",
+      "heading": "Yürütme",
+      "body": "MADDE 15 – (1) Bu Yönetmelik hükümlerini Sivil Havacılık Genel Müdürü yürütür."
+    }
+  ]
+}
