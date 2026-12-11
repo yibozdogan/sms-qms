@@ -1,0 +1,97 @@
+begin;
+select plan(18);
+
+-- Eklentilere ait (ör. pgTAP) fonksiyonlar hariç, public şemasındaki uygulama fonksiyonları.
+create temporary view app_functions as
+select p.oid, p.proname
+from pg_catalog.pg_proc p
+where p.pronamespace = 'public'::regnamespace
+  and not exists (
+    select 1 from pg_catalog.pg_depend dep
+    where dep.classid = 'pg_catalog.pg_proc'::regclass and dep.objid = p.oid and dep.deptype = 'e'
+  );
+
+create temporary view app_relations as
+select c.oid, c.relname
+from pg_catalog.pg_class c
+where c.relnamespace = 'public'::regnamespace and c.relkind in ('r', 'p', 'v', 'm', 'f');
+
+select is(
+  (select array_agg(relname::text order by relname) from app_relations
+    where has_table_privilege('anon', oid, 'TRIGGER') or has_table_privilege('authenticated', oid, 'TRIGGER')),
+  null, 'anon ve authenticated hiçbir public tabloda TRIGGER yetkisine sahip değil'
+);
+select is(
+  (select array_agg(relname::text order by relname) from app_relations
+    where has_table_privilege('anon', oid, 'TRUNCATE') or has_table_privilege('authenticated', oid, 'TRUNCATE')),
+  null, 'anon ve authenticated hiçbir public tabloyu TRUNCATE edemez'
+);
+select is(
+  (select array_agg(relname::text order by relname) from app_relations
+    where current_setting('server_version_num')::int >= 170000
+      and (has_table_privilege('anon', oid, 'MAINTAIN') or has_table_privilege('authenticated', oid, 'MAINTAIN'))),
+  null, 'anon ve authenticated hiçbir public tabloda MAINTAIN yetkisine sahip değil (PG17+; eski sürümde geçerli değil)'
+);
+select is(
+  (select array_agg(relname::text order by relname) from app_relations
+    where has_table_privilege('anon', oid, 'REFERENCES') or has_table_privilege('authenticated', oid, 'REFERENCES')),
+  null, 'anon ve authenticated hiçbir public tabloda REFERENCES yetkisine sahip değil'
+);
+select is(
+  (select array_agg(relname::text order by relname) from app_relations
+    where has_table_privilege('anon', oid, 'SELECT, INSERT, UPDATE, DELETE')),
+  null, 'anon hiçbir public tablo/görünüme erişemez'
+);
+select is(
+  (select array_agg(proname::text order by proname) from app_functions
+    where has_function_privilege('anon', oid, 'EXECUTE')),
+  null, 'anon hiçbir public fonksiyonu çalıştıramaz'
+);
+select is(
+  (select array_agg(distinct proname::text order by proname::text) from app_functions
+    where has_function_privilege('authenticated', oid, 'EXECUTE')),
+  array['has_role', 'is_aal2', 'is_active_user', 'is_manager', 'my_due_counts'],
+  'authenticated yalnızca izinli yardımcı fonksiyonları çalıştırabilir'
+);
+select is(
+  (select array_agg(proname::text order by proname) from app_functions
+    where has_function_privilege('service_role', oid, 'EXECUTE')
+      and proname in ('enable_audit', 'enable_server_timestamps', 'set_server_timestamps', 'audit_trigger',
+                      'audit_log_immutable', 'audit_log_insert_guard', 'due_items_completion',
+                      'due_items_insert_guard', 'due_items_owner_guard', 'handle_new_user')),
+  null, 'service_role şema/tetikleyici fonksiyonlarını çalıştıramaz'
+);
+
+-- Varsayılan ayrıcalıklar: migration ile sonradan eklenen tablo/fonksiyon da aynı tabana uyar.
+create table public.zz_priv_probe (id int);
+create function public.zz_priv_probe_fn() returns int language sql as $$ select 1 $$;
+select is(has_table_privilege('authenticated', 'public.zz_priv_probe', 'TRIGGER'), false, 'yeni tabloda authenticated TRIGGER yetkisi almaz');
+select is(has_table_privilege('authenticated', 'public.zz_priv_probe', 'TRUNCATE'), false, 'yeni tabloda authenticated TRUNCATE yetkisi almaz');
+select is(has_table_privilege('anon', 'public.zz_priv_probe', 'SELECT'), false, 'yeni tabloda anon SELECT yetkisi almaz');
+select is(has_function_privilege('anon', 'public.zz_priv_probe_fn()', 'EXECUTE'), false, 'yeni fonksiyonu anon çalıştıramaz');
+
+set local role anon;
+select throws_ok($$ select public.enable_audit('public.profiles') $$, '42501', null, 'anon enable_audit çağıramaz');
+select throws_ok($$ select public.enable_server_timestamps('public.profiles') $$, '42501', null, 'anon enable_server_timestamps çağıramaz');
+reset role;
+
+set local role authenticated;
+select set_config('request.jwt.claims', '{"sub":"22222222-2222-2222-2222-222222222222","aal":"aal2"}', true);
+select throws_ok($$ select public.enable_audit('public.profiles') $$, '42501', null, 'authenticated enable_audit çağıramaz');
+select throws_ok($$ select public.enable_server_timestamps('public.profiles') $$, '42501', null, 'authenticated enable_server_timestamps çağıramaz');
+select throws_ok(
+  $$ create trigger zz_evil before update on public.profiles for each row execute function public.set_server_timestamps() $$,
+  '42501', null, 'authenticated public tablolara tetikleyici ekleyemez'
+);
+reset role;
+
+-- enable_server_timestamps idempotenttir ve tırnaklanmış adla tek tetikleyici bırakır.
+do $$ begin perform public.enable_server_timestamps('public.profiles'); end $$;
+select is(
+  (select count(*)::int from pg_catalog.pg_trigger
+    where tgrelid = 'public.profiles'::regclass and tgname = 'ts_profiles' and not tgisinternal),
+  1, 'enable_server_timestamps tekrar çağrıldığında tetikleyiciyi çoğaltmaz'
+);
+
+select * from finish();
+rollback;
