@@ -17,4 +17,13 @@ describe("mfaGate", () => {
   it("aal2 oturum her sayfayı görebilir", () => {
     expect(mfaGate({ path: "/tasks", hasUser: true, currentLevel: "aal2" })).toBe("allow");
   });
+  it("aal2 oturum giriş sayfasına giderse ana sayfaya yönlendirilir", () => {
+    expect(mfaGate({ path: "/login", hasUser: true, currentLevel: "aal2" })).toBe("home");
+  });
+  it("aal2 oturum MFA sayfasına giderse ana sayfaya yönlendirilir", () => {
+    expect(mfaGate({ path: "/mfa", hasUser: true, currentLevel: "aal2" })).toBe("home");
+  });
+  it("aal1 oturum giriş sayfasını görebilir", () => {
+    expect(mfaGate({ path: "/login", hasUser: true, currentLevel: "aal1" })).toBe("allow");
+  });
 });

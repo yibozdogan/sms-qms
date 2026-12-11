@@ -25,10 +25,13 @@ export async function proxy(request: NextRequest) {
   if (decision === "allow") return response;
 
   const url = request.nextUrl.clone();
-  url.pathname = decision === "login" ? "/login" : "/mfa";
-  return NextResponse.redirect(url);
+  url.pathname = decision === "login" ? "/login" : decision === "mfa" ? "/mfa" : "/tasks";
+  url.search = "";
+  const redirect = NextResponse.redirect(url);
+  response.cookies.getAll().forEach((c) => redirect.cookies.set(c));
+  return redirect;
 }
 
 export const config = {
-  matcher: ["/((?!_next/static|_next/image|favicon.ico|api/cron).*)"],
+  matcher: ["/((?!_next/static|_next/image|favicon.ico|api/cron/).*)"],
 };
