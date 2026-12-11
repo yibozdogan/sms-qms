@@ -59,7 +59,7 @@ select is(
       and proname in ('enable_audit', 'enable_server_timestamps', 'set_server_timestamps', 'audit_trigger',
                       'audit_log_immutable', 'audit_log_insert_guard', 'due_items_completion',
                       'due_items_insert_guard', 'due_items_owner_guard', 'handle_new_user',
-                      'requirements_guard', 'requirements_delete_guard', 'regulation_revisions_guard')),
+                      'requirements_guard', 'requirements_delete_guard', 'regulation_revisions_guard', 'regulation_revision_activated')),
   null, 'service_role şema/tetikleyici fonksiyonlarını çalıştıramaz'
 );
 
