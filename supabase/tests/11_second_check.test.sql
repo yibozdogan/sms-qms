@@ -1,5 +1,5 @@
 begin;
-select plan(19);
+select plan(21);
 set local timezone = 'Europe/Istanbul';
 
 insert into auth.users (id, email) values
@@ -71,6 +71,13 @@ update public.requirements set ai_check = 'match', ai_check_note = null where id
 update public.requirements set body = 'İki (değişti)' where id = 'e3000000-0000-0000-0000-000000000002';
 select ok((select second_check is null and second_checked_at is null and not needs_human_review and ai_check = 'pending'
   from public.requirements where id = 'e3000000-0000-0000-0000-000000000002'), 'metin değişince ikinci kontrol sıfırlanır');
+
+-- Birinci ajan uyumsuz dediyse ikinci ajanın 'uyumlu' sonucu incelemeyi kapatmaz.
+update public.requirements set second_check = 'match', second_checker = 'ajan-2' where id = 'e3000000-0000-0000-0000-000000000003';
+select ok((select needs_human_review and verification = 'unverified' and not (ai_check = 'match' and second_check is not distinct from 'match')
+  from public.requirements where id = 'e3000000-0000-0000-0000-000000000003'), 'ilk ajan uyumsuzsa ikinci ajan uyumlu olsa da inceleme açık kalır');
+select cmp_ok((select review_open::int from public.regulation_revision_stats where revision_id = 'd3000000-0000-0000-0000-000000000001'),
+  '>=', 1, 'ilk ajan uyumsuzluğu review_open sayısında kalır');
 
 -- Etkinleştirme: örneklem satırları iki ajanca uyumlu, insan doğrulaması yok.
 update public.requirements set ai_check = 'match', ai_checker = 'ajan-1', needs_human_review = true where id = 'e3000000-0000-0000-0000-000000000002';

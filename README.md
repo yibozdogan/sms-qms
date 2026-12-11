@@ -70,7 +70,7 @@ npm run record:second-check -- <dosya.second-check.json>  # örneklemin ikinci a
 Tüm çekirdek mevzuatı yerel veritabanına yüklemek için:
 
 ```bash
-for f in regulations/data/shgm/*/*.json; do case "$f" in *.ai-check.json) ;; *) npm run import:regulation -- "$f";; esac; done
+for f in regulations/data/shgm/*/*.json; do case "$f" in *.ai-check.json|*.second-check.json) ;; *) npm run import:regulation -- "$f";; esac; done
 for f in regulations/data/shgm/*/*.ai-check.json; do npm run record:ai-check -- "$f"; done
 for f in regulations/data/shgm/*/*.second-check.json; do npm run record:second-check -- "$f"; done
 ```
