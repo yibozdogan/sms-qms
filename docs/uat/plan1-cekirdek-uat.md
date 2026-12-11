@@ -26,9 +26,10 @@ update public.profiles set active = true, full_name = 'Pilot Test',
        manager_id = (select id from public.profiles where email = 'yonetici@ornek.local')
  where email = 'pilot@ornek.local';
 insert into public.user_roles (user_id, role)
-select id, 'safety_manager' from public.profiles where email = 'yonetici@ornek.local'
+select id, 'safety_manager'::app_role from public.profiles where email = 'yonetici@ornek.local'
 union all
-select id, 'flight_crew' from public.profiles where email = 'pilot@ornek.local';
+select id, 'flight_crew'::app_role from public.profiles where email = 'pilot@ornek.local'
+on conflict do nothing;
 ```
 
 4. Test işlerini oluşturun (Plan 2+ iş ekranları gelene kadar hazırlık adımıdır):
