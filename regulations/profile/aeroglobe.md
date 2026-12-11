@@ -1,6 +1,6 @@
 # Aeroglobe operasyon profili
 
-**Sürüm:** 2 (11.12.2026) — Yusuf teyitleri: işletme adı, kabin görevlisi, dış hat bölgeleri, MRO.
+**Sürüm:** 2.1 (12.12.2026) — Yusuf teyitleri: işletme adı, kabin görevlisi, dış hat bölgeleri, MRO.
 **Kaynak:** Dropbox `/A000_Aeroglobe` (AOC_WBS_Calisma_v5.md, Filo/TC-KZU belgeleri). "Varsayım" işaretli satırlar Yusuf tarafından teyit edilmelidir; teyit sonrası sürüm artırılır ve ilgili bölümlerin önerileri yeniden üretilir.
 
 ## İşletme
@@ -17,7 +17,8 @@
 
 ## Operasyon
 - IFR, gece uçuşu dahil; iki pilotlu (çok pilotlu) ekip.
-- Kabin görevlisi: **taşınmayacak** (teyitli). Kabin ekibine özgü hükümler uygulanmaz.
+- Kabin ekibi (cabin crew): bugün itibarıyla **bulundurulmuyor**; ileride bulundurulabilir — kabin ekibi hükümleri kütüphanede tutulur, bugün için uygulanmaz, değişiklikte yeniden değerlendirilir (teyitli).
+- Kabin hizmet elemanı (kabin ekibi sayılmayan): **taşınacak** (teyitli) — CAT.GEN.MPA.115 uygulanır.
 - Uçuş harekât: dispatch / flight following hizmeti dışarıdan sözleşmeyle.
 - Bakım: CAMO işletme içinde (SYK); bakım hem yurt içi SHT-145 onaylı hem yurt dışı (EASA Part-145 vb.) kuruluşlarla sözleşmeli — teyitli. Yurt dışı kuruluşlar için SHGM kabul süreci uygulanır.
 

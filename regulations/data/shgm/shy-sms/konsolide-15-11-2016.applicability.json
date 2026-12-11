@@ -3,7 +3,7 @@
   "regulation_code": "SHY-SMS",
   "revision_label": "Konsolide 15.11.2016",
   "content_sha256": "5f903a1a6c18cd471545d0bd677ffe4159a70fa4b32d7df54728cd22badfafef",
-  "profile_version": "2",
+  "profile_version": "2.1",
   "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
   "results": [
     {

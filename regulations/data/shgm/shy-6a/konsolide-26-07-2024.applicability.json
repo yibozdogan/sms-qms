@@ -3,7 +3,7 @@
   "regulation_code": "SHY-6A",
   "revision_label": "Konsolide 26.07.2024",
   "content_sha256": "885dc1c82c0a2ec35edf751b48dd7b4e419647a393e36d092d5e6bfba96e0dd5",
-  "profile_version": "2",
+  "profile_version": "2.1",
   "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
   "results": [
     {
@@ -194,7 +194,7 @@
     {
       "ref": "Madde 22(5)",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); kabin ekibi vatandaşlık şartı uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); kabin ekibi vatandaşlık şartı uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "Madde 22(6)",

@@ -3,7 +3,7 @@
   "regulation_code": "SHT-OPS",
   "revision_label": "Değ. 22.09.2026",
   "content_sha256": "1af067b98447b4992401a6156c8d34076b1fc55dbfdf4e500978bea98ab5a65b",
-  "profile_version": "2",
+  "profile_version": "2.1",
   "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
   "results": [
     {
@@ -1449,22 +1449,22 @@
     {
       "ref": "ORO.AOC.120",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); kabin ekibi eğitimi/sertifika onayı başvurusu yapılmayacak."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); kabin ekibi eğitimi/sertifika onayı başvurusu yapılmayacak. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.AOC.120(a)",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); kabin ekibi eğitimi/sertifika onayı başvurusu yapılmayacak."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); kabin ekibi eğitimi/sertifika onayı başvurusu yapılmayacak. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.AOC.120(b)",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); kabin ekibi eğitimi/sertifika onayı başvurusu yapılmayacak."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); kabin ekibi eğitimi/sertifika onayı başvurusu yapılmayacak. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.AOC.120(c)",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); kabin ekibi eğitimi/sertifika onayı başvurusu yapılmayacak."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); kabin ekibi eğitimi/sertifika onayı başvurusu yapılmayacak. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.AOC.125",
@@ -2264,167 +2264,167 @@
     {
       "ref": "ORO.CC.005",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.100",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.100(a)",
       "suggestion": "not_applicable",
-      "note": "MOPSC>19 eşikli hüküm; CL650 MOPSC ≤19 (teyit gerekli: koltuk konfig.); ayrıca kabin görevlisi taşınmıyor."
+      "note": "MOPSC>19 eşikli hüküm; CL650 MOPSC ≤19 (teyit gerekli: koltuk konfig.); ayrıca kabin görevlisi taşınmıyor. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.100(b)",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.100(c)",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.100(d)",
       "suggestion": "not_applicable",
-      "note": "MOPSC>19 eşikli hüküm; CL650 MOPSC ≤19 (teyit gerekli: koltuk konfig.); ayrıca kabin görevlisi taşınmıyor."
+      "note": "MOPSC>19 eşikli hüküm; CL650 MOPSC ≤19 (teyit gerekli: koltuk konfig.); ayrıca kabin görevlisi taşınmıyor. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.110",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.115",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.120",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.125",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.125(a)",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.125(b)",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.125(c)",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.125(d)",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.130",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.135",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.140",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.140(a)",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.140(b)",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.140(c)",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.140(d)",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.140(e)",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.145",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.200",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.205",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.205(a)",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.205(b)",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.205(c)",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.205(d)",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.210",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.215",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.250",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.CC.255",
       "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz."
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); ORO.CC kabin ekibi gerekliliği uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "ORO.TC.100",
@@ -2543,8 +2543,8 @@
     },
     {
       "ref": "CAT.GEN.MPA.115",
-      "suggestion": "not_applicable",
-      "note": "Kabin görevlisi taşınmıyor (profil s.2); kabinde kabin ekibiyle karışabilecek görevli personel yok, uygulanmaz."
+      "suggestion": "applicable",
+      "note": "Kabin hizmet elemanı (kabin ekibi sayılmayan) taşınacak (profil s.2.1); yolcu kabininde çalışan diğer personel hükmü uygulanır."
     },
     {
       "ref": "CAT.GEN.MPA.120",
@@ -4409,7 +4409,7 @@
     {
       "ref": "CAT.IDE.A.230",
       "suggestion": "not_applicable",
-      "note": "Yalnız asgari kabin ekibi gereken operasyonlar için; Kabin görevlisi taşınmıyor (profil s.2), MOPSC ≤19, uygulanmaz."
+      "note": "Yalnız asgari kabin ekibi gereken operasyonlar için; Kabin görevlisi taşınmıyor (profil s.2), MOPSC ≤19, uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "CAT.IDE.A.235",
@@ -4459,7 +4459,7 @@
     {
       "ref": "CAT.IDE.A.240",
       "suggestion": "not_applicable",
-      "note": "Basınçsız uçaklar için; CL650 basınçlı kabinli, uygulanmaz."
+      "note": "Basınçsız uçaklar için; CL650 basınçlı kabinli, uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "CAT.IDE.A.245",
