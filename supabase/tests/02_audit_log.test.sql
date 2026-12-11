@@ -4,9 +4,11 @@ select plan(14);
 insert into auth.users (id, email) values
   ('11111111-1111-1111-1111-111111111111', 'admin@test.local'),
   ('22222222-2222-2222-2222-222222222222', 'pilot@test.local');
+-- auth.users tetikleyicisi pasif profil açar; fixture değerleri upsert ile uygulanır.
 insert into public.profiles (id, full_name, email) values
   ('11111111-1111-1111-1111-111111111111', 'Admin', 'admin@test.local'),
-  ('22222222-2222-2222-2222-222222222222', 'Pilot', 'pilot@test.local');
+  ('22222222-2222-2222-2222-222222222222', 'Pilot', 'pilot@test.local')
+on conflict (id) do update set full_name = excluded.full_name, email = excluded.email, active = true;
 insert into public.user_roles (user_id, role) values
   ('11111111-1111-1111-1111-111111111111', 'admin'),
   ('22222222-2222-2222-2222-222222222222', 'flight_crew');
@@ -51,17 +53,17 @@ select throws_ok($$ update public.audit_log set action = 'DELETE' $$,
 reset role;
 
 set local role authenticated;
-select set_config('request.jwt.claims', '{"sub":"22222222-2222-2222-2222-222222222222"}', true);
+select set_config('request.jwt.claims', '{"sub":"22222222-2222-2222-2222-222222222222","aal":"aal2"}', true);
 select is((select count(*)::int from public.audit_log), 0, 'yetkisiz kullanıcı audit log göremez');
 
-select set_config('request.jwt.claims', '{"sub":"11111111-1111-1111-1111-111111111111"}', true);
+select set_config('request.jwt.claims', '{"sub":"11111111-1111-1111-1111-111111111111","aal":"aal2"}', true);
 select ok((select count(*) from public.audit_log) > 0, 'admin audit log görebilir');
 
 select throws_ok($$ select public.enable_audit('public.profiles') $$, '42501', null, 'authenticated enable_audit çağıramaz');
 reset role;
 
 set local role authenticated;
-select set_config('request.jwt.claims', '{"sub":"11111111-1111-1111-1111-111111111111"}', true);
+select set_config('request.jwt.claims', '{"sub":"11111111-1111-1111-1111-111111111111","aal":"aal2"}', true);
 update public.profiles set full_name = 'Pilot Iki' where id = '22222222-2222-2222-2222-222222222222';
 reset role;
 select is(
