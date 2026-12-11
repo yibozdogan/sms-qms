@@ -1,0 +1,21 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHY-SMS",
+  "revision_label": "Konsolide 15.11.2016",
+  "content_sha256": "5f903a1a6c18cd471545d0bd677ffe4159a70fa4b32d7df54728cd22badfafef",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "Madde 8",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 15",
+      "result": "match"
+    }
+  ]
+}

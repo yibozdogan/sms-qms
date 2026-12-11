@@ -1,0 +1,54 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHY-6A",
+  "revision_label": "Konsolide 26.07.2024",
+  "content_sha256": "885dc1c82c0a2ec35edf751b48dd7b4e419647a393e36d092d5e6bfba96e0dd5",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "Madde 18",
+      "result": "match"
+    },
+    {
+      "ref": "Geçici Madde 4(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 48",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 49",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 15",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 21(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 46",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 14",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 47",
+      "result": "match",
+      "note": "Başlık satırı ('İdari yaptırımlar'); kaynakta (1)'den önce giriş metni yok; metin alt maddelerde (Madde 47(1)–(6), değişiklik ibareleri dahil) kaynakla birebir, eksiksiz ve fazlasız yer alıyor."
+    },
+    {
+      "ref": "Madde 17",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 44",
+      "result": "match"
+    }
+  ]
+}
