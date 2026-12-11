@@ -7,6 +7,12 @@ set local timezone = 'Europe/Istanbul';
 update public.due_items set state = 'cancelled' where state = 'open';
 update public.profiles set active = false where active;
 
+-- Yalnızca bu testin fixture sahiplerine ait işlerin bildirimleri.
+create temporary view fx_notifications as
+select n.*, d.title from public.notifications n join public.due_items d on d.id = n.due_item_id
+where d.owner_id in ('22222222-2222-2222-2222-222222222222', '44444444-4444-4444-4444-444444444444', '66666666-6666-6666-6666-666666666666', '77777777-7777-7777-7777-777777777777', '88888888-8888-8888-8888-888888888888', '99999999-9999-9999-9999-999999999999', 'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa');
+grant select on fx_notifications to service_role;
+
 insert into auth.users (id, email) values
   ('44444444-4444-4444-4444-444444444444', 'sm@test.local'),
   ('22222222-2222-2222-2222-222222222222', 'pilot@test.local');
@@ -31,11 +37,11 @@ set local timezone = 'UTC';
 select is(public.scan_due_items(), 4, 'ilk tarama 4 bildirim üretir (7 gün, bugün, gecikmiş, eskalasyon)');
 select is(public.scan_due_items(), 0, 'aynı gün ikinci tarama tekrar bildirim üretmez');
 select is(
-  (select recipient_id::text from public.notifications where reason = 'escalation'),
+  (select recipient_id::text from fx_notifications where reason = 'escalation'),
   '44444444-4444-4444-4444-444444444444', 'eskalasyon yöneticiye gider'
 );
-select is((select count(*)::int from public.notifications where reason = 'due_in_7'), 1, '3 gün kalan iş için ara bildirim yok, 7 gün için var');
-select is((select count(*)::int from public.notifications n join public.due_items d on d.id = n.due_item_id where d.title = 'tamamlandı'), 0, 'tamamlanmış iş için bildirim üretilmez');
+select is((select count(*)::int from fx_notifications where reason = 'due_in_7'), 1, '3 gün kalan iş için ara bildirim yok, 7 gün için var');
+select is((select count(*)::int from fx_notifications n where n.title = 'tamamlandı'), 0, 'tamamlanmış iş için bildirim üretilmez');
 select is(current_setting('TimeZone'), 'UTC', 'tarama testi UTC oturum saat diliminde çalışır');
 select is((select count(*)::int from cron.job where jobname = 'scan-due-items'), 1, 'günlük cron işi tanımlı');
 
@@ -68,23 +74,23 @@ insert into public.user_roles (user_id, role) values ('44444444-4444-4444-4444-4
 
 select is(public.scan_due_items(), 4, 'safety_manager varken: pasif sahip, pasif yönetici ve yöneticisiz işler eskale edilir, yöneticisiz sahip bildirim alır');
 select is(
-  (select array_agg(n.recipient_id::text) from public.notifications n join public.due_items d on d.id = n.due_item_id
-    where d.title = 'pasif sahip' and n.reason = 'escalation'),
+  (select array_agg(n.recipient_id::text) from fx_notifications n
+    where n.title = 'pasif sahip' and n.reason = 'escalation'),
   array['44444444-4444-4444-4444-444444444444'], 'pasif sahibin gecikmiş işi safety_manager''a eskale edilir'
 );
 select is(
-  (select array_agg(n.recipient_id::text) from public.notifications n join public.due_items d on d.id = n.due_item_id
-    where d.title = 'pasif yönetici' and n.reason = 'escalation'),
+  (select array_agg(n.recipient_id::text) from fx_notifications n
+    where n.title = 'pasif yönetici' and n.reason = 'escalation'),
   array['44444444-4444-4444-4444-444444444444'], 'yöneticisi pasif olan sahibin gecikmiş işi safety_manager''a eskale edilir'
 );
 select is(
-  (select array_agg(n.recipient_id::text) from public.notifications n join public.due_items d on d.id = n.due_item_id
-    where d.title = 'yöneticisiz' and n.reason = 'escalation'),
+  (select array_agg(n.recipient_id::text) from fx_notifications n
+    where n.title = 'yöneticisiz' and n.reason = 'escalation'),
   array['44444444-4444-4444-4444-444444444444'], 'yöneticisi olmayan sahibin gecikmiş işi safety_manager''a eskale edilir'
 );
 select is(
-  (select count(*)::int from public.notifications n join public.due_items d on d.id = n.due_item_id
-    where d.title = 'pasif sahip' and n.reason <> 'escalation'),
+  (select count(*)::int from fx_notifications n
+    where n.title = 'pasif sahip' and n.reason <> 'escalation'),
   0, 'pasif sahibe sahip hatırlatması gitmez'
 );
 
@@ -94,13 +100,13 @@ update public.profiles set active = true, full_name = 'AM' where id = 'aaaaaaaa-
 insert into public.user_roles (user_id, role) values ('aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa', 'accountable_manager');
 do $$ begin perform public.scan_due_items(); end $$;
 select is(
-  (select count(*)::int from public.notifications n join public.due_items d on d.id = n.due_item_id
-    where d.title = 'yöneticisiz' and n.reason = 'escalation' and n.recipient_id = 'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa'),
+  (select count(*)::int from fx_notifications n
+    where n.title = 'yöneticisiz' and n.reason = 'escalation' and n.recipient_id = 'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa'),
   1, 'aktif safety_manager yoksa eskalasyon accountable_manager''a gider'
 );
 select is(
-  (select count(*)::int from public.notifications n join public.due_items d on d.id = n.due_item_id
-    where d.title = 'gecikmiş' and n.reason = 'escalation' and n.recipient_id = 'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa'),
+  (select count(*)::int from fx_notifications n
+    where n.title = 'gecikmiş' and n.reason = 'escalation' and n.recipient_id = 'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa'),
   0, 'aktif yöneticisi olan sahibin işi yalnızca yöneticisine eskale edilir'
 );
 
@@ -113,14 +119,14 @@ select has_column('public', 'notifications', 'failed_at', 'notifications.failed_
 set local role service_role;
 select lives_ok(
   $$ select public.mark_notification_failed(
-       (select min(n.id) from public.notifications n join public.due_items d on d.id = n.due_item_id where d.title = 'bugün'),
+       (select min(n.id) from fx_notifications n where n.title = 'bugün'),
        repeat('x', 800)) $$,
   'service_role bildirimi başarısız olarak işaretleyebilir'
 );
 reset role;
 select is(
   (select attempts || ':' || length(last_error) || ':' || (failed_at is not null)
-     from public.notifications n join public.due_items d on d.id = n.due_item_id where d.title = 'bugün'),
+     from fx_notifications n where n.title = 'bugün'),
   '1:500:true', 'başarısız işaretleme denemeyi artırır, hatayı 500 karakterle sınırlar, failed_at doldurur'
 );
 
@@ -138,11 +144,11 @@ select is((select count(*)::int from public.notifications where sent_at is null)
 set local role service_role;
 do $$ begin
   perform public.mark_notification_failed(
-    (select min(n.id) from public.notifications n join public.due_items d on d.id = n.due_item_id where d.title = '7 gün'), 'geç hata');
+    (select min(n.id) from fx_notifications n where n.title = '7 gün'), 'geç hata');
 end $$;
 reset role;
 select is(
-  (select attempts from public.notifications n join public.due_items d on d.id = n.due_item_id where d.title = '7 gün'),
+  (select attempts from fx_notifications n where n.title = '7 gün'),
   0, 'gönderilmiş bildirim başarısız olarak işaretlenmez'
 );
 
