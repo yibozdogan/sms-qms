@@ -32,7 +32,8 @@ Ara temiz metinler (`<kod>.txt`) ham klasörün bir üstüne yazılır.
 | SHT-SMS | Değ. 1 (01.11.2015) | 48 | 48 | 0 | 5 | 5 |
 | SHT-UYUMLULUK İZLEME | Rev.00 | 48 | 48 | 0 | 5 | 5 |
 | SHY-6A | Konsolide 26.07.2024 | 104 | 104 | 0 | 11 | 11 |
-| **Toplam** | | **217** | **217** | **0** | **24** | **24** |
+| SHT-OPS | Değ. 22.09.2026 | 1158 | 1158 | 0 | 116 | 116 |
+| **Toplam** | | **1375** | **1375** | **0** | **140** | **140** |
 
 İlk turda ajanlar iki gerçek ayrıştırma hatası buldu; ikisi de düzeltilip yeni bir ajanla yeniden doğrulandı:
 - SHY-6A: `EK MADDE 1` ve `GEÇİCİ MADDE 1–4` tanınmamış, Madde 50'nin içine karışmıştı (8 uyumsuz, 5 eksik madde).
@@ -46,4 +47,11 @@ Ara temiz metinler (`<kod>.txt`) ham klasörün bir üstüne yazılır.
 - **SHT-UYUMLULUK İZLEME** belgesinde yayım/revizyon tarihi boş ("../../.."). Tarih olarak PDF'in oluşturma tarihi (29.03.2018) kullanıldı; resmî tarihle doğrulanmalı.
 - **SHY-SMS** dosyası 22.01.2015 ve 15.11.2016 değişikliklerini içeren konsolide metindir; etiket ve tarih son değişikliğe göre verildi.
 - PDF tablolarından (ör. SHT-SMS Ek-3, Ek-8) çıkarılan metin hücre sırasıyla gelir; okunabilirliği kaynağa göre zayıf olabilir.
-- **SHT-OPS** bu sürümde yok (ayrı adımda ele alınacak).
+### SHT-OPS
+
+- Kaynak `SHT-OPS.pdf` (378 sayfa), 22.09.2026 değişikliği **işlenmiş** konsolide metindir ("( Ek: )", "( Değişik: )" işaretleri metindedir); ayrı değişiklik PDF'i bu yüzden uygulanmadı. Tek istisna: değişiklik talimatının 4. maddesi (SHT-OPS Madde 11/1, MEL atfı) konsolide metne işlenmemiş görünüyor; SHGM metni esas alındı, teyit edilmeli.
+- Kapsam (Yusuf'un kararı): Madde 1–17, Ek-1 Tanımlar, Ek-3 ORO, Ek-4 CAT, Ek-5 SPA. Ek-2 ARO, Ek-6 NCC, Ek-7 NCO, Ek-8 SPO, Ek-9 IAM aktarılmadı.
+- Ayrıştırma: `pdftotext -layout` + `regulations/tools/parse_ops.py` / `build_ops.py`. Her kural kodu (ör. ORO.GEN.110) bir madde; 1.500 karakteri aşan kurallar a), b)… bentlerine bölünür. Ek-1'de her numaralı tanım ayrı maddedir (`Ek-1(a)(N)`). Kaynakta iki kez geçen tanım 4 için ikincisi `Ek-1(a)(4)-2`. Kural kodu olmayan ALTBÖLÜM FTL metni `ORO.FTL` olarak eklendi.
+- PDF'te sayfalara serpiştirilmiş filigran rakamları (5, 38, 70, 06, 3-, 53, 87, 00, 63, -5) ve "N / 378" sayfa numaraları atıldı. Kaynaktaki "0R0.FC.400" başlığı "ORO.FC.400" olarak okundu.
+- Kaynak tuhaflığı: ORO.FC.415 gövdesi kaynakta ORO.FC.400 paragrafının tekrarıdır; JSON kaynağı aynen izler.
+- Doğrulama 5 parçalı yapıldı (her parça ayrı bağımsız ajan) ve sonuçlar tek kontrol dosyasında birleştirildi. Üç turda ajanların bulduğu hatalar düzeltildi: sütun sırası (`-layout` ile çözüldü), satıra yapışan filigran, iki satıra taşan başlıklar, gövdeye karışan bölüm başlıkları, sırası bozuk tanımlar (45, 43, 44), tireli kural kodları (SPA.SET-IMC, SPA.PINS-VFR). Son turda 1158/1158 uyumlu.
