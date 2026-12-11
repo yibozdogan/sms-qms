@@ -2,6 +2,8 @@ import { Suspense } from "react";
 import { redirect } from "next/navigation";
 import { io } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
+import { AppNav } from "@/components/app-nav";
+import { formatDate } from "@/lib/format";
 import { CompleteButton } from "./complete-button";
 
 const STATUS_LABEL: Record<string, string> = {
@@ -19,12 +21,6 @@ const STATUS_CLASS: Record<string, string> = {
 const ORDER = ["overdue", "due_today", "due_soon", "on_track"];
 
 type Item = { id: string; title: string; kind: string; due_date: string; status: string };
-
-// due_date düz tarih ('YYYY-MM-DD'); Date ile ayrıştırmak saat dilimine göre bir gün kayabilir.
-function formatDate(d: string) {
-  const [y, m, day] = d.split("-");
-  return `${day}.${m}.${y}`;
-}
 
 async function TasksContent() {
   // Supabase oturum kontrolü Date.now() kullanır; içeriği istek anında üretmek için önce io() beklenir.
@@ -89,6 +85,7 @@ async function TasksContent() {
 export default function TasksPage() {
   return (
     <main className="mx-auto max-w-4xl p-6">
+      <AppNav />
       <h1 className="mb-6 text-2xl font-semibold">Görevlerim</h1>
       <Suspense fallback={<p className="text-slate-500">Yükleniyor…</p>}>
         <TasksContent />

@@ -1,0 +1,182 @@
+import { Suspense } from "react";
+import Link from "next/link";
+import { notFound, redirect } from "next/navigation";
+import { io } from "next/cache";
+import { createClient } from "@/lib/supabase/server";
+import { AppNav } from "@/components/app-nav";
+import { formatDate } from "@/lib/format";
+import { withDepth } from "@/lib/regulations/tree";
+import { STATUS_LABEL, type RevisionStatus } from "@/lib/regulations/labels";
+import { RequirementItem, type RequirementView } from "../requirement-item";
+import { ActivateRevision, CompleteReview } from "../revision-actions";
+
+const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+const FILTERS = [
+  { key: "inceleme", label: "İnceleme bekliyor" },
+  { key: "uyumsuz", label: "Ajan: uyumsuz" },
+  { key: "reddedilen", label: "Reddedildi" },
+] as const;
+
+type Stats = {
+  revision_id: string;
+  authority_code: string;
+  code: string;
+  title: string;
+  label: string;
+  status: RevisionStatus;
+  published_on: string | null;
+  effective_on: string;
+  source_path: string;
+  total: number;
+  verified: number;
+  unverified: number;
+  rejected: number;
+  ai_pending: number;
+  ai_mismatch: number;
+  review_open: number;
+  accepted: number;
+  applicable: number;
+  applicability_open: number;
+  added: number;
+  modified: number;
+};
+
+type Row = Omit<RequirementView, "depth"> & { parent_id: string | null };
+
+async function RevisionContent({
+  params,
+  searchParams,
+}: {
+  params: Promise<{ revisionId: string }>;
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
+}) {
+  // Supabase oturum kontrolü Date.now() kullanır; içerik istek anında üretilir.
+  await io();
+  const { revisionId } = await params;
+  const { durum } = await searchParams;
+  if (!UUID.test(revisionId)) notFound();
+  const filter = FILTERS.find((f) => f.key === durum)?.key ?? null;
+
+  const supabase = await createClient();
+  const { data: { user } } = await supabase.auth.getUser();
+  if (!user) redirect("/login");
+
+  let query = supabase
+    .from("requirements")
+    .select("id, parent_id, ref, heading, body, verification, verification_note, ai_check, ai_check_note, needs_human_review, applicability, applicability_note, change")
+    .eq("revision_id", revisionId)
+    .order("sort_order");
+  if (filter === "inceleme") query = query.eq("needs_human_review", true).eq("verification", "unverified");
+  if (filter === "uyumsuz") query = query.eq("ai_check", "mismatch");
+  if (filter === "reddedilen") query = query.eq("verification", "rejected");
+
+  const [stats, items, editor, review] = await Promise.all([
+    supabase.from("regulation_revision_stats").select("*").eq("revision_id", revisionId).maybeSingle<Stats>(),
+    query.returns<Row[]>(),
+    supabase.rpc("is_library_editor"),
+    supabase
+      .from("due_items")
+      .select("id")
+      .eq("source_table", "regulation_revisions")
+      .eq("source_id", revisionId)
+      .eq("owner_id", user.id)
+      .eq("state", "open"),
+  ]);
+
+  if (stats.error || items.error || editor.error || review.error) {
+    for (const r of [stats, items, editor, review]) if (r.error) console.error("revizyon sayfası sorgusu başarısız:", r.error.message);
+    return <p className="text-red-700">Mevzuat yüklenemedi, lütfen sayfayı yenileyin.</p>;
+  }
+  const s = stats.data;
+  if (!s) notFound();
+
+  const isEditor = editor.data === true;
+  const canVerify = isEditor && s.status === "draft";
+  const canDecide = isEditor && s.status !== "superseded";
+  // Önceki revizyonla karşılaştırılmış (en az bir madde "Yeni" değil) ise değişiklik rozetleri gösterilir.
+  const showChange = s.added < s.total;
+  const rows = withDepth(items.data ?? []);
+
+  const cards: [string, number][] = [
+    ["Toplam", s.total],
+    ["Ajan bekliyor", s.ai_pending],
+    ["Ajan: uyumsuz", s.ai_mismatch],
+    ["İnceleme bekliyor", s.review_open],
+    ["Kabul edildi", s.accepted],
+    ["Reddedildi", s.rejected],
+    ["Uygulanır", s.applicable],
+    ["Karar bekliyor", s.applicability_open],
+  ];
+
+  return (
+    <>
+      <div className="mb-4">
+        <h1 className="text-2xl font-semibold">{s.code} · {s.label}</h1>
+        <p className="text-slate-700">{s.title}</p>
+        <p className="mt-1 text-sm text-slate-600">
+          {s.authority_code} · {STATUS_LABEL[s.status]} · Yürürlük {formatDate(s.effective_on)}
+          {s.published_on && <> · Yayım {formatDate(s.published_on)}</>}
+        </p>
+        <p className="mt-1 break-all text-xs text-slate-500">Kaynak: Dropbox {s.source_path}</p>
+      </div>
+
+      <div className="mb-6 grid grid-cols-2 gap-3 md:grid-cols-4">
+        {cards.map(([label, n]) => (
+          <div key={label} className="rounded bg-slate-100 p-3">
+            <div className="text-xs">{label}</div>
+            <div className="text-2xl font-bold">{n}</div>
+          </div>
+        ))}
+      </div>
+
+      <div className="mb-6 flex flex-wrap gap-4">
+        {isEditor && s.status === "draft" && (
+          <ActivateRevision revisionId={s.revision_id} aiPending={s.ai_pending} reviewOpen={s.review_open} />
+        )}
+        {(review.data ?? []).length > 0 && <CompleteReview revisionId={s.revision_id} />}
+      </div>
+
+      <div className="mb-2 flex gap-3 text-sm">
+        <Link href={`/mevzuat/${s.revision_id}`} className={filter ? "hover:underline" : "font-semibold"}>Tümü</Link>
+        {FILTERS.map((f) => (
+          <Link
+            key={f.key}
+            href={`/mevzuat/${s.revision_id}?durum=${f.key}`}
+            className={filter === f.key ? "font-semibold" : "hover:underline"}
+          >
+            {f.label}
+          </Link>
+        ))}
+      </div>
+
+      {rows.length === 0 ? (
+        <p className="text-slate-500">Bu filtrede madde yok.</p>
+      ) : (
+        <ul>
+          {rows.map((r) => (
+            <RequirementItem
+              key={r.id}
+              item={r}
+              revisionId={s.revision_id}
+              canVerify={canVerify}
+              canDecide={canDecide}
+              showChange={showChange}
+            />
+          ))}
+        </ul>
+      )}
+    </>
+  );
+}
+
+export default function RevisionPage({ params, searchParams }: PageProps<"/mevzuat/[revisionId]">) {
+  return (
+    <main className="mx-auto max-w-5xl p-6">
+      <AppNav />
+      <Link href="/mevzuat" className="mb-4 inline-block text-sm hover:underline">← Mevzuat listesi</Link>
+      <Suspense fallback={<p className="text-slate-500">Yükleniyor…</p>}>
+        <RevisionContent params={params} searchParams={searchParams} />
+      </Suspense>
+    </main>
+  );
+}

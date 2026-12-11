@@ -1,0 +1,14 @@
+import Link from "next/link";
+import { signOut } from "@/app/auth-actions";
+
+export function AppNav() {
+  return (
+    <nav className="mb-6 flex items-center gap-4 border-b pb-3 text-sm">
+      <Link href="/tasks" className="hover:underline">Görevlerim</Link>
+      <Link href="/mevzuat" className="hover:underline">Mevzuat</Link>
+      <form action={signOut} className="ml-auto">
+        <button type="submit" className="text-slate-600 hover:underline">Çıkış</button>
+      </form>
+    </nav>
+  );
+}
