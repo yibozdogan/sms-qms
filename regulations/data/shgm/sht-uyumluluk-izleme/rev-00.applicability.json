@@ -1,0 +1,250 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-UYUMLULUK İZLEME",
+  "revision_label": "Rev.00",
+  "content_sha256": "3e49242d216caf451ab60f047101dbc2d3a97a174624a11b3cd95976e0a9fda9",
+  "profile_version": "1",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "SHY-6A kapsamında ruhsatlandırılan hava taşıma işletmelerini kapsar."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4(1)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4(2)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "Yönetim sistemi kapsamında uyumluluk izleme fonksiyonu kurulmalı."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "applicable",
+      "note": "Sorumlu müdüre bağlı uyumluluk izleme yöneticisi atanmalı."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 7(1)",
+      "suggestion": "applicable",
+      "note": "Sorumlu müdürün uyumluluk izleme görev ve sorumlulukları işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 7(2)",
+      "suggestion": "applicable",
+      "note": "Uyumluluk izleme yöneticisinin görev ve sorumlulukları tanımlanmalı."
+    },
+    {
+      "ref": "Madde 7(3)",
+      "suggestion": "applicable",
+      "note": "Birim yöneticilerinin düzeltici faaliyet sorumlulukları tanımlanmalı."
+    },
+    {
+      "ref": "Madde 7(4)",
+      "suggestion": "applicable",
+      "note": "Kontrol formlarının yeterli ve güncel tutulması gerekli."
+    },
+    {
+      "ref": "Madde 7(5)",
+      "suggestion": "applicable",
+      "note": "Tüm personel uygunsuzlukları raporlamakla yükümlü."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 8(1)",
+      "suggestion": "applicable",
+      "note": "Uyumluluk izleme dokümante edilip SHGM onayına sunulmalı."
+    },
+    {
+      "ref": "Madde 8(2)",
+      "suggestion": "applicable",
+      "note": "Ayrı yapıda ayrı el kitabı; ATO'suz hava taksi OM-A Kısım 3'te tanımlayabilir."
+    },
+    {
+      "ref": "Madde 8(3)",
+      "suggestion": "applicable",
+      "note": "Tek yapıda yönetim sistemi el kitabı; ATO'suz hava taksi OM-A Kısım 3 seçeneği var."
+    },
+    {
+      "ref": "Madde 8(4)",
+      "suggestion": "not_applicable",
+      "note": "Onaylı eğitim organizasyonu (ATO) yetkisi profilde yok; alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 8(5)",
+      "suggestion": "applicable",
+      "note": "Ayrıntılar ayrı dokümanlarda tanımlanıp el kitabında referanslanabilir."
+    },
+    {
+      "ref": "Madde 8(6)",
+      "suggestion": "applicable",
+      "note": "Onaya sunulan el kitabı tüm talimat gerekliliklerini karşılamalı."
+    },
+    {
+      "ref": "Madde 8(7)",
+      "suggestion": "applicable",
+      "note": "Uyumluluk izleme el kitabı asgari başlıkları içermeli."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 9(1)",
+      "suggestion": "applicable",
+      "note": "Faaliyet ölçeğine uygun uyumluluk izleme programı oluşturulmalı."
+    },
+    {
+      "ref": "Madde 9(2)",
+      "suggestion": "applicable",
+      "note": "En az bir yıllık denetim planı hazırlanmalı."
+    },
+    {
+      "ref": "Madde 9(3)",
+      "suggestion": "applicable",
+      "note": "Denetim planı esnek olmalı, plansız/takip denetimlerine açık olmalı."
+    },
+    {
+      "ref": "Madde 9(4)",
+      "suggestion": "applicable",
+      "note": "Yapılamayan denetimler 3 ay içinde yeniden planlanmalı; SHGM'ye 3 aylık bilgi."
+    },
+    {
+      "ref": "Madde 9(5)",
+      "suggestion": "applicable",
+      "note": "Her denetim sahası en az 24 ayda bir denetlenmeli."
+    },
+    {
+      "ref": "Madde 9(6)",
+      "suggestion": "applicable",
+      "note": "Denetçi adam-saat planı hazırlanmalı."
+    },
+    {
+      "ref": "Madde 9(7)",
+      "suggestion": "applicable",
+      "note": "Denetçiler kendi sorumluluk alanlarını denetleyemez."
+    },
+    {
+      "ref": "Madde 9(8)",
+      "suggestion": "applicable",
+      "note": "Denetçi eğitim/tecrübe şartları ve yetki sahaları belirlenmeli."
+    },
+    {
+      "ref": "Madde 9(9)",
+      "suggestion": "applicable",
+      "note": "Küçük işletme dış denetçi kullanabilir; kullanılırsa şartlar sağlanmalı."
+    },
+    {
+      "ref": "Madde 9(10)",
+      "suggestion": "applicable",
+      "note": "Kontrol formları güncel ve etkin tutulmalı."
+    },
+    {
+      "ref": "Madde 9(11)",
+      "suggestion": "applicable",
+      "note": "Asgari denetim konuları (yer buzlanma, yük kontrol, bakım vb.) programda yer almalı."
+    },
+    {
+      "ref": "Madde 9(12)",
+      "suggestion": "applicable",
+      "note": "İşletmede geçerli konular denetlenmeli; kabin ekibi konusu teyit gerekli: kabin görevlisi taşınacaksa."
+    },
+    {
+      "ref": "Madde 9(13)",
+      "suggestion": "applicable",
+      "note": "Denetim aşamalarını tanımlayan prosedür oluşturulmalı."
+    },
+    {
+      "ref": "Madde 9(14)",
+      "suggestion": "applicable",
+      "note": "Uygunsuzluk raporlama sistemi kurulmalı."
+    },
+    {
+      "ref": "Madde 9(15)",
+      "suggestion": "applicable",
+      "note": "Bulgu seviyelendirme ve kapatma süreleri prosedürü gerekli."
+    },
+    {
+      "ref": "Madde 9(16)",
+      "suggestion": "applicable",
+      "note": "Süresinde kapanmayan bulguların sorumlu müdüre raporlanma prosedürü gerekli."
+    },
+    {
+      "ref": "Madde 9(17)",
+      "suggestion": "applicable",
+      "note": "Düzeltici/önleyici faaliyet takip sistemi kurulmalı."
+    },
+    {
+      "ref": "Madde 9(18)",
+      "suggestion": "applicable",
+      "note": "Uyumluluk izleme kayıtları 5 yıl saklanmalı."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "applicable",
+      "note": "Sorumlu müdür başkanlığında 6 ayda bir yönetim değerlendirme toplantısı gerekli."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "applicable",
+      "note": "Uyumluluk izleme personeli belirtilen eğitimleri almalı."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "Doküman kontrol prosedürü oluşturulmalı."
+    },
+    {
+      "ref": "Madde 13",
+      "suggestion": "applicable",
+      "note": "Kalite sistemi atıfları uyumluluk izlemeye karşılık gelir; genel hüküm."
+    },
+    {
+      "ref": "Madde 14",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 15",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 16",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    }
+  ]
+}

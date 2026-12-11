@@ -1,0 +1,250 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-SMS",
+  "revision_label": "Değ. 1 (01.11.2015)",
+  "content_sha256": "2df3950eaaf79934e851cddc1fd629d6ba35b1865552917717e3da6c07399cf2",
+  "profile_version": "1",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "SHY-6A kapsamında ruhsatlı işletmeleri kapsar; Aeroglobe AOC sonrası kapsamda."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5(1)",
+      "suggestion": "applicable",
+      "note": "SMS ile kabul edilebilir emniyet seviyesi ve adil kültür sağlanmalı."
+    },
+    {
+      "ref": "Madde 5(2)",
+      "suggestion": "applicable",
+      "note": "SMS organizasyon yapısı, sorumluluklar ve prosedürlerle tesis edilmeli."
+    },
+    {
+      "ref": "Madde 5(3)",
+      "suggestion": "applicable",
+      "note": "SMS tüm organizasyon gerekliliklerini karşılayacak yapıda kurulmalı."
+    },
+    {
+      "ref": "Madde 5(4)",
+      "suggestion": "applicable",
+      "note": "SMS operasyonel risk yönetim sistemi olarak kullanılmalı."
+    },
+    {
+      "ref": "Madde 5(5)",
+      "suggestion": "applicable",
+      "note": "Kalite ve SMS bütünleşik/bağımsız tesis edilmeli; uyumluluk izleme SMS etkinliğini izler."
+    },
+    {
+      "ref": "Madde 5(6)",
+      "suggestion": "applicable",
+      "note": "Üst yönetim taahhüdüyle emniyet kültürü oluşturulmalı."
+    },
+    {
+      "ref": "Madde 5(7)",
+      "suggestion": "applicable",
+      "note": "Personelin emniyet sorumluluğu ve motivasyon tedbirleri işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "applicable",
+      "note": "SMS dört bileşen ve alt unsurları zorunlu; SMS el kitabında karşılanmalı."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "applicable",
+      "note": "Sorumlu müdür imzalı emniyet politikası, hedefler, emniyet yöneticisi ve ADEP gerekli."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "Reaktif/proaktif tehlike belirleme ve risk değerlendirme süreci kurulmalı."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 9(1)",
+      "suggestion": "applicable",
+      "note": "Emniyet standartları, performans izleme, değişiklik yönetimi ve sürekli iyileştirme gerekli."
+    },
+    {
+      "ref": "Madde 9(2)",
+      "suggestion": "applicable",
+      "note": "SPI ve kabul edilebilir emniyet seviyeleri ICAO Doc 9859'a göre belirlenmeli."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "applicable",
+      "note": "Tüm personel için SMS eğitim programı ve emniyet iletişimi gerekli."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "applicable",
+      "note": "Küçük ölçekli işletme olarak SMS ölçeğe uygun kurulabilir."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "Yeni ruhsatlı işletme ruhsattan sonra en geç 1 yıl içinde SMS'i faaliyete geçirmeli (f.2)."
+    },
+    {
+      "ref": "Madde 13",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 14",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Ek-1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Ek-1(1)",
+      "suggestion": "applicable",
+      "note": "Emniyet politikası geliştirilip sürdürülmeli."
+    },
+    {
+      "ref": "Ek-1(2)",
+      "suggestion": "applicable",
+      "note": "Politika üst yönetim taahhüdünü yansıtmalı."
+    },
+    {
+      "ref": "Ek-1(3)",
+      "suggestion": "applicable",
+      "note": "Emniyet politikası yazılı doküman olarak tüm çalışanlara iletilmeli."
+    },
+    {
+      "ref": "Ek-1(4)",
+      "suggestion": "applicable",
+      "note": "Politika asgari içeriği (cezai olmayan raporlama, adil kültür vb.) karşılanmalı."
+    },
+    {
+      "ref": "Ek-1(5)",
+      "suggestion": "applicable",
+      "note": "Politika hazırlanırken yönetici personel görüşü alınmalı."
+    },
+    {
+      "ref": "Ek-1(6)",
+      "suggestion": "applicable",
+      "note": "Örnek politika beyanı rehber niteliğinde; politika hazırlığında kullanılır."
+    },
+    {
+      "ref": "Ek-2",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Ek-2(1)",
+      "suggestion": "applicable",
+      "note": "EGGK (Sorumlu Müdür başkanlığında, yılda en az 2) kurulmalı; küçük ölçeğe uyarlanabilir."
+    },
+    {
+      "ref": "Ek-2(2)",
+      "suggestion": "applicable",
+      "note": "EEG kurulmalı; teyit gerekli: küçük organizasyonda EGGK ile birleştirme kabulü."
+    },
+    {
+      "ref": "Ek-3",
+      "suggestion": "applicable",
+      "note": "SMS uygulama planı (GAP analizi dahil) hazırlanmalı."
+    },
+    {
+      "ref": "Ek-5",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Ek-5(1)",
+      "suggestion": "applicable",
+      "note": "ADEP SMS ile bütünleşik, ölçeğe uygun hazırlanmalı."
+    },
+    {
+      "ref": "Ek-5(2)",
+      "suggestion": "applicable",
+      "note": "ADEP acil durum yetkili/sorumluluklarını ve koordinasyonu içermeli."
+    },
+    {
+      "ref": "Ek-5(3)",
+      "suggestion": "applicable",
+      "note": "ADEP görev akışları ve eğitim programları gerekli."
+    },
+    {
+      "ref": "Ek-5(4)",
+      "suggestion": "applicable",
+      "note": "ADEP periyodik tatbikatları yapılmalı."
+    },
+    {
+      "ref": "Ek-5(5)",
+      "suggestion": "applicable",
+      "note": "ADEP asgari konuları (kriz merkezi, aile desteği, medya vb.) kapsamalı."
+    },
+    {
+      "ref": "Ek-6",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Ek-6(1)",
+      "suggestion": "applicable",
+      "note": "SMS dokümantasyonu ve SMS el kitabı oluşturulmalı."
+    },
+    {
+      "ref": "Ek-6(2)",
+      "suggestion": "applicable",
+      "note": "Emniyet politikası belirtilen taahhütleri içermeli."
+    },
+    {
+      "ref": "Ek-6(3)",
+      "suggestion": "applicable",
+      "note": "SMS el kitabı belirtilen asgari başlıkları kapsamalı."
+    },
+    {
+      "ref": "Ek-7",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Ek-7(1)",
+      "suggestion": "applicable",
+      "note": "Risk değerlendirmesi olasılık/şiddet esaslı yapılmalı."
+    },
+    {
+      "ref": "Ek-7(2)",
+      "suggestion": "applicable",
+      "note": "Risk değerlendirmeleri kayıt altına alınmalı; örnek matris kullanılabilir."
+    },
+    {
+      "ref": "Ek-8",
+      "suggestion": "applicable",
+      "note": "Aşamalı SMS değerlendirme rehberi; teyit gerekli: yeni işletme için SHGM'nin aşama takvimi."
+    }
+  ]
+}

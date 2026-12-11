@@ -1,0 +1,95 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHY-SMS",
+  "revision_label": "Konsolide 15.11.2016",
+  "content_sha256": "5f903a1a6c18cd471545d0bd677ffe4159a70fa4b32d7df54728cd22badfafef",
+  "profile_version": "1",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Kapsamda ticari hava taşıma işletmeleri sayılıyor; Aeroglobe AOC başvurusuyla kapsamda."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4(1)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4(2)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "İşletme SMS kurmakla yükümlü; AOC öncesi SMS tesis edilmeli."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "applicable",
+      "note": "SMS dört bileşeni ölçeğe uygun kurulmalı; tek uçaklı CAT işletmesi kapsamda."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "applicable",
+      "note": "Emniyet politikası/hedefleri, emniyet yöneticisi ataması ve ADEP gerekli."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "Tehlike belirleme ve risk değerlendirme süreçleri SMS el kitabında tanımlanmalı."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "applicable",
+      "note": "Emniyet performans izleme ve değişiklik yönetimi süreçleri gerekli."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "applicable",
+      "note": "SMS eğitimi ve emniyet iletişimi tüm personel için gerekli."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "applicable",
+      "note": "Ölçeklendirilmiş SMS imkânı; teyit gerekli: toplam personel sayısı 20 veya altında mı."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "SMS kurulum/uygulama sorumluluğu işletme ve tüm personeldedir."
+    },
+    {
+      "ref": "Madde 13",
+      "suggestion": "applicable",
+      "note": "Uyumsuzlukta idari yaptırımlar işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 14",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 15",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    }
+  ]
+}
