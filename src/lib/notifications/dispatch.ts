@@ -30,8 +30,7 @@ function formatDate(iso: string): string {
   return `${d}.${m}.${y}`;
 }
 
-export function renderEmail(n: PendingNotification) {
-  const appUrl = process.env.APP_URL ?? "";
+export function renderEmail(n: PendingNotification, appUrl: string) {
   return {
     to: n.recipientEmail,
     subject: `${SUBJECT_PREFIX[n.reason]}: ${n.title}`,
@@ -44,22 +43,41 @@ export function renderEmail(n: PendingNotification) {
   };
 }
 
+function errMessage(e: unknown): string {
+  return e instanceof Error ? e.message : String(e);
+}
+
 export async function dispatchNotifications(
   repo: NotificationRepo,
   sender: EmailSender,
-  limit = 100,
-): Promise<{ sent: number; failed: number }> {
-  const pending = await repo.fetchPending(limit);
-  const sentIds: number[] = [];
+  options: { batchSize?: number; maxBatches?: number; appUrl?: string } = {},
+): Promise<{ sent: number; failed: number; remaining: boolean }> {
+  const { batchSize = 100, maxBatches = 10, appUrl = "" } = options;
+  let sent = 0;
   let failed = 0;
-  for (const n of pending) {
-    try {
-      await sender.send(renderEmail(n));
-      sentIds.push(n.id);
-    } catch {
-      failed++;
+  let remaining = false;
+  for (let b = 0; b < maxBatches; b++) {
+    const pending = await repo.fetchPending(batchSize);
+    let batchSent = 0;
+    for (const n of pending) {
+      try {
+        await sender.send(renderEmail(n, appUrl));
+      } catch (e) {
+        failed++;
+        console.error(`notification ${n.id} send failed: ${errMessage(e)}`);
+        continue;
+      }
+      try {
+        await repo.markSent([n.id]);
+        batchSent++;
+      } catch (e) {
+        failed++;
+        console.error(`notification ${n.id} markSent failed: ${errMessage(e)}`);
+      }
     }
+    sent += batchSent;
+    remaining = pending.length >= batchSize;
+    if (!remaining || batchSent === 0) break;
   }
-  if (sentIds.length > 0) await repo.markSent(sentIds);
-  return { sent: sentIds.length, failed };
+  return { sent, failed, remaining };
 }
