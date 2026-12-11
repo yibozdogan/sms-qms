@@ -131,17 +131,24 @@ async function RevisionContent({
 
       <div className="mb-6 flex flex-wrap gap-4">
         {isEditor && s.status === "draft" && (
-          <ActivateRevision revisionId={s.revision_id} aiPending={s.ai_pending} reviewOpen={s.review_open} />
+          <ActivateRevision revisionId={s.revision_id} aiPending={s.ai_pending} reviewOpen={s.review_open} accepted={s.accepted} />
         )}
         {(review.data ?? []).length > 0 && <CompleteReview revisionId={s.revision_id} />}
       </div>
 
       <div className="mb-2 flex gap-3 text-sm">
-        <Link href={`/mevzuat/${s.revision_id}`} className={filter ? "hover:underline" : "font-semibold"}>Tümü</Link>
+        <Link
+          href={`/mevzuat/${s.revision_id}`}
+          aria-current={filter ? undefined : "page"}
+          className={filter ? "hover:underline" : "font-semibold"}
+        >
+          Tümü
+        </Link>
         {FILTERS.map((f) => (
           <Link
             key={f.key}
             href={`/mevzuat/${s.revision_id}?durum=${f.key}`}
+            aria-current={filter === f.key ? "page" : undefined}
             className={filter === f.key ? "font-semibold" : "hover:underline"}
           >
             {f.label}

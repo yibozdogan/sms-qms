@@ -9,10 +9,12 @@ export function ActivateRevision({
   revisionId,
   aiPending,
   reviewOpen,
+  accepted,
 }: {
   revisionId: string;
   aiPending: number;
   reviewOpen: number;
+  accepted: number;
 }) {
   const [state, action, pending] = useActionState(activateRevision, initial);
   return (
@@ -20,13 +22,14 @@ export function ActivateRevision({
       <input type="hidden" name="revisionId" value={revisionId} />
       <button
         type="submit"
-        disabled={pending || aiPending > 0 || reviewOpen > 0}
+        disabled={pending || aiPending > 0 || reviewOpen > 0 || accepted === 0}
         className="rounded bg-slate-900 px-3 py-1 text-white disabled:opacity-50"
       >
         {pending ? "Kaydediliyor…" : "Yürürlüğe al"}
       </button>
       {aiPending > 0 && <p className="text-xs text-slate-600">{aiPending} madde ajan kontrolü bekliyor.</p>}
       {reviewOpen > 0 && <p className="text-xs text-slate-600">Önce incelemedeki {reviewOpen} madde doğrulanmalı veya reddedilmeli.</p>}
+      {accepted === 0 && <p className="text-xs text-slate-600">Kabul edilmiş madde yok.</p>}
       {state.error && <p role="alert" className="text-xs text-red-700">{state.error}</p>}
     </form>
   );

@@ -1,6 +1,6 @@
 "use client";
 
-import { useActionState } from "react";
+import { useActionState, useState } from "react";
 import { setApplicability, setVerification, type ActionState } from "./actions";
 import {
   AI_CHECK_CLASS,
@@ -48,6 +48,14 @@ export function RequirementItem({
 }) {
   const [verifyState, verifyAction, verifyPending] = useActionState(setVerification, initial);
   const [decideState, decideAction, decidePending] = useActionState(setApplicability, initial);
+  const [selected, setSelected] = useState<Applicability>(item.applicability);
+  const [reason, setReason] = useState(item.applicability_note ?? "");
+
+  // Gerekçe yalnızca seçim kayıtlı değerle aynıyken önceden doldurulur; değişince eski gerekçe temizlenir.
+  function changeApplicability(value: Applicability) {
+    setSelected(value);
+    setReason(value === item.applicability ? (item.applicability_note ?? "") : "");
+  }
 
   return (
     <li className="border-b py-4" style={{ marginLeft: `${item.depth * 1.5}rem` }}>
@@ -76,7 +84,7 @@ export function RequirementItem({
         <form action={verifyAction} className="mt-2 flex flex-wrap items-center gap-2">
           <input type="hidden" name="id" value={item.id} />
           <input type="hidden" name="revisionId" value={revisionId} />
-          <input name="note" placeholder="Not (ret için zorunlu)" className="w-64 rounded border px-2 py-1 text-xs" />
+          <input name="note" aria-label="Doğrulama notu" placeholder="Not (ret için zorunlu)" className="w-64 rounded border px-2 py-1 text-xs" />
           <button name="verification" value="verified" disabled={verifyPending} className="rounded bg-green-700 px-2 py-1 text-xs text-white disabled:opacity-50">
             Doğrula
           </button>
@@ -96,14 +104,22 @@ export function RequirementItem({
         <form action={decideAction} className="mt-2 flex flex-wrap items-center gap-2">
           <input type="hidden" name="id" value={item.id} />
           <input type="hidden" name="revisionId" value={revisionId} />
-          <select name="applicability" defaultValue={item.applicability} className="rounded border px-2 py-1 text-xs">
+          <select
+            name="applicability"
+            aria-label="Uygulanabilirlik"
+            value={selected}
+            onChange={(e) => changeApplicability(e.target.value as Applicability)}
+            className="rounded border px-2 py-1 text-xs"
+          >
             {Object.entries(APPLICABILITY_LABEL).map(([value, label]) => (
               <option key={value} value={value}>{label}</option>
             ))}
           </select>
           <input
             name="note"
-            defaultValue={item.applicability_note ?? ""}
+            aria-label="Uygulanabilirlik gerekçesi"
+            value={reason}
+            onChange={(e) => setReason(e.target.value)}
             placeholder="Gerekçe (uygulanmaz için zorunlu)"
             className="w-64 rounded border px-2 py-1 text-xs"
           />
