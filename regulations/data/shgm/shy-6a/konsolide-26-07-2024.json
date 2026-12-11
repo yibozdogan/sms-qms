@@ -1,0 +1,540 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "SHY-6A",
+    "title": "Ticari Hava Taşıma İşletmeleri Yönetmeliği",
+    "kind": "yonetmelik",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "Konsolide 26.07.2024",
+    "published_on": "2024-07-26",
+    "effective_on": "2024-07-26",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.1_Yönetmelikler/10.1.1_Lisanslandırma/SHY-6A Ticari Hava Taşıma İşletmeleri/SHY-6A_Konsolide (son değ. RG 26.07.2024).docx"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Amaç",
+      "body": "MADDE 1 – (1) Bu Yönetmeliğin amacı, iç ve dış hatlarda tarifeli ve/veya tarifesiz seferlerle ücret karşılığında yolcu ve yük veya sadece yük taşımak üzere kurulmuş veya kurulacak ticari hava taşıma işletmelerine ruhsat verilmesi, verilen ruhsatın askıya alınması veya iptal edilmesine ilişkin usul ve esasları düzenlemek ve bu işletmelerin, sahiplerinin ve personelinin taşıması gereken nitelikleri, görevlerini ve sorumluluklarını belirlemektir."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Kapsam",
+      "body": "MADDE 2 – (1) Bu Yönetmelik; ticari hava taşımacılığı yapmak üzere kurulacak işletmelerle bu işletmelerde görev yapan/yapacak yönetici ve teknik personeli ve bu işletmelerde pay sahibi olan gerçek ve tüzel kişileri kapsar."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Dayanak",
+      "body": "MADDE 3 – (1) Bu Yönetmelik, 14/10/1983 tarihli ve 2920 sayılı Türk Sivil Havacılık Kanununun 18 inci, 19 uncu, 20 nci, 21 inci, 22 nci, 23 üncü ve 24 üncü maddelerine ve  (Değişik ibare:RG-15/1/2019-30656 Mükerrer) 15/7/2018 tarihli ve 30479 sayılı Resmî Gazete’de yayımlanan 4 sayılı Bakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar ile Diğer Kurum ve Kuruluşların Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin (Değişik ibare:RG-6/3/2020-31060) 437 nci ve 441 inci maddelerine dayanılarak hazırlanmıştır."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Tanımlar",
+      "body": "MADDE 4 – (1) Bu Yönetmelikte geçen;\n\na) Bakan: Ulaştırma, Denizcilik ve Haberleşme Bakanını,\n\nb) Bakanlık: Ulaştırma, Denizcilik ve Haberleşme Bakanlığını,\n\nc) (Değişik:RG-20/8/2016-29807) Bİ/BİST: Borsa İstanbul Anonim Şirketini,\n\nç) CEN: Avrupa Standartlar Komitesini,\n\nd) EASA: Avrupa Havacılık Emniyeti Ajansını,\n\ne) ETOPS: İki motorlu uçaklar tarafından gerçekleştirilen uzatılmış menzil operasyonlarını,\n\nf) FDM: Uçuş veri izlemesini,\n\ng) FODA: Uçuş operasyonları veri analizini,\n\nğ) Genel Müdür: Sivil Havacılık Genel Müdürünü,\n\nh) Genel Müdürlük: Sivil Havacılık Genel Müdürlüğünü,\n\nı) Hava aracı: Havalanabilen ve havada seyredebilme kabiliyetine sahip her türlü aracı,\n\ni) Havayolu işletmesi: Koltuk kapasitesi yirmi ve üzeri olan uçaklarla yolcu taşımacılığı ile sadece yük taşımacılığı yapan ticari hava taşıma işletmelerini,\n\nj) Hava Taksi İşletmesi: En fazla on dokuz koltuk kapasitesine sahip hava araçları ile ticari hava taşımacılığı yapan işletmeleri,\n\nk) Havacılık işletmesi: Türk tescilli hava araçları ile ticari hava taşımacılığı faaliyetlerinde bulunan işletmeyi,\n\nl) (Değişik:RG-20/8/2016-29807) Helikopter: Kaldırma kuvvetini havanın büyük ölçüde yatay eksen etrafında dönen bir veya daha fazla motorlu rotorla tepkisinden alan havadan daha ağır hava aracını,\n\nm) ICAO: Uluslararası Sivil Havacılık Teşkilatını,\n\nn) ISO: Uluslararası Standartlar Teşkilatını,\n\no) İstasyon: İşletmecinin hava aracı işletimi ile ilgili faaliyetlerini gerçekleştirdiği ve hizmetlerini kullandığı tüm yerleri,\n\nö) İşletme ruhsatı: Havayolu işletmecilerine ticari hava taşımacılığı yapabilmeleri için Sivil Havacılık Genel Müdürlüğünce verilen belgeyi,\n\np) İşletmeci: Ticari yolcu ve yük taşımacılığı yapmak üzere Genel Müdürlükten işletme ruhsatı almış limited veya anonim şirketleri,\n\nr) Kaptan Pilot: Uçuş süresince uçağın her türlü harekatından sorumlu ve belirli ehliyete sahip pilotu,\n\ns) Kargo uçağı: Tamamı yük taşımak için düzenlenmiş uçağı,\n\nş) Koltuk Kapasitesi: Onaylı tip sertifikasında belirtilen azami koltuk sayısını,\n\nt) LVO: Düşük görüş operasyonlarını,\n\nu) MNPS: Kuzey Atlantik Asgari Seyrüsefer Performans Spesifikasyonlarını,\n\nü) Mülga Yönetmelik: 1/6/2007 tarihli ve 26539 sayılı Resmî Gazete’de yayımlanan Ticari Hava Taşıma İşletmeleri Yönetmeliği (SHY-6A)’ni,\n\nv) RNAV: Saha seyrüseferini,\n\ny) RNP: Gerekli Seyrüsefer Performansını,\n\nz) RVSM: Azaltılmış dikey ayırma minimumlarında operasyonu,\n\naa) SMS: Emniyet yönetim sistemini,\n\nbb) Teknik Denetçi: Genel Müdürlük tarafından işletmecinin denetimlerini gerçekleştirmek için yetkilendirilmiş personeli,\n\ncc) Ticari hava aracı: Ticari hava taşımacılığı yapmak üzere Genel Müdürlükçe tescil edilmiş ve performans limitleri bu Yönetmelikte belirtilen limitleri ve özellikleri taşıyan hava araçlarını,\n\nçç) Ticari hava taşımacılığı: Sivil hava araçları ile ücret karşılığı yapılan yolcu ve yük veya sadece yük taşımacılığını,\n\ndd) TSE: Türk Standartları Enstitüsünü,\n\nee) (Değişik:RG-20/8/2016-29807) Uçak: Uçuş sırasındaki kaldırma gücünü büyük ölçüde verilen uçuş durumlarında sabit kalan yüzeylerdeki aerodinamik tepkilerden alan havadan daha ağır motorlu hava aracını,\n\nff) Uçuş ekibi: Hava aracının sevk ve idaresinden sorumlu kaptan pilot, pilotlar ve uçuş mühendisleri ile kabin memurlarını,\n\ngg) (Ek:RG-20/8/2016-29807) Kalite: Uyumluluk izlemeyi,\n\nğğ) (Ek:RG-6/3/2020-31060) Uçuş İşletme: Uçuş Operasyonunu,\n\nifade eder."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "Şirket sözleşmesi",
+      "body": "MADDE 5 – (1) İşletmeci, 13/1/2011 tarihli ve 6102 sayılı Türk Ticaret Kanunu gereğince şirket sözleşmesini hazırlar, ticaret siciline tescilini yaptırır, Ticaret Sicil Gazetesinde yayınlanmasını sağlar ve şirket sözleşmesinin yayınlandığı Ticaret Sicil Gazetesinin bir suretini Genel Müdürlüğe sunar."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "Şirket türü",
+      "body": "MADDE 6 – (1) Koltuk kapasitesi yirmiden az hava araçları ile ticari hava taşımacılığı faaliyetinde bulunacak işletmeler anonim veya limited şirket; sadece yük taşımacılığı faaliyeti veya koltuk kapasitesi yirmi ve daha fazla olan hava araçları ile faaliyette bulunacak işletmeler anonim şirket olarak kurulur ve işletme süresince bu hukuki yapılarını korurlar."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "Faaliyet konusu",
+      "body": "MADDE 7 – (1) Sadece yük taşımacılığı veya koltuk kapasitesi yirmi ve daha fazla olan hava araçları ile yolcu taşımacılığı faaliyetinde bulunacak işletmecilerin şirket sözleşmesinin amaç ve konu başlığı altında havacılık ve havacılıkla bağlantılı işler dışında bir çalışma alanına yer verilemez."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "Ticari merkez",
+      "body": "MADDE 8 – (1) Bu Yönetmeliğe göre ticari hava taşımacılığı yapmak üzere kurulmuş veya kurulacak işletmecilerin ticari merkezleri Türkiye Cumhuriyeti Devleti sınırları içerisinde bulunur."
+    },
+    {
+      "ref": "Madde 9",
+      "heading": "Paylar",
+      "body": "MADDE 9 – (1) Ticari hava taşıma işletmeciliği yapacak şirketlerin;\n\na) Paylarının en az %51’ inin nama yazılı olması,\n\nb) Çoğunluk paylarının ve yönetim kurulu üyeleri ile oy hakkı çoğunluğunun ve kontrolünün Türkiye Cumhuriyeti vatandaşı olan paydaşlarda bulunması,\n\nc) Kurucunun veya kurucu paydaşların, temsil ve ilzama yetkili yöneticilerinin 2920 sayılı Kanunun 18 inci maddesi ile belirlenen suçlardan kesin hüküm giymemiş olmaları, haklarında Mahkemece alınmış ve kesinleşmiş bir iflas veya konkordato kararı olmaması,\n\nç) (Ek:RG-26/7/2024-32613) Türkiye Cumhuriyeti vatandaşı olan paydaşların payları üzerinde, işletmenin oy hakkı çoğunluğunu ve kontrolünü ihlal edebilecek nitelikte bir intifa hakkı kurulmamış olması,\n\ngereklidir.\n\n(2) Bİ’de veya uluslararası borsalarda işlem gören halka açık ticari hava taşımacılığı yapacak işletmelerin paylarının %51’inin nama yazılı olması şartı aranmaz. Ancak Bİ’de veya uluslararası borsalarda işlem gören hisselerin dışında kalan nama yazılı payların çoğunluğunun Türkiye Cumhuriyeti vatandaşı olan paydaşlarda olması ve işletmeyi temsil ve idare etmeye yetkili şahısların çoğunluğunun Türkiye Cumhuriyeti vatandaşı olması zorunludur.\n\n(3) Kuzey Kıbrıs Türk Cumhuriyeti Devleti ve vatandaşlarının ortak oldukları şirketlerde bu paydaşlar Türk ortak olarak kabul edilir."
+    },
+    {
+      "ref": "Madde 10",
+      "heading": "Pay devri",
+      "body": "MADDE 10 – (1) Ön izin alan veya işletme ruhsatına sahip olan işletmelerin, mevcut hissedarlarından herhangi birisinin; nama yazılı hissesinin tamamını veya bir kısmını devretmesi, mevcut hisse oranını artırması işlemleri yapılmadan önce, Genel Müdürlükten izin alınması zorunludur. Ancak, 4046 sayılı Özelleştirme Uygulamaları Hakkında Kanun hükümleri saklıdır. İşletmeler tarafından, hisselerinin Bİ’de halka arzından önce Genel Müdürlükten izin alınır.\n\n(2) Hisse devredilecek yeni pay sahibinden, kuruluş aşamasında kuruculardan ve hissedarlardan istenen tüm bilgi ve belgeler istenir.\n\n(3) Ön izin alan veya işletme ruhsatına sahip olan işletmelerin paydaşları, paylarını 13’üncü maddede belirtilen kişilere devredemezler."
+    },
+    {
+      "ref": "Madde 11",
+      "heading": "Dolaylı pay sahipliğinin tespiti",
+      "body": "MADDE 11 – (1) Genel Müdürlükçe gerekli görülmesi halinde işletmecilerin sermayesindeki dolaylı pay sahipliği, işletmede pay sahibi bulunan veya pay devralacak tüzel kişi ortaklıklar ile varsa bunların tüzel kişi ortaklarının ortaklık yapıları zincirleme bir suretle gerçek kişilere ulaşılıncaya kadar tespit edilebilir."
+    },
+    {
+      "ref": "Madde 12",
+      "heading": "Birleşme, bölünme ve devralmalar",
+      "body": "MADDE 12 – (1) Ön izin alan veya işletme ruhsatına sahip olan işletmeciler, diğer bir işletmeci ile birleşmesi veya bütün aktif ve pasiflerini diğer bir işletmeciye devretmesi, bütün aktif ve pasifleri ile diğer bir işletmeciyi devralması veya hava taşımacılık faaliyetlerinin bölünmesi işlemleri yapılmadan rekabet mevzuatı gereğince Rekabet Kurumundan izin gerekliliği halinde izin alınarak, gerekmemesi durumunda ön izin aşamasında istenen belgeler ve bir yıllık iş planı ile birlikte izin almak için Genel Müdürlüğe başvurur.\n\n(2) (Ek:RG-6/3/2020-31060) Bu Yönetmeliğin 15 inci ve 16 ncı maddelerine göre ruhsatlandırılmış işletmelerin, bütün aktif ve pasiflerini diğer bir işletmeye devretmesi sonucunda işletme ruhsatının iptal edilmesi halinde bu Yönetmeliğin 19 uncu maddesinin birinci fıkrasının (d) bendi kapsamında Genel Müdürlüğe sunulan Teminat Mektubu devralan işletmeye iade edilir."
+    },
+    {
+      "ref": "Madde 13",
+      "heading": "Kurucu paydaşlar, paydaşlar, dolaylı paydaşlar, temsile yetkili yöneticiler",
+      "body": "MADDE 13 – (Değişik:RG-19/8/2022-31928)"
+    },
+    {
+      "ref": "Madde 13(1)",
+      "parent_ref": "Madde 13",
+      "body": "(1) İşletmenin gerçek ve/veya tüzel kişi kurucu ortaklarının ve işletmeyi temsile ve idare etmeye yetkili yönetici olacaklardan herhangi birinin;\n\na) Yetkili bulundukları ticari hava taşıma işletmesinin görevde bulundukları dönemde; müflis veya konkordato ilan etmemiş olması,\n\nb) Koltuk kapasitesi yirmi ve daha fazla olan hava araçları ile ticari hava taşıma işletmeciliği faaliyetinde bulunan havacılık işletmesinde kurucu ortak veya yönetim kurulu üyesi olabilmeleri için son 5 yıl içerisinde Genel Müdürlük tarafından birden fazla idari para cezası uygulanmamış, Yönetici Personel Onay Belgesi veya lisansının birden fazla askıya alınmamış veya bahse konu belgelerden herhangi birisinin iptal edilmemiş olması,\n\nc) Sorumlu yönetici personel olabilmeleri için son 2 yıl içerisinde Genel Müdürlük tarafından onay belgesinin iptal edilmemiş olması,\n\nç) 2920 sayılı Kanunun 18 inci maddesinin ikinci fıkrasında yer alan hükümler uyarınca mahkum edilmemiş olması,\n\nşartları aranır. Bu şartlardan herhangi birisinin sağlanamaması durumunda, ilgili kişinin sorumlu yönetici personel belgeleri düzenlenmez ve kurucu ortak veya yönetim kurulu üyesi bulundukları işletmelere ruhsat verilmez."
+    },
+    {
+      "ref": "Madde 13(2)",
+      "parent_ref": "Madde 13",
+      "body": "(2) Ön izin alan veya işletme ruhsatına sahip olan işletmecinin, yönetim kurulu üyelerinde değişiklik olması halinde, değişiklik tarihinden itibaren on dört gün içinde Genel Müdürlüğe bildirilmesi zorunludur. Yeni yönetim kurulu üyeleri ile yeni yönetim kurulu yapısını gösteren resmi belgeler ile EK-2’de yer alan ön izin aşamasında istenen tüm bilgi ve belgeler Genel Müdürlüğe sunulur."
+    },
+    {
+      "ref": "Madde 13(3)",
+      "parent_ref": "Madde 13",
+      "body": "(3) Ön izin alan veya işletme ruhsatına sahip olan işletmeciler ile ilgili olarak gerçek ve/veya tüzel kişilerinin kurucu ortakları ve işletmeyi temsile ve idare etmeye yetkili yönetici personelinde, bu Yönetmelik hükümlerinde öngörülen hususlara aykırılık oluştuğu takdirde, Genel Müdürlük tarafından verilecek süre zarfında bu aykırılığın giderilmesi gereklidir. Aykırılığın süresi içinde giderilmemesi durumunda iki aylık süre ile işletmenin faaliyetlerinde kısmi sınırlamalar yapılır. İki ay içinde de aykırılığın giderilmemesi durumunda işletme ruhsatı askıya alınır veya iptal edilir."
+    },
+    {
+      "ref": "Madde 13(4)",
+      "parent_ref": "Madde 13",
+      "body": "(4) Payları Bİ veya uluslararası borsalarda işlem gören işletmelerde, borsada işlem gören payların dışında kalan paydaşlar için de bu madde hükümleri geçerlidir."
+    },
+    {
+      "ref": "Madde 14",
+      "heading": "Yükümlülükler",
+      "body": "MADDE 14 – (1) Ticari hava taşıma işletmesi, uçuş emniyet ve güvenliğinin tesisine yönelik olarak;\n\na) Gerçekleştirilecek operasyonun mahiyet ve kapsamına uygun şekilde yeterli sayıda uçucu, teknik ve idari personel istihdamının sağlanarak Sosyal Güvenlik Kurumu kayıtlarında işletme adına girişlerinin yapılmasından,\n\nb) İstihdam edilen personelin asgari gerekliliklerine ilişkin eğitim ve kontrollerinden geçirilmesinden ve asgari yeterliliklerinin sağlamasından,\n\nc) Sahip olduğu ruhsat kapsamına göre filosunda bulunması gereken asgari sayıda hava aracının bakım ve uçuşa elverişlilik gerekliliklerini sağlayarak hava araçlarını uçuşa elverişli durumda bulundurmaktan,\n\nç) Gerçekleştirilecek operasyonların ulusal ve uluslararası sivil havacılık mevzuatının asgari gerekliliklerine uygun olarak gerçekleştirilmesinden,\n\nsorumludur.\n\n(2) İşletme ile bir başka işletme veya bakım kuruluşu arasında bir anlaşma yapılması durumunda, teknisyenlerin ticari hava taşıma işletmesinde istihdamı zorunlu değildir."
+    },
+    {
+      "ref": "Madde 15",
+      "heading": "Tarifeli ve tarifesiz seferlerle yolcu ve yük taşımacılığı yapacak hava yolu işletmeleri",
+      "body": "MADDE 15 – (1) İç ve/veya dış hatlarda tarifeli ve tarifesiz seferlerle ticari hava taşımacılığı yapacak işletmecilerin Genel Müdürlük tarafından yetkilendirilmesi gereklidir. Bu işletmelerin yetkilendirilmelerinde;\n\na) Filosunda koltuk kapasitesi yüz ve daha fazla olan uçaklar ile operasyon yapacak işletmelerin;\n\n1) Mülkiyet veya kiralık olmak üzere en az beş adet uçağın Türk Sivil Hava Aracı Sicilinde adlarına kaydedilmiş olması gerekir.\n\n2) İşletmenin, asgari on beş milyon ABD Doları ödenmiş sermayeye sahip olması zorunludur. (Mülga son cümle:RG-26/7/2024-32613)\n\n3) (Değişik:RG-26/7/2024-32613) İşletmeci, filosunda bulundurması gereken hava aracı sayısı koşulunu yerine getirmesi halinde, filosunda daha az koltuk kapasitesine sahip hava aracı veya kargo uçağı bulundurabilir.\n\nb) Filosunda koltuk kapasitesi en az yirmi en fazla doksan dokuz olan uçaklar ile operasyon yapacak işletmelerin;\n\n1) Mülkiyet veya kiralık olmak üzere en az iki adet uçağın Türk Sivil Hava Aracı Sicilinde adlarına kaydedilmiş olması gerekir.\n\n2) Filolarında yüz ve daha fazla koltuk kapasitesine sahip uçak bulundurmayı talep etmeleri halinde, (a) bendinde veya 16 ncı maddede belirtilen işletmeciler için aranan koşulları sağlamaları gereklidir.\n\n3) İşletmenin; asgari beş milyon ABD Doları ödenmiş sermayeye sahip olması zorunludur. (Mülga son cümle:RG-26/7/2024-32613)\n\n4) (Değişik:RG-26/7/2024-32613) İşletmeci, filosunda bulundurması gereken hava aracı sayısı koşulunu yerine getirmesi halinde, filosunda daha az koltuk kapasitesine sahip hava aracı veya kargo uçağı bulundurabilir."
+    },
+    {
+      "ref": "Madde 16",
+      "heading": "Sadece tarifesiz seferlerle yolcu ve yük taşımacılığı yapacak hava yolu işletmeleri",
+      "body": "Sadece tarifesiz seferlerle yolcu ve yük taşımacılığı yapacak hava yolu işletmeleri"
+    },
+    {
+      "ref": "Madde 16(1)",
+      "parent_ref": "Madde 16",
+      "body": "(1) İç ve/veya dış hatlarda sadece tarifesiz seferlerle ticari hava taşımacılığı yapacak işletmecilerin Genel Müdürlük tarafından yetkilendirilmesi gereklidir. Bu işletmelerin yetkilendirilmelerinde;\n\na) Filosunda koltuk kapasitesi yüz ve daha fazla olan uçaklardan mülkiyet veya kiralık olmak üzere en az üç adet uçağın Türk Sivil Hava Aracı Sicilinde adlarına kaydedilmiş olması gerekir.\n\nb) İşletmenin, on milyon ABD Doları ödenmiş sermayeye sahip olması zorunludur. (Mülga son cümle:RG-26/7/2024-32613)\n\nc) (Değişik:RG-26/7/2024-32613) İşletmeci, filosunda bulundurması gereken hava aracı sayısı koşulunu yerine getirmesi halinde, filosunda daha az koltuk kapasitesine sahip hava aracı veya kargo uçağı bulundurabilir.\n\nç) İki uçağını Türk Sivil Hava Aracı Siciline kaydettirerek uçuş faaliyetlerine başlamak isteyen işletmeciye, Genel Müdürlük tarafından yayınlanan ücret tarifesinde yer alan işletme ruhsatı bedelini %50 fazlası ile ödemesi koşuluyla bir yıl süreli işletme ruhsatı verilir. Alınan tarife farkı hiçbir sebeple işletmeciye iade edilmez. Bu durumda işletmecinin, en geç bir yıl içerisinde diğer uçağını da Türk Sivil Hava Aracı Siciline kaydettirmesi gereklidir. Bir yıl içerisinde üçüncü uçağın Türk Sivil Hava Aracı Siciline kaydettirilememesi durumunda işletmecinin işletme ruhsatı askıya alınır ve 3 ay süre verilir. Bu süre içerisinde üçüncü uçağın Türk Sivil Hava Aracı Siciline kayıt ettirilememesi durumunda işletme ruhsatı iptal edilir."
+    },
+    {
+      "ref": "Madde 16(2)",
+      "parent_ref": "Madde 16",
+      "body": "(2) İşletmelerin, tarifeli sefer yapmayı talep etmeleri halinde, 15 inci maddede belirtilen işletmeciler için aranan koşulları sağlamaları ve taleplerine yönelik fizibilite raporu hazırlamaları gereklidir. Bu koşulların sağlanması halinde işletme ruhsatı bu kapsamda değiştirilir."
+    },
+    {
+      "ref": "Madde 17",
+      "heading": "Tarifeli ve tarifesiz seferlerle sadece yük taşımacılığı yapacak hava yolu işletmeleri",
+      "body": "MADDE 17 – (1) İç ve/veya dış hatlarda tarifeli veya tarifesiz seferlerle filosunda tamamı sadece yük taşımacılığı yapmak amacıyla düzenlenmiş uçaklarla ticari hava taşımacılığı yapacak işletmecilerin Genel Müdürlük tarafından yetkilendirilmesi gereklidir. Bu işletmelerin yetkilendirilmelerinde;\n\na) Filosunda tamamı sadece yük taşımacılığı yapmak amacıyla düzenlenmiş uçaklardan mülkiyet veya kiralık olmak üzere en az iki adet uçağın Türk Sivil Hava Aracı Sicilinde adlarına kaydedilmiş olması gerekir.\n\nb) İşletmenin; beş milyon ABD Doları ödenmiş sermayeye sahip olması zorunludur. (Mülga son cümle:RG-26/7/2024-32613)\n\nc) Sadece yük taşımacılığı amacıyla faaliyette bulunan işletmelerin filolarında yolcu uçağı bulundurulamaz.\n\nç) İşletmelerin, ticari yolcu taşımacılığı yapmayı talep etmeleri halinde, 15 inci, 16 ncı ve 18 inci maddelerde talep edilen işletme türlerine yönelik aranan koşulları sağlamaları ve taleplerine yönelik fizibilite raporu hazırlamaları gereklidir. Bu koşulların sağlanması halinde işletme ruhsatı bu kapsamda değiştirilir."
+    },
+    {
+      "ref": "Madde 18",
+      "heading": "Hava taksi işletmeciliği",
+      "body": "MADDE 18 – (1) İç ve/veya dış hatlarda tarifeli ve tarifesiz seferlerle ticari hava taşımacılığı kapsamında hava taksi işletmeciliği yapacak işletmecilerin Genel Müdürlük tarafından yetkilendirilmesi gereklidir. Bu işletmelerin yetkilendirilmelerinde;\n\na) Filosunda en fazla on dokuz koltuk kapasiteli uçaklardan veya herhangi bir koltuk kapasitesine sahip helikopterlerden mülkiyet veya kiralık olmak üzere filosunda en az bir adet hava aracının Türk Sivil Hava Aracı Sicilinde adlarına kaydedilmiş olması gereklidir.\n\nb) (Değişik:RG-26/7/2024-32613) İşletmecilerin en az yüz elli bin ABD Doları karşılığı ödenmiş sermayeye sahip olması gereklidir.\n\nc) İşletmelerin, filolarında yirmi ve daha fazla koltuk kapasitesine sahip uçak veya yük taşımacılığı yapmak amacıyla düzenlenmiş uçak bulundurmayı talep etmeleri halinde, 15 inci, 16 ncı ve 17 nci maddelerde talep edilen işletme türlerine yönelik aranan koşulları sağlamaları ve taleplerine yönelik fizibilite raporu hazırlamaları gereklidir. Bu koşulların sağlanması halinde işletme ruhsatı bu kapsamda değiştirilir."
+    },
+    {
+      "ref": "Madde 19",
+      "heading": "Ortak hükümler",
+      "body": "MADDE 19 – (1) 15 inci, 16 ncı, 17 nci ve 18 inci maddelerde belirtilen işletmeler için aşağıda belirtilen ortak hükümler uygulanır:\n\na) Türk Lirası sermayenin ABD Doları karşılığı, sermaye taksitlerinin nakit olarak ödenmiş olduğu günlerdeki Türkiye Cumhuriyet Merkez Bankası döviz satış kuru esas alınarak hesaplanır.\n\nb) Ödenmesi gereken sermayenin tamamının öz kaynaklardan karşılanması ve ön izin alınmadan ödenmesi zorunludur.\n\nc) 15/11/2005 tarihli ve 25994 sayılı Resmî Gazete’de yayımlanan Türk Hava Sahasında Uçuş Yapan Türk ve Yabancı Sivil Hava Araçlarının Yaptırması Gereken Üçüncü Şahıs Malî Mesuliyet Sigortası Yönetmeliği ile 15/11/2006 tarihli ve 26347 sayılı Resmî Gazete’de yayımlanan Türkiye Cumhuriyeti Sınırları İçinde İniş veya Kalkış Yapan Türk ve Yabancı Sivil Hava Araçları Malî Mesuliyet Sigortası Hakkında Yönetmelikte yer alan şartların karşılanması gereklidir.\n\nç) İşletme ruhsatı talebinde bulunan işletmenin, işletme ruhsatı aldıktan sonra uçuşlarından elde edeceği gelirler dikkate alınmaksızın en az üç aylık uçak kirası, yakıt, personel, bakım, sigorta, yer hizmetleri, havaalanları ve Eurocontrol gibi sabit ve operasyonel işletme giderlerini karşılayabilecek mali güce sahip olduğu ve gerektiğinde sermaye artırımında bulunabileceğine ilişkin belgelerin Genel Müdürlüğe ön izin aşamasında sunulması gereklidir.\n\nd) 15 inci ve 16 ncı maddelere göre ruhsatlandırılacak işletmecilerin asıl ruhsat aşamasından önce 500 000 ABD Doları değerinde kesin ve süresiz, limit içi banka teminat mektubunu Genel Müdürlüğe sunması ve işletme faaliyetleri süresince tam ve geçerli tutması gerekir. Söz konusu teminat mektubu Genel Müdürlükçe işletmenin uçuşlarının durdurulması, işletme ruhsatının askıya alınması veya iptal edilmesi veya işletme tarafından uçuşların durdurulması hallerinde yolcu taşıma taahhüdünü yerine getirememesi durumunda işletmecinin tüm borç ve mükellefiyetlerinden tamamıyla bağımsız olarak, Genel Müdürlükçe talep edildiği ve Bakanlık Makamınca uygun görüldüğü takdirde herhangi bir kanuni merasim ifasına, protesto keşidesine, hüküm alınması gerek olmaksızın ve herhangi bir itiraz ve defi ileri sürülmeksizin Genel Müdürlük tarafından nakde çevrilir. İşletmelerin bu bentte sayılan sebepler ile taşıma taahhüdünü yerine getirememesi sebebiyle, tarifeli seferlerle taşımacılık yapan işletmeler için uçuşların durdurulduğu tarihten itibaren beş gün içerisinde; tarifesiz seferlerle taşımacılık yapan işletmeler için uçuşların durdurulduğu tarihten itibaren on gün içerisinde; Genel Müdürlükçe yapılacak duyuruya göre uçuşlar başka bir hava yolu işletmesi tarafından gerçekleştirilebilir. Uçuşların durdurulduğu tarihten itibaren en geç iki ay içerisinde söz konusu uçuşları gerçekleştiren hava yolu işletmelerine, ilgili belgelerle birlikte Genel Müdürlüğe müracaat edilmesi halinde taşıma bedelleri, nakde dönüştürülen teminat mektubundan ödenir. Bunun dışında işletme tarafından gerçekleştirilemeyen uçuşlar için yolculara ayrıca ödeme yapılmaz. İki aylık sürenin sonunda artan miktar olması halinde bu miktar hazineye gelir kaydedilir. Herhangi bir yolcu mağduriyeti yaşanmamış ve işletme ruhsatı iptal olmuş işletmelerden bu kapsamda alınan teminat mektupları da işletme ruhsatının iptal tarihinden iki ay sonra Genel Müdürlük talebi ve Bakanlık Makam oluru ile nakde dönüştürülerek hazineye gelir kaydedilir.\n\ne) İşletme ruhsatı ve ruhsat kapsam değişikliği taleplerinde talep edilen ruhsata uygun olarak, her türlü gelir ve gider tahminlerini kapsayan bir fizibilite raporu, işletmeci tarafından hazırlanarak Genel Müdürlüğe sunulur. Fizibilite raporları, operasyonun en az ilk üç yılı için iş planlarını, nakit akış tablolarını ve hat bazında maliyetleri de kapsayacak şekilde detaylı olarak hazırlanır.\n\nf) İşletmenin, operasyonlara başlama tarihinden itibaren 24 aylık dönem içerisinde oluşacak mevcut ve muhtemel yükümlülükleri karşılayabilecek mali güce sahip olduğunu gösteren belgeleri Genel Müdürlüğe sunması zorunludur.\n\ng) İşletmenin ve paydaşlarının ticari faaliyetlerinden dolayı devlete vergi ve SGK prim borcunun olmaması gereklidir.\n\nğ) İşletme ruhsatı talebinde bulunan işletmenin veya büyük paydaşının Türkiye'de veya Türkiye'de muhabir bankası bulunan yurtdışındaki en az iki bankadan alınmış kredibilitesini gösteren referans mektubunun Genel Müdürlüğe ön izin aşamasında sunulması gereklidir.\n\nh) İşletmeci adına tescil edilecek hava araçlarındaki gürültü düzeylerinin en az Uluslararası Sivil Havacılık Antlaşmasının Ek-16, 1. Cilt, 3 üncü veya 4 üncü Bölüm ile öngörülen gürültü limitlerine uygun olması gereklidir. Ayrıca, söz konusu hava araçlarının Milletlerarası Sivil Havacılık Antlaşması Ek-8’e uygun olarak düzenlenmiş ve Genel Müdürlükçe uygun görülecek bir tip sertifikasına sahip olmaları gereklidir.\n\nı) (Mülga:RG-6/3/2020-31060)\n\ni) Hava araçlarının koltuk ve kargo kapasitesi, üretici firma tarafından onaylı maksimum koltuk/kargo kapasitesi üzerinden hesaplanır.\n\nj) Hava araçlarının arızi durumlar haricinde uçuşa elverişli durumda tutulması gereklidir. Hava aracının uçuşa elverişli olmadığı ve uçuş yapmadığı süre 6 aydan uzun olamaz.\n\nk) İşletmecilerin bu Yönetmelikte istenen filosunda bulundurması gereken uçak sayısında eksilme olması halinde, işletmeciye en fazla 6 ay süre verilir. Verilen süre içerisinde istenen koşulları sağlayamaması ve/veya uçak sayısını tamamlayamaması halinde, verilen süre sonunda işletme ruhsatı 3 ay süre ile askıya alınır. Verilen askı süresi sonunda gerekliliklerin yerine getirilememesi halinde işletme ruhsatı iptal edilir.\n\nl) (Ek:RG-20/8/2016-29807) Filosunda 50 ve üzeri hava aracı bulunan işletmelerin, filosundaki her 50 uçak için 1 adet uçağı işletme mülkiyetinde bulundurması zorunludur."
+    },
+    {
+      "ref": "Madde 20",
+      "heading": "Organizasyon",
+      "body": "Organizasyon"
+    },
+    {
+      "ref": "Madde 20(1)",
+      "parent_ref": "Madde 20",
+      "body": "(1) İşletmeci; 15 inci, 16 ncı, 17 nci ve 18 inci maddelerde belirtilen taşımacılık alanlarındaki gerekleri karşılayabilmek amacıyla uçuş işletme, yer işletme, eğitim, teknik ve mali konularda kendisinden istenen bilgi ve belgeleri, en geç yirmi dört saat içerisinde Genel Müdürlüğe sunabilecek imkânlara sahip olması gereklidir. İşletme ayrıca, Genel Müdürlükçe yeterli görülecek bir organizasyon yapısı ile kalite sistemi ve emniyet yönetim sistemi kurar ve işletme faaliyetleri süresince aktif olarak muhafaza eder.\n\na) (Değişik:RG-24/3/2017-30017) İşletici tarafından, bir sorumlu müdür ve sorumlu müdüre doğrudan bağlı olmak üzere tüm organizasyonun sivil havacılık mevzuatı açısından sağlıklı bir yapıda olmasını ve sürekliliğini denetleme görevini üstlenebilecek, kalite ve emniyet sistemi yöneticisi görevlendirilir. Ayrıca, sorumlu müdüre karşı nihai olarak ilgili mevzuat açısından mesul olmak üzere, uçuş işletme, yer işletme, bakım, uçuş eğitim ve güvenlik konularından sorumlu yöneticiler görevlendirilir.\n\n1) Söz konusu sorumlu yöneticilerin yeterlilikleri, Genel Müdürlük tarafından incelenerek uygun görülmesi halinde kabul edilir.\n\n2) Genel Müdürlük, söz konusu sorumlu yöneticilere ilişkin kabul edilen yönetici kabul formlarını, yapılacak denetleme, inceleme veya değerlendirme sonucu iptal etmeye yetkilidir.\n\nb) (a) bendinde belirtilen sorumlu yönetici personelin ve vekillerinin isimleri ile yetki ve sorumlulukları işletme el kitabında yer alır. Sorumlu yönetici personelin bulunmadığı durumlarda operasyon gözetiminin devamı için işletme el kitabında vekâlet ile ilgili ayrıntılı düzenlemeler yapılır. İşletme el kitabı Genel Müdürlük tarafından kabul edilir ve onaylanır. Bu yöneticiler, görev aldıkları konularda işletme sorumlu müdürü ile birlikte Genel Müdürlüğe karşı sorumludurlar.\n\nc) İşletmede görev yapan yönetici personelden herhangi birisinin görevden ayrılması durumunda, işletme tarafından Genel Müdürlüğe bilgi verilir. Bununla birlikte gerek işletme tarafından gerekse görevden ayrılan yönetici personel tarafından görev değişikliğine ve sebeplerine ilişkin olarak Genel Müdürlüğe en geç 1 ay içinde gerekçeli bilgi verilmesi gereklidir.\n\nç) İşletmecinin organizasyonunda görev alan sorumlu yöneticiler ile operasyonun mahiyet ve kapsamına uygun emniyetli ve güvenli operasyon için ihtiyaç duyulan teknik, uçucu ve idari personel sayısında eksilme olması halinde, işletmeci tarafından 45 günlük süre içerisinde Yönetmelikte belirlenen niteliklere sahip personel atamasının gerçekleştirilmesi ve söz konusu personele ait belgelerle birlikte Genel Müdürlüğe bilgi verilmesi gereklidir. Bu süre içerisinde işletmecinin organizasyonunu tamamlayamaması halinde iki aylık süre ile işletmenin faaliyetlerine kısmi sınırlamalar getirilir. İki ay içinde de aykırılığın giderilmemesi durumunda uçuşları organizasyonunu tamamlayıncaya kadar geçici olarak durdurulur.\n\nd) En fazla on dokuz koltuk kapasiteli hava araçlarıyla operasyon yapacak işletmelerde bu fıkranın (a) bendinde belirtilen ve sorumlu müdür dışında kalan yöneticilerden birisi birden fazla yönetici personel görevi üstlenebilir. Kalite ve Emniyet Sistem Yöneticisi görevlerinden birini üstlenen personel, Uçuş İşletmeden, Eğitimden, Yer İşletmeden, Bakımdan ve Güvenlikten Sorumlu Yönetici Personel görevlerinden birini üstlenemez. Bununla birlikte toplam personel sayısı yirminin altında olan işletmeler Yönetmelikte belirtilen nitelikleri sağlayan kalite ve emniyet deneticilerini istihdam eden ve Genel Müdürlük tarafından yetkilendirilmiş kuruluşlardan denetleme hizmeti satın alabilir. Bu kuruluşlara ilişkin düzenleme Genel Müdürlükçe ayrıca yapılır."
+    },
+    {
+      "ref": "Madde 20(2)",
+      "parent_ref": "Madde 20",
+      "body": "(2) (Ek:RG-24/3/2017-30017) İşletici, ekip planlamadan, kabin operasyondan, kabin eğitimden, operasyon kontrol merkezinden, kargo operasyonlarından, performanstan ve mali konulardan sorumlu personelin de nihai olarak ilgili mevzuat açısından sorumlu müdüre karşı mesul olmalarını sağlayacak bir organizasyon yapısı kurar."
+    },
+    {
+      "ref": "Madde 21",
+      "heading": "Yönetici personel nitelikleri",
+      "body": "Yönetici personel nitelikleri"
+    },
+    {
+      "ref": "Madde 21(1)",
+      "parent_ref": "Madde 21",
+      "body": "(1) (Değişik:RG-6/3/2020-31060) İşletme tarafından atanan sorumlu yönetici personelden Genel Müdürlük tarafından yönetici kabul formu düzenlenenlerin uygun görülebilmesi için aşağıdaki şartların sağlanması gerekir:\n\na) Sorumlu müdür; işleticinin tüm operasyonlarının ve bakım aktivitelerinin Genel Müdürlük tarafından gerekli kılınan standartlarda sağlanmasından ilgili mevzuat kapsamında Genel Müdürlüğe karşı tam sorumluluğu olan, işletme içerisinde sivil havacılık kurallarının öngördüğü tüm birimlere erişim, denetleme ve konusu ile ilgili talimat verme yetkisi bulunan, ihtiyaç duyulan finansal yetki ile donatılmış şirketin genel müdürü veya genel müdüre doğrudan bağlı kişidir. Sorumlu müdürün, işletmeci tarafından tanımlanan ilave şartları da yerine getirmek üzere harcama ve işletmeyi bu hususlarda tek başına temsil edecek yetkiye  ve asgari beş yıl çalışma tecrübesine sahip olması gerekir. Sorumlu müdür, kalite ve emniyet sistem yöneticisi görevlerinden birini üstlenemez.\n\nb) Uçuş işletmeden sorumlu yönetici personelin;\n\n1) İşleticinin filosunda bulunan hava araçlarından en az birinde geçerli uçuş ekibi lisansına,\n\n2) Havayolu işletmeleri için sivil havacılık alanında en az beş yıl kaptan pilot olarak çalışma tecrübesine,\n\n3) Hava taksi işletmeleri için sivil havacılık alanında en az beş yıl pilot olarak çalışma tecrübesi, sorumlu kaptan veya kaptan pilotluk yetkisine,\n\n4) Bununla birlikte, bu fıkranın (1) numaralı alt bendinde yer alan gerekliliğe istisna teşkil etmek üzere, sorumlu yönetici personelin uçuş ekibi lisansının geçerli olmaması durumunda işletici tarafından bir yardımcı personel görevlendirilecek olup, görevlendirilecek personelin, işleticinin filosunda bulunan hava araçlarından en az birinde geçerli uçuş ekibi lisansına,\n\nsahip olması gereklidir.\n\nc) Yer işletmeden sorumlu yönetici personelin;\n\n1) Hava yolu işletmelerinde görev alacaklar için sivil havacılık sektöründe yer hizmetleri konusunda en az beş yıl sivil çalışma tecrübesine,\n\n2) Hava taksi işletmelerinde görev alacaklar için en az üç yıl sivil havacılık sektöründe çalışma tecrübesine,\n\nsahip olması gereklidir.\n\nç) Eğitimden sorumlu yönetici personelin;\n\n1) İşleticinin filosunda bulunan hava araçlarından en az birinde geçerli uçuş ekibi lisansına,\n\n2) Sivil havacılık sektöründe en az beş yıl pilot olarak çalışma tecrübesine,\n\n3) Havayolu işletmeleri için işleticinin filosunda bulunan hava araçlarından birine ait geçerli bir tip intibak öğretmeni yetkisine,\n\n4) Hava taksi işletmeleri için tip intibak, sınıf, alet veya uçuş öğretmeni gibi öğretmenlik tecrübesine,\n\nsahip olması gereklidir.\n\n5) Bununla birlikte, bu bendin (1) numaralı alt bendinde yer alan gerekliliğe istisna teşkil etmek üzere, sorumlu yönetici personelin uçuş ekibi lisansının geçerli olmaması durumunda işletici tarafından bir yardımcı personel görevlendirilecek olup, görevlendirilecek personelin, işleticinin filosunda bulunan hava araçlarından en az birinde geçerli uçuş ekibi lisansına, bu bendin (3) numaralı alt bendinde yer alan gerekliliğe istisna teşkil etmek üzere havayolu işletmeleri için ayrıca, sorumlu yönetici personelin işleticinin filosunda bulunan hava araçlarından en az birinde geçerli sentetik uçuş öğretmeni yetkisine ve görevlendirilecek yardımcı personelin de işleticinin filosunda bulunan hava araçlarından birinde geçerli tip intibak öğretmeni yetkisine,\n\nsahip olması gereklidir.\n\nd) Kalite sistem yöneticisinin;\n\n1) Hava yolu işletmelerinde görev alacaklar için kalite konusunda en az iki yıl olmak üzere, sivil havacılık alanında beş yıl çalışma tecrübesine,\n\n2) Hava taksi işletmeleri için kalite konusunda en az iki yıl olmak üzere sivil havacılık alanında asgari 2 yıl çalışma tecrübesine,\n\nsahip olması gereklidir.\n\ne) Emniyet sistem yöneticisinin;\n\n1) Havayolu işletmeleri için emniyet yönetim sistemi konusunda en az iki yıl olmak üzere sivil havacılık alanında beş yıl çalışma tecrübesine,\n\n2) Hava taksi işletmelerinde görev alacaklar için; sivil havacılık sektöründe ya da emniyet yönetim sistemi konusunda en az iki yıl çalışma tecrübesine,\n\nsahip olması gereklidir.\n\nf) Tek bir kalite ve emniyet sistemi yöneticisinin atanması durumunda;\n\n1) Sorumlu yönetici personel, bu fıkranın (d) ve (e) bentlerinin ilgili gerekliliklerine sahip olacaktır. (d) ve (e) bentlerinde belirtilen gerekliliklerden yalnızca birisinin karşılanamadığı durumlarda, bahse konu pozisyon için ilgili gereklilikleri sağlayan yardımcı bir personel görevlendirilmesi gereklidir.\n\ng) Güvenlik yöneticisinin nitelik ve tecrübesine ilişkin gereklilikler ayrıca düzenlenir.\n\nğ) Bakımdan sorumlu yönetici personelin tecrübe ve nitelikleri 20/12/2012 tarihli ve 28503 sayılı Resmî Gazete’de yayımlanan Sürekli Uçuşa Elverişlilik ve Bakım Sorumluluğu Yönetmeliği (SHY-M) ile düzenlenmiştir."
+    },
+    {
+      "ref": "Madde 21(2)",
+      "parent_ref": "Madde 21",
+      "body": "(2) Söz konusu yöneticilerin, bu maddede belirtilen nitelikleri, alınan lisans ve sertifikalarla belgelemesi zorunludur. Genel Müdürlük bu yöneticiler için ilave koşullar ve eğitim talep edebilir."
+    },
+    {
+      "ref": "Madde 21(3)",
+      "parent_ref": "Madde 21",
+      "body": "(3) İşletme tarafından, uçuş işletmeden, yer işletmeden, eğitimden, kalite sisteminden ve emniyet sisteminden sorumlu yönetici personelin ulusal ve uluslararası sivil havacılık mevzuatı ile işletme el kitabının ilgili kısımlarına hakim olması sağlanmalıdır. Bu konu Genel Müdürlük tarafından yapılan denetlemelerde değerlendirilir. Yapılan değerlendirme sonucunda yeterli görülmeyen yönetici personelin, yönetici kabul formu iptal edilebilir."
+    },
+    {
+      "ref": "Madde 22",
+      "heading": "Lisanslı personel temini",
+      "body": "Lisanslı personel temini"
+    },
+    {
+      "ref": "Madde 22(1)",
+      "parent_ref": "Madde 22",
+      "body": "(1) İşletmeci, 10/1/1972 tarihli ve 14068 sayılı Resmî Gazete’de yayımlanan Uçuş Harekat Uzmanı (Dispeçer) Lisans Yönetmeliği, 6/6/2006 tarihli ve 26190 sayılı Resmî Gazete’de yayımlanan Uçak Pilotu Lisans Yönetmeliği (SHY-1), 20/4/2012 tarihli Helikopter Pilotu Lisans Talimatı (SHT 2), 30/10/2013 tarihli ve 28806 sayılı Resmî Gazete’de yayımlanan Hava Aracı Bakım Personeli Lisans Yönetmeliği (SHY-66)’nde, öngörülen esaslar kapsamında, operasyon tipine ve bölgeye göre gerekli eğitim, lisans ve sertifikaya sahip yeterli sayıda uçuş ekibi, teknik ve idari personel ile uçuş harekât personeli istihdam etmek, bunlara ait bilgi ve belgeleri Genel Müdürlüğe önceden sunmak ve bu belgeleri operasyon süresince güncel ve geçerli tutmakla yükümlüdür."
+    },
+    {
+      "ref": "Madde 22(2)",
+      "parent_ref": "Madde 22",
+      "body": "(2) İşletmeci, 27/2/2003 tarihli ve 4817 sayılı Yabancıların Çalışma İzinleri Hakkında Kanuna ve bu Kanun kapsamında yayımlanan uygulama yönetmeliklerine uygun olarak, Çalışma ve Sosyal Güvenlik Bakanlığından izin almak koşulu ile geçici olarak yabancı uçuş ekibi ve teknik personel çalıştırabilir. Ancak, yirmi ve daha fazla koltuklu hava araçlarıyla ticari hava taşımacılığı yapacak işletmelerde, işletme ruhsatı tarihinden itibaren en geç bir yıl içinde işletmede görev yapan pilotların, teknisyenlerin, uçuş harekât uzmanlarının ve kabin memurlarının çoğunluğunun Türk vatandaşı olması ve işletmecinin faaliyetlerinin devamı süresince bu koşulu muhafaza etmesi gereklidir."
+    },
+    {
+      "ref": "Madde 22(3)",
+      "parent_ref": "Madde 22",
+      "body": "(3) Ancak, ikinci fıkrada belirtilen izin dışında; yabancı uçuş ekibi ve teknik personel, Genel Müdürlük veya Genel Müdürlükçe yetkilendirilmiş bir kuruluş tarafından Sivil Havacılık Mevzuatı konusunda yapılacak Türkçe ve/veya İngilizce teorik ve/veya pratik sınavların her birinden 100 üzerinden en az 75 puan almak zorundadır. Bu sınavlar, EASA’ya tam üye olan ve JAR-FCL veya PART 66 lisansı düzenlemeye yetkili kılınmış ülkeler tarafından tanzim edilmiş olan lisanslı personele uygulanmayabilir. Bu personelin lisansları karşılıklılık esaslarına göre Genel Müdürlük tarafından ayrıca düzenlenir."
+    },
+    {
+      "ref": "Madde 22(4)",
+      "parent_ref": "Madde 22",
+      "body": "(4) 4817 sayılı Yabancıların Çalışma İzinleri Hakkında Kanun kapsamına girmeyen durumlarda; sadece yurt dışındaki operasyonlar sırasında Türkiye Cumhuriyeti tescilli uçaklarda görev alacak yabancı personel ile ilgili izinler Genel Müdürlük tarafından ayrıca değerlendirilir."
+    },
+    {
+      "ref": "Madde 22(5)",
+      "parent_ref": "Madde 22",
+      "body": "(5) Kabin ekibinin tamamının Türk vatandaşı olması esastır. Ancak dış hat seferlerde istihdam edilecek yabancı kabin ekibine ilişkin gereklilikler Genel Müdürlükçe ayrıca düzenlenir."
+    },
+    {
+      "ref": "Madde 22(6)",
+      "parent_ref": "Madde 22",
+      "body": "(6) İşletmeci gerek duyması halinde bir başka işletme bünyesinde görevli olan pilotları ve kabin memurlarını çalıştırabilir. Konuya ilişkin gereklilikler Genel Müdürlükçe ayrıca düzenlenir."
+    },
+    {
+      "ref": "Madde 22(7)",
+      "parent_ref": "Madde 22",
+      "body": "(7) Uçucu personelin uçuş görev ve dinlenme süreleri, Genel Müdürlükçe ayrıca düzenlenir."
+    },
+    {
+      "ref": "Madde 23",
+      "heading": "İnceleme komisyonunun teşkili ve görev süresi",
+      "body": "MADDE 23 – (1) (Değişik:RG-20/8/2016-29807) İnceleme komisyonu, işletme ruhsatı taleplerini, mevcut işletme ruhsatlarının geçerliliğine yönelik herhangi bir uygunsuzluğu ve kapsamının değiştirilmesine yönelik talepleri değerlendirmek ve alınacak önlemleri belirlemek üzere Genel Müdürün teklifi ve Bakanın onayı ile beş asil ve iki yedek üyeden oluşur.\n\n(2) Genel Müdür komisyonun asli üyesi ve başkanıdır. Diğer üyeler ile iki yedek üye Genel Müdür Yardımcıları ve Daire Başkanları arasından Genel Müdür tarafından belirlenerek Bakan onayına sunulur.\n\n(3) Komisyon üyelerinden birinin herhangi bir sebeple görevinden ayrılması halinde yedek üyelerden biri ayrılan üyenin yerine Genel Müdür onayı ile komisyon asli üyesi olarak seçilir.\n\n(4) Asil üyelerden birinin bulunmaması halinde yedek üyeler, bulunmayan asil üyelerin yerini alır."
+    },
+    {
+      "ref": "Madde 24",
+      "heading": "Komisyonun çalışma esasları",
+      "body": "MADDE 24 – (1) İnceleme komisyonu, komisyon başkanının gerekli gördüğü hallerde toplanır.\n\n(2) Komisyonun sekretarya işleri, Genel Müdürlük Uçuş Operasyon Daire Başkanlığı tarafından yürütülür."
+    },
+    {
+      "ref": "Madde 25",
+      "heading": "Toplanma ve karar alma esasları",
+      "body": "MADDE 25 – (1) Komisyon, üye tam sayısı ile toplanır. Komisyon kararlarını oy çokluğu ve en az üç oy ile alır. Her üyenin bir oy hakkı vardır ve çekimser oy kullanılamaz. Komisyon kararına muhalefet şerhi koyan komisyon üyesi, gerekçesini yazılı olarak komisyon kararına eklemek zorundadır."
+    },
+    {
+      "ref": "Madde 26",
+      "heading": "Komisyon inceleme esasları",
+      "body": "MADDE 26 – (1) İşletmeci tarafından yapılan ön izin ve nihai işletme izni talepleri, aşağıda belirtilen hususlar dikkate alınarak değerlendirilir;\n\na) Bu Yönetmelikte ve üyesi bulunduğumuz uluslararası kuruluşlar tarafından belirlenen ve Genel Müdürlük tarafından yayımlanmış olan dokümanlarda belirtilen idari, mali ve teknik nitelikler ile bilgi ve belgelerin yeterliliği,\n\nb) Talep edilen işletmenin ülkenin ulaştırma, ekonomik ve sosyal ihtiyaçlarına yapacağı katkı derecesi,\n\nc) Bünyesinde görev yapan uçucu ve teknik personel sayısı, eğitimi ve temin durumu,\n\nç) Uçakların temin durumu.\n\nd) (Ek:RG-20/8/2016-29807) İşletme hissedarları, temsile yetkili yöneticileri ve işletmede görev alacak sorumlu yönetici personelin sivil havacılık alanındaki tecrübelerinin uçuş emniyeti açısından değerlendirilmesi.\n\n(2) (Değişik:RG-20/8/2016-29807) Komisyon, işletme ön iznini kısmen kabul edebilir, belirli şartlara bağlayabilir veya reddedebilir.\n\n(3) Gerekli görülmesi halinde işletme ruhsatında bölge, ülke ve/veya hat bazında sınırlandırma yapılabilir."
+    },
+    {
+      "ref": "Madde 27",
+      "heading": "İşletme ruhsatı verilmesi aşamaları",
+      "body": "MADDE 27 – (1) İşletme ruhsatı verilmesi aşağıdaki aşamalardan oluşur;\n\na) Başvuru aşaması,\n\nb) Ön izin aşaması,\n\nc) Doküman uyum aşaması,\n\nç) Asıl ruhsat aşaması,\n\nd) Denetleme aşaması,\n\ne) Değerlendirme aşaması,\n\nf) İşletme ruhsatı verilmesi aşaması."
+    },
+    {
+      "ref": "Madde 28",
+      "heading": "Başvuru aşaması",
+      "body": "MADDE 28 – (1) Yirmi ve daha fazla koltuk kapasitesine sahip hava araçlarıyla yolcu ve yük taşımacılığı yapacak işletmeler ile sadece kargo taşımacılığı yapacak işletmeler başvurularını Ek-1 de yer alan formun doldurulması suretiyle yaparlar. Hava taksi işletmeciliği yapacak işletmeler Ek-2 de yer alan bilgi ve belgelerle Genel Müdürlüğe başvuru yaparlar.\n\n(2) Form, verilmesinden itibaren on beş gün içinde sivil havacılık mevzuatına uygun olup olmadığı yönünden incelenir ve değerlendirilir.\n\n(3) Verilen bilgi ve belgelerin yeterli bulunmaması veya olumsuz değerlendirilmesi halinde; eksiklikler ile uygun görülmeyen konular sebepleri ile birlikte ayrıntılı şekilde yazılı olarak başvuru sahibine bildirilir.\n\n(4) Verilen bilgi ve belgelerin yeterli bulunması halinde, başvuru hakkında yapılacak değerlendirme toplantısının tarihi başvuru sahibine yazılı olarak bildirilir. Toplantıya Yönetim Kurulu Başkanı ve Genel Müdürü/Sorumlu Müdürü ile işletmenin sorumlu yönetici personel adaylarının katılımı gereklidir."
+    },
+    {
+      "ref": "Madde 29",
+      "heading": "Başvurunun incelenmesi",
+      "body": "MADDE 29 – (1) Başvuru toplantısında aşağıda yer alan hususlar gerçekleştirilir;\n\na) Başvuru sahibi planlanan işletmeye yönelik hava aracı temini, personel istihdam ve eğitimi, hava aracı bakım sistemi, işletmenin mali gücü, müşteri temin durumu ve operasyon türü ile operasyon bölgesi ve benzeri hakkında detaylı brifing sunar,\n\nb) Talep formunda yer alan bilgiler değerlendirilir. Herhangi bir değişiklik talep edilmesi halinde, talep formu yenilenir,\n\nc) Planlanan işletmenin bu Yönetmelikte öngörülen hükümlere ve mali güce sahip olup olmadığı incelenir."
+    },
+    {
+      "ref": "Madde 30",
+      "heading": "Talebin kabulü",
+      "body": "MADDE 30 – (1) İşletme ruhsatı başvuru formundaki talebin uygun görülmesi halinde, yazılı olarak başvurunun kabul edildiği bildirilir.\n\n(2) Kabul edilen işletme ruhsatı başvuru formu, kabul ediliş tarihinden itibaren iki ay geçerlidir.\n\n(3) Kabul edilen işletme ruhsatı başvuru formu, ön izin ve işletme izni için bir taahhüt niteliği taşımaz. Bu kabul, bütün hazırlıkların tamamlanması ve belgelenmesi halinde, işletme izninin verilebileceğini öngören bir belgedir.\n\n(4) Genel Müdürlük tarafından işletme ruhsatı başvuru formu kabul edilmeden; ön izin için başvuruda bulunulamaz."
+    },
+    {
+      "ref": "Madde 31",
+      "heading": "Ön izin aşaması",
+      "body": "Ön izin aşaması"
+    },
+    {
+      "ref": "Madde 31(1)",
+      "parent_ref": "Madde 31",
+      "body": "(1) Ön izin aşaması, Ek-2 de yer alan bilgi ve belgelerin Genel Müdürlüğe sunulması ile başlar. Ön izin talebi, Genel Müdürlükçe en fazla altmış gün içinde incelenir."
+    },
+    {
+      "ref": "Madde 31(2)",
+      "parent_ref": "Madde 31",
+      "body": "(2) Sunulan bilgi ve belgelerin yeterli bulunmaması veya olumsuz değerlendirilmesi halinde; eksiklikler ile uygun görülmeyen konular sebepleri ile birlikte yazılı olarak başvuru sahibine bildirilir."
+    },
+    {
+      "ref": "Madde 31(3)",
+      "parent_ref": "Madde 31",
+      "body": "(3) (Değişik cümle:RG-20/8/2016-29807) Sunulan bilgi ve belgelerin yeterli bulunması halinde,  inceleme komisyonu kararını müteakip verilen ön izin, başvuru sahibine yazılı olarak tebliğ edilir.\n\na) Verilen ön izinler, ön izin verildiğine ilişkin yazının işletmeye tebliğ tarihinden itibaren altı ay geçerlidir. Verilen ön izin süresi içerisinde gerekli hazırlıkların tamamlanarak asıl ruhsat talep dosyasının Genel Müdürlüğe sunulması gerekmektedir. Gerekli hazırlıkların tamamlanamaması halinde inceleme komisyonu tarafından kabul görülecek zorunlu nedenlerden dolayı, bir defaya mahsus olmak üzere ön izin süresi en fazla üç aya kadar uzatılabilir.\n\nb) Verilen ön izin süresi içerisinde, gerekli hazırlıkları tamamlayamayan başvuru sahipleri, ön izin bitim tarihinden itibaren, en az bir yıl süreyle yeniden ön izin için müracaatta bulunamazlar.\n\nc) Ön izin, işletme izni için bir taahhüt niteliği taşımaz. Bu izin, başvuru sahibinden talep edilen bütün hazırlıkların tamamlanması ve belgelenmesi halinde, işletme izninin verilebileceğini öngören bir belge mahiyetindedir.\n\nç) Ticari hava taşımacılığı yapabilmek için işletme ruhsatı alınmasına ilişkin bu Yönetmelik ile belirlenen şartlar, işletmecinin işletme ruhsatı alabilmesi için asgari şartlardır. Ön izin alınmadan bu şartların sağlanmış olması; işletmeciyi, ön izin veya işletme ruhsatı verilmesi için hak sahibi yapmaz.\n\nd) Ön izin verilen yirmi ve daha fazla koltuk kapasitesine sahip hava araçları ile işletmecilik yapacak başvuru sahipleri, işletme ruhsatı verilmesi için gerekli tüm faaliyetleri, uçucu, bakım, yer ve idari personelin istihdam edileceği tarihleri, tüm personel için eğitimlerin nerede, nasıl, kim tarafından alınacağını, uçak ve tesis edinimlerini, el kitapları yazılmasını ve Genel Müdürlük incelemesine sunulmasını, teknik dokümanların temin edilmesini, Genel Müdürlük denetlemesine ne zaman hazır olunacağı tarihlerini içeren faaliyet takvimini hazırlayarak ön izin tarihinden itibaren en geç on iş günü içinde Genel Müdürlüğe sunar. Faaliyet takvimi, ön izin tarihinden itibaren en çok altı ayı kapsayacak şekilde hazırlanır."
+    },
+    {
+      "ref": "Madde 31(4)",
+      "parent_ref": "Madde 31",
+      "body": "(4) (Ek:RG-20/8/2016-29807) Ön izin, hava taksi işletmeleri için Genel Müdür, hava yolu işletmeleri için Bakan onayı ile yürürlüğe girer."
+    },
+    {
+      "ref": "Madde 32",
+      "heading": "Doküman uyum aşaması",
+      "body": "MADDE 32 – (1) Doküman uyum aşamasında, Genel Müdürlük tarafından başvuru sahibinin faaliyetleri sırasında kullanacağı el kitapları ile diğer dokümanları incelenir, kabul edilir, onaylanır veya reddedilir.\n\n(2) Aşağıda isimleri yer alan el kitapları ve dokümanlar Genel Müdürlüğe sunulur:\n\na) İşletme El Kitabı Bölüm A, B, C ve D,\n\nb) Sürekli Uçuşa Elverişlilik Yönetimi El Kitabı,\n\nc) Filodaki her bir tip hava aracı için ayrı olarak hazırlanmış Asgari Teçhizat Listeleri,\n\nç) Bakım Programı veya Programları,\n\nd) Filoda bulunan tüm uçaklar için Ağırlık ve Denge Formları,\n\ne) Güvenlik Planı,\n\nf) Güncel üretici firma dokümanları,\n\ng) (Değişik:RG-20/8/2016-29807) Yirmi ve daha fazla koltuk kapasiteli hava araçları ile yolcu ve yük taşımacılığı ve sadece yük taşımacılığı için; Kabin Ekibi El Kitabı, Kabin Ekibi Eğitimi El Kitabı, Emniyet El Kitabı ve Kalite El Kitabı,\n\nğ) Genel Müdürlükçe, işletmeler tarafından gerçekleştirilmesi planlanan operasyona özgü istenebilecek diğer dokümanlar."
+    },
+    {
+      "ref": "Madde 33",
+      "heading": "Asıl işletme ruhsatı aşaması",
+      "body": "MADDE 33 – (1) Başvuru sahibi, Genel Müdürlük tarafından onaylanan faaliyet takviminde yer alan tüm faaliyetlerin ve doküman uyum aşamasının tamamlanmasını müteakip, ön izin bitim tarihinden önce Ek-3 te açıklanan işletme ruhsatı talep dosyasını Genel Müdürlüğe sunar. Sunulan işletme ruhsatı talep dosyası en geç doksan gün içinde Genel Müdürlükçe incelenir.\n\n(2) Verilen bilgi ve belgelerin yeterli bulunmaması veya olumsuz değerlendirilmesi halinde, eksiklikler ile uygun görülmeyen konular sebepleri ile birlikte ayrıntılı şekilde yazılı olarak başvuru sahibine bildirilir.\n\n(3) Verilen bilgi ve belgelerin yeterli ve uygun bulunması halinde, işletme kalite yöneticisi tarafından tüm alanları kapsayan bir iç denetleme yapılır. Bu iç denetlemede tüm alanların bulgusuz olduğu veya tespit edilen bulguların kapatıldığına dair detay denetleme raporunun sunulması akabinde başvuru sahibi Genel Müdürlük tarafından işletme ruhsatı yeterlik denetlemesine tabi tutulur."
+    },
+    {
+      "ref": "Madde 34",
+      "heading": "Denetleme aşaması",
+      "body": "Denetleme aşaması"
+    },
+    {
+      "ref": "Madde 34(1)",
+      "parent_ref": "Madde 34",
+      "body": "(1) Denetleme aşamasında, başvuru sahibi tarafından planlanan faaliyetlerin etkinliği belirlenir. Tesis ve teçhizatın yeterliği kontrol edilir. Yasal düzenlemelere ve güvenli faaliyet gerekliliklerine uygunluk konusu incelenir."
+    },
+    {
+      "ref": "Madde 34(2)",
+      "parent_ref": "Madde 34",
+      "body": "(2) Bu amaçla başvuru sahibine, operasyon ve bakım konularında denetleme yapılır. Yapılan denetlemede, tespit edilen bulgular hazırlanan denetleme raporu ile başvuru sahibine bildirilerek düzeltilmesi talep edilir. Yapılan Genel Müdürlük denetlemesinde tespit edilen bulgular ile işletmenin yaptığı iç denetimde tespit edilen bulgular karşılaştırıldığında iç denetimin yetersiz olduğu sonucuna varılır ise kalite yöneticisinin değiştirilmesi Genel Müdürlük tarafından işletmeden istenebilir. Denetleme sonucunda tespit edilen bulguların giderildiğinin yerinde tespiti için gerekli görülen durumlarda Genel Müdürlük başvuru sahibine ilave denetlemeler yapabilir veya yaptırabilir."
+    },
+    {
+      "ref": "Madde 34(3)",
+      "parent_ref": "Madde 34",
+      "body": "(3) İşletmeci, denetleme esnasında her türlü kolaylığı sağlamak, Genel Müdürlük tarafından incelenmek üzere istenen tüm bilgi ve belgeleri sunmak zorundadır."
+    },
+    {
+      "ref": "Madde 34(4)",
+      "parent_ref": "Madde 34",
+      "body": "(4) Bu kapsamda yapılacak denetleme sırasında işletmenin organizasyonu ve uçuş işletme, yer işletme, teknik, eğitim, ticaret, finansman, kalite, emniyet, performans, uçuş harekât (dispeç), ekip planlama, kabin hizmetleri birimleri denetlenir. Denetleme esnasında; gerçekleştirilecek her uçuşun işletme tarafından hazırlanan el kitaplarında yer alan hükümlere göre yürütülüp, yürütülemeyeceği sivil havacılık kurallarına uygun olarak incelenir."
+    },
+    {
+      "ref": "Madde 35",
+      "heading": "Değerlendirme aşaması",
+      "body": "MADDE 35 – (1) Denetleme aşamasının tamamlanmasını müteakip, işletme ruhsatı talep dosyası ve denetleme sonucunda hazırlanan denetleme raporu inceleme komisyonu değerlendirilmesine sunulur.\n\n(2) Uygun bulunmayan başvurular sebepleri ile birlikte işletmeciye iade edilir.\n\n(3) (Değişik:RG-20/8/2016-29807) Uygun bulunan başvurular inceleme komisyonu kararını müteakip onaya sunulur."
+    },
+    {
+      "ref": "Madde 36",
+      "heading": "İşletme ruhsatı verilmesi aşaması",
+      "body": "MADDE 36 – (1) (Değişik:RG-20/8/2016-29807) İşletme ruhsatı verilmesi kararı hava taksi işletmeleri için Genel Müdür, hava yolu işletmeleri için Bakan onayı ile yürürlüğe girer. İşletme ruhsatının verildiği, kamuoyu ile ilgili ulusal ve uluslararası kuruluşlara bildirilir.\n\n(2) İşletme Ruhsatının verilmesi sadece verildiği anda işletmecinin ve hava araçlarının emniyetli uçuş için uygun görüldüğünü belirtir ve hiçbir şekilde işletmecinin ve personelinin kurallara uyma ve emniyetli uçuş için sorumluluklarını ortadan kaldırmaz.\n\n(3) (Değişik:RG-20/8/2016-29807) İşletme ruhsatı, süresiz olarak verilir. Bu Yönetmelik ve ilgili mevzuat kapsamında istenilen gereklilikler karşılandığı sürece geçerlidir.\n\n(4) İşletme ruhsatı verilen işletmeci, işletme ruhsatı ekinde yer alan işletme şartlarının dışında ve bu şartlara aykırı bir şekilde işletmecilik yapamaz.\n\n(5) İşletmeci, işletme ruhsatında yer almayan herhangi bir hava aracını işletemez.\n\n(6) İşletmecinin, işletme ruhsatı verilmesini müteakip en geç altı ay içerisinde uçuş faaliyetlerine başlaması gereklidir.\n\n(7) İşletme ruhsatı verilen işletmeler bu Yönetmelikte yer alan şartları taşımak koşuluyla uçuş faaliyetlerine 3 aydan daha fazla süre ile ara veremez.\n\n(8) İşletmelere verilecek işletme ruhsatı içeriği ve şekli, uluslararası sivil havacılık kuruluşları ve/veya organizasyonları ile uyumlu olması da göz önüne alınarak Genel Müdürlük tarafından belirlenir."
+    },
+    {
+      "ref": "Madde 37",
+      "heading": "Bakım gereklilikleri",
+      "body": "MADDE 37 – (1) Bu Yönetmeliğe göre işletme ruhsatı alan ya da alacak olan işletmeler, 20/12/2012 tarihli ve 28503 sayılı Resmî Gazete’de yayımlanan Sürekli Uçuşa Elverişlilik ve Bakım Sorumluluğu Yönetmeliği (SHY-M)’nin asgari gerekliliklerini sağlaması gereklidir."
+    },
+    {
+      "ref": "Madde 38",
+      "heading": "Operasyon usul ve esasları",
+      "body": "MADDE 38 – (1) İşletme ruhsatı alan ya da alacak olan ticari hava taşıma işletmelerinin operasyonları sırasında uymaları gereken diğer hususlara ilişkin asgari gereklilikler Genel Müdürlük tarafından ayrıca düzenlenir."
+    },
+    {
+      "ref": "Madde 39",
+      "heading": "Personel eğitim ve kontrolü",
+      "body": "MADDE 39 – (1) İşletmeciler, hizmetin uluslararası standartlarda sağlanması amacıyla operasyon tipine ve bölgesine göre işletmede görev yapan tüm personelin temel, tip, dönüşüm, tazeleme ve iş başı eğitim ihtiyaçlarını gidermek üzere işletme el kitapları içerisinde eğitim ve kontrol programlarını hazırlar ve gerçekleştirirler. Eğitimlere ilişkin gereklilikler Genel Müdürlük tarafından ayrıca düzenlenir."
+    },
+    {
+      "ref": "Madde 40",
+      "heading": "Kalite ve emniyet yönetim sistemi",
+      "body": "Kalite ve emniyet yönetim sistemi"
+    },
+    {
+      "ref": "Madde 40(1)",
+      "parent_ref": "Madde 40",
+      "body": "(1) İşletmecinin, faaliyetlerini ulusal ve uluslararası mevzuatlarda belirlenen standartlara uygunluğunu sağlayacak bir kalite sistemi işletme tipine göre yapılandırılır ve uyarlanır. Kalite sistemi işletme ve bakım organizasyonunun bütünleyici bir parçasıdır. Tarafsız bir denetim sağlayabilmek için denetim fonksiyonları, işletme ve bakım yapısından bağımsız olarak oluşturulur."
+    },
+    {
+      "ref": "Madde 40(2)",
+      "parent_ref": "Madde 40",
+      "body": "(2) İşletmeci, operasyonlarına başlamadan önce, operasyon tipine ve bölgesine uygun olacak şekilde emniyet yönetim sistemi oluşturmak, 27.000 Kg.’dan ağır hava araçları için FDM ve/veya FODA sistemini işler hale getirmek ve arızi durumlar haricinde faaliyet süresince bu sistemleri aktif durumda bulundurmak zorundadır. FDM sistemine ilişkin gereklilikler Genel Müdürlük tarafından ayrıca düzenlenir."
+    },
+    {
+      "ref": "Madde 40(3)",
+      "parent_ref": "Madde 40",
+      "body": "(3) İşletmeci, FDM ve/veya FODA sisteminden elde edilecek analizlerden faydalanarak uçuş emniyetini en üst düzeye çıkaracak önlemleri alır."
+    },
+    {
+      "ref": "Madde 40(4)",
+      "parent_ref": "Madde 40",
+      "body": "(4) Kalite yönetim sistemi ile emniyet yönetim sistemi, bütünleyici veya bütünleşik unsurlar olarak işletmeler bünyesinde ilgili tüm birimlerden tam bağımsız bir şekilde tesis edilir. Kalite ve emniyet yönetim sistemine ilişkin gereklilikler Genel Müdürlük tarafından ayrıca düzenlenir."
+    },
+    {
+      "ref": "Madde 40(5)",
+      "parent_ref": "Madde 40",
+      "body": "(5) (Değişik:RG-16/4/2022-31811) Bu maddenin altıncı fıkrasında anılan gerekliliği sağlayan işletmeler hariç olmak üzere; işletmecinin, faaliyetlerini ulusal ve uluslararası mevzuatta belirlenen standartlara uygunluğunu sağlayacak TSE, ISO veya CEN standartlarında bir kalite güvence sistemi oluşturması ve işletme ruhsatı aldığı tarihten itibaren en geç iki yıl içerisinde bunu Genel Müdürlüğe belgelemesi gereklidir. Bu süre içerisinde belgeleyemeyen işletmecilerin belgelerini alıncaya kadar işletme filolarına hava aracı eklenmesine izin verilmez."
+    },
+    {
+      "ref": "Madde 40(6)",
+      "parent_ref": "Madde 40",
+      "body": "(6) Tarifeli seferler ile yolcu ve yük taşımacılığı yapacak işletmeler işletme ruhsatı aldığı tarihten itibaren en geç üç yıl içerisinde IATA IOSA belgesi almak ve faaliyetleri süresince geçerliliğini korumak zorundadır."
+    },
+    {
+      "ref": "Madde 41",
+      "heading": "Özel yetkiler",
+      "body": "MADDE 41– (1) Genel Müdürlük ve ilgili kurum ve kuruluşlar ile ilgili diğer ülkelerin otoritelerinden özel izin alınmadıkça, patlayıcı ve tehlikeli maddeler taşınamaz.\n\n(2) Genel Müdürlükten izin alınmadan işletmeler; RVSM, MNPS, LVO, ETOPS, RNAV, RNP ve benzeri özel yetki operasyonları gerçekleştiremezler.\n\n(3) Özel yetkilere ilişkin gereklilikler Genel Müdürlük tarafından ayrıca düzenlenir."
+    },
+    {
+      "ref": "Madde 42",
+      "heading": "Kiralama",
+      "body": "MADDE 42 – (1) Bu Yönetmeliğe göre işletme ruhsatı alan ticari hava taşıma işletmelerinin işletme ruhsatına sahip yerli ya da yabancı işletmelerin filolarında bulunan hava araçlarını kiralama veya bu işletmelere kendi hava araçlarını kiraya verme taleplerine ilişkin Genel Müdürlük tarafından ayrıca düzenleme yapılır."
+    },
+    {
+      "ref": "Madde 43",
+      "heading": "İnceleme",
+      "body": "MADDE 43 – (1) Genel Müdürlük işletmelere ön izin ve işletme ruhsatı verilmesine ilişkin başvuruları inceler; ön izin ve işletme ruhsatı verilmesi ile ilgili belgeler üzerinde gerekli incelemeleri yapar.\n\n(2) Genel Müdürlük, işletmeler tarafından düzenli ve/veya düzensiz olarak gönderilen her türlü bilgi/belge ile ihbar üzerine veya gerekli görülmesi halinde işletmelerden talep edilebilecek bilgi/belgeler üzerinde inceleme yapmaya yetkilidir."
+    },
+    {
+      "ref": "Madde 44",
+      "heading": "Denetim",
+      "body": "MADDE 44 – (1) Genel Müdürlük veya Genel Müdürlük tarafından yetkilendirilen denetim kuruluşları; işletmelere işletme ruhsatı verilmesi ve verilmesinden sonraki tüm faaliyetlerini denetlemeye yetkilidir.\n\n(2) İşletmecinin faaliyetlerinin, ulusal ve uluslararası mevzuatta belirlenen standartlara uygunluğu Genel Müdürlük tarafından haberli, habersiz veya ihbar üzerine gerekli görülmesi halinde denetlenir veya denetlettirilir.\n\n(3) Genel Müdürlük, 2920 sayılı Türk Sivil Havacılık Kanunun 27 nci ve 30 uncu maddeleri ile (Değişik ibare:RG-15/1/2019-30656 Mükerrer) 4 sayılı Bakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar ile Diğer Kurum ve Kuruluşların Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin 437 nci maddesi kapsamında uçuşları durdurmaya, işletme ruhsatını askıya almaya ve iptal etmeye yetkilidir.\n\n(4) Sivil havacılık işletmeleri denetimlerine ilişkin uygulama esasları Genel Müdürlük tarafından ayrıca düzenlenir.\n\n(5) İşletme tarafından ilk işletme ruhsatı alınmasından itibaren 3 ay içerisinde işletme kalite ve emniyet birimleri tarafından işletmenin tüm birimlerine denetim gerçekleştirilerek hazırlanan raporlar Genel Müdürlüğe gönderilir. Denetim raporlarının Genel Müdürlüğe ulaşmasına müteakip 1 ay içerisinde Genel Müdürlük tarafından işletmenin tüm faaliyetleri yerinde denetlenir."
+    },
+    {
+      "ref": "Madde 45",
+      "heading": "Mali denetim",
+      "body": "MADDE 45 – (1) Genel Müdürlük işletmecinin mali durumunu denetler veya denetlettirir. Gerekli hallerde düzeltici uyarılarda bulunur.\n\n(2) İşletmeciler, Genel Müdürlük tarafından belirlenen mali tabloları, talep edilen sürelerde Genel Müdürlüğe sunmak zorundadır.\n\n(3) İşletmeler tarafından Genel Müdürlüğe sunulan yıl sonu onaylı mali tablolara göre, (Değişik ibare:RG-26/7/2024-32613) işletmenin ödenmiş sermayesinin tamamının yitirilmemiş olması gereklidir.\n\n(4) Bu Yönetmelik kapsamında ruhsatlandırılacak veya ruhsatlandırılmış işletmelerin finansal konularda denetlenmesine ilişkin esaslar Genel Müdürlük tarafından ayrıca belirlenir.\n\n(5) (Ek:RG-26/7/2024-32613) Bu Yönetmelik kapsamında belirlenen asgari ödenmiş sermaye gereklilikleri ruhsatlandırılmış işletmeler için aranmaz."
+    },
+    {
+      "ref": "Madde 46",
+      "heading": "Bakım ve teknik denetim",
+      "body": "MADDE 46 – (1) İşletmelerin bakım sistemleri ile işletmenin filosunda yer alan hava araçlarının tüm bakım ve teknik denetimleri ulusal ve uluslararası mevzuat çerçevesinde yapılır."
+    },
+    {
+      "ref": "Madde 47",
+      "heading": "İdari yaptırımlar",
+      "body": "İdari yaptırımlar"
+    },
+    {
+      "ref": "Madde 47(1)",
+      "parent_ref": "Madde 47",
+      "body": "(1) Bu Yönetmelik ve bu Yönetmeliğe istinaden yapılacak düzenlemelerde belirtilen kurallara uymayan işletmelere (Değişik ibare:RG-15/1/2019-30656 Mükerrer) 4 sayılı Bakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar ile Diğer Kurum ve Kuruluşların Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin 437 nci maddesi ve 2920 sayılı Türk Sivil Havacılık Kanununun 27 nci, 30 uncu ve 143 üncü maddelerinde belirtilen idari yaptırımlar uygulanır."
+    },
+    {
+      "ref": "Madde 47(2)",
+      "parent_ref": "Madde 47",
+      "body": "(2) Bu Yönetmeliğe göre yetkilendirilen ticari hava taşıma işletmelerinde görevli pilot, kabin memuru, yükleme uzmanı, uçuş mühendisi, uçuş harekât uzmanı, teknisyen, mühendis, yer personeli, sorumlu yönetici personel ve sorumlu müdüre Genel Müdürlük tarafından verilen yönetici kabul belgesi, lisans, sertifika, yetki belgesi ve benzeri; Genel Müdürlük tarafından yapılan ya da yaptırılan denetimler veya incelemeler sonucunda tespit edilecek kusura istinaden en fazla 6 ay süre ile askıya alınabilir veya iptal edilebilir."
+    },
+    {
+      "ref": "Madde 47(3)",
+      "parent_ref": "Madde 47",
+      "body": "(3) (Değişik:RG-20/8/2016-29807) Bu Yönetmelik kapsamında faaliyet gösteren işletmelerin, 2920 sayılı Kanun ve bu Yönetmelik kapsamında yapılan operasyonel ve mali düzenlemelerin asgari gerekliliklerini karşılayamaması sebebiyle uçuş faaliyetlerinin durdurulması halinde, uçuş faaliyetlerinin durdurulduğu tarihten itibaren işletmeye asgari gereklilikleri yerine getirmesi için en fazla 6 ay süre verilir. Verilen süre sonunda asgari gerekliliklerin sağlanamaması halinde işletme ruhsatı iptal edilir."
+    },
+    {
+      "ref": "Madde 47(4)",
+      "parent_ref": "Madde 47",
+      "body": "(4) Bu Yönetmelik ve bu Yönetmeliğe istinaden yapılan operasyonel ve mali konulardaki düzenlemelere göre yapılan denetim sonucunda uçuş emniyeti açısından sakınca görülmesi durumunda işletmenin uçuşları (Değişik ibare:RG-26/7/2024-32613) 4 sayılı Cumhurbaşkanlığı Kararnamesinin 437 nci maddesi ile 2920 sayılı Türk Sivil Havacılık Kanunun 27 nci maddesine istinaden kısmen veya tamamen durdurulur ve işletmeye en fazla 3 ay süre verilir. Verilen süre içerisinde tespit edilen hususların giderilememesi durumunda işletmecinin işletme ruhsatı 2920 sayılı Türk Sivil Havacılık Kanunun 30 uncu maddesine istinaden askıya alınır veya iptal edilir."
+    },
+    {
+      "ref": "Madde 47(5)",
+      "parent_ref": "Madde 47",
+      "body": "(5) Bu Yönetmelik ve bu Yönetmeliğe istinaden yapılan düzenlemelere göre yapılan denetim sonucunda uçuş emniyetine doğrudan etki etmeyen ancak bu Yönetmelik ve üyesi olduğumuz uluslararası kuruluşlar tarafından belirlenen koşulların bir kısmının kaybedildiğinin tespit edilmesi halinde işletmeciye en fazla üç ay süre verilerek eksikliklerin tamamlanması istenir. Verilen süre içerisinde eksikliklerini tamamlayamayan işletmecinin uçuşları 2920 sayılı Türk Sivil Havacılık Kanunun 27 nci ve 30 uncu maddesine istinaden durdurularak işletme ruhsatı askıya alınır. Verilen süre içerisinde eksikliklerini gideremeyen işletmecilerin işletme ruhsatları 2920 sayılı Türk Sivil Havacılık Kanunun 30 uncu maddesine istinaden iptal edilir."
+    },
+    {
+      "ref": "Madde 47(6)",
+      "parent_ref": "Madde 47",
+      "body": "(6) Bu Yönetmelik ve bu Yönetmeliğe istinaden yapılan düzenlemelere göre yapılan inceleme ve denetlemeler kapsamında işletmeler tarafından Genel Müdürlüğe kasten veya ihmalen yanlış ve/veya yanıltıcı bilgi verildiğinin tespit edilmesi halinde 5237 sayılı Türk Ceza Kanunu hükümleri uyarınca ilgililer hakkında suç duyurusunda bulunulur."
+    },
+    {
+      "ref": "Madde 48",
+      "heading": "Uluslararası standartların güncellenmesi",
+      "body": "MADDE 48 – (1) İşletmelerin, ICAO ile üyesi bulunduğumuz uluslararası kuruluşlar ve EASA tarafından yayınlanan standartlarda oluşan yenilik ve değişiklikleri takip etmesi ve Genel Müdürlükçe aksi belirtilmedikçe işletme süresince uyum sağlaması esastır."
+    },
+    {
+      "ref": "Madde 49",
+      "heading": "Yönetmelikte hüküm bulunmayan haller",
+      "body": "MADDE 49 – (1) Bu Yönetmelikte hüküm bulunmayan hallerde 2920 sayılı Kanun,(Değişik ibare:RG-15/1/2019-30656 Mükerrer)  4 sayılı Bakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar ile Diğer Kurum ve Kuruluşların Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin 437 nci maddesi, 4749 sayılı Kanun ile uygun bulunan Milletlerarası Sivil Havacılık Anlaşması ve ilgili ekleri ile EASA mevzuatı hükümleri uygulanır.\n\n(2) Bu Yönetmeliğin uygulanması ile ilgili gerekli alt düzenleyici işlemleri yapmaya Genel Müdürlük yetkilidir."
+    },
+    {
+      "ref": "Madde 50",
+      "heading": "Yürürlükten kaldırılan yönetmelik ve atıflar",
+      "body": "MADDE 50 – (1) 1/6/2007 tarihli ve 26539 sayılı Resmî Gazete’de yayımlanan Ticari Hava Taşıma İşletmeleri Yönetmeliği (SHY-6A) yürürlükten kaldırılmıştır.\n\n(2) Bu Yönetmeliğin yürürlüğe girmesi ile birlikte mülga Yönetmeliğe yapılan atıflar bu Yönetmeliğe yapılmış sayılır."
+    },
+    {
+      "ref": "Ek Madde 1",
+      "heading": "Küresel salgın durumunda süre uygulamaları",
+      "body": "EK MADDE 1 – (Ek:RG-6/1/2021-31356)\n\n(1) Dünya Sağlık Örgütü tarafından küresel salgın olarak ilan edilen durumlarda, uçuşlara ara verilmesi ya da uçuşların tamamen durdurulması halinde, bu Yönetmeliğe göre ruhsatlandırılmış havayolu ve hava taksi işletmelerine ilişkin olarak bu Yönetmelik kapsamında belirlenen ve ruhsatın geçerlilik koşullarını etkileyen süreler İnceleme Komisyonu tarafından uzatılabilir.\n\n(2) Birinci fıkrada belirtilen durumda uçuşlara ara verilmesi ya da uçuşların tamamen durdurulması halinde, bu Yönetmeliğe göre ruhsatlandırılmış havayolu ve hava taksi işletmelerinde, anılan durumun geçerli olduğu süre boyunca 45 inci maddenin üçüncü fıkrasında yer alan şart aranmaz."
+    },
+    {
+      "ref": "Geçici Madde 1",
+      "heading": "Ön izin almış mevcut işletmelerin durumu",
+      "body": "GEÇİCİ MADDE 1 – (1) Bu Yönetmeliğin yayımı tarihinden önce ön izin alarak işletme ruhsatı alma aşamasına gelmiş olan işletmelere, talep etmeleri halinde, mülga Yönetmelik hükümlerine göre ruhsat verilir. Bu Yönetmeliğin yayımlanmasından itibaren bir ay içerisinde talepte bulunmamaları halinde bu işletmelere bu Yönetmelik hükümlerine göre işlem yapılır."
+    },
+    {
+      "ref": "Geçici Madde 2",
+      "heading": "Geçiş süreci",
+      "body": "Geçiş süreci"
+    },
+    {
+      "ref": "Geçici Madde 2(1)",
+      "parent_ref": "Geçici Madde 2",
+      "body": "(1) İşletmecilerin, bu Yönetmeliğin yayımı tarihinden itibaren;\n\na) 15 inci maddeye göre tarifeli ve tarifesiz seferlerle yolcu ve yük taşımacılığı yapmak üzere yetkilendirilen işletmelerin ödenmiş sermayelerini en geç 3 yıl içerisinde,\n\nb) 16 ncı maddeye göre tarifesiz seferlerle yolcu ve yük taşımacılığı yapmak üzere yetkilendirilen işletmelerin ödenmiş sermayelerini en geç 3 yıl içerisinde,\n\nc) 17 nci maddeye göre tarifeli ve tarifesiz seferlerle yük taşımacılığı yapmak üzere yetkilendirilen işletmelerin ödenmiş sermayelerini en geç 3 yıl içerisinde,\n\nç) 20 ve 21 inci maddelerinde belirtilen koşulların en geç 3 ay içerisinde,\n\nbu Yönetmeliğe uygun hale getirilir."
+    },
+    {
+      "ref": "Geçici Madde 2(2)",
+      "parent_ref": "Geçici Madde 2",
+      "body": "(2) Bu Yönetmeliğin yayımlanmasından önce ön izin alan işletmelerin, işletme ruhsatı alınmasını müteakip mevcut durumlarını birinci fıkrada belirtilen süreler içerisinde bu Yönetmeliğe uygun hale getirmesi gereklidir."
+    },
+    {
+      "ref": "Geçici Madde 2(3)",
+      "parent_ref": "Geçici Madde 2",
+      "body": "(3) Bu Yönetmeliğin yayımlanmasından önce tarifeli ve tarifesiz seferlerle ticari hava taşımacılığı yapan işletmelerin bu Yönetmeliğin yayımlanmasına müteakip birinci fıkrada belirtilen süre içerisinde talep etmeleri durumunda ruhsat kapsamları tarifesiz olarak değiştirilir."
+    },
+    {
+      "ref": "Geçici Madde 2(4)",
+      "parent_ref": "Geçici Madde 2",
+      "body": "(4) Bu Yönetmeliğin yürürlüğe girmesini müteakip 19 uncu maddenin birinci fıkrasının (d) bendine göre verilecek teminat mektubunun ilgili işletmeler tarafından en geç 6 ay içerisinde Genel Müdürlüğe sunulması zorunludur. Mülga Yönetmeliğe göre alınan teminat mektupları en geç 6 ay içerisinde işletmelere iade edilir. Bu Yönetmeliğin yayımlanmasından önce nakde dönüştürülmüş olan teminat mektuplarına, mülga Yönetmelik hükümlerine göre işlem yapılır. Bu Yönetmeliğin yayımı tarihinde Genel Müdürlük tarafından uçuş durdurma, ruhsat askıya alma veya iptali ile mali konulara ilişkin herhangi bir süre verme durumu olan işletmelerin teminat mektupları işletmeye iade edilmez ve mülga Yönetmelik hükümlerine göre işlem yapılır."
+    },
+    {
+      "ref": "Geçici Madde 2(5)",
+      "parent_ref": "Geçici Madde 2",
+      "body": "(5) Bu maddede belirtilen süreler içerisinde gereken koşulları sağlayamayan işletmecilerin uçuşları söz konusu gereklilikler karşılanıncaya kadar durdurulur."
+    },
+    {
+      "ref": "Geçici Madde 2(6)",
+      "parent_ref": "Geçici Madde 2",
+      "body": "(6) (Ek:RG-20/8/2016-29807) 19 uncu maddenin birinci fıkrasının (l) bendine göre işletmelerin mülkiyetinde bulundurması gereken hava aracı sayısını bu fıkranın yürürlüğe girdiği tarihten itibaren iki yıl içinde sağlamaları gereklidir."
+    },
+    {
+      "ref": "Geçici Madde 2(7)",
+      "parent_ref": "Geçici Madde 2",
+      "body": "(7) (Ek:RG-6/3/2020-31060) Bu fıkranın yayımlandığı tarihten önce Genel Müdürlük tarafından onaylanmış Yönetici Personel Onay Belgesi (Form-4) geçerli olmaya devam edecektir. Bu fıkra yürürlüğe girmeden önce yönetici personel onayı için Genel Müdürlüğe başvuru yapılmış, ancak onaylanmamış adaylara, bu Yönetmelik gerekliliklerine göre işlem yapılır."
+    },
+    {
+      "ref": "Geçici Madde 3",
+      "heading": "Uyum süreci",
+      "body": "GEÇİCİ MADDE 3 – (Ek:RG-6/1/2021-31356)\n\n(1) Ek 1 inci maddenin ikinci fıkrasında belirtilen muafiyet, 2019 ve 2020 yılları yılsonu ve ara dönem mali tablolarını da kapsamak üzere uygulanır."
+    },
+    {
+      "ref": "Geçici Madde 4",
+      "heading": "Muafiyet hükümleri",
+      "body": "GEÇİCİ MADDE  4- (Ek:RG-16/4/2022-31811)"
+    },
+    {
+      "ref": "Geçici Madde 4(1)",
+      "parent_ref": "Geçici Madde 4",
+      "body": "(1) 4749 sayılı 7 Aralık 1944 tarihinde Şikago’da Akit ve İmza Edilmiş Olan Milletlerarası Sivil Havacılık Anlaşması ile Sivil Havacılık Geçici Sözleşmesi ve Bunların Eklerinin Onanması Hakkında Kanun kapsamında uyulması gereken standartların dışına çıkılmadan, salgın, savaş veya doğal afet gibi olağanüstü hallerde, bu Yönetmeliğin;\n\na) 15 inci maddesinin birinci fıkrasının (a) bendinin (1) numaralı alt bendi gereği en az beş adet uçağın Türk Sivil Hava Aracı Sicilinde adlarına kaydedilmiş olması gerekliliğinin en az üç adet olacak şekilde uygulanmasında,\n\nb) 15 inci maddesinin birinci fıkrasının (a) bendinin (2) numaralı alt bendi gereği asgari on beş milyon ABD Doları ödenmiş sermayeye sahip olması gerekliliğinin asgari altı milyon ABD Doları ödenmiş sermaye olacak şekilde uygulanmasında,\n\nc) 19 uncu maddesinin (b) ve (l) bentlerinde yer alan gerekliliklerde,\n\nç) 22 nci maddesinin üçüncü fıkrasında yer alan yabancı uçuş ekibinin sınav gerekliliğine ve beşinci fıkrasında yer alan kabin ekibinin tamamının Türk vatandaşı olması gerekliliğine,\n\nd) 31 inci maddesinin birinci fıkrası kapsamında Ek-2’de yer alan bilgi ve belgeler ile üçüncü fıkrasının (d) bendinde talep edilen faaliyet takvimi gerekliliğine,\n\ne) 33 üncü maddesinin birinci fıkrası kapsamında Ek-3’te yer alan bilgi ve belgelerde,\n\nf) 45 inci maddesinin üçüncü fıkrasında yer alan gerekliliklerde,\n\ntalep tarihinden itibaren azami 1 yıl süre ile muafiyet getirmeye bu Yönetmeliğin 23 üncü maddesine göre teşkil edilen İnceleme Komisyonu 1/1/2023 tarihine kadar yetkilidir. Söz konusu muafiyetler, ilgili maddelerde yer alan gerekliliklerin yerine getirileceğine dair verilecek yazılı taahhüt ile Genel Müdürlükçe kabul edilecek bir takvime bağlı olarak verilir. (Ek cümle:RG-19/8/2022-31928) 1/1/2023 tarihini geçmemek şartıyla birden fazla muafiyet başvurusu yapılabilir."
+    },
+    {
+      "ref": "Geçici Madde 4(2)",
+      "parent_ref": "Geçici Madde 4",
+      "body": "(2) (Ek:RG-26/7/2024-32613) 4749 sayılı 7 Aralık 1944 tarihinde Şikago’da Akit ve İmza Edilmiş Olan Milletlerarası Sivil Havacılık Anlaşması ile Sivil Havacılık Geçici Sözleşmesi ve Bunların  Eklerinin  Onanması  Hakkında  Kanun  kapsamında  uyulması  gereken  standartların  dışına çıkılmadan, salgın, savaş veya doğal afet gibi olağanüstü hallerde; 22 nci maddenin ikinci fıkrasının ikinci cümlesindeki işletmede görev yapan pilotların çoğunluğunun Türk vatandaşı olmasına ilişkin işletme ruhsatı tarihinden itibaren en geç bir yıl gerekliliğinde, 31/12/2024’ü geçmemek üzere işletme ruhsatı tarihinden itibaren en geç iki yıl olacak şekilde, söz konusu gerekliliğin yerine getirileceğine dair verilecek yazılı taahhüt ile Genel Müdürlükçe kabul edilecek bir takvime bağlı olarak muafiyet verilebilir."
+    },
+    {
+      "ref": "Madde 51",
+      "heading": "Yürürlük",
+      "body": "MADDE 51 – (1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer."
+    },
+    {
+      "ref": "Madde 52",
+      "heading": "Yürütme",
+      "body": "MADDE 52 – (1) Bu Yönetmelik hükümlerini Sivil Havacılık Genel Müdürü yürütür."
+    }
+  ]
+}

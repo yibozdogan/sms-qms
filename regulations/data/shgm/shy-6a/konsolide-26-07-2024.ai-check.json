@@ -1,0 +1,425 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHY-6A",
+  "revision_label": "Konsolide 26.07.2024",
+  "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı",
+  "missing_refs": [],
+  "results": [
+    {
+      "ref": "Madde 1",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 2",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 3",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 4",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 12",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 13",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 13(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 13(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 13(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 13(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 14",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 15",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 16",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 16(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 16(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 17",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 18",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 19",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 20",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 20(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 20(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 21",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 21(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 21(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 21(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 22",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 22(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 22(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 22(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 22(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 22(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 22(6)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 22(7)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 23",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 24",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 25",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 26",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 27",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 28",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 29",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 30",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 31",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 31(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 31(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 31(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 31(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 32",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 33",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 34",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 34(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 34(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 34(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 34(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 35",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 36",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 37",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 38",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 39",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 40",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 40(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 40(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 40(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 40(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 40(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 40(6)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 41",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 42",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 43",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 44",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 45",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 46",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 47",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 47(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 47(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 47(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 47(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 47(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 47(6)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 48",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 49",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 50",
+      "result": "match"
+    },
+    {
+      "ref": "Ek Madde 1",
+      "result": "match"
+    },
+    {
+      "ref": "Geçici Madde 1",
+      "result": "match"
+    },
+    {
+      "ref": "Geçici Madde 2",
+      "result": "match"
+    },
+    {
+      "ref": "Geçici Madde 2(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Geçici Madde 2(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Geçici Madde 2(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Geçici Madde 2(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Geçici Madde 2(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Geçici Madde 2(6)",
+      "result": "match"
+    },
+    {
+      "ref": "Geçici Madde 2(7)",
+      "result": "match"
+    },
+    {
+      "ref": "Geçici Madde 3",
+      "result": "match"
+    },
+    {
+      "ref": "Geçici Madde 4",
+      "result": "match"
+    },
+    {
+      "ref": "Geçici Madde 4(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Geçici Madde 4(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 51",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 52",
+      "result": "match"
+    }
+  ]
+}

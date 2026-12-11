@@ -1,0 +1,201 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-UYUMLULUK İZLEME",
+  "revision_label": "Rev.00",
+  "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı",
+  "missing_refs": [],
+  "results": [
+    {
+      "ref": "Madde 1",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 2",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 3",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 4",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 4(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 4(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(6)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(7)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(6)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(7)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(8)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(9)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(10)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(11)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(12)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(13)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(14)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(15)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(16)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(17)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(18)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 12",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 13",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 14",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 15",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 16",
+      "result": "match"
+    }
+  ]
+}

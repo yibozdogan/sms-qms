@@ -1,0 +1,260 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "SHT-SMS",
+    "title": "Emniyet Yönetim Sistemi Talimatı",
+    "kind": "talimat",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "Değ. 1 (01.11.2015)",
+    "published_on": "2015-11-01",
+    "effective_on": "2015-11-01",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.2_Talimatlar/10.2.6_Emniyet (SMS)/SHT-SMS Emniyet Yönetim Sistemi/SHT-SMS.pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Amaç",
+      "body": "MADDE 1 – (1) (Değişik: 01/11/2015 tarih ve 52217814-010.07/430 sayı) Bu talimatın\namacı; ticari hava taşıma işletmelerinde, tip intibak eğitim organizasyonlarında, uçuş eğitim\norganizasyonlarında ve onaylı bakım kuruluşlarında, tasarım ve üretim kuruluşlarında emniyet\nyönetim sisteminin uygulanmasına ilişkin usul ve esasları düzenlemektir."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Kapsam",
+      "body": "MADDE 2 – (1) (Değişik: 01/11/2015 tarih ve 52217814-010.07/430 sayı) Bu talimat;\n1/6/2007 tarihli ve 26539 sayılı Resmi Gazetede yayınlanan Ticari Hava Taşıma İşletmeleri\nYönetmeliğine (SHY 6A) göre işletme ruhsatı alan işletmeleri, 6/6/2006 tarihli ve 26190 sayılı Uçak\nPilotu Lisans Yönetmeliğine (SHY-1) göre tip intibak eğitim organizasyonu ve uçuş eğitim\norganizasyonu yetkisi alan kuruluşlar ile 17/7/2007 tarihli ve 26585 sayılı Resmi Gazetede\nyayımlanan Onaylı Bakım Kuruluşları Yönetmeliğine (SHY 145) göre yetkilendirilen onaylı bakım\nkuruluşlarını ile 20/8/2013 tarihli ve 28741 sayılı Resmi Gazetede yayımlanan Hava Aracı ve İlgili\nÜrün, Parça ve Cihazın Uçuşa Elverişlilik ve Çevresel Sertifikasyonu Yönetmeliğine (SHY-21) göre\nyetkilendirilen tasarım ve üretim kuruluşlarını kapsar."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Dayanak",
+      "body": "MADDE 3 – (1) Bu talimat, 14/10/1983 tarihli ve 2920 sayılı Türk Sivil Havacılık Kanunu ve\n10/11/2005 tarihli ve 5431 sayılı Sivil Havacılık Genel Müdürlüğü Teşkilat ve Görevleri Hakkında\nKanuna dayanılarak hazırlanmıştır."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Tanımlar",
+      "body": "MADDE 4 – (1) Bu talimatta geçen;\na) ADEP: Acil durum eylem planını,\nb) Adil Kültür: Emniyet kültürü ile değişmeli olarak kullanılan bir kavramdır. İnsanların\nemniyetle ilgili bilgileri güven içinde paylaşabildikleri ve paylaşmak için teşvik edildikleri ve\nödüllendirildikleri, kabul edilebilir ve edilemez davranışlar arasındaki ilkesel ayrımın bilinir hale\ngetirildiği, emniyetli düşünmeyi, sorgulamayı, rehavete karşı direnci, mükemmelliğe yönelişi, kişisel\nsorumluluğu ve kurum içi otokontrolü kapsayan bir yaklaşımı,\nc) EEG: Emniyet Eylem Grubunu,\nç) EGGK: Emniyet Gözden Geçirme Kurulunu,\nd) Emniyet kültürü: Temel öğeler olarak öğrenmenin, bilgilenmenin, raporlamanın teşvik\nedilmesinin, uyumlu ve adil olunmasının operasyonel emniyeti sağlayacağını ve geliştireceğini kabul\neden davranış biçimini,\ne) FDM: Uçuş veri analizini,\nf) GAP analizi: Farklılık veya uyumluluk analizini,\ng) Genel Müdür: Sivil Havacılık Genel Müdürünü,\nğ) Genel Müdürlük: Sivil Havacılık Genel Müdürlüğünü,\nh) ICAO: Uluslararası Sivil Havacılık Örgütünü,\nı) OR: Olay raporlamayı\ni) SMS: Emniyet yönetim sistemini,\nifade eder.\n(2) Bu Talimatta yer almayan tanımlar için, ICAO Doküman 9859’da belirtilen tanımlar esas\nalınır."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "Emniyet Yönetim Sistemi",
+      "body": "Emniyet Yönetim Sistemi"
+    },
+    {
+      "ref": "Madde 5(1)",
+      "parent_ref": "Madde 5",
+      "body": "(1) Emniyet yönetim sistemi ile işletmeler tarafından kabul edilebilir operasyonel\nemniyet seviyesinde faaliyet gösterilmesi ve buna uygun emniyet kültürünün ve adil kültürün\noluşturulması sağlanır."
+    },
+    {
+      "ref": "Madde 5(2)",
+      "parent_ref": "Madde 5",
+      "body": "(2) Emniyet yönetim sistemi; gerekli örgütsel yapıları, sorumlulukları, emniyet politikaları ve\nprosedürlerini de kapsayacak biçimde, emniyetin koordineli ve sağlıklı bir şekilde yürütülmesini\ntemin etmek için tüm unsurları ile uyumlu ve organize bir şekilde işletmeler tarafından tesis edilir."
+    },
+    {
+      "ref": "Madde 5(3)",
+      "parent_ref": "Madde 5",
+      "body": "(3) Emniyet yönetim sistemi, emniyeti koordineli bir şekilde idare etmek için tüm\norganizasyon gerekliliklerini karşılayabilecek bir yapıda kurulur."
+    },
+    {
+      "ref": "Madde 5(4)",
+      "parent_ref": "Madde 5",
+      "body": "(4) Emniyet yönetim sistemi esasen, doğmuş veya doğabilecek tehlikeleri ve risk unsurlarını\nbelirleyerek, söz konusu tehlikeleri ve riskleri bertaraf eden veya asgari düzeye indirgeyen\noperasyonel risk yönetim sistemi olarak kullanılır."
+    },
+    {
+      "ref": "Madde 5(5)",
+      "parent_ref": "Madde 5",
+      "body": "(5) Kalite yönetim sistemi ile emniyet yönetim sistemi bütünleyici veya bütünleşik\nunsurlar olarak işletmeler bünyesinde ilgili tüm birimlerden tam bağımsız bir şekilde tesis edilir.\nKalite yönetim sistemi tarafından emniyet yönetim sisteminin etkinliği sürekli olarak izlenerek ve\ngerektiğinde düzeltici ve önleyici işlemlerin uygulanması sağlanır."
+    },
+    {
+      "ref": "Madde 5(6)",
+      "parent_ref": "Madde 5",
+      "body": "(6) Emniyet yönetim sistemine temel teşkil etmek üzere, etkin ve üretken bir emniyet yönetim\nkültürünün oluşturulması ve beslenmesi en geniş anlamda organizasyonel seviyede olmalıdır. Etkin\nve üretken bir organizasyonel kültürün varlığı, üst yönetimin taahhüt ve uygulamaları ile belirlenir,\nuygulanır ve geliştirilir."
+    },
+    {
+      "ref": "Madde 5(7)",
+      "parent_ref": "Madde 5",
+      "body": "(7) Emniyetli bir operasyonu teşvik etmek için işletmeler, tüm personelin yaptıkları her işin\nemniyete etki ettiği düşüncesi ile kendilerini sorumlu hissetmelerini sağlamalıdır. Böyle bir ortam,\naşağıdan yukarıya doğru çalışanlar ile yönetim arasında en üst seviyede güven ve saygıya dayalı\nolarak gerçekleştirilir. Çalışanlar, verdikleri tüm emniyet artırıcı kararların üst yönetim tarafından\ndestekleneceğine inanmalı, emniyetli operasyonu bilinçli olarak tehlikeye sokabilecek hareketlere ise\nmüsamaha gösterilmeyeceğini anlamalıdır. İşletme emniyetli operasyonun teşviki için motivasyonu\nartırıcı tedbirleri alır."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "Emniyet Yönetim Sistemi Bileşenleri",
+      "body": "MADDE 6 – (1) İşletmeler tarafından oluşturulacak olan emniyet yönetim sisteminin, ICAO\nDoc. 9859 numaralı Emniyet Yönetimi El Kitabına göre aşağıda tanımlanan 4 ana bileşeni ihtiva\netmesi zorunludur.\na) Emniyet politikaları ve hedefleri;\n1) Yönetimin taahhüdü ve sorumluluğu\n2) Yönetici personelin emniyet sorumlulukları\n3) Emniyet yöneticisinin atanması\n4) SMS uygulama planı\n5) Acil durum eylem planının koordinasyonu\n6) Dokümantasyon\nb) Emniyet risk yönetimi;\n1) Tehlike ve risk belirleme süreçleri\n2) Risk değerlendirme, kontrol ve azaltma süreçleri\nc) Emniyet güvence;\n1) Emniyet standartlarının belirlenmesi ve tanımlanması\n2) Emniyet performansının izlenmesi, ölçülmesi, iyileştirilmesi ve takibi\n3) Değişiklik yönetimi\n4) SMS’in sürekli iyileştirilmesi\nç) Emniyet teşviki;\n1) Eğitim ve öğretim\n2) Emniyet iletişimi\n(2) SMS sistemini kurmakla yükümlü işletmeler, yürütmekte oldukları faaliyetlerin\nkarmaşıklığına ve büyüklüğüne paralel olarak mevcut SMS sisteminin kapsamını,\norganizasyonlarının ölçeğine uygun şekilde oluşturur."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "Emniyet Politikaları ve Hedefleri",
+      "body": "MADDE 7 – (1) İşletmelerin SMS’e yönelik emniyet politikalarını ve hedeflerini belirlenmesi\nzorunludur.\na) Yönetimin taahhüdü ve sorumluluğu: işletmeler, uluslararası ve ulusal gereklilikler ile\nbirlikte işletme gereksinimlerine uygun olarak, sorumlu müdür tarafından imzalanacak kurumsal\nemniyet politikası hazırlar. Söz konusu emniyet politikası, emniyetle ilgili kurumsal taahhütleri\nyansıtacak, uygulama için gerekli iş gücü ve finansman kaynaklarının tedarikiyle ilgili açık bir beyanı\niçerecek ve görünür şekilde kuruluş içerisinde duyurulur. Emniyet politikası, işletme ile ilgili ve\nişletmeye uygun özelliklerin korunmasını ve mevcut durumunu gerçekçi bir biçimde yansıtmasını\nsağlamak için, gerektiğinde işletme yönetimi tarafından gözden geçirilir. Emniyet politikasının\noluşturulmasına ilişkin detaylı açıklamalar ve örnek emniyet politikası EK-1’de yer almaktadır.\nb) Yönetici personelin emniyet sorumlulukları: sorumlu müdür, mevcut görevinin yanında\nişletmede SMS’in uygulanması ve sürdürülmesinden sorumludur. İşletme, mevcut tüm yönetici\npersonelin ve çalışanların diğer görevlerinden bağımsız olarak SMS performansı ile ilgili\nsorumluluklarını belirlemelidir. Tüm emniyet sorumluluk, yükümlülük ve yetkileri dokümante\nedilmeli ve işletme içinde duyurulmalıdır. Emniyet riskinin seviyelendirilerek, kabul edilebilirliği ile\nilgili karar verme yetkisinin hangi yönetim seviyesinde olacağı tanımlanmalıdır.\nc) Emniyet yöneticisinin atanması:\n1) Emniyet yöneticisi, işletmelerde emniyet yönetim sisteminin günlük yönetim fonksiyonları\niçin sorumlu müdür tarafından atanır. Emniyet yöneticisi, etkin bir emniyet yönetim sisteminin\ngeliştirilmesi ve sürdürülmesinden sorumlu ve sistemin odak noktası olarak görev yapar. Emniyet\nyöneticisi ayrıca, emniyet yönetimi ile ilgili konularda sorumlu müdür ve yöneticilere tavsiyelerde\nbulunur. Emniyet yöneticisi, emniyet ile ilgili konuların paydaşlarla koordinasyonundan ve\niletişiminden sorumludur. Emniyet yöneticisi, asgari olarak aşağıdakilerden sorumludur:\na) Sorumlu müdür adına SMS uygulama planının yönetilmesi,\nb) Tehlikelerin belirlenmesi ve operasyonel emniyet risk analizlerinin yapılması veya\nyaptırılması,\nc) Düzeltici faaliyetlerin gözlemlenmesi ve sonuçlarının değerlendirilmesi,\nç) Şirketin emniyet performansı ile ilgili periyodik raporların oluşturulması,\nd) Kayıtlar ve emniyet dokümantasyonunun muhafazası,\ne) Personel emniyet eğitimlerinin planlanmasının ve organisazyonunun sağlanması,\nf) Emniyet ile ilgili konularda bağımsız tavsiyelerde bulunulması,\ng) Havacılık sektöründeki emniyet konularının gözlemlenerek, bu konuların işletmenin\noperasyonları üzerindeki etkilerinin takibi,\nğ) Sivil havacılık otoriteleri ve diğer ulusal ve uluslararası kuruluşlarla, emniyet ile ilgili\nkonularda sorumlu müdür adına iletişimi ve koordinasyonu sağlamak,\nç) SMS uygulama planı: İşletmeler, kuruluşun emniyet ihtiyaçlarını karşılayacak ve uçuş\nemniyetini temin edecek asgari gereklilikleri ihtiva eden, emniyet yönetimi yaklaşımını tanımlayan\nbir SMS uygulama planı geliştirir ve sürekliliğini tesis eder. SMS uygulama planı ile SMS\nçerçevesinde verilen veya alınan hizmetler esnasında, hizmet alınan veya verilen diğer kuruluşların\nSMS sistemi arasında koordinasyon kurulması sağlanır. SMS uygulama planı, üst yönetim tarafından\ntasdik edilir. SMS uygulama planına ilişkin detaylı açıklamalar Ek-3’te yer almaktadır. Bununla\nbağlantılı olarak, uygulama planının ilk adımı olan GAP analizine ilişkin detaylı açıklamalar ise Ek4’te yer almaktadır.\nd) Acil durum eylem planının koordinasyonu: işletmeler, normal faaliyetlerden acil durum\naktivitelerine, acil durum aktivitelerinden normal faaliyetlere düzenli ve etkili geçişi sağlayan bir acil\ndurum eylem planı geliştirerek, koordine eder ve uygular. Acil durum eylem planına ilişkin detaylı\naçıklamalar Ek-5’te yer almaktadır\ne) Dokümantasyon: işletmeler, emniyet politikalarını ve amaçlarını, SMS gereksinimlerini,\nSMS prosedürlerini ve süreçlerini, sorumlulukları, prosedürler ve süreçlerle ilgili yükümlülükler ve\nyetkiler ile beraber, SMS girdi ve çıktılarını tanımlamak üzere SMS dokümantasyonu geliştirir ve\nuygular. SMS dokümantasyonunun bir parçası olarak, emniyet yaklaşımını tüm kuruma duyurmak\niçin bir emniyet yönetimi el kitabı hazırlanır, geliştirilir ve sürdürülebilirliğini tesis eder.\nDokümantasyona ilişkin detaylı açıklamalar Ek-6’da yer almaktadır."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "Emniyet Risk Yönetimi",
+      "body": "MADDE 8 – (1) SMS içerisinde işletmeler, emniyet risk yönetimine ilişkin olarak;\na) Tehlike ve risk belirleme süreci: geriye dönük elde edilen emniyet verilerinin\ndeğerlendirilmesi yöntemleri ile ileriye yönelik öngörüsel emniyet verisi toplama yöntemlerinin\nkombinasyonuna dayanılarak; faaliyetlerdeki tehlikeler ile ilgili geri bildirimlerin etkin biçimde\ntoplanması, kayıt altına alınması, değerlendirilmesi, uygulanabilir hale getirilmesi ve uygulamaya\ngeçirilmesi için kurumsal bir süreç olarak geliştirilir ve uygulanır.\n1) Gelişmiş bir SMS’de tehlike ve risk belirleme süreci devamlılık arz etmelidir.\n2) Tehlike belirleme süreci; personel, ekipman ve yapılara zarar verebilecek, malzeme kaybına\nyol açabilecek veya önceden belirlenmiş fonksiyonların yerine getirilme yeteneğini azaltabilecek\ndurum veya nesnelerin tespitini ihtiva eden süreçtir. Bu süreç, işletmenin büyüklüğü, karmaşıklığı ve\nuygulamalarından bağımsız olarak, işletmenin emniyet dokümantasyonunda açık bir şekilde\ntanımlanmalıdır. Tehlikelerin raporlanmasından, işletmedeki tüm personel sorumludur. Bu süreç\nasgari olarak aşağıdaki başlıkları kapsamalıdır;\na) Tehlikeyi anlama,\nb) Tehlikeyi tanımlama,\nc) Tehlike analizi,\nç) Tehlikenin kayıt altına alınması.\nd) Risk belirleme süreci; öngörülebilen en kötü durum referans alınarak, bir tehlikenin\nsonuçlarının ihtimal ve şiddet boyutlarıyla değerlendirilmesini içerir. Bu sürecin genel çerçevesi;\nReaktif, Proaktif ve Prediktif yöntemler ile kuruluşun operasyonel aktivitelerinden elde edilen\nverilerle oluşturulmalıdır.\ne) Reaktif yöntemler; yaşanmış kaza ve olaylardan elde edilen verilerin kullanımına dayanır.\nf) Proaktif yöntemler; işletme faaliyetlerinin analiz edilerek emniyet risklerinin etkin olarak\ntanımlanmasına ve önlenmesine dayanır.\ng) Prediktif yöntemler; devam eden operasyonlar sırasında sistem performansının izlenerek,\ngeleceğe yönelik potansiyel problemlerin öngörülmesine dayanır.\nğ) İşletmeler, yukarıda tanımlanan yöntemler çerçevesinde kendi prosedürlerini belirler.\nh) Emniyet risk belirleme süreci asgari olarak aşağıdaki başlıkları kapsamalıdır;\n1) Risk yönetimi,\n2) Risk ihtimali,\n3) Risk şiddeti,\n4) Risk kabul edilebilirliği,\n5) Risk kontrolü ve azaltımı.\nb) Risk değerlendirme, kontrol ve azaltma süreci; gerçekleşme ihtimali ve şiddeti açısından\nolası tehlikelerin analizi neticesinde ortaya çıkan risklerin; katlanılabilirliği veya hafifletilmesi\naçısından değerlendirilerek, kabul edilebilir seviyede kontrolünü sağlayacak operasyonel risk yönetim\nsüreci işletmeler tarafından geliştirilir ve uygulanır. İşletmeler, emniyet risklerinin toleransıyla ilgili\nkararları alacak yönetim seviyelerini de ayrıca tanımlanacaktır.\n1) Tehlikenin tanımlanmasından sonra, tehlikenin taşımakta olduğu zarar ve masraf\npotansiyelini değerlendirmek için bir analiz gereklidir. Bu analiz, iki boyutlu olmalıdır:\na) İhtimal: Kötü sonuçlara sebep olabilecek tehlikenin gerçekleşme olasılığı.\nb) Şiddet: Riskin gerçekleşmesi durumunda ortaya çıkacak etkinin derecesi.\n2) Risk değerlendirme, kontrol ve azaltma süreci; kuruluşların kapasitesini ve sürekliliğini\ntehdit edebilecek riskleri analiz ederek, bertaraf edebilmeli veya kabul edilebilir bir seviyeye\nindirgeyebilmelidir.\n3) Emniyet risk yönetim sürecine ilişkin şema aşağıda yer almaktadır:\nTehlikenin Tanımlanması\n\nRiski kabul edilebilir bir seviyeye düşürecek eylemi gerçekleştir\n\nRisk Analizi (İhtimal)\n\nGerçekleşme olasılığı nedir?\n\nRisk Analizi (Şiddet)\n\nVar olan risklerin olası sonuçlarının öneminin değerlendirilmesi\n\nRisk Değerlendirme ve\nKabul edilebilirlik\n\nDeğerlendirilen risk, kabul edilebilir düzeyde mi ve kuruluşun emniyet\nperformans kriterleri içerisinde mi?\n\nEVET\nRisk kontrol ve azaltımı\n\nRiski kabul et.\n\nHAYIR\nRiski kabul edilebilir bir seviyeye\ndüşürecek eylemi gerçekleştir\n\n4) Yukarıda özetlenen süreçten elde edilecek verilerin değerlendirilmesi ve analizi için bir\nsistem geliştirilmelidir. Analizlerden elde edilen veriler, kuruluş içerisinde yönetici personelle\npaylaşılarak, gerekli tedbirlerin alınması sağlanacaktır.\n5) Risk değerlendirmesine ilişkin örnek tablolar Ek-7’de yer almakla birlikte işletmeler\nkendi risk modelini oluşturabilir."
+    },
+    {
+      "ref": "Madde 9",
+      "heading": "Emniyet güvence",
+      "body": "Emniyet güvence"
+    },
+    {
+      "ref": "Madde 9(1)",
+      "parent_ref": "Madde 9",
+      "body": "(1) İşletmeler; kurulacak olan SMS’e yönelik karşılaştırma, performans izleme\nve geliştirme süreçlerini belirlemelidir.\na) Emniyet standartlarının belirlenmesi ve tanımlanması; işletmeler, ilgili ulusal ve uluslararası\ndüzenlemeler ile tavsiye edilen uygulamaları, kurumsal politikalarını ve operasyonel emniyet\nhedeflerini göz önünde bulundurarak, kuruluş içi kabul edilebilir emniyet standartlarını ve asgari\nkriterleri belirlemelidir.\nb) Emniyet performansının izlenmesi, ölçülmesi, iyileştirilmesi ve takibi; işletmeler,\nkuruluşun emniyet performansını, emniyet politikaları ve hedefleriyle karşılaştırarak,\ndeğerlendirmeli ve emniyet riskleriyle ilgili kontrollerin etkinliğini doğrulayacak veya iyileştirecek\nyöntemler geliştirerek, uygulamalıdır. Emniyet yönetim sistemi kapsamında, kabul edilebilir ve\nedilemez davranışların sınırları açıkça çizilerek, disiplin cezasından muafiyetin gözönünde\nbulundurulacağı hususlar belirlenir.\nc) Değişiklik yönetimi; işletmeler, kuruluş içerisinde işleyen tanımlanmış kurulu süreçleri ve\nhizmetleri etkileyebilecek olası değişiklikleri tanımlamak; değişikliklerin uygulanmasından önce\nemniyet performansını tesis edecek düzenlemeleri tanımlamak ve kuruluş içi değişiklikler nedeniyle\nartık ihtiyaç duyulmayan ya da etkisizleşen emniyet risk kontrollerini sonlandırmak veya düzenlemek\niçin bir süreç belirlenir ve uygulanır.\nç) SMS’in sürekli iyileştirilmesi; işletmeler, belirlenen SMS standartları altında kalan emniyet\nperformansının olası nedenlerini tanımlamak ve bu duruma neden olan sebepleri ortadan kaldırmak\niçin bir süreç belirlenerek, uygulanır."
+    },
+    {
+      "ref": "Madde 9(2)",
+      "parent_ref": "Madde 9",
+      "body": "(2) SMS içerisinde performans göstergeleri ve kabul edilebilir emniyet seviyelerinin\nbelirlenmesinde işletmeler tarafından ICAO Doküman 9859 kullanılır."
+    },
+    {
+      "ref": "Madde 10",
+      "heading": "Emniyet teşviki",
+      "body": "MADDE 10 – (1) İşletmeler, emniyet sistemindeki yerine ve rolüne bakılmaksızın mevcut\ntüm personelin eğitilmesine ve yetkinliğine yönelik olarak, SMS sorumlulukları hakkında bilinç\noluşturacak bir emniyet eğitim programı geliştirerek, uygulamalı ve sürekliliğini sağlamalıdır. Söz\nkonusu emniyet eğitimi, her bir bireyin SMS’e katılımına ve sistem içerisindeki payına uygun olan\niçeriği kapsamalıdır.\n(2) İşletmeler; tüm personelin SMS hakkında sistem içerisindeki payı ile doğru orantılı\ndüzeyde bilgi sahibi olmasını sağlayan, sistem içerisindeki rolü ile ilgili kritik emniyet bilgilerini\nileten, belirli emniyet önlemlerinin alınma nedenlerini ve emniyet prosedürlerinin uygulamaya konma\ngerekçelerini açıklayan emniyet iletişim yöntemlerini geliştirerek, uygulamalıdır.\n(3) Ayrıca işletmeler; tüm personelin SMS sistemi içerisindeki payı ve rolü ile ilgili elde edilen\nkritik emniyet verilerini, ilgili diğer emniyet unsurları tarafından da değerlendirilebilmesi amacıyla\nkarşılıklı olarak paylaşabilmeleri için sağlıklı bir paylaşım ağı oluşturarak, bu ağın işlerliğini ve\ngüvenliğini tesis etmelidir."
+    },
+    {
+      "ref": "Madde 11",
+      "heading": "Küçük İşletmeler",
+      "body": "MADDE 11 – (1) Bu talimat ile etkili, yenilikçi ve iyileştirmeye açık bir SMS’in tesis edilerek\nsürdürülmesi amaçlandığından, küçük ölçekli işletmeler; işletme faaliyetleri, gereksinimleri ve\norganizasyon yapılarına uygun şekilde emniyet yönetim sistemi kurmalıdır."
+    },
+    {
+      "ref": "Madde 12",
+      "heading": "Geçiş süreci",
+      "body": "MADDE 12 – (1) (Değişik: 01/11/2015 tarih ve 52217814-010.07/430 sayı) Emniyet\nYönetim Sistemlerinin (SMS) uygulaması, ICAO şartlarına uygunluk sağlamak amacıyla ticari hava\ntaşıma işletmelerinde, tip intibak eğitim organizasyonlarında, uçuş eğitim organizasyonlarında ve\nonaylı bakım kuruluşlarında 15.01.2011 tarihinde başlatılarak 31.12.2012 tarihine kadar, tip\ntasarımından sorumlu tasarım ve üretim kuruluşları için 01.01.2016 tarihinde başlatılarak 31.12.2017\ntarihine kadar, tip tasarımından sorumlu olmayan tasarım ve üretim kuruluşları için ise 01.01.2016\ntarihinde başlatılarak 31.12.2019 tarihine kadar tamamlanır. Ayrıca etkili bir emniyet yönetim sistemi\ngeliştirilmesinin uzun zaman alacağı düşünüldüğünden, Ek-8’de yer alan geçiş planına uygun olarak\nhareket edilir.\n(2) Talimatın yayınlanmasından sonra işletme ruhsatı alarak faaliyete başlayan işletmeler,\nişletme ruhsatı alımının ardından en geç bir yıl içinde emniyet yönetim sistemini faaliyete geçirmek\nzorundadır.\n(3) Belirlenen tarihlere kadar emniyet yönetim sistemini faaliyete geçiremeyen işletmelerin\ndurumları inceleme komisyonu tarafından değerlendirilerek 2920 ve 5431 sayılı Kanunlar\nkapsamında işlem yapılır."
+    },
+    {
+      "ref": "Madde 13",
+      "heading": "Yürürlük",
+      "body": "MADDE 13 – (1) Bu Talimat yayımı tarihinde yürürlüğe girer."
+    },
+    {
+      "ref": "Madde 14",
+      "heading": "Yürütme",
+      "body": "MADDE 14 – (1) Bu Talimat hükümlerini Sivil Havacılık Genel Müdürü yürütür."
+    },
+    {
+      "ref": "Ek-1",
+      "heading": "Emniyet Politikası",
+      "body": "Emniyet Politikası"
+    },
+    {
+      "ref": "Ek-1(1)",
+      "parent_ref": "Ek-1",
+      "body": "(1) SMS, yalnızca kurum içerisinde bir Emniyet Politikası geliştirildiğinde ve sürdürüldüğünde etkili olur."
+    },
+    {
+      "ref": "Ek-1(2)",
+      "parent_ref": "Ek-1",
+      "body": "(2) Politika beyanı, üst yönetimlerin emniyet taahhütlerini açıkça yansıtmalıdır. Politika, emniyet yönetim prensiplerinin\nkurum yapısına nasıl entegre edileceğini de göstermelidir."
+    },
+    {
+      "ref": "Ek-1(3)",
+      "parent_ref": "Ek-1",
+      "body": "(3) Emniyet politikası için öngörülen bir format bulunmamaktadır. Üst yönetim tarafından hazırlanan ve tüm işletme\nçalışanlarına iletilecek, diğer kurumsal yönetim politikalarıyla birleştirilebilecek yazılı bir doküman olması gereklidir."
+    },
+    {
+      "ref": "Ek-1(4)",
+      "parent_ref": "Ek-1",
+      "body": "(4) Emniyet Politikası, aşağıda belirtilenleri kapsamalıdır:\na) İşletmenin genel emniyet hedefleri\nb) Üst yönetimin emniyetle ilgili taahhütleri ve niyetleri\nc) Gerekli kaynakların sağlanacağına dair taahhüt\nd)\n\nİşletmenin emniyet yönetim prensipleri\n\ne)\n\nİşletmenin tüm seviyelerinde, emniyet sorumluluğu ve yükümlülüğüyle ilgili işletme politikası\n\nf)\n\nCezai olmayan raporlama politikası\n\ng)\n\nAdil kültür"
+    },
+    {
+      "ref": "Ek-1(5)",
+      "parent_ref": "Ek-1",
+      "body": "(5) Emniyet Politikası hazırlanırken, yönetici personelin emniyete ilişkin görüşleri alınmalıdır."
+    },
+    {
+      "ref": "Ek-1(6)",
+      "parent_ref": "Ek-1",
+      "body": "(6) Kurumsal emniyet politikasının geliştirilmesiyle ilgili daha fazla bilgi ICAO Doküman 9859 Emniyet Yönetim El\nKitabında yer almaktadır.\n\nÖrnek Emniyet Politikası\nBeyanı\nEmniyet, en önemli faaliyetimizdir. Tüm havacılık faaliyetlerimize yönelik sürekli olarak stratejiler ve süreçler geliştiriyor,\nuyguluyor, sürdürüyor ve iyileştiriyoruz; böylece en yüksek emniyet performansı seviyesine ulaşmayı ve ulusal / uluslararası\nstandartları karşılamayı umuyoruz.\nYönetimin tüm aşamaları, [Yönetim Kurulu Başkanı, İcra Kurulu Başkanı, Sorumlu Müdür ya da kuruma göre uygun bir\npozisyondan] başlayarak, en yüksek emniyet performansına ulaşılmasından sorumludur.\nTaahhüdümüz:\na)\nUygun insan ve finansman kaynaklarını tedarik ederek, emniyet uygulamalarını desteklemek, etkili emniyet\nraporlaması ve iletişimini teşvik etmek ve finansal yönetimle aynı şekilde sonuçlara ilgi göstererek, adil kültür çerçevesinde emniyeti\naktif şekilde yönetmek üzere, emniyet yönetimini desteklemek.\nb)\n\nTüm yöneticilerin başlıca sorumlulukları arasına emniyet yönetimini yerleştirmek,\n\nc)\n\nTüm personelin emniyet performansının sağlanmasıyla ilgili yükümlülükleri ve sorumluluklarını açıkça tanımlamak,\n\nç)\n(Hava araçları / ATC / bakım / depo) faaliyetleri ve insan faktörleri ile ilişkili riskleri ortadan kaldırmak ya da mümkün\nolan en düşük seviyeye getirmek amacıyla tehlike tanımlama ve risk yönetim süreçleri belirlemek ve uygulamak,\nd)\n\nÇalışanların gönüllü katılımını desteklemek, ölçmek ve artırmaya yönelik stratejiler geliştirmek\n\ne)\n\nHukuki ve düzenleyici şartlara ve standartlara uymak ve mümkün olduğunda bunların ötesine geçmek,\n\nf)\nsağlamak,\n\nEmniyet stratejileri ve süreçlerini uygulamak için yeterli beceri ve eğitime sahip kaynakların mevcut bulunmasını\n\ng)\nTüm personelin yeterli ve uygun havacılık emniyet bilgisi ve eğitimi almasını, emniyet konularında yeterli olmasını\nve yalnızca becerilerine uygun görevlere tayin edilmesini sağlamak,\nğ) Emniyet performansımızı sürekli olarak iyileştirmek ve ilgili emniyet önleminin alınmasını ve etkili olmasını sağlamak\niçin Emniyet yönetim incelemeleri gerçekleştirmek ve\nh)\n\nEmniyet performansımızı gerçekçi amaçlara ve / veya hedeflere göre belirlemek ve ölçümlemek,\n\ni)\nFaaliyetlerimizi destekleyecek, dışarıdan tedarik edilen sistemler ve hizmetlerin bizim emniyet\nperformansı\nstandartlarımızı karşılamasını sağlamaktır.\n\n(İmza)\n\nSorumlu Müdür"
+    },
+    {
+      "ref": "Ek-2",
+      "heading": "Emniyet Komisyonları",
+      "body": "Emniyet Komisyonları"
+    },
+    {
+      "ref": "Ek-2(1)",
+      "parent_ref": "Ek-2",
+      "body": "(1) Emniyeti Gözden Geçirme Kurulu\nEmniyeti Gözden Geçirme Kurulu, başkanlığını Sorumlu Müdür’ün yaptığı ve ilgili yöneticilerin dâhil olduğu üst düzey\nbir komitedir. Emniyet Yöneticisi, EGGK’ya yalnızca danışman olarak katılır. EGGK, stratejik öneme sahiptir ve politikalar,\nkaynak sağlanması, organizasyonel performans izlemesi gibi konularla ilgilenir. İstisnai durumlar gerektirmediği takdirde yılda en az\niki defa toplanır. EGGK’nın görevleri:\na) SMS uygulama planının etkinliğini izlemek,\nb) Gerekli düzeltici faaliyetlerin zamanında yerine getirilmesini izlemek,\nc) Organizasyonun emniyet politikası ve hedefleri doğrultusunda emniyet performansını gözlemlemek,\nç) İşletmenin ana bir süreç olarak açıklanan emniyet yönetimi önceliğini destekleyen, emniyet yönetimi sürecinin etkinliğini\ngözlemlemek,\nd) Alt yükleniciler tarafından yerine getirilen eylemlerin emniyet gözetimlerinin etkinliğini izlemek,\ne) Mevzuat gerekliliklerinin üzerinde emniyet performansına erişebilmek için gerekli kaynakları\nsağlamak, f) EEG’ye stratejik talimatlar vermek."
+    },
+    {
+      "ref": "Ek-2(2)",
+      "parent_ref": "Ek-2",
+      "body": "(2) Emniyet Eylem Grubu\nEGGK tarafından stratejik bir talimat verildiğinde, bu stratejilerin uygulamalarının işletme bünyesinde koordineli bir\nşekilde yapılması gerekir. Bu, Emniyet Eylem Grubu’nun ana görevidir. EEG, ilgili bölüm yöneticileri ile çalışan temsilcilerinden\noluşan ve başkanlığı tayin edilmiş bölüm yöneticileri tarafından sırayla yapılan üst düzey bir komitedir. EEG taktik bir birim olup\nEGGK tarafından verilen stratejik talimatların yerine getirilmesine yönelik konularla ilgilenir. EEG, operasyonlardaki tehlikelerin\nsonuçları olan emniyet riskleri ile ilgili \"kök neden\"'leri kontrol altında tutmaya yarayan uygulama faaliyetleri ile ilgilenirken, EGGK,\nbu eylemlerin kendileri tarafından verilen stratejik talimatlar ile tutarlılık içinde olmasını koordine eder. EEG’nin görevleri:\na) işletme bünyesinde operasyonel emniyet performansını gözetmek ve emniyet bilincini oluşturmak için çalışanların\nkatılımının sağlanarak tehlike tanımlamalarının ve emniyet risk yönetiminin uygun şekilde yapılmasını sağlamak,\nb) Tehlikelerin belirlenmiş sonuçlarının azaltılmasına yönelik çözüm stratejilerini koordine eder, emniyet veri eldesi ve\nçalışan geri bildirimi için yeterli düzenlemeleri sağlar.\nc) operasyonel değişikliklerin emniyet üzerindeki etkilerini değerlendirmek,\nç) düzeltici faaliyetlerin uygulanmasını koordine etmek, gerekli oldukça toplantılar düzenleyerek tüm çalışanların emniyet\nyönetimine tam katılımlarını sağlayacak gerekli imkânın verilmesini sağlamak,\nd) düzeltici faaliyetlerin zamanında yerine getirilmesini sağlamak,\ne) emniyete yönelik bir önceki tavsiyelerin etkinliğini gözden geçirmek,\nf) emniyet teşvikini gözetmek ve çalışanlara verilen emniyet, acil durum ve teknik eğitimlerin mevzuatların gerektirdiği asgari\nşartları sağlamasını veya bunların üzerine çıkmasını temin etmek."
+    },
+    {
+      "ref": "Ek-3",
+      "heading": "SMS Uygulama Planı",
+      "body": "1) SMS Uygulama planı işletmenin emniyet yönetim yaklaşımını belirler. Etkili ve verimli hizmetler sunarken işletmenin\nemniyet hedeflerini karşılayacak bir SMS uygulaması gerçekçi bir stratejidir. SMS uygulama planı, işletmenin kurumsal emniyet\nhedeflerine nasıl ulaşacağını ve yeni ve değişen emniyet gerekliliklerini nasıl yerine getireceğini tarif eder. Plandaki önem arz eden\nkonular işletmenin iş planının da içinde olmalıdır. Birden fazla dokümandan oluşabilen SMS uygulama planı, yapılacak işleri, kim\ntarafından ve ne zaman yapılacağını detaylandırır.\n2) SMS uygulama planı en az aşağıdaki maddeleri içermelidir:\na) Emniyet politikası ve hedefleri,\nb) Sistemin tanımlanması,\nc) GAP analizi,\nç) SMS elemanları,\nd) Emniyet rolleri ve sorumlulukları,\ne) Tehlike raporlama politikası,\nf) Çalışan katılımı yöntemleri,\ng) Emniyet performansı ölçümleri,\nğ) Emniyet iletişimi,\nh) Emniyet eğitimi,\nı) Emniyet performansının yönetim tarafından değerlendirilmesi"
+    },
+    {
+      "ref": "Ek-5",
+      "heading": "Acil Durum Eylem Planı",
+      "body": "Acil Durum Eylem Planı"
+    },
+    {
+      "ref": "Ek-5(1)",
+      "parent_ref": "Ek-5",
+      "body": "(1) Acil Durum Eylem Planı (ADEP); yaşanabilecek acil bir durumda işletmenin ve bireylerin sorumluluklarını\naçık bir şekilde tanımlayarak, sorumlular tarafından yerine getirilecek eylemleri en yalın haliyle izah eder bir yapıda teşkil\nedilmelidir. ADEP, SMS ile bütünleşik halde, organizasyon faaliyetlerinin boyutunu, doğasını ve karmaşıklığını gerçekçi\nbir şekilde yansıtacak yapıda oluşturulmalıdır."
+    },
+    {
+      "ref": "Ek-5(2)",
+      "parent_ref": "Ek-5",
+      "body": "(2) Acil Durum Eylem Planı;\na) Operasyonların, normal durumdan acil duruma sistemli ve etkin olarak geçişine imkân vermelidir.\nb) Acil durum yetkililerinin belirlenmesini içermelidir.\nc) Acil durum sorumluluklarının belirlenmesini içermelidir.\nç) Planda yer alan faaliyetler için kilit personelin yetkilendirilmesini kapsamalıdır.\nd) Acil durumu gidermek için gerekli faaliyetlerin koordinasyonunu tesis etmelidir.\ne) İşletme faaliyetlerinin emniy etkili bir şekilde sürdürülebilmesini temin etmeli veya mümkün olan en kısa sürede normal\nşartlara dönülmesini sağlamalıdır."
+    },
+    {
+      "ref": "Ek-5(3)",
+      "parent_ref": "Ek-5",
+      "body": "(3) ADEP, acil durumda rol alan tüm personele ve kuruluşlara yönelik sorumlulukları, rolleri ve eylemleri\ndüzenlemelidir. Bu görevlerin disiplinli bir şekilde icra edilebilmesi için acil durum görev akış şemaları oluşturmalı ve\nilgili personel tarafından tam anlamı ile benimsenmesini ve anlaşılmasını sağlamak adına eğitim programlarını hazırlamalı,\ngerçekleştirmeli ve sürekliliğini sağlamalıdır."
+    },
+    {
+      "ref": "Ek-5(4)",
+      "parent_ref": "Ek-5",
+      "body": "(4) Aşağıdaki amaçlara yönelik olarak, ADEP’in düzenli aralıklarla tatbikatı gerçekleştirilmelidir.\na) Personele sorumluluklarını ve prosedürleri hatırlatmak,\nb) Acil durum ekipman ve tesislerin işlerliğinden emin olmak,\nc) Plandaki ve işlemesindeki eksiklikleri belirlemek ve gidermek amacıyla tatbikatı gerçekleştirilmelidir. Tatbikat\nplanlaması, gerçekleştirilmesi ve değerlendirilmesi ile ilgili sorumluluklar belirlenmelidir."
+    },
+    {
+      "ref": "Ek-5(5)",
+      "parent_ref": "Ek-5",
+      "body": "(5) ADEP aşağıdaki hususları kapsamalıdır;\na) Yönetim talimatları,\nb) Organizasyon yapısı,\nc) Bildirimler,\nç) İlk tepki, (şok eylem)\nd) İlave destek,\ne) Kriz yönetim merkezi,\nf) Kayıtlar,\ng) Kaza bölgesi,\nğ) Haberler ve medya,\nh) Resmi soruşturmalar,\nı) Aile desteği ve psikolojik danışmanlık,\ni) Kritik olay sonrası stres danışmanlığı,\nj) Kritik olay gözden geçirme,"
+    },
+    {
+      "ref": "Ek-6",
+      "heading": "Dokümantasyon",
+      "body": "Dokümantasyon"
+    },
+    {
+      "ref": "Ek-6(1)",
+      "parent_ref": "Ek-6",
+      "body": "(1) SMS sistemine ait dokümantasyon organizasyonun doğası, ölçeği ve karmaşıklığını yansıtacak, kalite yönetim sistemi\nile emniyet sisteminin bütünleyici veya bütünleşik olması durumuna göre şekillendirilecek ve genel anlamda aşağıdaki\nbileşenlerden oluşturulur.\na) Yürürlükteki düzenlemeler, (ulusal/uluslararası mevzuat ve kurumsal prosedürler)\nb) SMS veri kayıtları, (SMS girdileri ve çıktıları, istatistikî veriler, analiz tabloları)\nc) Kayıt yönetimi,\nç) SMS el kitabı,"
+    },
+    {
+      "ref": "Ek-6(2)",
+      "parent_ref": "Ek-6",
+      "body": "(2) Emniyet politikası: Aşağıdaki hususlardaki taahhütleri içermelidir.\na) En üst seviyedeki emniyet standartlarına erişme,\nb) Yürürlükteki tüm yasal düzenlemeler, standartlar ve başarılı örnek uygulamaların incelenmesi,\nc) Uygun kaynakların sağlanması,\nç) Emniyetin tüm yöneticilerin birincil sorumluluğu olmasını sağlama,\nd) Belirlenen politikanın, organizasyonun dâhili ve harici tüm seviyelerinde uygulandığından ve anlaşıldığından emin\nolunması."
+    },
+    {
+      "ref": "Ek-6(3)",
+      "parent_ref": "Ek-6",
+      "body": "(3) SMS el kitabı, tüm işletmede emniyet konusundaki yaklaşımları iletme amacını taşıyan kilit doküman olmalı ve emniyet\npolitikası, hedefleri, prosedürleri ve bireysel sorumluluklar dâhil olmak üzere tüm boyutlarıyla SMS’i dokümante etmelidir. SMS el\nkitabı aşağıdaki başlıkları kapsamalıdır.\na) SMS kapsamı,\nb) Emniyet politikası ve hedefler,\nc) Emniyet sorumlulukları,\nç) Emniyet yöneticisi,\nd) Dokümantasyon kontrol prosedürleri,\ne) Tehlike belirleme ve risk yönetim akışları,\nf) Emniyet performansı izleme,\ng) Acil durum eylem planı,\nğ) Değişimin yönetimi,\nh) Emniyet teşviki,\nı) Servis sağlayıcılardan alınan hizmetler,"
+    },
+    {
+      "ref": "Ek-7",
+      "heading": "Risk Değerlendirmesi",
+      "body": "Risk Değerlendirmesi"
+    },
+    {
+      "ref": "Ek-7(1)",
+      "parent_ref": "Ek-7",
+      "body": "(1) Risk değerlendirmesi, tanımlanmış olan risklerden kaynaklanabilecek kötü sonuçların olasılığını ve önemini\n(şiddetini), hesaplamalara dâhil etmeyi kapsar. Matematiksel modeller güvenilir sonuçlar verebilir, ancak tipik olarak bu\nanalizler, nitelik bakımından ara bağlantılı olguların öznel, ciddi ve mantıksal analizleri ile tamamlanır."
+    },
+    {
+      "ref": "Ek-7(2)",
+      "parent_ref": "Ek-7",
+      "body": "(2) Değerlendirme süreci, istenildiği zaman ulaşılabilmesi için her bir aşamada kayıt altına alınmalıdır.\n\nÖrnek Risk Değerlendirme Matrisi\nÖnem (Şiddet)\n\nÇok Tehlikeli\n\nTehlikeli\n\nMajor\n\nMinor\n\nİhmal\nEdilebilir\n\n5\n\n10\n\n15\n\n20\n\n25\n\nGözden Geçirme\n\nGözden Geçirme\n\nKabul Edilemez\n\nKabul Edilemez\n\nKabul Edilemez\n\n4\n\n8\n\n12\n\n16\n\n20\n\nGözden Geçirme\n\nGözden Geçirme\n\nGözden Geçirme\n\nKabul Edilemez\n\nKabul Edilemez\n\n3\n\n6\n\n9\n\n12\n\n15\n\nKabul Edilebilir\n\nGözden Geçirme\n\nGözden Geçirme\n\nGözden Geçirme\n\nKabul Edilemez\n\n2\n\n4\n\n6\n\n8\n\n10\n\nKabul Edilebilir\n\nKabul Edilebilir\n\nGözden Geçirme\n\nGözden Geçirme\n\nGözden Geçirme\n\n1\n\n2\n\n3\n\n4\n\n5\n\nKabul Edilebilir\n\nKabul Edilebilir\n\nKabul Edilebilir\n\nKabul Edilebilir\n\nKabul Edilebilir\n\nPek Mümkün\nGörünmeyen\n\nMümkün\nGörünmeyen\n\nPek Az\n\nAra Sıra Olan\n\nSık Görülen\n\n1\n\n2\n\n3\n\n4\n\n5\n\n5\n\n4\n\n3\n\n2\n\n1\n\nOlasılık\n\nSonuçların Önemi\nHavacılık Tanımı\n\nÖnem\n(Şiddet)\n\nAnlam\n\nÇok Tehlikeli\n\nTahrip olmuş malzeme. Çoklu ölüm.\n\n5\n\nTehlikeli\n\nOrganizasyonların, doğru olarak veya tamamen vazifelerini\nyapmasına itimat edilemeyecek şekilde emniyet marjında, fiziksel\ndurumda veya iş gücünde büyük bir azalma. Birden fazla insanın\nciddi yaralanması veya ölümü. Büyük malzeme hasarı.\n\n4\n\nMajör\n\nİş yükündeki artışın sonucu olarak emniyet marjında önemli bir\nazalma, olumsuz işleyen koşullarla başa çıkması için\norganizasyonların yeteneğinde bir azalma veya onların verimliliğini\nazaltıcı koşulların bir sonucu. Ciddi olay. Kişi yaralanmaları.\n\n3\n\nMinor\n\nSıkıntı. İşletim sınırları. Acil durum prosedürlerinin kullanımı.\nKüçük olay.\n\n2\n\nİhmal Edilebilir\n\nKüçük sonuç.\n\n1\n\nHadisenin Olasılığı\nNitel Tanım\nSık Görülen\n\nAnlam\n-3\n\n(saat başına 1 ile 10 arasında)\nAra Sıra Olan\n-3\n\n-5\n\n(saat başına10 ile 10 arasında)\nPek Az\n-5\n\n-7\n\n(saat başına10 ile 10 arasında)\nMümkün Görünmeyen\n-7\n\n-9\n\n(saat başına10 ile 10 arasında)\nPek Mümkün Görünmeyen\n-9\n\n(saat başına <10 )\n\nDeğer\n\nBir çok defa meydana gelmesi muhtemel.\n\n5\n\nBazen meydana gelmesi muhtemel.\n\n4\n\nUmulmaz ama imkân dâhilinde meydana gelebilir.\n\n3\n\nMeydana gelmesi olanaksız.\n\n2\n\nOlayın meydana gelmesi neredeyse düşünülemez.\n\n1\n\nRisk Sınıflandırması\n\nKabul Edilebilir\n\nSonuç, ihtimal dâhilinde değil veya endişe edilecek yeterli şiddette değil ise risk\ntolere edilebilir. Ancak, bir kaza veya olayın riskini en aza indirmek için riskin\nuygulanabilir makul şekilde azaltılmasına dikkat edilmeli,\n\nGözden Geçirme\n\nSonuç ve / veya olasılık endişe kaynağıdır; riskin hafifletilmesi için uygulanabilir\nmakul önlemler aranmalıdır. Risk, yapılan işlemden sonra hala gözden geçirme\nkategorisinin içinde ise; riskin anlaşılabilir olduğu ve organizasyonda emniyetten\nsorumlu kişinin onayı ile kabul edilebilir,\n\nKabul Edilemez\n\nSonucun olasılık ve / veya şiddeti tolere edilemez. Olasılık ve tehlike ile birleştirilen\nsonuçların şiddetini düşürmek için majör azaltma gerekli olacaktır."
+    },
+    {
+      "ref": "Ek-8",
+      "heading": "Değerlendirme Aşamaları",
+      "body": "(Değişik: 01/11/2015 tarih ve 52217814-010.07/430 sayı)\n1. Aşama: Başlangıç Değerlendirmesi (Değişik: 01/11/2015 tarih ve 52217814-010.07/430 sayı)\nTicari hava taşıma işletmeleri, uçuş eğitim, tip intibak eğitim ve bakım kuruluşlarının 15.07.2011 tarihine, tip\ntasarımından sorumlu tasarım ve üretim kuruluşlarının 01.08.2016 tarihine, tip tasarımından sorumlu olmayan tasarım ve üretim\nkuruluşlarının ise 01.08.2017 tarihine kadar aşağıda belirtilenleri Sivil Havacılık Genel Müdürlüğüne sunması gerektirmektedir;\na) Sorumlu yöneticinin adı;\nb) SMS’in uygulanmasından sorumlu kişinin adı;\nc) SMS’in uygulanmasıyla ilgili taahhüt beyannamesini içeren, yazılı bir Emniyet Politikası (sorumlu müdür tarafından\nimzalı). (uygun bir emniyet politikası geliştirilmesi için rehber, Ek – 1’de verilmiştir. Politika işletmeye uygun olmalı, yalnızca\ndoldurulmuş bir “şablon” olmamalıdır)\nç) İşletmenin mevcut sistemi ve gereken SMS çerçevesi arasındaki GAP analizi; (bu tip bir analizin gerçekleştirilmesi\niçin şablon, Ek – 4’te verilmiştir)\nd) SMS çerçevesi ve paydaşların dâhili GAP analizine dayanarak, işletmenin uygulama planı. (Özel bir format\ngerekmemektedir; ancak plan, modern proje yönetim uygulamaları kullanılarak hazırlanmalıdır).\n2. Aşama: Birinci Dönem İzleme\nBirinci dönemden sonra, işletmeler sistemlerinin aşağıda belirtilen prosedürleri içerdiğini göstermelidir:\na) Gerekli SMS bileşenleriyle ilgili belgelendirilmiş politikalar ve prosedürler;\nb) Eğitim, veri toplama, saklama ve dağıtma yöntemi ve (geriye dönük) risk yönetim süreci gibi ilgili destekleyici\nelemanlarla birlikte, olay raporlama süreci;\nc) İlgili işletmelerin yanı sıra, işletme içindeki emniyet iletişimi.\n3. Aşama: İkinci Dönem İzleme\nBaşlangıç değerlendirmesinden iki dönem sonra, işletmeler 2. Aşama da sunulan bileşenlere ek olarak, ileriye dönük\ntehlike tanımlama süreci ve ilişkili veri toplama, saklama ve dağıtma yöntemleri ile risk yönetim sürecine sahip olduğunu\ngöstermelidir. Gereken bileşenler şunlardır:\na) Gerekli tüm SMS bileşenleriyle ilgili belgelendirilmiş politikalar ve prosedürler;\nb) Geriye dönük olay raporlama ve eğitim süreci;\nc) İleriye dönük tehlike tanımlama süreci.\nç) Emniyet göstergeleri ve hedefleri ile kabul edilebilir emniyet seviye(lerinin) seçimi\n4. Aşama: Üçüncü Dönem İzleme\n3. Aşamayı takip eden dönemden sonra, işletmeler, 2. ve 3. aşamada sunulan bileşenlere ek olarak, aşağıda belirtilenleri\ngerçekleştirdiklerini göstermelidir:\na) Eğitim;\nb) Adil kültür;\n\nc) Kalite Güvencesi;\nç) Sürekli SMS gelişimi;\nd) Acil duruma hazır bulunma.\n\nUYGULAMA AŞAMALARI\n\n1. Aşama\n\nGAP Analizi\nUygulama Planı\nTemel Tanımlar\n\n2. Aşama\n\nPolitikalar ve\nProsedürler, Olay\nRaporlama (OR),\nEmniyet İletişimi\n\nGeriye Dönük OR ve\nEğitim, İleriye Dönük\nTehlike Belirleme,\nEmniyet Göstergeleri\nve Hedefleri\n\n3. Aşama\n\nAdil Kültür, Kalite\nGüvence, Sürekli SMS\nGelişimi, Acil Duruma\nHazırlıklı Olma\n\n4. Aşama\n\n15.01.2011\n\n15.07.2011\n15.01.2012\n15.07.2012\n31.12.2012\nSMS’in tamamen\nuygulanması ve\nrutin gözetimi\nTİP TASARIMINDAN SORUMLU TASARIM VE ÜRETİM\nKURULUŞLARINDA UYGULAMA AŞAMALARI\n(Değişik: 01/11/2015 tarih ve 52217814-010.07/430 sayı)\n\n1. Aşama\n\nGAP Analizi\nUygulama Planı\nTemel Tanımlar\n\n2. Aşama\n\nPolitikalar ve\nProsedürler, Olay\nRaporlama (OR),\nEmniyet İletişimi\n\nGeriye Dönük OR ve\nEğitim, İleriye Dönük\nTehlike Belirleme,\nEmniyet Göstergeleri\nve Hedefleri\n\n3. Aşama\n\nAdil Kültür, Kalite\nGüvence, Sürekli SMS\nGelişimi, Acil Duruma\nHazırlıklı Olma\n\n4. Aşama\n\n01.01.2016\n\n01.08.2016\n01.12.2016\n01.08.2017\n31.12.2017\nSMS’in tamamen\nuygulanması ve\nrutin gözetim"
+    }
+  ]
+}

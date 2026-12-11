@@ -1,0 +1,260 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "SHT-UYUMLULUK İZLEME",
+    "title": "Uyumluluk İzleme Fonksiyonunun Uygulanmasına İlişkin Talimat",
+    "kind": "talimat",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "Rev.00",
+    "published_on": "2018-03-29",
+    "effective_on": "2018-03-29",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.2_Talimatlar/10.2.7_Uyumluluk ve Denetim/SHT-UYUMLULUK İZLEME/SHT-UYUMLULUK İZLEME.pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Amaç",
+      "body": "MADDE 1 – (1) Bu Talimatın amacı, ticari hava taşıma işletmeleri, onaylı eğitim\norganizasyonları ve uçuş harekat uzmanı eğitim organizasyonlarında gerçekleştirilen\nfaaliyetlerin, ilgili ulusal/uluslararası mevzuat ve işletme prosedürlerine uygunluğunu\nsistematik olarak izlemek üzere, yönetim sistemi kapsamında oluşturulan uyumluluk izleme\nfonksiyonunun uygulanmasına ilişkin usul ve esasları belirlemektir."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Kapsam",
+      "body": "MADDE 2 – (1) Bu Talimat; 16.11.2013 tarih ve 28823 sayılı Resmi Gazetede\nyayınlanan Ticari Hava Taşıma İşletmeleri Yönetmeliği kapsamında ruhsatlandırılan hava\ntaşıma işletmelerini,16.03.2016 tarih ve 29655 sayılı Resmi Gazetede yayınlanan Uçuş Harekat\nUzmanı Lisans Yönetmeliği kapsamında yetkilendirilen uçuş harekat uzmanı eğitim\norganizasyonlarını, 02.06.2017 tarih ve 30084 sayılı Resmi Gazetede yayınlanan Pilot Lisans\nYönetmeliği ve 08.06.2017 tarihli Uçuş Ekibi Organizasyon Gereklilikleri Talimatı\nkapsamında yetkilendirilen onaylı eğitim organizasyonlarını ve 09.04.2015 tarihinde\nyayınlanan Motorlu Çok Hafif Hava Aracı Pilotu Lisans Talimatı kapsamında yetkilendirilen\nonaylı eğitim organizasyonlarını kapsar."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Dayanak",
+      "body": "MADDE 3 – (1) Bu Talimat, 14.10.1983 tarihli ve 2920 sayılı Türk Sivil Havacılık\nKanununa, 10.11.2005 tarihli ve 5431 sayılı Sivil Havacılık Genel Müdürlüğü Teşkilat ve\nGörevleri Hakkında Kanuna, 16.11.2013 tarihli ve 28823 sayılı Resmi Gazetede yayınlanan\nTicari Hava Taşıma İşletmeleri Yönetmeliğine (SHY-6A) ve 15.09.2017 tarihinde yayınlanan\nUçuş Operasyonlarına Yönelik Usul ve Esaslar Talimatına (SHT-OPS), 16.03.2016 tarihli ve\n29655 sayılı Resmi Gazetede yayınlanan Uçuş Harekat Uzmanlığı Lisans Yönetmeliğine\n(SHY-UHU), 02.06.2017 tarihli ve 30084 sayılı Resmi Gazetede yayınlanan Pilot Lisansı\nYönetmeliğine (SHY-1), 08.06.2017 tarihli Uçuş Ekibi Organizasyon Gereklilikleri Talimatına\n(SHT-ORA) ve 09.04.2015 tarihli Motorlu Çok Hafif Hava Aracı Pilotu Lisans Talimatına\n(SHT-ÇHHA) dayanılarak hazırlanmıştır.\n(2) Bu Talimat hazırlanırken Avrupa Komisyonu tarafından yayımlanan 965/2012 ve\n1178/2011 sayılı uluslararası düzenlemeler ve konu hakkında Avrupa Havacılık Emniyet\nAjansı tarafından yayımlanan kılavuz dokümanlarda belirtilen gereklilikler esas alınmıştır."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Tanımlar ve kısaltmalar",
+      "body": "Tanımlar ve kısaltmalar"
+    },
+    {
+      "ref": "Madde 4(1)",
+      "parent_ref": "Madde 4",
+      "body": "(1) Bu Talimatta geçen terimlerin tanımları:\na) Denetim: İşletme faaliyetlerinin ve tedarik edilen/sözleşmelendirilen iş ve işlemlerin\nilgili mevzuat ve standartlara ne ölçüde uygun olarak gerçekleştirildiğinin, kayıtlar ve elde\nedilen kanıtların objektif olarak değerlendirilmesi sonucunda belirlendiği sistematik, bağımsız\nve dokümante edilmiş süreci,\nb) Denetçi: Uyumluluk izleme yöneticisi tarafından atandığı denetim sahası ile ilgili\nyeterli tecrübe veya mesleki eğitime sahip, uyumluluk izleme biriminde tam zamanlı olarak\ngörevli veya işletmenin diğer birimlerinde istihdam edilmiş olup uyumluluk izleme\nprogramında yarı zamanlı olarak görev yapan ve atandığı denetim sahasında idari sorumluluğu\nbulunmayan yahut işletme dışından görevlendirilen kişiyi,\nc) Doküman Kontrolü: Amacı işletme faaliyetleri için gereken dokümanların\noluşturulması/temini, gözden geçirilmesi, değiştirilmesi, yayınlanması, dağıtılması,\nerişilebilirliği, kullanımdan kaldırılanların arşivlenmesi ve imhası için kontrollü süreçleri\nuygulamak olan bir doküman yönetimi faaliyetini,\nç) Emniyet Yönetim Sistemi: Yürütülen veya gerçekleştirilmesi planlanan\nfaaliyetlerden ortaya çıkan veya çıkabilecek tüm tehlike ve risk unsurlarının belirlenerek, kabul\nedilebilir emniyet seviyesine indirgenmesini ve emniyetin koordineli ve sağlıklı bir şekilde\ntemin edilmesi için gerekli emniyet kültürünün ve adil kültürün oluşmasını sağlayacak\norganizasyon yapısını, sorumlulukları, prosedürleri, eğitim ve politikayı içeren, yönetim sistemi\nbünyesinde yürütülen sistemi,\nd) Kontrol: İşletme faaliyetlerinin ve tedarik edilen/sözleşmelendirilen ürün ve\nhizmetlerin, gerekliliklere ve standartlara uygunluğunun objektif gözlemlerle muhakeme\nedildiği, ölçme ve test etme yoluyla doğrulandığı, dokümante edilmiş bağımsız bir süreci,\ne) Sorumlu Müdür: İşletmenin tüm operasyon ve bakım aktivitelerinin Genel Müdürlük\ntarafından gerekli kılınan standartlarda sağlanmasından ilgili mevzuat kapsamında Genel\nMüdürlüğe karşı tam sorumluluğu olan, işletme içerisinde sivil havacılık kurallarının\nöngördüğü tüm birimlere erişim, denetleme ve konusu ile ilgili talimat verme yetkisi bulunan,\nihtiyaç duyulan finansal yetki ile donatılmış şirketin genel müdürü veya genel müdüre doğrudan\nbağlı kişiyi,\nf) Uyumluluk İzleme Fonksiyonu: Gerçekleştirilen faaliyetlerin ve tedarik\nedilen/sözleşmelendirilen ürün ve işlemlerin, yürürlükteki ilgili ulusal/uluslararası mevzuat ve\niç prosedürlere uygunluğunun sistematik bir şekilde izlenmesi ve periyodik olarak denetlenmesi\nve raporlanması, belirlenen uygunsuzlukların giderilmesine yönelik alınan veya alınacak\nönlemlerin ve düzeltici faaliyetlerin yeterliliğinin değerlendirilmesi ve takip edilmesi amacıyla\ngerekli organizasyon yapısını, sorumlulukları, prosedürleri, eğitim ve yeterlilikleri tanımlayan\nve Yönetim Sisteminin temel bir fonksiyonu olarak yürütülen süreçlerin tamamını,\ng) Uyumluluk İzleme Programı: Uyumluluk izleme fonksiyonunun en temel\nbileşenedir. Gerçekleştirilen faaliyetlerin ilgili yasal mevzuat ve belirlenmiş standartlara uygun\nbir şekilde yerine getirilip getirilmediğinin izlenmesi ve tespiti amacıyla oluşturulan programı,\nğ) Uyumluluk İzleme Yöneticisi: Uyumluluk izleme fonksiyonunun işletilmesi\namacıyla sorumlu müdür tarafından atanan ve Genel Müdürlükçe belirlenmiş eğitim, bilgi ve\n\ntecrübe koşullarını sağlayarak onaylanan, doğrudan sorumlu müdüre bağlı ve işletmenin diğer\nfonksiyonel birimlerinde idari sorumluluğu bulunmayan yönetici personeli,\nh) Yönetim Değerlendirme: Sorumlu müdür başkanlığında toplanan, yönetici\npersonelin katılım sağladığı, tüm uyumluluk izleme faaliyetlerinin raporlandığı ve gözden\ngeçirildiği toplantıları,\nı) Yönetim Sistemi: Gerçekleştirilen faaliyetlerin ilgili yasal mevzuat ve belirlenmiş\nstandartlara uygun ve emniyetli bir şekilde yürütüldüğünden emin olmak amacıyla kurulan,\nişletme operasyon yapısı ve yürütülen faaliyetlerin büyüklüğü ve karmaşıklığı göz önüne\nalınarak yapılandırılan, Uyumluluk izleme Fonksiyonu ve Emniyet Yönetim Sistemini\nkapsayan, Sorumlu Müdüre doğrudan bağlı sistemi\nifade eder."
+    },
+    {
+      "ref": "Madde 4(2)",
+      "parent_ref": "Madde 4",
+      "body": "(2) Bu Talimatta geçen kısaltmalar:\na) EASA: Avrupa Havacılık Emniyet Ajansı’nı,\nb) Genel Müdürlük: Sivil Havacılık Genel Müdürlüğü’nü,\nc) SHT-ORA: Uçuş Ekibi Organizasyon Gereklilikleri Talimatı’nı,\nç) SHY-6A: Ticari Hava Taşıma İşletmeleri Yönetmeliği’ni\nifade eder."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "Giriş",
+      "body": "MADDE 5 – (1) Ticari hava taşıma işletmeleri, onaylı eğitim organizasyonları ve uçuş\nharekat uzmanı eğitim organizasyonlarında gerçekleştirilen faaliyetlerin, ilgili\nulusal/uluslararası mevzuat ve iç prosedürlere uygunluğunun sistematik olarak izlenmesi\namacıyla, yönetim sistemi kapsamında uyumluluk izleme fonksiyonu oluşturulmalı ve etkin bir\nşekilde işletilmelidir."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "Organizasyon",
+      "body": "MADDE 6 – (1) İşletme sorumlu müdürü, yönetim sistemi kapsamında oluşturulması\ngereken uyumluluk izleme fonksiyonu için doğrudan kendisine bağlı olacak şekilde uyumluluk\nizleme yöneticisi atar.\n(2) Yönetim sistemi tek bir yönetici ve organizasyon yapısı altında işletilebileceği gibi,\nuyumluluk izleme yöneticisi ve emniyet sistem yöneticisi olarak iki farklı yönetici ile ayrı ayrı\noluşturulmuş yapılar olarak da işletilebilir. Yönetim sisteminin tek bir yönetici ve yapı altında\noluşturulması durumunda sorumlu müdür tarafından uyumluluk izleme ve emniyet sistem\nyöneticisi olarak atama yapılır.\n(3) Uyumluluk izleme fonksiyonunun organizasyon yapısı, işletme operasyonlarının\nbüyüklüğü ve karmaşıklığına uygun olarak belirlenmelidir. Genel Müdürlük tarafından\n\ngerçekleştirilen denetimlerde, uyumluluk izleme fonksiyonunun organizasyonel yeterliliği\ndeğerlendirilir."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "Görev ve sorumluluklar",
+      "body": "Görev ve sorumluluklar"
+    },
+    {
+      "ref": "Madde 7(1)",
+      "parent_ref": "Madde 7",
+      "body": "(1) Bu Talimat kapsamında sorumlu müdür görev ve sorumlulukları\naşağıda listelenmiştir.\na) Yönetim sistemi kapsamında uyumluluk izleme fonksiyonunun uygulanması ve\nsürdürülmesinde nihai sorumluluk, sorumlu müdüre aittir.\nb) İşletme faaliyetlerinin ilgili mevzuat ve standartlara uygun olarak yerine\ngetirildiğinden emin olmak adına uyumluluk izleme yöneticisine, ilgili tüm birim ve sahalara\nerişim ve denetim yapma yetkisini verir.\nc) Düzeltme ve düzeltici/önleyici işlemlerin uygulanması için ihtiyaç duyulan kaynağı\nsağlar ve gerekli yaptırımları uygular.\nç) Yönetici personelin sorumlu olduğu birim ve süreçlere yönelik uyguladığı düzeltme\nve düzeltici/önleyici işlemlerin ilgili mevzuat ve standartlara uygun olarak yerine\ngetirildiğinden emin olmak adına uyumluluk izleme yöneticisine yetki verir.\nd) Uyumluluk izleme fonksiyonunun etkin olarak işletilip işletilmediğini, yönetim\ndeğerlendirme süreci üzerinden periyodik olarak değerlendirir."
+    },
+    {
+      "ref": "Madde 7(2)",
+      "parent_ref": "Madde 7",
+      "body": "(2) Bu Talimat kapsamında uyumluluk izleme yöneticisinin görev ve sorumlulukları\naşağıda listelenmiştir.\na) Uyumluluk izleme fonksiyonunun etkin olarak işletilmesinden sorumludur. Bu\nkapsamda sorumlu müdür tarafından yetkilendirilen uyumluluk izleme yöneticisi, gerekli\ndoküman altyapısının, el kitabı ve prosedürlerin hazırlanmasından sorumludur.\nb) Uyumluluk izleme yöneticisi, uyumluluk izleme programının oluşturulması, etkin bir\nşekilde uygulanması, sürekli olarak gözden geçirilmesi ve geliştirilmesinden sorumludur.\nc) Uyumluluk izleme yöneticisi, raporlanan uygunsuzluklar ile denetim ve kontrollerde\ntespit edilen bulgulara yönelik uygulanacak düzeltme ve düzeltici/önleyici faaliyetlerin etkin\nbir şekilde yerine getirilmesini sağlamak adına, bu bulguları sorumlu müdüre raporlar. Bunun\niçin bir geri bildirim süreci oluşturur ve uyumluluk izleme el kitabında tanımlar.\nç) Denetim ve kontrollerde tespit edilen bulguların ve raporlanan uygunsuzlukların\ngiderilmesine yönelik hazırlanan düzeltme ve düzeltici/önleyici faaliyetlerin yeterli olup\nolmadığının değerlendirilmesi ve bu faaliyetlerin belirlenen süre zarfında yerine getirilip\ngetirilmediğinin takibi, uyumluluk izleme yöneticisinin sorumluğundadır. Bunun için\ndüzeltici/önleyici faaliyet takip süreci oluşturur ve uyumluluk izleme el kitabında tanımlar.\nd) Gözlemlenen ve tespit edilen uygunsuzlukların, uyumluluk izleme yöneticisine\nraporlanabilmesi için gerekli raporlama sürecinin ve kullanılacak dokümanların oluşturulması\nve konuyla ilgili tüm işletme personelinin bilgilendirilmesi, uyumluluk izleme yöneticisinin\nsorumluluğundadır.\ne) Uyumluluk izleme yöneticisi, yönetim değerlendirme sürecinin ve uyumluluk izleme\nfonksiyonu kapsamındaki eğitim süreçlerinin planlanmasından, işletmede uygulanmasından ve\nuyumluluk izleme el kitabında tanımlanmasından sorumludur."
+    },
+    {
+      "ref": "Madde 7(3)",
+      "parent_ref": "Madde 7",
+      "body": "(3) Bu Talimat kapsamında birim yönetici personelinin görev ve sorumlulukları aşağıda\nlistelenmiştir.\na) Sorumlu olduğu birim faaliyetlerinin ve süreçlerin yürürlükteki ilgili mevzuat ve\nstandartlara uygun olarak yerine getirilmesinden sorumludur.\nb) Raporlanan uygunsuzluklara, denetim ve kontrollerde tespit edilen bulgulara yönelik\ndüzeltme ve düzeltici/önleyici faaliyetlerin belirlenmesinden ve zamanında yerine\ngetirilmesinden sorumludur."
+    },
+    {
+      "ref": "Madde 7(4)",
+      "parent_ref": "Madde 7",
+      "body": "(4) Denetimde kullanılacak kontrol formunun ilgili denetim sahasının etkin olarak\ndenetlenebilmesi için yeterli ve güncel olmasından uyumluluk izleme yöneticisiyle birlikte\ndenetçi de sorumludur."
+    },
+    {
+      "ref": "Madde 7(5)",
+      "parent_ref": "Madde 7",
+      "body": "(5) Gözlemlenen ve tespit edilen uygunsuzlukların uyumluluk izleme yöneticisine\nraporlanmasından tüm işletme personeli sorumludur."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "Dokümantasyon",
+      "body": "Dokümantasyon"
+    },
+    {
+      "ref": "Madde 8(1)",
+      "parent_ref": "Madde 8",
+      "body": "(1) Uyumluluk izleme fonksiyonu kapsamındaki sorumlulukların ve\nyürütülen faaliyetlerin dokümante edilmesi ve Genel Müdürlük onayına sunulması gerekir."
+    },
+    {
+      "ref": "Madde 8(2)",
+      "parent_ref": "Madde 8",
+      "body": "(2) Yönetim sistemi kapsamında, uyumluluk izleme fonksiyonu ve emniyet yönetim\nsisteminin ayrı ayrı yapılandırıldığı durumda;\na) Uyumluluk izleme el kitabı olarak ayrı bir doküman hazırlanmalıdır.\nb) Onaylı eğitim organizasyonu yetkisine sahip olmayan hava taksi işletmeleri\nuyumluluk izleme el kitabını, ayrı bir doküman olarak hazırlayabileceği gibi, bu talimatın\ngerektirdiği içerik ve kapsamı yansıtmak koşuluyla, İşletme El Kitabı Bölüm A Kısım 3\niçerisinde de tanımlayabilir."
+    },
+    {
+      "ref": "Madde 8(3)",
+      "parent_ref": "Madde 8",
+      "body": "(3) Yönetim sisteminin tek bir yönetici ve yapı altında oluşturulması durumunda;\na) Uyumluluk izleme fonksiyonu ve emniyet yönetim sistemine yönelik olarak, iki ayrı\nel kitabı oluşturulabileceği gibi, yönetim sistemi el kitabı adıyla tek bir doküman da\noluşturulabilir.\nb) Onaylı eğitim organizasyonu yetkisine sahip olmayan hava taksi işletmeleri, ayrı\noluşturdukları uyumluluk izleme el kitabını veya tek bir doküman olarak hazırladığı yönetim\nsistemi el kitabını, bu talimatın gerektirdiği içerik ve kapsamı yansıtmak koşuluyla, İşletme El\nKitabı Bölüm A Kısım 3 içerisinde tanımlayabilir."
+    },
+    {
+      "ref": "Madde 8(4)",
+      "parent_ref": "Madde 8",
+      "body": "(4) Onaylı eğitim organizasyonu yetkisine sahip ticari hava taşıma işletmelerinin, bu\nyetkiyi de içerecek şekilde tek bir uyumluluk izleme el kitabı hazırlaması gerekir."
+    },
+    {
+      "ref": "Madde 8(5)",
+      "parent_ref": "Madde 8",
+      "body": "(5) İşletme uygulamalarının ayrıntıları, uyumluluk izleme el kitabında yer alabileceği\ngibi, ayrı olarak hazırlanan dokümanlarda da tanımlanabilir. Bu durumda uyumluluk izleme el\nkitabında, söz konusu dokümanlara referans verilir. Ancak, ayrı dokümanlar sadece işletmenin\nuygulama usullerine yönelik ayrıntıları içermelidir."
+    },
+    {
+      "ref": "Madde 8(6)",
+      "parent_ref": "Madde 8",
+      "body": "(6) Genel Müdürlük onayına sunulan uyumluluk izleme el kitabı, bu Talimatta\nöngörülen gerekliliklerin tamamını karşılayacak şekilde, Genel Müdürlük inceleme ve\ndeğerlendirmesi için ilave bir dokümana gerek kalmayacak şekilde hazırlanır."
+    },
+    {
+      "ref": "Madde 8(7)",
+      "parent_ref": "Madde 8",
+      "body": "(7) Uyumluluk izleme el kitabı, aşağıda listelenen başlıkları içerir;\na) İç onay sayfası\nb) Revizyon takip tablosu\nc) Geçerli sayfalar tablosu\nç) Dağıtım listesi\nd) Tanımlar, kısaltmalar ve terminoloji\ne) İcra edilen operasyonların yapısı, tipleri ve kapsamını belirten, işletmenin genel bir\ntanımı.\nf) Referans alınan ulusal/uluslararası düzenlemeler ve standartlara uygunluğun ifadesi\ng) Yeni veya revize edilmiş mevzuat, düzenleme ve standartların takibi ve\nuygulanmasına ilişkin usulleri içeren doküman kontrolü prosedürü\nğ) Uyumluluk izleme fonksiyonunun yapısı ve organizasyon şeması\nh) Görev ve sorumluluklar\nı) Aşağıdaki hususları içeren uyumluluk izleme programı\n1) Denetçi yeterliliği ve adam-saat planlaması\n2) Denetim planlama\n3) Denetim hazırlık\n4) Denetimin icrası\n5) Kanıtların toplanması ve analizi\n6) Denetimin raporlanması\n7) Bulgu seviyelendirme, kapatılma sürelerinin belirlenmesi ve ek süre verme\n8) Uygunsuzlukların raporlanması\n9) Düzeltici/önleyici faaliyet takip sistemi\n10) Süresi içinde kapatılamayan bulgular\n11) Kayıt sistemi\ni) Yönetim değerlendirme\nj) Eğitim"
+    },
+    {
+      "ref": "Madde 9",
+      "heading": "Uyumluluk izleme programı",
+      "body": "Uyumluluk izleme programı"
+    },
+    {
+      "ref": "Madde 9(1)",
+      "parent_ref": "Madde 9",
+      "body": "(1) İşletmelerin gerçekleştirdiği faaliyetlerin büyüklüğü, kapsamı ve\nkarmaşıklığına uygun olarak bir uyumluluk izleme programı oluşturulur."
+    },
+    {
+      "ref": "Madde 9(2)",
+      "parent_ref": "Madde 9",
+      "body": "(2) Uyumluluk izleme programı kapsamında, uyumluluk izleme yöneticisi, sorumlu\nmüdür bilgisi dahilinde ve en az bir yıllık dönemi kapsayacak şekilde gerçekleştirilecek\ndenetim ve kontrollerin takvimlendirildiği bir denetim planı hazırlar."
+    },
+    {
+      "ref": "Madde 9(3)",
+      "parent_ref": "Madde 9",
+      "body": "(3) Denetim planı esnek hazırlanır, işletmedeki organizasyonel veya operasyonel\ndeğişimlere, teknolojik gelişimlere, tedarikçi değişikliklerine ve düzenleyici kural ve\nstandartlardaki değişimlere bağlı olarak revizyonlara ve gerek görüldüğünde plansız/habersiz\ndenetimlere ve takip denetimlerinin eklenmesine müsait olur. Planlı denetimlerin\ntakvimlendirilmesi aşamasında ilgili birimlerin yöneticileri ile mutabık kalınır ve makul bir süre\nöncesinde denetim duyurusu yapılır."
+    },
+    {
+      "ref": "Madde 9(4)",
+      "parent_ref": "Madde 9",
+      "body": "(4) Planlanıp yapılamayan denetimler için 3 ayı geçmeyecek bir zaman dilimi içinde\nuygun bir takvimde tekrar planlama yapılmalıdır. Denetim, planlanan tedarikçi ile yapılan\nanlaşmanın iptali, denetlenecek sürecin durdurulmuş veya yürürlükten kaldırılmış olması gibi\nistisnai durumlarda ve denetim sahasını etkileyen afet, savaş gibi mücbir sebeplerle süresiz\nertelenebilir veya iptal edilebilir. Denetim planının revizyonu sorumlu müdür bilgisi dâhilinde\nyapılır ve Genel Müdürlüğe 3 aylık periyotlarda gerçekleştirilen faaliyet raporlamaları\nkapsamında e-posta ile bilgi verilir."
+    },
+    {
+      "ref": "Madde 9(5)",
+      "parent_ref": "Madde 9",
+      "body": "(5) İşletme denetim sıklığını herhangi bir nedenle artırabilir. Her bir denetim sahası için,\ndenetim sıklığı 24 aydan daha geniş bir zaman dilimini aşamaz. Ancak, tedarikçi\ndenetimlerinde, işletmenin üyesi olduğu uluslararası bağımsız denetim organizasyonlarının\nyaptıkları denetimler veya aynı tedarikçiden hizmet alan ve Genel Müdürlükçe\nruhsatlandırılmış işletmelerin oluşturduğu havuz kapsamında yapılan denetimlere ait denetim\nraporlarına, bulgulara ve düzeltici/önleyici faaliyetlere erişim olanağı var ise, bu durumda\nGenel Müdürlüğün uygun görmesi koşuluyla, işletmenin ayrıca bir denetim yapması zorunlu\ndeğildir."
+    },
+    {
+      "ref": "Madde 9(6)",
+      "parent_ref": "Madde 9",
+      "body": "(6) Denetim planı ile belirlenen denetim sahalarında, denetim ve kontrol faaliyetlerini\ngerçekleştirebilecek nitelikteki denetçilerin yeterli sayıda olup olmadığının tespiti ve\ndeğerlendirilmesi amacıyla adam-saat planı hazırlanır."
+    },
+    {
+      "ref": "Madde 9(7)",
+      "parent_ref": "Madde 9",
+      "body": "(7) Denetçiler tam zamanlı olarak uyumluluk izleme biriminde görevli olabileceği gibi,\ndiğer birimlerde görevli olup yarı zamanlı denetçi olarak da görevlendirilebilirler. Denetçiler\nkendi idari sorumlulukları dahilindeki alanlarda denetim görevi yapamaz."
+    },
+    {
+      "ref": "Madde 9(8)",
+      "parent_ref": "Madde 9",
+      "body": "(8) Denetçi eğitim ve tecrübe gereklilikleri ve her bir denetim sahası için gereken ilave\neğitim ve nitelikler tespit edilir. Ayrıca, denetçi olarak atanmış kişilerin yetkili oldukları\ndenetim sahaları ve konuları belirlenir."
+    },
+    {
+      "ref": "Madde 9(9)",
+      "parent_ref": "Madde 9",
+      "body": "(9) Yapısı ve büyüklüğü nedeniyle kendi organizasyonundan denetçi ataması yapmaya\nmüsait olmayan işletmeler tarafından veya bunun dışındaki sebeplerle (örn. daha etkin denetim\nyapmak amacıyla) belirli sahalardaki denetim faaliyetini Genel Müdürlükçe kabul edilebilecek\ndış bir kaynaktan sağladığı denetçiler kullanarak gerçekleştirebilir. Dışarıdan denetçiler\nkullanılması durumunda;\na) Uyumluluk izleme ve ilgili denetim sahası için gereken denetçi bilgi, tecrübe ve\neğitim şartları belirlenmeli ve bu şartların yerine getirilmiş olduğunu gösteren geçerli belgeler\nmuhafaza edilmelidir.\nb) Bu denetimler uyumluluk izleme yöneticisinin sorumluluğunda yerine getirilmelidir.\nc) Bu denetimlerde tespit edilen bulguların giderilmesine yönelik gerçekleştirilen\ndüzeltme ve düzeltici/önleyici faaliyetlerin takibi ve etkin bir şekilde uygulanıp\nuygulanmadığının izlenmesi, uyumluluk izleme biriminin sorumluluğundadır."
+    },
+    {
+      "ref": "Madde 9(10)",
+      "parent_ref": "Madde 9",
+      "body": "(10) Denetimde kullanılacak kontrol formları işletme faaliyetlerini etkin bir şekilde\nsorgulayabilecek içerik ve kapsamda hazırlanmalı, düzenleyici kurallarda ve işletme\nprosedürlerindeki değişikliklere uygun olarak sürekli güncel tutulmalıdır."
+    },
+    {
+      "ref": "Madde 9(11)",
+      "parent_ref": "Madde 9",
+      "body": "(11) Uyumluluk izleme programının asgari ve temel denetim ve kontrol konuları aşağıda\nlistelenmiştir;\na) İşletmenin operasyonel yetkileri, muafiyetleri ve sınırları\nb) Uçuş operasyon faaliyetleri\nc) Yerde buzlanma giderme ve önleme\nç) Uçuş destek hizmetleri\nd) Yük kontrolü\ne) El kitapları, log ve kayıtları\nf) Yönetim sistemi prosedürleri ve el kitabı\ng) Eğitim standartları\nğ) Bakım ve teknik standartlar"
+    },
+    {
+      "ref": "Madde 9(12)",
+      "parent_ref": "Madde 9",
+      "body": "(12) İşletmenin, tüm faaliyetlerini emniyetli bir şekilde gerçekleştirebilmesi, hava\naraçlarının uçuşa elverişliliğinin sürdürülebilmesi, kullanılan tüm donanım ve ekipmanların\nhizmet vermeye elverişli durumda kalmasının sağlanması gibi amaçlarla oluşturdukları\nprosedürler ve usullerin uygunluğu izlenir. Bunun için asgari aşağıdaki konulardan işletmede\ngeçerli olanlar için denetim ve kontroller yapılır;\na) Operasyonel prosedürler\nb) Uçuş emniyet prosedürleri\nc) Operasyonel kontrol ve gözetim\nç) Hava aracı performansı\nd) Tedarik edilen performans dataları veya yazılımı\ne) Her türlü hava koşulunda uçuş faaliyetleri\nf) Haberleşme ve seyrüsefer ekipmanları ve uygulamaları\ng) Hava aracı kütle, denge ve yükleme\nğ) Tedarik edilen hava aracı kütle/denge hesaplama hizmeti ve yazılımı\nh) Aletler ve emniyet ekipmanları\nı) Yer operasyonları\ni) Uçuş ve uçuş görev süresi limitleri, dinlenme gereklilikleri ve planlamalar\nj) Hava aracı bakım/operasyon ilişkisi\nk) MEL kullanımı\nl) Uçuş ekibi\nm) Kabin ekibi\nn) Tehlikeli maddeler\no) Güvenlik\nö) Elektronik seyrüsefer veri tedarikçilerinden temin edilen ürün ve hizmetler\np) Hava aracı kiralama ve kod paylaşımı operasyonları"
+    },
+    {
+      "ref": "Madde 9(13)",
+      "parent_ref": "Madde 9",
+      "body": "(13) Denetimler en azından aşağıda belirtilen aşamaları kapsar ve bu aşamaları\ntanımlayan bir prosedür oluşturulur;\na) Denetimin içeriğinin duyurulması\nb) Planlama ve hazırlık\nc) Denetimin icrası\nç) Kanıtların toplanması ve kaydedilmesi\nd) Kanıtların analizi\ne) Denetimin raporlanması\nf) Kayıt sistemi"
+    },
+    {
+      "ref": "Madde 9(14)",
+      "parent_ref": "Madde 9",
+      "body": "(14) İşletmede yürütülen faaliyetlerin ve/veya tedarik edilen ürün ve hizmetlerin ilgili\ndüzenleme ve standartlara uygun olmadığının tespit edilmesi durumunda, tespit edilen\nuygunsuzluklar uyumluluk izleme birimine bildirilir. Bunun için işletmede bir raporlama\nsistemi oluşturulur, tüm işletme personeline gerekli prosedür, doküman altyapısı için gerekli\nbilgilendirme yapılır."
+    },
+    {
+      "ref": "Madde 9(15)",
+      "parent_ref": "Madde 9",
+      "body": "(15) Denetim ve kontrollerde tespit edilen veya uygunsuzluk raporları ile ortaya\nçıkarılan bulgulara yönelik olarak, bulgu seviyelendirme, kapatılma sürelerinin belirlenmesi ve\ngerektiğinde ek süre verme konularında işletme usullerinin tanımlandığı bir prosedür\noluşturulur."
+    },
+    {
+      "ref": "Madde 9(16)",
+      "parent_ref": "Madde 9",
+      "body": "(16) Uyumluluk izleme programı kapsamında tespit edilen bulguların ilgili birimler\ntarafından, ek süreler de dahil olmak üzere, verilen sürelerde kapatılamaması durumunda,\nsorumlu müdüre raporlama ve yönetim değerlendirmede görüşülmesine ilişkin olarak\nuyumluluk izleme el kitabında bir prosedür tanımlanır."
+    },
+    {
+      "ref": "Madde 9(17)",
+      "parent_ref": "Madde 9",
+      "body": "(17) Tespit edilen bulguların giderilmesine yönelik olarak ilgili birimler tarafından\nhazırlanan düzeltme ve düzeltici/önleyici faaliyetlerin, süresi içinde ve etkin bir şekilde\nuygulanıp uygulanmadığının izlenmesi amacıyla düzeltici/önleyici faaliyet takip sistemi\noluşturulur."
+    },
+    {
+      "ref": "Madde 9(18)",
+      "parent_ref": "Madde 9",
+      "body": "(18) Uyumluluk izleme fonksiyonu kapsamındaki kayıtlar, eksiksiz ve kolayca\nerişilebilir şekilde muhafaza edilir. Bu kayıtların Genel Müdürlüğün gerçekleştirdiği\ndenetimlerde talep edilmesi halinde gösterilir. Aşağıdaki kayıtlar 5 yıllık bir zaman dilimi\nsüresince muhafaza edilir;\na) Denetim planları, kullanılan kontrol formları ve denetim raporları\nb) Uygunsuzluk raporları\nc) Düzeltici/önleyici faaliyet formları ile takip ve sonuç raporları\nç) Yönetim değerlendirme kayıtları\nd) Eğitim kayıtları"
+    },
+    {
+      "ref": "Madde 10",
+      "heading": "Yönetim Değerlendirme",
+      "body": "MADDE 10 – (1) Uyumluluk izleme fonksiyonu kapsamında yürütülen tüm\nfaaliyetlerin değerlendirilmesi, tespit edilen uygunsuzlukların ve süresi içinde kapatılamayan\nbulguların görüşülmesi amacıyla yönetim değerlendirme toplantıları düzenlenir.\n\n(2) Yönetim değerlendirme toplantıları uyumluluk izleme yöneticisi tarafından 6 aylık\nperiyotlarda, yılda en az 2 defa olacak şekilde planlanır ve sorumlu müdür başkanlığında\ngerçekleştirilir. Toplantıya işletme fonksiyonel birimlerinin yönetici personelinin katılımları\nzorunludur."
+    },
+    {
+      "ref": "Madde 11",
+      "heading": "Eğitim",
+      "body": "MADDE 11 – (1) Uyumluluk izleme biriminde görev yapan personelin, görevleriyle\nilgili eğitim almış olmaları gerekir. Bu eğitimler, asgari seviyede aşağıdaki konuları içerir;\na) Kalite yönetim sistemi eğitimi\nb) İç denetçi, denetim teknikleri raporlama ve kayıt\nc) İşletmenin uyumluluk izleme programı\nç) İşletme el kitapları ve prosedürler\n(2) Her bir denetim sahası için görevlendirilecek denetçinin sahip olması gereken\nulusal/uluslararası mevzuat, düzenleme veya standartlara ilişkin eğitimler ve/veya mesleki\ntecrübeye ilişkin gereklilikler, uyumluluk izleme yöneticisi tarafından belirlenir ve uyumluluk\nizleme el kitabında tanımlanır.\n(3) Uyumluluk izleme yöneticisi, tüm işletme personelinin uyumluluk izleme\nfonksiyonuna ilişkin, kendi sorumlulukları ile ilgili etkili, iyi planlanmış ve kaynaklandırılmış\nbir şekilde eğitim almış ve bilgilendirilmiş olmasını sağlar. Bu eğitim ve bilgilendirmelerin\nkapsamı, süresi ve sıklığı ile ilgili bir prosedür oluşturulur."
+    },
+    {
+      "ref": "Madde 12",
+      "heading": "Doküman kontrolü",
+      "body": "MADDE 12 – (1) Yönetim sistemi kapsamında dokümanların oluşturulması/temini,\nrevizyonu, yayınlanması, dağıtılması, erişilebilirliği, arşivlenmesi ve imhası konularında\nişletme usullerinin tanımlandığı bir prosedür oluşturulur."
+    },
+    {
+      "ref": "Madde 13",
+      "heading": "Mevzuat uyumu",
+      "body": "MADDE 13 – (1) Bu Talimatta tanımlanan Uyumluluk İzleme Fonksiyonu, Genel\nMüdürlük tarafından yayınlanmış ve yürürlükteki ilgili yönetmelik ve diğer talimatlarda geçen\nKalite Yönetim Sistemi’ne, Uyumluluk İzleme El Kitabı, Kalite El Kitabına ve Uyumluluk\nİzleme Yöneticisi, Kalite Sistem Yöneticisine karşılık gelmekte olup, aynı hükümler geçerlidir."
+    },
+    {
+      "ref": "Madde 14",
+      "heading": "Yürürlükten kaldırılan mevzuat",
+      "body": "MADDE 14 – (1) Sivil Havacılıkta Kalite Yönetim Sistemi ve Standardizasyonu\nTalimatı (SHT 121.23), bu Talimatın yayınlandığı tarih itibari ile yürürlükten kaldırılacaktır."
+    },
+    {
+      "ref": "Madde 15",
+      "heading": "Yürürlük",
+      "body": "MADDE 15 – (1) Bu Talimat, yayımlandığı tarihte yürürlüğe girecektir."
+    },
+    {
+      "ref": "Madde 16",
+      "heading": "Yürütme",
+      "body": "MADDE 16– (1) Bu Talimat hükümlerini Genel Müdürlük yürütür."
+    }
+  ]
+}
