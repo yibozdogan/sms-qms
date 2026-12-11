@@ -3,7 +3,7 @@
   "regulation_code": "SHT-OPS",
   "revision_label": "Değ. 22.09.2026",
   "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı (5 parçalı)",
-  "content_sha256": "1af067b98447b4992401a6156c8d34076b1fc55dbfdf4e500978bea98ab5a65b",
+  "content_sha256": "1e9371d312c60ca5ec83d86c7da932903064e9d3358d33ee6b4de24cd6ed769e",
   "missing_refs": [],
   "results": [
     {
@@ -112,7 +112,8 @@
     },
     {
       "ref": "Madde 11",
-      "result": "match"
+      "result": "match",
+      "note": "22.09.2026 değişiklik talimatı MADDE 4 uygulandı; metin değişiklik PDF'indeki yeni fıkrayla birebir karşılaştırıldı."
     },
     {
       "ref": "Madde 12",

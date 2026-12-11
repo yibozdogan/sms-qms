@@ -2,19 +2,79 @@
   "authority_code": "SHGM",
   "regulation_code": "SHT-OPS",
   "revision_label": "Değ. 22.09.2026",
-  "content_sha256": "1af067b98447b4992401a6156c8d34076b1fc55dbfdf4e500978bea98ab5a65b",
+  "content_sha256": "1e9371d312c60ca5ec83d86c7da932903064e9d3358d33ee6b4de24cd6ed769e",
   "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
   "results": [
     {
-      "ref": "CAT.POL.A.220(d)",
+      "ref": "ORO.CC.205(d)",
       "result": "match"
     },
     {
-      "ref": "ORO.CC.205(c)",
+      "ref": "ORO.AOC.120(a)",
       "result": "match"
     },
     {
-      "ref": "Ek-1(a)(129)",
+      "ref": "SPA.MNPS.100",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.MAB.100(i)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.MAB.100(f)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.200(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.285(b)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.160(a)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(21)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(26)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.225",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.330(b)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(107)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.230(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.325(b)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(58)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.202(e)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.231(e)",
       "result": "match"
     },
     {
@@ -22,23 +82,15 @@
       "result": "match"
     },
     {
-      "ref": "ORO.MLR.105(h)",
+      "ref": "CAT.POL.H.220",
       "result": "match"
     },
     {
-      "ref": "CAT.IDE.A.100",
+      "ref": "SPA.HOFO.165(c)",
       "result": "match"
     },
     {
-      "ref": "CAT.POL.H.325(c)",
-      "result": "match"
-    },
-    {
-      "ref": "Ek-1(a)(47)",
-      "result": "match"
-    },
-    {
-      "ref": "ORO.AOC.120(a)",
+      "ref": "CAT.OP.MPA.151",
       "result": "match"
     },
     {
@@ -50,55 +102,15 @@
       "result": "match"
     },
     {
-      "ref": "SPA.LVO.130",
+      "ref": "SPA.NVIS.110(d)",
       "result": "match"
     },
     {
-      "ref": "Ek-1(a)(120)",
+      "ref": "Ek-1(a)(165)",
       "result": "match"
     },
     {
-      "ref": "Ek-1(a)(127)",
-      "result": "match"
-    },
-    {
-      "ref": "Ek-1(a)(19a)",
-      "result": "match"
-    },
-    {
-      "ref": "SPA.NVIS.120",
-      "result": "match"
-    },
-    {
-      "ref": "SPA.HEMS.110(e)",
-      "result": "match"
-    },
-    {
-      "ref": "Ek-1(a)(100)",
-      "result": "match"
-    },
-    {
-      "ref": "ORO.FC.A.250(a)",
-      "result": "match"
-    },
-    {
-      "ref": "CAT.POL.A.210(a)",
-      "result": "match"
-    },
-    {
-      "ref": "CAT.OP.MPA.175(a)",
-      "result": "match"
-    },
-    {
-      "ref": "Ek-1(a)(63)",
-      "result": "match"
-    },
-    {
-      "ref": "Ek-1(a)(68)",
-      "result": "match"
-    },
-    {
-      "ref": "CAT.IDE.A.160",
+      "ref": "CAT.OP.MPA.150",
       "result": "match"
     },
     {
@@ -106,163 +118,39 @@
       "result": "match"
     },
     {
+      "ref": "ORO.AOC.100(c)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.145(c)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.231(g)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.200(c)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(88a)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(4a)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(42)",
+      "result": "match"
+    },
+    {
       "ref": "CAT.POL.A.350",
       "result": "match"
     },
     {
-      "ref": "SPA.HEMS.130(f)",
-      "result": "match"
-    },
-    {
-      "ref": "CAT.IDE.A.105",
-      "result": "match"
-    },
-    {
-      "ref": "CAT.IDE.A.175",
-      "result": "match"
-    },
-    {
-      "ref": "SPA.VEMS.130(c)",
-      "result": "match"
-    },
-    {
-      "ref": "CAT.POL.A.220(c)",
-      "result": "match"
-    },
-    {
-      "ref": "ORO.MLR.100",
-      "result": "match"
-    },
-    {
-      "ref": "ORO.AOC.100(a)",
-      "result": "match"
-    },
-    {
-      "ref": "ORO.GEN.315(c)",
-      "result": "match"
-    },
-    {
-      "ref": "CAT.POL.MAB.100(b)",
-      "result": "match"
-    },
-    {
-      "ref": "CAT.IDE.A.110",
-      "result": "match"
-    },
-    {
-      "ref": "CAT.POL.H.105(b)",
-      "result": "match"
-    },
-    {
-      "ref": "ORO.MLR.101",
-      "result": "match"
-    },
-    {
-      "ref": "ORO.MLR.115",
-      "result": "match"
-    },
-    {
-      "ref": "SPA.NVIS.140",
-      "result": "match"
-    },
-    {
-      "ref": "CAT.GEN.MPA.161",
-      "result": "match"
-    },
-    {
-      "ref": "CAT.POL.H.105",
-      "result": "match"
-    },
-    {
-      "ref": "Ek-1(a)(102)",
-      "result": "match"
-    },
-    {
-      "ref": "SPA.DG.110",
-      "result": "match"
-    },
-    {
-      "ref": "SPA.HEMS.140",
-      "result": "match"
-    },
-    {
-      "ref": "CAT.GEN.MPA.160",
-      "result": "match"
-    },
-    {
-      "ref": "ORO.FC.430",
-      "result": "match"
-    },
-    {
-      "ref": "Ek-1(a)(77)",
-      "result": "match"
-    },
-    {
-      "ref": "ORO.SPO.100",
-      "result": "match"
-    },
-    {
-      "ref": "SPA.NVIS.110",
-      "result": "match"
-    },
-    {
-      "ref": "SPA.HEMS.130(d)",
-      "result": "match"
-    },
-    {
-      "ref": "CAT.IDE.A.115",
-      "result": "match"
-    },
-    {
-      "ref": "CAT.IDE.A.125",
-      "result": "match"
-    },
-    {
-      "ref": "CAT.GEN.MPA.195(b)",
-      "result": "match"
-    },
-    {
-      "ref": "CAT.IDE.A.165",
-      "result": "match"
-    },
-    {
-      "ref": "CAT.POL.A.220(f)",
-      "result": "match"
-    },
-    {
-      "ref": "ORO.FC.A.245(c)",
-      "result": "match"
-    },
-    {
-      "ref": "CAT.IDE.A.170",
-      "result": "match"
-    },
-    {
-      "ref": "CAT.POL.H.100",
-      "result": "match"
-    },
-    {
-      "ref": "CAT.IDE.H.185(g)",
-      "result": "match"
-    },
-    {
-      "ref": "ORO.MLR.105",
-      "result": "match"
-    },
-    {
-      "ref": "CAT.GEN.MPA.165",
-      "result": "match"
-    },
-    {
-      "ref": "CAT.GEN.MPA.115",
-      "result": "match"
-    },
-    {
-      "ref": "CAT.POL.A.330(f)",
-      "result": "match"
-    },
-    {
-      "ref": "SPA.HOFO.170(b)",
+      "ref": "SPA.HOFO.165(f)",
       "result": "match"
     },
     {
@@ -270,119 +158,95 @@
       "result": "match"
     },
     {
-      "ref": "ORO.MLR.110",
+      "ref": "CAT.OP.MPA.155",
       "result": "match"
     },
     {
-      "ref": "CAT.POL.A.235(f)",
+      "ref": "CAT.OP.MPA.165",
       "result": "match"
     },
     {
-      "ref": "SPA.HEMS.120",
+      "ref": "ORO.TC.115",
       "result": "match"
     },
     {
-      "ref": "CAT.IDE.A.235(h)",
+      "ref": "CAT.POL.A.345",
       "result": "match"
     },
     {
-      "ref": "CAT.IDE.A.235(c)",
+      "ref": "ORO.FC.202(b)",
       "result": "match"
     },
     {
-      "ref": "CAT.IDE.A.120",
+      "ref": "CAT.POL.A.355(a)",
       "result": "match"
     },
     {
-      "ref": "Madde 5(2)",
+      "ref": "CAT.GEN.MPA.200(f)",
       "result": "match"
     },
     {
-      "ref": "Ek-1(a)(79)",
+      "ref": "Ek-1(a)(147)",
       "result": "match"
     },
     {
-      "ref": "SPA.HEMS.145",
+      "ref": "SPA.HOFO.160(c)",
       "result": "match"
     },
     {
-      "ref": "SPA.HEMS.151",
+      "ref": "Ek-1(a)(110)",
       "result": "match"
     },
     {
-      "ref": "SPA.HEMS.135",
+      "ref": "Ek-1(a)(32)",
       "result": "match"
     },
     {
-      "ref": "Ek-1(a)(4)",
+      "ref": "Ek-1(a)(35)",
       "result": "match"
     },
     {
-      "ref": "ORO.CC.100(a)",
+      "ref": "CAT.OP.MPA.160",
       "result": "match"
     },
     {
-      "ref": "CAT.POL.A.405(b)",
+      "ref": "SPA.SET-IMC.105(c)",
       "result": "match"
     },
     {
-      "ref": "CAT.POL.A.215(b)",
+      "ref": "ORO.GEN.310(b)",
       "result": "match"
     },
     {
-      "ref": "SPA.HEMS.150",
+      "ref": "SPA.SET-IMC.105(d)",
       "result": "match"
     },
     {
-      "ref": "CAT.GEN.MPA.110",
+      "ref": "CAT.OP.MPA.191(b)",
       "result": "match"
     },
     {
-      "ref": "ORO.FC.A.245(a)",
+      "ref": "CAT.IDE.A.185(e)",
       "result": "match"
     },
     {
-      "ref": "CAT.POL.MAB.100(a)",
+      "ref": "CAT.GEN.MPA.195(d)",
       "result": "match"
     },
     {
-      "ref": "CAT.POL.A.230(d)",
+      "ref": "ORO.SPO.115",
       "result": "match"
     },
     {
-      "ref": "CAT.POL.MAB.100(i)",
+      "ref": "Ek-1(a)(162)",
       "result": "match"
     },
     {
-      "ref": "CAT.GEN.MPA.105",
+      "ref": "Ek-1(a)(40a)",
       "result": "match"
     },
     {
-      "ref": "Ek-1(a)(42b)",
-      "result": "match"
-    },
-    {
-      "ref": "Ek-1(a)(19)",
-      "result": "match"
-    },
-    {
-      "ref": "Ek-1(a)(109)",
-      "result": "match"
-    },
-    {
-      "ref": "CAT.IDE.H.195(a)",
-      "result": "match"
-    },
-    {
-      "ref": "CAT.IDE.A.180",
-      "result": "match"
-    },
-    {
-      "ref": "Ek-1(a)(135)",
-      "result": "match"
-    },
-    {
-      "ref": "CAT.POL.H.110",
+      "ref": "CAT.POL.H.320",
       "result": "match"
     },
     {
@@ -390,83 +254,219 @@
       "result": "match"
     },
     {
-      "ref": "Ek-1(a)(70)",
+      "ref": "ORO.TC.110",
       "result": "match"
     },
     {
-      "ref": "SPA.HEMS.155",
+      "ref": "ORO.FC.A.245(e)",
       "result": "match"
     },
     {
-      "ref": "SPA.HEMS.125",
+      "ref": "ORO.FC.A.250",
       "result": "match"
     },
     {
-      "ref": "CAT.IDE.H.100(a)",
+      "ref": "CAT.POL.A.340",
       "result": "match"
     },
     {
-      "ref": "Ek-1(a)(6)",
+      "ref": "CAT.IDE.A.100(d)",
       "result": "match"
     },
     {
-      "ref": "SPA.SET-IMC.105(a)",
+      "ref": "CAT.OP.MPA.182(f)",
       "result": "match"
     },
     {
-      "ref": "Ek-1(a)(83a)",
+      "ref": "SPA.HEMS.105",
       "result": "match"
     },
     {
-      "ref": "Ek-1(a)(72b)",
+      "ref": "Ek-1(a)(119)",
       "result": "match"
     },
     {
-      "ref": "SPA.HOFO.125(g)",
+      "ref": "Ek-1(a)(149)",
       "result": "match"
     },
     {
-      "ref": "SPA.HEMS.130",
+      "ref": "Ek-1(a)(45)",
       "result": "match"
     },
     {
-      "ref": "ORO.FC.440",
+      "ref": "SPA.HHO.130(a)",
       "result": "match"
     },
     {
-      "ref": "CAT.OP.MPA.110(d)",
+      "ref": "ORO.TC.140",
       "result": "match"
     },
     {
-      "ref": "CAT.POL.MAB.110",
+      "ref": "ORO.SPO.110",
       "result": "match"
     },
     {
-      "ref": "CAT.POL.A.200",
+      "ref": "CAT.IDE.H.130(d)",
       "result": "match"
     },
     {
-      "ref": "CAT.OP.MPA.305(f)",
+      "ref": "CAT.OP.MPA.180(d)",
       "result": "match"
     },
     {
-      "ref": "CAT.POL.A.330(a)",
+      "ref": "CAT.IDE.A.210",
       "result": "match"
     },
     {
-      "ref": "Ek-1(a)(10)",
+      "ref": "Ek-1(a)(160)",
       "result": "match"
     },
     {
-      "ref": "Ek-1(a)(17)",
+      "ref": "CAT.OP.MPA.170",
       "result": "match"
     },
     {
-      "ref": "CAT.GEN.MPA.100",
+      "ref": "SPA.HEMS.100",
       "result": "match"
     },
     {
-      "ref": "CAT.IDE.A.235(d)",
+      "ref": "CAT.GEN.MPA.100(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.275(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.100(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.110(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.325",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.215",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.235(f)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(140)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(117)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(40)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.310(e)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(3a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.175",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.105",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.270",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.185(b)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(55)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.215",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.106",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.265",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.A.245(b)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.SPO.100",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.182(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.177",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.107",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(145)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.330(e)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(115)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.NVIS.130(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.210",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.215",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.100",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.100",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5(1)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.235(g)",
       "result": "match"
     }
   ]
