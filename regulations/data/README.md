@@ -44,7 +44,7 @@ Ara temiz metinler (`<kod>.txt`) ham klasörün bir üstüne yazılır.
 
 - **SHT-SMS Ek-4** (SMS GAP Analizi Geliştirme Rehberi) şablon/kontrol listesi niteliğinde olduğu için eklenmedi.
 - **SHY-6A ekleri** (Ek-1…Ek-3) kaynak DOCX'te yok ("Yönetmeliğin eklerini görmek için tıklayınız" bağlantısı). Gerekirse ayrıca eklenmeli.
-- **SHT-UYUMLULUK İZLEME** belgesinde yayım/revizyon tarihi boş ("../../.."). Tarih olarak PDF'in oluşturma tarihi (29.03.2018) kullanıldı; resmî tarihle doğrulanmalı.
+- **SHT-UYUMLULUK İZLEME** belgesinde yayım/revizyon tarihi boş ("../../.."). Yürürlük tarihi 06.04.2018 olarak işletme tarafından teyit edildi (önceden PDF oluşturma tarihi 29.03.2018 kullanılıyordu).
 - **SHY-SMS** dosyası 22.01.2015 ve 15.11.2016 değişikliklerini içeren konsolide metindir; etiket ve tarih son değişikliğe göre verildi.
 - PDF tablolarından (ör. SHT-SMS Ek-3, Ek-8) çıkarılan metin hücre sırasıyla gelir; okunabilirliği kaynağa göre zayıf olabilir.
 ### SHT-OPS
