@@ -1,7 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Ana sayfa Görevlerim'e gider; sayfa içi redirect() dev ortamında "instant" doğrulama uyarısı üretiyordu.
+  async redirects() {
+    return [{ source: "/", destination: "/tasks", permanent: false }];
+  },
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {

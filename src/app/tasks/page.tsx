@@ -1,5 +1,6 @@
 import { Suspense } from "react";
 import { redirect } from "next/navigation";
+import { io } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
 import { CompleteButton } from "./complete-button";
 
@@ -26,6 +27,8 @@ function formatDate(d: string) {
 }
 
 async function TasksContent() {
+  // Supabase oturum kontrolü Date.now() kullanır; içeriği istek anında üretmek için önce io() beklenir.
+  await io();
   const supabase = await createClient();
   const { data: { user } } = await supabase.auth.getUser();
   if (!user) redirect("/login");
