@@ -16,5 +16,6 @@ export async function GET(request: Request) {
     new ResendSender(requireEnv("RESEND_API_KEY"), requireEnv("MAIL_FROM")),
     { appUrl: requireEnv("APP_URL") },
   );
-  return Response.json(result);
+  // Başarısız gönderim varsa 500 döner; Vercel cron hatası olarak görünür.
+  return Response.json(result, { status: result.failed > 0 ? 500 : 200 });
 }

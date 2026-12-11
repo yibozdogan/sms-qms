@@ -1,5 +1,5 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
-import type { NotificationRepo, PendingNotification, NotificationReason } from "./dispatch";
+import { MAX_ATTEMPTS, istanbulToday, type NotificationRepo, type PendingNotification, type NotificationReason } from "./dispatch";
 
 type Row = {
   id: number;
@@ -16,6 +16,10 @@ export class SupabaseNotificationRepo implements NotificationRepo {
       .from("notifications")
       .select("id, reason, due_items(title, due_date), profiles!notifications_recipient_id_fkey(full_name, email)")
       .is("sent_at", null)
+      .lt("attempts", MAX_ATTEMPTS)
+      // Günü geçmiş "7 gün kaldı"/"bugün" hatırlatmaları gönderilmez; gecikme ve eskalasyon gönderilir.
+      .or(`reason.in.(overdue,escalation),for_date.gte.${istanbulToday()}`)
+      .order("attempts")
       .order("id")
       .limit(limit)
       .returns<Row[]>();
@@ -34,6 +38,11 @@ export class SupabaseNotificationRepo implements NotificationRepo {
 
   async markSent(ids: number[]): Promise<void> {
     const { error } = await this.db.rpc("mark_notifications_sent", { ids });
+    if (error) throw error;
+  }
+
+  async markFailed(id: number, err: string): Promise<void> {
+    const { error } = await this.db.rpc("mark_notification_failed", { id, err });
     if (error) throw error;
   }
 }
