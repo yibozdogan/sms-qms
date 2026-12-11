@@ -22,18 +22,31 @@ create table public.user_roles (
 );
 
 create or replace function public.has_role(r public.app_role)
-returns boolean language sql stable security definer set search_path = public as $$
-  select exists (select 1 from user_roles where user_id = auth.uid() and role = r);
+returns boolean language sql stable security definer set search_path = public, pg_temp as $$
+  select exists (
+    select 1
+    from public.user_roles ur
+    join public.profiles p on p.id = ur.user_id
+    where ur.user_id = auth.uid() and ur.role = r and p.active = true
+  );
 $$;
 
 create or replace function public.is_manager()
-returns boolean language sql stable security definer set search_path = public as $$
+returns boolean language sql stable security definer set search_path = public, pg_temp as $$
   select exists (
-    select 1 from user_roles
-    where user_id = auth.uid()
-      and role in ('admin', 'accountable_manager', 'safety_manager', 'compliance_manager')
+    select 1
+    from public.user_roles ur
+    join public.profiles p on p.id = ur.user_id
+    where ur.user_id = auth.uid()
+      and p.active = true
+      and ur.role in ('admin', 'accountable_manager', 'safety_manager', 'compliance_manager')
   );
 $$;
+
+revoke execute on function public.has_role(public.app_role) from public, anon;
+revoke execute on function public.is_manager() from public, anon;
+grant execute on function public.has_role(public.app_role) to authenticated, service_role;
+grant execute on function public.is_manager() to authenticated, service_role;
 
 create or replace function public.set_server_timestamps()
 returns trigger language plpgsql as $$
