@@ -6,7 +6,7 @@
 doğrulama içindir; `postgres` rolüyle çalıştığı için RLS'i atlar ve madde doğrulayamaz.
 
 Kapsam notu: bu sürümde 4 çekirdek SHGM mevzuatı yüklüdür (SHY-SMS, SHT-SMS, SHT-UYUMLULUK İZLEME, SHY-6A; toplam 217 madde).
-SHT-OPS ayrı bir adımda eklenecektir ve bu UAT'ın kapsamında değildir.
+SHT-OPS (Değ. 22.09.2026, 1158 madde, örneklem 116) de aynı döngüyle yüklenir; senaryolar onun için de geçerlidir.
 
 ## Hazırlık
 

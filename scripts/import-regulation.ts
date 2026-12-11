@@ -1,6 +1,7 @@
 import { randomUUID } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import { createServiceClient } from "@/lib/supabase/service";
+import { fetchAll } from "@/lib/supabase/fetch-all";
 import { planRequirements, removedRefs, validateRegulationFile, type PreviousRequirement } from "@/lib/regulations/file";
 
 const BATCH = 100;
@@ -97,12 +98,9 @@ async function main() {
     .maybeSingle();
   if (curError) fail(curError.message);
   if (current) {
-    const { data: prevRows, error: prevError } = await db
-      .from("requirements")
-      .select("id, ref, body")
-      .eq("revision_id", current.id);
-    if (prevError) fail(prevError.message);
-    previous = prevRows ?? [];
+    previous = await fetchAll<PreviousRequirement>((from, to) =>
+      db.from("requirements").select("id, ref, body").eq("revision_id", current.id).order("sort_order").order("id").range(from, to),
+    ).catch((e: Error) => fail(e.message));
     console.log(`  karşılaştırma: yürürlükteki ${current.label} (${previous.length} madde)`);
   }
 

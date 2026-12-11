@@ -1,0 +1,4642 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-OPS",
+  "revision_label": "Değ. 22.09.2026",
+  "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı (5 parçalı)",
+  "content_sha256": "36f146aca42cc4e8d45a2754356c6e664e664d8092ffa9e8b1422d93dc615305",
+  "missing_refs": [],
+  "results": [
+    {
+      "ref": "Madde 1",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 2",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 3",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 4",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(6)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(7)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(8)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 12",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 13",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 14",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 14(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 14(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 15",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 15(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 15(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 16",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 17",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(2a)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(2b)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(2c)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(3a)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(4a)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(4b)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(4)-2",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(6)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(7)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(8)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(9)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(10)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(11)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(12)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(12a)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(13)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(13a)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(14)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(15)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(15a)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(16)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(17)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(18)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(19)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(19a)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(19b)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(20)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(21)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(22)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(23)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(24)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(25)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(25a)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(25b)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(25c)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(26)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(27)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(28)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(29)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(30)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(30a)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(31)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(32)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(33)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(34)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(35)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(36)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(37)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(38)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(39)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(40a)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(40)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(41)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(41a)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(42)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(42a)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(42b)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(45)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(43)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(44)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(46)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(47)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(47c)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(48)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(49)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(50)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(51)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(52)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(53)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(54)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(55)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(56)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(57)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(58)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(59)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(60)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(61)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(62)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(62a)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(63)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(64)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(65)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(66)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(67)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(68)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(69)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(70)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(71)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(72)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(72a)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(72b)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(73)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(74)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(74a)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(75)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(76)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(77)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(78)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(79)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(80)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(81)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(82)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(83)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(83a)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(84)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(85)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(86)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(87)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(88)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(88a)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(88b)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(89)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(90)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(91)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(92)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(93)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(94)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(94a)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(94b)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(95)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(96)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(97)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(98)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(99)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(100)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(101)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(102)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(103)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(104)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(105)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(106)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(107)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(108)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(109)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(110)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(111)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(112)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(113)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(114)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(115)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(116)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(117)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(118)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(119)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(120)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(121)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(122)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(123)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(124)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(125)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(126)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(127)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(128)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(129)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(130)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(131)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(132)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(133)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(134)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(135)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(136)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(137)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(138)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(139)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(140)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(141)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(142)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(143)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(144)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(145)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(146)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(147)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(148)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(149)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(150)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(151)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(152)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(153)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(154)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(155)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(156)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(157)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(158)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(159)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(160)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(161)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(162)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(163)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(164)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(a)(165)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(b)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-3",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.005",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.105",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.110",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.110(a)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.110(b)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.110(c)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.110(d)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.110(e)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.110(f)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.110(g)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.110(h)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.110(i)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.110(j)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.110(k)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.115",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.120",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.125",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.130",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.135",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.140",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.150",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.155",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.160",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.160(a)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.160(b)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.160(c)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.160(d)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.160(e)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.200",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.205",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.210",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.215",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.220",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.310",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.310(a)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.310(b)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.310(c)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.310(d)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.310(e)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.310(f)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.315",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.315(a)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.315(b)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.315(c)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.GEN.315(d)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.AOC.100",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.AOC.100(a)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.AOC.100(b)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.AOC.100(c)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.AOC.105",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.AOC.110",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.AOC.115",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.AOC.120",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.AOC.120(a)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.AOC.120(b)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.AOC.120(c)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.AOC.125",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.AOC.130",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.AOC.135",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.AOC.140",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.AOC.150",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.DEC.100",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.SPO.100",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.SPO.110",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.SPO.115",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.SPO.120",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.100",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.100(a)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.100(b)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.100(c)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.100(d)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.100(e)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.100(f)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.100(g)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.100(h)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.100(i)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.100(j)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.100(k)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.101",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.105",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.105(a)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.105(b)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.105(c)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.105(d)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.105(e)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.105(f)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.105(g)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.105(h)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.105(i)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.105(j)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.110",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.115",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.115(a)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.115(b)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.115(c)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.115(d)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.115(e)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.MLR.115(f)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.SEC.100",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.SEC.105",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.005",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.100",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.100(a)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.100(b)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.100(c)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.100(d)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.100(e)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.100(f)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.105",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.105(a)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.105(b)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.105(c)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.105(d)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.110",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.115",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.120",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.125",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.130",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.135",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.140",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.140(a)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.140(b)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.140(c)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.140(d)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.140(e)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.145",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.145(a)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.145(b)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.145(c)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.145(d)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.145(e)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.145(f)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.145(g)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.146",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.146(a)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.146(b)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.146(c)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.146(d)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.146(e)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.146(f)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.146(g)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.146(h)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.200",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.A.201",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.202",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.202(a)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.202(b)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.202(c)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.202(d)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.202(e)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.205",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.215",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.220",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.220(a)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.220(b)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.220(c)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.220(d)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.220(e)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.220(f)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.230",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.230(a)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.230(b)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.230(c)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.230(d)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.230(e)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.230(f)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.230(g)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.230(h)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.231",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.231(a)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.231(b)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.231(c)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.231(d)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.231(e)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.231(f)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.231(g)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.231(h)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.231(i)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.232",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.235",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.235(a)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.235(b)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.235(c)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.235(d)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.235(e)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.235(f)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.235(g)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.236",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.240",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.A.245",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.A.245(a)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.A.245(b)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.A.245(c)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.A.245(d)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.A.245(e)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.A.245(f)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.A.245(g)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.A.250",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.A.250(a)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.A.250(b)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.H.250",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.320",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.325",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.330",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.400",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.415",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.420",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.430",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.430(a)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.430(b)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.430(c)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.430(d)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.430(e)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.430(f)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FC.440",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.005",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.100",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.100(a)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.100(b)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.100(c)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.100(d)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.110",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.115",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.120",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.125",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.125(a)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.125(b)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.125(c)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.125(d)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.130",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.135",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.140",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.140(a)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.140(b)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.140(c)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.140(d)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.140(e)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.145",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.200",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.205",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.205(a)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.205(b)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.205(c)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.205(d)",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.210",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.215",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.250",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.CC.255",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.TC.100",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.TC.105",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.TC.110",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.TC.115",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.TC.120",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.TC.125",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.TC.130",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.TC.135",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.TC.140",
+      "result": "match"
+    },
+    {
+      "ref": "ORO.FTL",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-4",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.100",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.100",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.100(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.100(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.100(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.105",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.105(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.105(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.105(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.105(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.105(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.110",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.115",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.120",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.124",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.125",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.130",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.135",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.140",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.141",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.145",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.150",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.155",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.160",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.161",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.165",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.170",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.175",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.180",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.180(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.180(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.180(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.185",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.190",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.195",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.195(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.195(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.195(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.195(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.195(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.195(f)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.200",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.200(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.200(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.200(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.200(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.200(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.200(f)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.200(g)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.205",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.210",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.215",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.GEN.MPA.220",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.100",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.101",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.105",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.106",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.107",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.110",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.110(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.110(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.110(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.110(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.110(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.115",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.125",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.126",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.130",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.131",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.135",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.136",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.137",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.140",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.140(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.140(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.140(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.140(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.145",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.150",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.151",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.155",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.160",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.165",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.170",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.175",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.175(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.175(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.175(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.177",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.180",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.180(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.180(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.180(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.180(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.181",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.181(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.181(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.181(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.181(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.182",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.182(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.182(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.182(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.182(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.182(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.182(f)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.185",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.185(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.185(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.185(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.185(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.186",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.190",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.191",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.191(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.191(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.191(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.191(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.191(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.192",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.195",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.200",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.205",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.210",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.215",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.216",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.220",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.225",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.230",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.235",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.240",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.245",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.246",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.247",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.250",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.255",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.260",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.265",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.270",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.275",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.280",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.281",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.285",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.290",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.295",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.300",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.301",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.303",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.303(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.303(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.303(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.303(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.303(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.303(f)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.305",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.305(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.305(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.305(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.305(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.305(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.305(f)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.310",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.311",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.312",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.315",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.OP.MPA.320",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.100",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.105",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.200",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.205",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.210",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.210(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.210(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.210(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.215",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.215(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.215(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.215(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.215(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.220",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.220(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.220(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.220(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.220(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.220(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.220(f)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.225",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.230",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.230(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.230(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.230(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.230(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.230(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.230(f)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.230(g)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.235",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.235(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.235(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.235(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.235(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.235(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.235(f)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.235(g)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.235(h)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.240",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.245",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.250",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.250(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.250(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.255",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.255(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.255(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.300",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.305",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.310",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.310(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.310(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.310(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.310(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.310(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.315",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.320",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.325",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.330",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.330(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.330(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.330(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.330(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.330(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.330(f)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.330(g)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.335",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.340",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.340(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.340(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.345",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.350",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.350(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.350(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.355",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.355(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.355(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.400",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.400(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.400(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.400(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.400(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.405",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.405(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.405(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.405(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.405(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.405(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.405(f)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.405(g)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.410",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.415",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.420",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.420(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.420(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.420(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.420(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.420(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.420(f)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.420(g)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.425",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.430",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.A.435",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.100",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.105",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.105(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.105(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.105(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.110",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.110(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.110(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.110(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.200",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.205",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.210",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.215",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.215(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.215(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.215(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.220",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.225",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.225(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.225(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.225(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.225(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.300",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.305",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.310",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.315",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.320",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.325",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.325(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.325(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.325(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.325(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.325(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.400",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.405",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.410",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.415",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.H.420",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.MAB.100",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.MAB.100(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.MAB.100(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.MAB.100(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.MAB.100(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.MAB.100(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.MAB.100(f)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.MAB.100(g)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.MAB.100(h)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.MAB.100(i)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.MAB.100(j)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.MAB.105",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.MAB.105(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.MAB.105(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.MAB.105(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.MAB.105(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.POL.MAB.110",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.100",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.100(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.100(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.100(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.100(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.100(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.105",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.110",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.115",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.120",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.125",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.130",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.130(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.130(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.130(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.130(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.130(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.130(f)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.130(g)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.130(h)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.130(i)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.130(j)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.135",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.140",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.150",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.155",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.160",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.165",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.170",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.175",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.180",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.185",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.185(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.185(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.185(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.185(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.185(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.185(f)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.185(g)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.185(h)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.185(i)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.190",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.190(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.190(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.190(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.190(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.190(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.191",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.195",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.195(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.195(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.195(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.195(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.195(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.200",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.205",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.205(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.205(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.210",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.215",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.220",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.225",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.230",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.235",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.235(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.235(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.235(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.235(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.235(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.235(f)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.235(g)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.235(h)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.240",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.245",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.250",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.255",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.260",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.265",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.270",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.275",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.275(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.275(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.275(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.275(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.275(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.280",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.285",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.285(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.285(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.285(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.285(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.285(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.285(f)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.305",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.325",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.330",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.335",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.340",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.345",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.350",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.A.355",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.100",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.100(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.100(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.100(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.100(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.100(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.105",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.115",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.125",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.130",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.130(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.130(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.130(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.130(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.130(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.130(f)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.130(g)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.130(h)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.130(i)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.135",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.145",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.160",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.165",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.170",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.175",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.180",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.185",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.185(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.185(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.185(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.185(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.185(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.185(f)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.185(g)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.190",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.190(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.190(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.190(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.190(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.190(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.191",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.195",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.195(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.195(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.195(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.195(d)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.195(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.200",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.205",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.210",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.220",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.240",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.250",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.260",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.270",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.275",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.280",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.290",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.295",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.300",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.305",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.315",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.320",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.325",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.330",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.335",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.340",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.345",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.350",
+      "result": "match"
+    },
+    {
+      "ref": "CAT.IDE.H.355",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-5",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.GEN.100",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.GEN.105",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.GEN.110",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.GEN.115",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.GEN.120",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.PBN.100",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.PBN.105",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.MNPS.100",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.MNPS.105",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.RVSM.100",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.RVSM.105",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.RVSM.110",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.RVSM.115",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.LVO.100",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.LVO.105",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.LVO.110",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.LVO.115",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.LVO.120",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.LVO.125",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.LVO.130",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.ETOPS.100",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.ETOPS.105",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.ETOPS.110",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.ETOPS.115",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.DG.100",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.DG.105",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.DG.110",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.NVIS.100",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.NVIS.110",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.NVIS.110(a)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.NVIS.110(b)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.NVIS.110(c)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.NVIS.110(d)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.NVIS.110(e)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.NVIS.110(f)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.NVIS.120",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.NVIS.130",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.NVIS.130(a)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.NVIS.130(b)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.NVIS.130(c)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.NVIS.130(d)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.NVIS.130(e)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.NVIS.130(f)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.NVIS.140",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HHO.100",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HHO.110",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HHO.115",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HHO.125",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HHO.130",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HHO.130(a)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HHO.130(b)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HHO.130(c)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HHO.130(d)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HHO.130(e)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HHO.130(f)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HHO.135",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HHO.140",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.100",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.105",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.110",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.110(a)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.110(b)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.110(c)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.110(d)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.110(e)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.110(f)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.110(g)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.110(h)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.110(i)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.115",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.120",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.125",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.125(a)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.125(b)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.125(c)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.125(d)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.130",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.130(a)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.130(b)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.130(c)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.130(d)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.130(e)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.130(f)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.130(g)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.135",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.140",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.145",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.150",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.151",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HEMS.155",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.100",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.105",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.110",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.110(a)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.110(b)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.115",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.120",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.120(a)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.120(b)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.125",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.125(a)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.125(b)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.125(c)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.125(d)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.125(e)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.125(f)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.125(g)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.130",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.135",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.140",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.145",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.150",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.155",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.160",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.160(a)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.160(b)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.160(c)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.165",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.165(a)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.165(b)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.165(c)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.165(d)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.165(e)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.165(f)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.165(g)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.165(h)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.165(i)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.170",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.170(a)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.170(b)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.HOFO.170(c)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.SET-IMC.100",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.SET-IMC.105",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.SET-IMC.105(a)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.SET-IMC.105(b)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.SET-IMC.105(c)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.SET-IMC.105(d)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.SET-IMC.105(e)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.SET-IMC.110",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.SET-IMC.110(a)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.SET-IMC.110(b)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.SET-IMC.110(c)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.SET-IMC.110(d)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.SET-IMC.110(e)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.SET-IMC.110(f)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.SET-IMC.110(g)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.SET-IMC.110(h)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.SET-IMC.110(i)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.SET-IMC.110(j)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.SET-IMC.110(k)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.SET-IMC.110(l)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.EFB.100",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.PINS-VFR.100",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.VEMS.100",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.VEMS.110",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.VEMS.115",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.VEMS.120",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.VEMS.125",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.VEMS.130",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.VEMS.130(a)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.VEMS.130(b)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.VEMS.130(c)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.VEMS.130(d)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.VEMS.130(e)",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.VEMS.135",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.VEMS.145",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.VEMS.150",
+      "result": "match"
+    },
+    {
+      "ref": "SPA.VEMS.155",
+      "result": "match"
+    }
+  ]
+}
