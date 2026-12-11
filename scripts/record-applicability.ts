@@ -66,7 +66,7 @@ async function main() {
       .update({
         applicability_suggestion: r.suggestion,
         applicability_suggestion_note: r.note,
-        applicability_suggester: suggestions.suggester,
+        applicability_suggester: `${suggestions.suggester} · profil ${suggestions.profile_version}`,
       })
       .eq("id", idByRef.get(r.ref));
     if (error) fail(`${r.ref}: ${error.message}`);

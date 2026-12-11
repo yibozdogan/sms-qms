@@ -7,7 +7,7 @@ export function sectionOf(ref: string): string {
   const annex = /^(Ek-[^\s(.]+)/i.exec(r);
   if (annex) return annex[1];
   // EASA tarzı kodlar: ilk iki noktalı bölüm (ORO.GEN.200(a) -> ORO.GEN, CAT.POL.A.105 -> CAT.POL).
-  const easa = /^([A-Z]{2,}[0-9]*)\.([A-Z][A-Z0-9]*)(?=[.(\s]|$)/.exec(r);
+  const easa = /^([A-Z]{2,}[0-9]*)\.([A-Z][A-Z0-9-]*)(?=[.(\s]|$)/.exec(r);
   if (easa) return `${easa[1]}.${easa[2]}`;
   const head = r.split("(")[0].trim();
   return head || r;

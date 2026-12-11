@@ -46,6 +46,9 @@ begin
     new.applicability_suggested_at := null;
     new.applicability_decided_by := null;
     new.applicability_decided_at := null;
+    -- Karar insanındır: eklemeyle (servis rolü dahil) uygulanabilirlik kararı yazılamaz.
+    new.applicability := 'undetermined';
+    new.applicability_note := null;
   else
     if new.revision_id is distinct from old.revision_id then
       raise exception 'Madde başka revizyona taşınamaz' using errcode = '42501';
@@ -212,6 +215,7 @@ begin
          applicability_note = applicability_suggestion_note
    where revision_id = p_revision_id
      and applicability = 'undetermined'
+     and verification <> 'rejected'
      and applicability_suggestion is not null
      and (p_ref_prefix is null
           or ref = p_ref_prefix
@@ -231,6 +235,7 @@ begin
    where revision_id = p_revision_id
      and id = any (p_ids)
      and applicability = 'undetermined'
+     and verification <> 'rejected'
      and applicability_suggestion is not null;
   get diagnostics n = row_count;
   return n;
@@ -277,8 +282,8 @@ select
   count(q.id) filter (where q.change = 'modified') as modified,
   count(q.id) filter (where q.second_check is not null) as second_checked,
   count(q.id) filter (where q.second_check = 'mismatch') as second_mismatch,
-  count(q.id) filter (where q.applicability = 'undetermined' and q.applicability_suggestion is not null) as applicability_suggested,
-  count(q.id) filter (where q.applicability = 'undetermined' and q.applicability_suggestion = 'not_applicable') as suggested_not_applicable
+  count(q.id) filter (where q.applicability = 'undetermined' and q.verification <> 'rejected' and q.applicability_suggestion is not null) as applicability_suggested,
+  count(q.id) filter (where q.applicability = 'undetermined' and q.verification <> 'rejected' and q.applicability_suggestion = 'not_applicable') as suggested_not_applicable
 from public.regulation_revisions rv
 join public.regulations r on r.id = rv.regulation_id
 join public.authorities a on a.id = r.authority_id

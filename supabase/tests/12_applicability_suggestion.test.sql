@@ -1,5 +1,5 @@
 begin;
-select plan(31);
+select plan(33);
 
 insert into auth.users (id, email) values
   ('a4000000-0000-0000-0000-000000000001', 'cm@oneri.test'),
@@ -144,6 +144,24 @@ insert into public.requirements (id, revision_id, ref, sort_order, body, applica
   values ('e4000000-0000-0000-0000-000000000031', 'd4000000-0000-0000-0000-000000000002', 'Madde 9', 9, 'Dokuz', 'applicable', 'ekleme', 'ajan');
 select ok((select applicability_suggestion is null and applicability_suggester is null from public.requirements where id = 'e4000000-0000-0000-0000-000000000031'),
   'eklemede öneri alanları sıfırlanır');
+
+-- Eklemede uygulanabilirlik kararı da yazılamaz (servis rolü dahil).
+insert into public.requirements (id, revision_id, ref, sort_order, body, applicability, applicability_note)
+  values ('e4000000-0000-0000-0000-000000000032', 'd4000000-0000-0000-0000-000000000002', 'Madde 10', 10, 'On', 'not_applicable', 'ekleme notu');
+select ok((select applicability = 'undetermined' and applicability_note is null and applicability_decided_by is null
+  from public.requirements where id = 'e4000000-0000-0000-0000-000000000032'), 'eklemede uygulanabilirlik belirsiz, notsuz ve kararı veren boş');
+
+-- Reddedilmiş madde toplu onaya girmez.
+update public.requirements set applicability_suggestion = 'applicable', applicability_suggestion_note = 'öneri', applicability_suggester = 'ajan'
+  where id = 'e4000000-0000-0000-0000-000000000032';
+set local role authenticated;
+select set_config('request.jwt.claims', '{"sub":"a4000000-0000-0000-0000-000000000001","role":"authenticated","aal":"aal2"}', true);
+update public.requirements set verification = 'rejected', verification_note = 'hatalı' where id = 'e4000000-0000-0000-0000-000000000032';
+select public.accept_applicability_suggestions_by_ids('d4000000-0000-0000-0000-000000000002', array['e4000000-0000-0000-0000-000000000032']::uuid[]);
+select public.accept_applicability_suggestions('d4000000-0000-0000-0000-000000000002', 'Madde 10');
+select is((select applicability::text from public.requirements where id = 'e4000000-0000-0000-0000-000000000032'),
+  'undetermined', 'reddedilmiş madde toplu onayda kabul edilmez');
+reset role;
 
 select * from finish();
 rollback;

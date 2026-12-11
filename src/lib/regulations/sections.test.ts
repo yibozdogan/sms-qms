@@ -13,6 +13,8 @@ describe("sectionOf", () => {
     ["CAT.POL.A.105", "CAT.POL"],
     ["SPA.LVO.100", "SPA.LVO"],
     ["CAT.GEN.MPA.105(a)", "CAT.GEN"],
+    ["SPA.SET-IMC.100", "SPA.SET-IMC"],
+    ["SPA.PINS-VFR.100(a)", "SPA.PINS-VFR"],
     ["Tanımlar(1)", "Tanımlar"],
     ["Giriş", "Giriş"],
   ])("%s -> %s", (ref, key) => {

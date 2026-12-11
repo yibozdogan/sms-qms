@@ -86,8 +86,8 @@ async function RevisionContent({
             .or("ai_check.neq.match,second_check.is.null,second_check.neq.match");
         if (filter === "uyumsuz") query = query.eq("ai_check", "mismatch");
         if (filter === "reddedilen") query = query.eq("verification", "rejected");
-        if (filter === "oneri") query = query.eq("applicability", "undetermined").not("applicability_suggestion", "is", null);
-        if (filter === "uygulanmaz-onerilen") query = query.eq("applicability", "undetermined").eq("applicability_suggestion", "not_applicable");
+        if (filter === "oneri") query = query.eq("applicability", "undetermined").neq("verification", "rejected").not("applicability_suggestion", "is", null);
+        if (filter === "uygulanmaz-onerilen") query = query.eq("applicability", "undetermined").neq("verification", "rejected").eq("applicability_suggestion", "not_applicable");
         return query.range(from, to).returns<Row[]>();
       });
       return { data, error: null };
@@ -105,6 +105,7 @@ async function RevisionContent({
           .select("id, ref, applicability, applicability_suggestion")
           .eq("revision_id", revisionId)
           .eq("applicability", "undetermined")
+          .neq("verification", "rejected")
           .not("applicability_suggestion", "is", null)
           .order("sort_order")
           .order("id")
