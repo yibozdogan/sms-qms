@@ -32,7 +32,7 @@ docs = {
   'sht-uyumluluk-izleme': dict(
     lines=lambda: clean_pages(open(f'{R}/sht-uyumluluk-izleme.txt').read(), footer_start='SHT–UYUMLULUK İZLEME', footer_fields=[r'İlk Yayım Tarihi', r'\.\./\.\./\.\.', r'Revizyon No', r'00', r'Revizyon Tarihi', r'Sayfa \d+ / 10']),
     reg={"code": "SHT-UYUMLULUK İZLEME", "title": "Uyumluluk İzleme Fonksiyonunun Uygulanmasına İlişkin Talimat", "kind": "talimat", "phase": "faz_1a"},
-    rev={"label": "Rev.00", "published_on": "2018-03-29", "effective_on": "2018-03-29",
+    rev={"label": "Rev.00", "published_on": "2018-04-06", "effective_on": "2018-04-06",
          "source_path": BASE + "10.2_Talimatlar/10.2.7_Uyumluluk ve Denetim/SHT-UYUMLULUK İZLEME/SHT-UYUMLULUK İZLEME.pdf"},
     kw={}),
   'shy-6a': dict(
