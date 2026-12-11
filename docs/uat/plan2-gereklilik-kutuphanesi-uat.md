@@ -28,6 +28,8 @@ for f in regulations/data/shgm/*/*.json; do case "$f" in *.ai-check.json) ;; *) 
 for f in regulations/data/shgm/*/*.ai-check.json; do npm run record:ai-check -- "$f"; done
 ```
 
+Kontrol dosyaları `content_sha256` ile kontrol edilen metne bağlıdır; `record:ai-check` metin farklıysa reddeder. Mevzuat JSON'u değişir ve doğrulama ajanı yeniden çalıştırılırsa, `record`tan önce damgalayın: `npm run stamp:ai-check -- <dosya.ai-check.json> <mevzuat.json>`.
+
 ## Senaryolar
 
 | # | Senaryo | Beklenen | Sonuç (Geçti/Kaldı) | Not | Kanıt |

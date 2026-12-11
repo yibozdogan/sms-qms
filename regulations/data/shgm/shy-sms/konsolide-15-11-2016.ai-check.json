@@ -3,6 +3,7 @@
   "regulation_code": "SHY-SMS",
   "revision_label": "Konsolide 15.11.2016",
   "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı",
+  "content_sha256": "5f903a1a6c18cd471545d0bd677ffe4159a70fa4b32d7df54728cd22badfafef",
   "missing_refs": [],
   "results": [
     {

@@ -1,5 +1,5 @@
 begin;
-select plan(20);
+select plan(21);
 set local timezone = 'Europe/Istanbul';
 
 insert into auth.users (id, email) values
@@ -82,6 +82,8 @@ select results_eq($$ select owner_id, kind::text, due_date from public.due_items
   'uyum yöneticisine yürürlük tarihinde vadeli gözden geçirme işi açılır');
 select throws_ok($$ update public.regulation_revisions set status = 'current' where id = 'd2000000-0000-0000-0000-000000000001' $$,
   '42501', null, 'eski revizyon yeniden yürürlüğe alınamaz');
+select throws_ok($$ update public.requirements set applicability = 'not_applicable', applicability_note = 'kapsam dışı' where id = 'e2000000-0000-0000-0000-000000000001' $$,
+  '42501', null, 'eski revizyonda uygulanabilirlik değiştirilemez');
 
 -- Uyum yöneticisi yoksa sorumlu müdür; yürürlük tarihi geçmişse vade bugün + 14.
 select set_config('request.jwt.claims', '{"sub":"a2000000-0000-0000-0000-000000000002","role":"authenticated","aal":"aal2"}', true);

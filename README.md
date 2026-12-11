@@ -62,6 +62,7 @@ Ayrıştırılmış mevzuat `regulations/data/<otorite>/<kod>/<revizyon>.json` d
 npm run validate:regulations -- regulations/data          # tüm dosyaları doğrula
 npm run import:regulation -- <dosya.json>                 # taslak revizyon olarak yükle
 npm run import:regulation -- <dosya.json> --replace       # taslağı yeniden yükle
+npm run stamp:ai-check -- <dosya.ai-check.json> <mevzuat.json>  # kontrol dosyasını metnin parmak iziyle damgala
 npm run record:ai-check -- <dosya.ai-check.json>          # doğrulama ajanının sonuçlarını kaydet
 ```
 
@@ -73,7 +74,8 @@ for f in regulations/data/shgm/*/*.ai-check.json; do npm run record:ai-check -- 
 ```
 
 İş akışı: içe aktarılan her madde **ajan bekliyor** durumunda başlar. Bağımsız bir doğrulama ajanı her maddeyi
-kaynak metinle karşılaştırır ve sonucu `record:ai-check` ile kaydedilir. Uyumsuz bulunan maddeler ve uyumlu
+kaynak metinle karşılaştırır; ajan dosyayı yazınca `stamp:ai-check` kontrol dosyasına baktığı metnin `content_sha256`
+parmak izini ekler ve sonuç `record:ai-check` ile kaydedilir (parmak izi veritabanındaki metinle uyuşmazsa kayıt reddedilir). Uyumsuz bulunan maddeler ve uyumlu
 maddelerden %10'luk örneklem (revizyon başına en az 3) **inceleme bekliyor** olarak işaretlenir. Uyum yöneticisi
 (veya admin / sorumlu müdür) Mevzuat ekranında yalnızca bunları doğrular veya gerekçeyle reddeder, uygulanabilirliği
 belirler ve revizyonu tek onayla yürürlüğe alır (ajan kontrolü veya inceleme bekleyen madde varken ya da hiç kabul

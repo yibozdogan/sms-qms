@@ -3,6 +3,7 @@
   "regulation_code": "SHT-ORNEK",
   "revision_label": "Rev.0",
   "checker": "doğrulama ajanı (deneme)",
+  "content_sha256": "dd7f5d93f653ff17c82487f95b4503a2aa5c2fb06b3c334aac11f4eef56001a2",
   "missing_refs": [],
   "results": [
     { "ref": "Madde 1", "result": "match" },

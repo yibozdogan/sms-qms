@@ -3,6 +3,7 @@
   "regulation_code": "SHY-6A",
   "revision_label": "Konsolide 26.07.2024",
   "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı",
+  "content_sha256": "885dc1c82c0a2ec35edf751b48dd7b4e419647a393e36d092d5e6bfba96e0dd5",
   "missing_refs": [],
   "results": [
     {

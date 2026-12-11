@@ -127,6 +127,10 @@ begin
          is distinct from (old.verification, old.verification_note, old.ai_check, old.ai_check_note, old.ai_checker, old.needs_human_review) then
         raise exception 'Yürürlüğe alınmış revizyonda doğrulama değiştirilemez' using errcode = '42501';
       end if;
+      if rev_status = 'superseded'
+         and (new.applicability, new.applicability_note) is distinct from (old.applicability, old.applicability_note) then
+        raise exception 'Eski revizyonda uygulanabilirlik değiştirilemez' using errcode = '42501';
+      end if;
     end if;
 
     if (new.ref, new.body, new.heading) is distinct from (old.ref, old.body, old.heading) then

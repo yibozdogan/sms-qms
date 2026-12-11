@@ -3,6 +3,7 @@
   "regulation_code": "SHT-SMS",
   "revision_label": "Değ. 1 (01.11.2015)",
   "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı",
+  "content_sha256": "2df3950eaaf79934e851cddc1fd629d6ba35b1865552917717e3da6c07399cf2",
   "missing_refs": [],
   "results": [
     {

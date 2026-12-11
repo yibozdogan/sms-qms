@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { selectSample, validateAiCheckFile } from "./ai-check";
+import { contentHash, selectSample, validateAiCheckFile } from "./ai-check";
 
 const refs = ["Madde 1", "Madde 2", "Madde 2(1)", "Madde 3"];
 const valid = {
@@ -7,6 +7,7 @@ const valid = {
   regulation_code: "SHT-ORNEK",
   revision_label: "Rev.0",
   checker: "doğrulama ajanı",
+  content_sha256: "a".repeat(64),
   missing_refs: [],
   results: [
     { ref: "Madde 1", result: "match" },
@@ -20,6 +21,30 @@ function clone() {
   return JSON.parse(JSON.stringify(valid));
 }
 
+describe("contentHash", () => {
+  const items = [
+    { ref: "Madde 2", body: "İki" },
+    { ref: "Madde 1", body: "Bir" },
+  ];
+
+  it("64 karakterlik küçük harf onaltılık döner", () => {
+    expect(contentHash(items)).toMatch(/^[0-9a-f]{64}$/);
+  });
+
+  it("sıradan bağımsızdır", () => {
+    expect(contentHash(items)).toBe(contentHash([...items].reverse()));
+  });
+
+  it("boşluk farklarını yok sayar", () => {
+    expect(contentHash(items)).toBe(contentHash([{ ref: "Madde 2", body: "  İki \n" }, { ref: "Madde 1", body: "Bir" }]));
+  });
+
+  it("metin veya ref değişince farklılaşır", () => {
+    expect(contentHash(items)).not.toBe(contentHash([{ ref: "Madde 2", body: "İki." }, { ref: "Madde 1", body: "Bir" }]));
+    expect(contentHash(items)).not.toBe(contentHash([{ ref: "Madde 3", body: "İki" }, { ref: "Madde 1", body: "Bir" }]));
+  });
+});
+
 describe("validateAiCheckFile", () => {
   it("geçerli dosyayı kabul eder", () => {
     expect(validateAiCheckFile(valid, refs).ok).toBe(true);
@@ -31,6 +56,17 @@ describe("validateAiCheckFile", () => {
     const r = validateAiCheckFile(f, refs);
     expect(r.ok).toBe(false);
     if (!r.ok) expect(r.errors).toContain("results[3]: uyumsuz sonuç için note zorunlu");
+  });
+
+  it("content_sha256 eksik veya bozuksa reddeder", () => {
+    for (const bad of [undefined, "", "abc", "A".repeat(64), "g".repeat(64), 5]) {
+      const f = clone();
+      if (bad === undefined) delete f.content_sha256;
+      else f.content_sha256 = bad;
+      const r = validateAiCheckFile(f, refs);
+      expect(r.ok).toBe(false);
+      if (!r.ok) expect(r.errors.some((e) => e.startsWith("content_sha256"))).toBe(true);
+    }
   });
 
   it("eksik, fazla ve tekrar eden maddeleri bildirir", () => {

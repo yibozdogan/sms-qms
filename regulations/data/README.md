@@ -9,7 +9,20 @@ Kaynak dosyalar Dropbox'taki `/A000_Aeroglobe/10_Mevzuat/` klasöründedir (her 
 2. `regulations/tools/parse.py` + `build.py` sayfa üst/alt bilgilerini ayıklayıp metni maddelere böldü. Metin
    özetlenmedi, düzeltilmedi; yalnızca satır sonu boşlukları ve sayfa künyeleri atıldı. Hiçbir maddede `[OKUNAMADI]` yok.
 3. Her mevzuat için ayrıştırmayı görmeyen **yeni bir doğrulama ajanı** ham kaynak metni ve JSON'u karşılaştırdı
-   (talimat: `regulations/tools/dogrulama-ajani-talimati.ornek.md`). Sonuçlar `npm run record:ai-check` ile kaydedildi.
+   (talimat: `regulations/tools/dogrulama-ajani-talimati.ornek.md`). Ajan dosyayı yazınca `npm run stamp:ai-check -- <dosya.ai-check.json> <mevzuat.json>` kontrol dosyasına metnin
+   `content_sha256` parmak izini ekledi (kodlar, etiket ve ref listesi uyuşmalı); sonuçlar `npm run record:ai-check`
+   ile kaydedildi, o da parmak izi veritabanındaki metinle uyuşmazsa reddeder. Mevzuat JSON'u değişirse kontrol
+   yeniden yapılıp yeniden damgalanmalıdır.
+
+## Yeniden üretme
+
+```bash
+# 1) Ham metin: PDF'ler için pdftotext (-layout ayrıca), DOCX için pandoc -t plain --wrap=none; hepsini bir klasöre (ör. /tmp/mevzuat-kaynak/raw/<kod>.txt) koyun
+# 2) python3 regulations/tools/build.py --raw /tmp/mevzuat-kaynak/raw --out /tmp/cikti   (varsayılanlar: MEVZUAT_RAW, MEVZUAT_OUT ortam değişkenleri)
+```
+
+`--out` verilmezse `regulations/data/shgm` üzerine yazar; çıktının commit'tekiyle aynı olduğunu `diff -r` ile doğrulayın.
+Ara temiz metinler (`<kod>.txt`) ham klasörün bir üstüne yazılır.
 
 ## Ajan doğrulaması
 

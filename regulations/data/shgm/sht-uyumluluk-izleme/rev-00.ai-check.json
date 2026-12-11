@@ -3,6 +3,7 @@
   "regulation_code": "SHT-UYUMLULUK İZLEME",
   "revision_label": "Rev.00",
   "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı",
+  "content_sha256": "3e49242d216caf451ab60f047101dbc2d3a97a174624a11b3cd95976e0a9fda9",
   "missing_refs": [],
   "results": [
     {

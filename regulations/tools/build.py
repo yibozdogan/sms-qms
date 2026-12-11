@@ -1,10 +1,18 @@
-import json, os, re, sys
-sys.path.insert(0, '/tmp/mevzuat-tools')
+# Kullanım: python3 regulations/tools/build.py [--raw HAM_METIN_KLASORU] [--out CIKTI_KLASORU]
+# Varsayılanlar: MEVZUAT_RAW (/tmp/mevzuat-kaynak/raw) ve MEVZUAT_OUT (<depo>/regulations/data/shgm).
+import argparse, json, os, re, sys
+from pathlib import Path
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
 from parse import clean_pages, parse
 
-R = '/tmp/mevzuat-kaynak/raw'
-OUT = '/home/user/sms-qms/regulations/data/shgm'
-SRC = '/tmp/mevzuat-kaynak'
+_ap = argparse.ArgumentParser(description='Ham metinlerden mevzuat JSON dosyalarını üretir.')
+_ap.add_argument('--raw', default=os.environ.get('MEVZUAT_RAW', '/tmp/mevzuat-kaynak/raw'), help='pdftotext/pandoc çıktılarının klasörü')
+_ap.add_argument('--out', default=os.environ.get('MEVZUAT_OUT', str(HERE.parent / 'data' / 'shgm')), help='JSON çıktı klasörü')
+_args = _ap.parse_args()
+R = _args.raw
+OUT = _args.out
+SRC = str(Path(R).parent)  # temizlenmiş ara metinler (<kod>.txt) ham klasörün üstüne yazılır
 AUTH = {"code": "SHGM", "name": "Sivil Havacılık Genel Müdürlüğü"}
 BASE = '/A000_Aeroglobe/10_Mevzuat/'
 

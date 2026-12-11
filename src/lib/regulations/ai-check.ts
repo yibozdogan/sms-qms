@@ -1,4 +1,6 @@
 // Bağımsız doğrulama ajanının sonuç dosyası ve insan incelemesi örneklemi. Veritabanına dokunmaz.
+import { createHash } from "node:crypto";
+import { normalizeBody } from "./file";
 
 export type AiCheckResult = { ref: string; result: "match" | "mismatch"; note?: string };
 
@@ -7,6 +9,7 @@ export type AiCheckFile = {
   regulation_code: string;
   revision_label: string;
   checker: string;
+  content_sha256: string;
   missing_refs: string[];
   results: AiCheckResult[];
 };
@@ -15,6 +18,15 @@ export type AiCheckValidation = { ok: true; value: AiCheckFile } | { ok: false; 
 
 export const SAMPLE_RATE = 0.1;
 export const SAMPLE_MIN = 3;
+
+// Kontrolün baktığı metnin parmak izi: maddeler ref'e göre sıralanır, gövdeler boşluktan arındırılır.
+export function contentHash(items: { ref: string; body: string }[]): string {
+  const h = createHash("sha256");
+  for (const it of [...items].sort((a, b) => (a.ref < b.ref ? -1 : a.ref > b.ref ? 1 : 0))) {
+    h.update(`${it.ref}\u0000${normalizeBody(it.body)}\n`);
+  }
+  return h.digest("hex");
+}
 
 function isObject(v: unknown): v is Record<string, unknown> {
   return typeof v === "object" && v !== null && !Array.isArray(v);
@@ -30,6 +42,9 @@ export function validateAiCheckFile(raw: unknown, expectedRefs: string[]): AiChe
 
   if (!isText(raw.authority_code) || !isText(raw.regulation_code) || !isText(raw.revision_label) || !isText(raw.checker)) {
     errors.push("authority_code, regulation_code, revision_label ve checker zorunlu");
+  }
+  if (typeof raw.content_sha256 !== "string" || !/^[0-9a-f]{64}$/.test(raw.content_sha256)) {
+    errors.push("content_sha256 zorunlu (64 karakterlik küçük harf onaltılık); npm run stamp:ai-check ile eklenir");
   }
   if (!Array.isArray(raw.missing_refs) || !raw.missing_refs.every((r) => typeof r === "string")) {
     errors.push("missing_refs metin listesi olmalı");
