@@ -1,0 +1,31 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-UYUMLULUK İZLEME",
+  "revision_label": "Rev.00",
+  "content_sha256": "3e49242d216caf451ab60f047101dbc2d3a97a174624a11b3cd95976e0a9fda9",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "Madde 4",
+      "result": "match",
+      "note": "Başlık satırı ('Tanımlar ve kısaltmalar'); kaynakta (1)'den önce giriş metni yok; metin alt maddelerde (Madde 4(1) a)–ı) ve 'ifade eder.', Madde 4(2) a)–ç) ve 'ifade eder.') eksiksiz ve fazlasız yer alıyor."
+    },
+    {
+      "ref": "Madde 5",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7",
+      "result": "match",
+      "note": "Başlık satırı ('Görev ve sorumluluklar'); kaynakta (1)'den önce giriş metni yok; metin alt maddelerde (Madde 7(1) a)–d), 7(2) a)–e), 7(3) a)–b), 7(4), 7(5)) eksiksiz ve fazlasız yer alıyor."
+    },
+    {
+      "ref": "Madde 1",
+      "result": "match"
+    }
+  ]
+}

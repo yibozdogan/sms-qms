@@ -55,7 +55,7 @@ async function main() {
 
   const idByRef = new Map(requirements.map((r) => [r.ref, r.id]));
   const matches = check.results.filter((r) => r.result === "match").map((r) => r.ref);
-  const sample = new Set(selectSample(matches, revision.id));
+  const sample = new Set(selectSample(matches, check.content_sha256));
 
   for (const r of check.results) {
     const { error } = await db

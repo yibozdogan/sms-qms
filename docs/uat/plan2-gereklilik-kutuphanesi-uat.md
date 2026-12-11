@@ -24,9 +24,12 @@ on conflict do nothing;
 ```
 npm run import:regulation -- regulations/fixtures/ornek-talimat-rev0.json
 npm run record:ai-check -- regulations/fixtures/ornek-talimat-rev0.ai-check.json
-for f in regulations/data/shgm/*/*.json; do case "$f" in *.ai-check.json) ;; *) npm run import:regulation -- "$f";; esac; done
+for f in regulations/data/shgm/*/*.json; do case "$f" in *.ai-check.json|*.second-check.json) ;; *) npm run import:regulation -- "$f";; esac; done
 for f in regulations/data/shgm/*/*.ai-check.json; do npm run record:ai-check -- "$f"; done
+for f in regulations/data/shgm/*/*.second-check.json; do npm run record:second-check -- "$f"; done
 ```
+
+Örneklem maddeleri insan yerine ikinci bir bağımsız ajanla kontrol edilir; insan yalnızca revizyonu yürürlüğe alır (ikinci ajan uyumsuz bulursa madde insana kalır).
 
 Kontrol dosyaları `content_sha256` ile kontrol edilen metne bağlıdır; `record:ai-check` metin farklıysa reddeder. Mevzuat JSON'u değişir ve doğrulama ajanı yeniden çalıştırılırsa, `record`tan önce damgalayın: `npm run stamp:ai-check -- <dosya.ai-check.json> <mevzuat.json>`.
 
@@ -34,7 +37,7 @@ Kontrol dosyaları `content_sha256` ile kontrol edilen metne bağlıdır; `recor
 
 | # | Senaryo | Beklenen | Sonuç (Geçti/Kaldı) | Not | Kanıt |
 |---|---|---|---|---|---|
-| 1 | Yönetici olarak üst menüden **Mevzuat** | 5 satır (SHT-ORNEK + 4 çekirdek), hepsi Taslak; "Ajan bekliyor" 0; "İnceleme bekliyor" SHT-ORNEK için 4, çekirdek mevzuat için `regulations/data/README.md` ajan doğrulaması tablosundaki değerler (3, 5, 5, 11; toplam 24) | | | |
+| 1 | Yönetici olarak üst menüden **Mevzuat** | 6 satır (SHT-ORNEK + 5 mevzuat), hepsi Taslak; "Ajan bekliyor" 0; "İnceleme bekliyor" SHT-ORNEK için 4 (ikinci ajan dosyası yok), diğer mevzuatlarda 0 (örneklem ikinci ajanca kapatıldı); "2. ajan kontrolü" kartı örneklem sayısını gösterir | | | |
 | 2 | SHT-ORNEK satırına tıkla | 4 madde; `Madde 2(1)` girintili; Madde 3 "Ajan: uyumsuz" ve ajan notu görünür; İnceleme bekliyor 4; "Yürürlüğe al" pasif ve "Önce incelemedeki 4 madde doğrulanmalı veya reddedilmeli." ipucu görünür | | | |
 | 3 | SQL Editor: `update requirements set verification = 'verified' where verification = 'unverified';` | "Madde yalnızca oturum açmış bir kişi tarafından doğrulanabilir" hatası | | | |
 | 4 | Madde 3'ü gerekçesiz **Reddet** | "Ret için gerekçe yazın." | | | |
@@ -52,7 +55,7 @@ Kontrol dosyaları `content_sha256` ile kontrol edilen metne bağlıdır; `recor
 | 16 | Rev.1 sayfasında **İncelemeyi tamamla** | Düğme kaybolur; Görevlerim'den iş düşer | | | |
 | 17 | Pilot olarak (gizli pencere) **Mevzuat** | Liste ve maddeler görünür; hiçbir düzenleme düğmesi/formu yok | | | |
 | 18 | Pilot olarak **Çıkış** | /login sayfasına döner; /mevzuat adresi tekrar /login'e yönlendirir | | | |
-| 19 | Çekirdek mevzuatın her birinde "İnceleme bekliyor" filtresindeki maddeleri (toplam 24) Dropbox kaynağıyla (`/A000_Aeroglobe/10_Mevzuat/`) karşılaştırıp doğrula/reddet, sonra **Yürürlüğe al** | 4 çekirdek mevzuat Yürürlükte; ret gerekçeleri kayıtlı. SHT-OPS bu UAT'ta yoktur, sonraki adımda eklenecek | | | |
+| 19 | Her gerçek mevzuatta (SHT-OPS dahil) "2. ajan kontrolü" kartını ve 2. ajan rozetlerini gör, sonra **Yürürlüğe al** | İnceleme bekliyor 0 olduğu için düğme etkin; 5 mevzuat Yürürlükte. İkinci ajan bir maddeyi uyumsuz bulsaydı o madde "İnceleme bekliyor"da kalır ve insan kararı gerekirdi | | | |
 
 **Temizlik (yerel):** `npx supabase db reset`.
 
