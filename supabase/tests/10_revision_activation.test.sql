@@ -1,5 +1,5 @@
 begin;
-select plan(18);
+select plan(20);
 set local timezone = 'Europe/Istanbul';
 
 insert into auth.users (id, email) values
@@ -35,7 +35,7 @@ set local role authenticated;
 select set_config('request.jwt.claims', '{"sub":"a2000000-0000-0000-0000-000000000001","role":"authenticated","aal":"aal2"}', true);
 
 select throws_ok($$ update public.regulation_revisions set status = 'current' where id = 'd2000000-0000-0000-0000-000000000001' $$,
-  '23514', null, 'insan incelemesi bekleyen madde varken revizyon yürürlüğe alınamaz');
+  '23514', 'İnsan incelemesi bekleyen 1 madde var; revizyon yürürlüğe alınamaz', 'insan incelemesi bekleyen madde varken revizyon yürürlüğe alınamaz');
 update public.requirements set verification = 'verified' where revision_id = 'd2000000-0000-0000-0000-000000000001';
 select lives_ok($$ update public.regulation_revisions set status = 'current' where id = 'd2000000-0000-0000-0000-000000000001' $$,
   'tüm maddeler doğrulanınca revizyon yürürlüğe alınır');
@@ -64,9 +64,9 @@ insert into public.requirements (id, revision_id, ref, sort_order, body, predece
   ('e2000000-0000-0000-0000-000000000004', 'd2000000-0000-0000-0000-000000000002', 'Madde 2', 2, 'İki (değişti)', 'e2000000-0000-0000-0000-000000000002', 'modified');
 select throws_ok($$ insert into public.requirements (revision_id, ref, sort_order, body, predecessor_id, change)
   values ('d2000000-0000-0000-0000-000000000002', 'Madde 9', 9, 'x', 'e2000000-0000-0000-0000-000000000005', 'modified') $$,
-  '23514', null, 'önceki madde aynı mevzuatın başka revizyonunda olmalı');
+  '23514', 'Önceki madde aynı mevzuatın başka bir revizyonunda olmalı', 'önceki madde aynı mevzuatın başka revizyonunda olmalı');
 select throws_ok($$ update public.regulation_revisions set status = 'current' where id = 'd2000000-0000-0000-0000-000000000002' $$,
-  '23514', null, 'ajan kontrolü bitmeden revizyon yürürlüğe alınamaz');
+  '23514', 'Ajan kontrolü bitmemiş 2 madde var; revizyon yürürlüğe alınamaz', 'ajan kontrolü bitmeden revizyon yürürlüğe alınamaz');
 reset role;
 select set_config('request.jwt.claims', '', true); -- servis rolü: oturumsuz (auth.uid() boş)
 update public.requirements set ai_check = 'match', ai_checker = 'test-ajan' where revision_id = 'd2000000-0000-0000-0000-000000000002';
@@ -108,6 +108,24 @@ set local role authenticated;
 select set_config('request.jwt.claims', '{"sub":"a2000000-0000-0000-0000-000000000003","role":"authenticated","aal":"aal2"}', true);
 select throws_ok($$ update public.regulation_revisions set status = 'current' where id = 'd2000000-0000-0000-0000-000000000005' $$,
   'P0001', null, 'gözden geçirecek aktif yönetici yoksa revizyon yürürlüğe alınamaz');
+reset role;
+
+-- Oturumsuz (auth.uid() boş) yürürlüğe alma reddedilir; kabul edilmiş madde yoksa da reddedilir.
+insert into public.regulations (id, authority_id, code, title, kind, phase) values
+  ('c2000000-0000-0000-0000-000000000003', 'b2000000-0000-0000-0000-000000000001', 'SHT-RED', 'Ret Talimatı', 'talimat', 'faz_1a');
+insert into public.regulation_revisions (id, regulation_id, label, effective_on, source_path)
+  values ('d2000000-0000-0000-0000-000000000006', 'c2000000-0000-0000-0000-000000000003', 'Rev.0', '2026-01-01', '/A000_Aeroglobe/10_Mevzuat/red0.pdf');
+insert into public.requirements (id, revision_id, ref, sort_order, body)
+  values ('e2000000-0000-0000-0000-000000000008', 'd2000000-0000-0000-0000-000000000006', 'Madde 1', 1, 'Ret');
+select set_config('request.jwt.claims', '', true);
+update public.requirements set ai_check = 'match', ai_checker = 'test-ajan' where id = 'e2000000-0000-0000-0000-000000000008';
+select throws_ok($$ update public.regulation_revisions set status = 'current' where id = 'd2000000-0000-0000-0000-000000000006' $$,
+  '42501', 'Revizyonu yalnızca oturum açmış bir kişi yürürlüğe alabilir', 'oturumsuz yürürlüğe alma reddedilir');
+set local role authenticated;
+select set_config('request.jwt.claims', '{"sub":"a2000000-0000-0000-0000-000000000003","role":"authenticated","aal":"aal2"}', true);
+update public.requirements set verification = 'rejected', verification_note = 'Kaynakla uyuşmuyor' where id = 'e2000000-0000-0000-0000-000000000008';
+select throws_ok($$ update public.regulation_revisions set status = 'current' where id = 'd2000000-0000-0000-0000-000000000006' $$,
+  '23514', 'Kabul edilmiş madde olmadan revizyon yürürlüğe alınamaz', 'kabul edilmiş madde yoksa revizyon yürürlüğe alınamaz');
 reset role;
 
 select * from finish();

@@ -98,7 +98,8 @@ returns trigger language plpgsql set search_path = public, pg_temp as $$
 declare
   rev_status public.revision_status;
 begin
-  select status into rev_status from public.regulation_revisions where id = new.revision_id;
+  -- FOR SHARE etkinleştirmenin satır kilidiyle çakışır: yürürlüğe alma sürmekte olan madde yazımlarını bekler, sonraki yazarlar yeni durumu görür.
+  select status into rev_status from public.regulation_revisions where id = new.revision_id for share;
 
   if tg_op = 'INSERT' then
     if rev_status is distinct from 'draft' then
@@ -117,7 +118,7 @@ begin
     if new.revision_id is distinct from old.revision_id then
       raise exception 'Madde başka revizyona taşınamaz' using errcode = '42501';
     end if;
-    if rev_status <> 'draft' then
+    if rev_status is distinct from 'draft' then
       if (new.ref, new.body, new.heading, new.parent_id, new.sort_order, new.predecessor_id, new.change)
          is distinct from (old.ref, old.body, old.heading, old.parent_id, old.sort_order, old.predecessor_id, old.change) then
         raise exception 'Yürürlükteki veya eski revizyonun madde metni değiştirilemez' using errcode = '42501';
@@ -199,7 +200,7 @@ create trigger requirements_guard before insert or update on public.requirements
 create or replace function public.requirements_delete_guard()
 returns trigger language plpgsql set search_path = public, pg_temp as $$
 begin
-  if (select status from public.regulation_revisions where id = old.revision_id) <> 'draft' then
+  if (select status from public.regulation_revisions where id = old.revision_id) is distinct from 'draft' then
     raise exception 'Yürürlüğe alınmış revizyonun maddesi silinemez' using errcode = '42501';
   end if;
   return old;
