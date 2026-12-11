@@ -1,36 +1,115 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SMS-QMS
 
-## Getting Started
+Havacılık işletmesi için Emniyet Yönetim Sistemi (SMS) ve Kalite Yönetim Sistemi (QMS) uygulaması.
+Next.js (App Router, TypeScript) + Supabase (PostgreSQL, Auth, RLS). İş kuralları mümkün olduğunca
+veritabanında (tetikleyiciler, görünümler, RLS) uygulanır; audit log ve iki adımlı doğrulama (TOTP)
+SHGM'ye sunulacak kanıtın parçasıdır.
 
-First, run the development server:
+Plan ve kapsam: `docs/superpowers/plans/`, `docs/superpowers/specs/`.
+Operasyon: `docs/operasyon/geri-yukleme-ve-tehdit-modeli.md`. Kabul testi: `docs/uat/`.
+
+## Yerel geliştirme
+
+### Gereksinimler
+
+- Node.js 20 veya üzeri (npm ile)
+- Docker (Docker Desktop veya Docker Engine); yerel Supabase yığını konteynerlerde çalışır
+
+### Kurulum
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npx supabase start          # yerel Supabase yığınını başlatır, migration'ları uygular
+npx supabase status         # API URL, anon ve service_role anahtarlarını gösterir
+cp .env.example .env.local  # değerleri aşağıdaki tabloya göre doldurun
+npm run dev                 # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+| Değişken | Açıklama |
+|---|---|
+| `NEXT_PUBLIC_SUPABASE_URL` | Yerelde `http://127.0.0.1:54321` |
+| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | `supabase status` çıktısındaki anon anahtarı |
+| `SUPABASE_SERVICE_ROLE_KEY` | service_role anahtarı (yalnızca sunucuda; istemciye gönderilmez) |
+| `RESEND_API_KEY` | Resend API anahtarı (bildirim e-postaları) |
+| `MAIL_FROM` | Gönderen, ör. `SMS-QMS <bildirim@alanadiniz.com>` |
+| `CRON_SECRET` | Cron uç noktası için gizli anahtar (`Authorization: Bearer <CRON_SECRET>`) |
+| `APP_URL` | E-postalardaki bağlantılar için uygulama adresi |
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Kayıt (signup) kapalıdır. Yerelde kullanıcıyı Supabase Studio'dan (http://127.0.0.1:54323,
+Authentication > Add user) oluşturun; profil otomatik olarak **pasif** açılır. Aktifleştirme ve rol
+atama için aşağıdaki "İlk admin" SQL'ine bakın.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Testler
 
-## Learn More
+```bash
+npm test                    # Vitest birim testleri
+npm run test:db             # pgTAP veritabanı testleri (yerel yığın çalışıyor olmalı)
+npx supabase db reset       # veritabanını sıfırlayıp tüm migration'ları yeniden uygular
+```
 
-To learn more about Next.js, take a look at the following resources:
+Yeni klonda tip kontrolünden önce Next.js rota tiplerini üretin:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npx next typegen && npx tsc --noEmit
+npm run build
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Veritabanı kuralları (özet)
 
-## Deploy on Vercel
+- Her yeni iş tablosu `select public.enable_audit('public.<tablo>');` ile audit'e bağlanır;
+  `created_at`/`updated_at` taşıyanlar ayrıca `enable_server_timestamps()` ile bağlanır.
+- Her yeni tabloya `to authenticated` RESTRICTIVE `public.is_aal2()` politikası eklenir
+  (iki adımlı doğrulama veritabanında da zorunludur).
+- SECURITY DEFINER fonksiyonlar `set search_path = public, pg_temp` kullanır ve şema adlarını açıkça yazar;
+  EXECUTE hakkı `public, anon, authenticated, service_role`'dan alınıp yalnızca gereken role verilir.
+- Değişiklikler yeni migration dosyasıyla yapılır; uygulanmış migration düzenlenmez.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Yayına alma kontrol listesi
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Supabase (barındırılan)
+
+- [ ] Proje **AB (Frankfurt, eu-central-1)** bölgesinde açıldı.
+- [ ] **Pro plan** (TOTP MFA ve günlük yedek/PITR için).
+- [ ] Authentication > Multi-Factor: **TOTP etkin** (enroll + verify).
+- [ ] Authentication > Providers/Settings: **yeni kayıtlar (signups) kapalı**, anonim giriş kapalı.
+- [ ] Database > Extensions: **pg_cron etkin** (migration `create extension pg_cron` çalıştırır).
+- [ ] Migration'lar uygulandı: `npx supabase link --project-ref <ref>` ve `npx supabase db push`.
+- [ ] SQL Editor'da `show timezone;` sonucu **Europe/Istanbul** (migration `alter database ... set timezone` uygular; yeni bağlantıda doğrulayın).
+- [ ] `select jobname, schedule from cron.job;` içinde `scan-due-items` (`0 5 * * *`, UTC 05:00 = İstanbul 08:00).
+- [ ] **PITR veya günlük yedekler** açık; geri yükleme prosedürü: `docs/operasyon/geri-yukleme-ve-tehdit-modeli.md`.
+- [ ] **KVKK kararı** (veri yerleşimi, açık rıza/aydınlatma, veri işleyen sözleşmesi) verildi ve kayda alındı.
+- [ ] Auth > URL Configuration: Site URL ve izinli yönlendirme adresleri `APP_URL` ile uyumlu.
+
+### Vercel
+
+- [ ] Ortam değişkenleri (Production): `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`,
+      `SUPABASE_SERVICE_ROLE_KEY`, `CRON_SECRET`, `RESEND_API_KEY`, `MAIL_FROM`, `APP_URL`.
+- [ ] `vercel.json` cron: `/api/cron/send-notifications` her gün `15 5 * * *` (UTC). Vercel Cron
+      `CRON_SECRET`'ı `Authorization: Bearer` başlığıyla gönderir.
+- [ ] **Hobby plan uyarısı:** Hobby'de günlük cron belirtilen saat içinde herhangi bir dakikada
+      çalışabilir; 05:15'ten önce tetiklenirse 05:00 taramasıyla yarışabilir. **Pro plan** kullanın veya
+      gönderimi daha geç bir saate (ör. `0 6 * * *`) taşıyın.
+- [ ] Uç nokta başarısız gönderimde HTTP 500 döner; Vercel cron günlüklerinde hata olarak izlenir.
+
+### Resend
+
+- [ ] Gönderen alan adı Resend'de **doğrulandı** (SPF, DKIM, isteğe bağlı DMARC DNS kayıtları).
+- [ ] `MAIL_FROM` doğrulanmış alan adını kullanıyor; deneme e-postası alındı.
+
+### İlk admin (bootstrap)
+
+1. Supabase Dashboard > Authentication > Add user ile admin kullanıcısını oluşturun
+   (signup kapalı; profil otomatik **pasif** açılır).
+2. SQL Editor'da (postgres rolü) aktifleştirip admin rolü verin:
+
+```sql
+update public.profiles
+   set active = true, full_name = 'Ad Soyad'
+ where email = 'admin@alanadiniz.com';
+
+insert into public.user_roles (user_id, role)
+select id, 'admin' from public.profiles where email = 'admin@alanadiniz.com';
+```
+
+3. Admin ilk girişte TOTP kurar. Diğer kullanıcılar aynı şekilde oluşturulur; aktifleştirme, rol ve
+   yönetici (`manager_id`) atamasını admin yapar. Bu işlemler audit log'a `db_role` ile kaydedilir.
