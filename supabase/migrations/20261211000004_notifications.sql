@@ -1,5 +1,6 @@
 create extension if not exists pg_cron;
 
+-- notifications has no updated_at, so enable_server_timestamps is intentionally not attached; created_at is server default and no user role can write the table.
 create table public.notifications (
   id bigint generated always as identity primary key,
   due_item_id uuid not null references public.due_items(id),
@@ -18,7 +19,7 @@ create policy notifications_own on public.notifications for select to authentica
   using (recipient_id = auth.uid());
 
 create or replace function public.scan_due_items()
-returns integer language plpgsql security definer set search_path = public, pg_temp as $$
+returns integer language plpgsql security definer set search_path = public, pg_temp set timezone = 'Europe/Istanbul' as $$
 declare
   inserted integer;
 begin
