@@ -1,5 +1,5 @@
 begin;
-select plan(10);
+select plan(11);
 
 insert into auth.users (id, email) values
   ('11111111-1111-1111-1111-111111111111', 'admin@test.local'),
@@ -16,7 +16,8 @@ insert into public.profiles (id, full_name, email, active) values
 insert into public.user_roles (user_id, role) values
   ('11111111-1111-1111-1111-111111111111', 'admin'),
   ('22222222-2222-2222-2222-222222222222', 'flight_crew'),
-  ('44444444-4444-4444-4444-444444444444', 'admin');
+  ('44444444-4444-4444-4444-444444444444', 'admin'),
+  ('44444444-4444-4444-4444-444444444444', 'safety_manager');
 
 select ok(
   (select created_at <= now() from public.profiles where id = '11111111-1111-1111-1111-111111111111'),
@@ -49,6 +50,7 @@ select is(
 
 select set_config('request.jwt.claims', '{"sub":"44444444-4444-4444-4444-444444444444"}', true);
 select is(public.has_role('admin'), false, 'pasif admin için has_role(admin) false döner');
+select is(public.is_manager(), false, 'pasif safety_manager için is_manager() false döner');
 
 select set_config('request.jwt.claims', '{"sub":"11111111-1111-1111-1111-111111111111"}', true);
 select is(public.has_role('admin'), true, 'admin rolü tanınır');
@@ -58,10 +60,10 @@ select lives_ok(
 );
 
 reset role;
-update public.profiles set created_at = '2000-01-01', full_name = 'Pilot 2'
+update public.profiles set created_at = '2000-01-01', updated_at = '2000-01-01', full_name = 'Pilot 2'
   where id = '22222222-2222-2222-2222-222222222222';
 select ok(
-  (select created_at = now() and updated_at >= created_at from public.profiles
+  (select created_at = now() and updated_at = now() from public.profiles
     where id = '22222222-2222-2222-2222-222222222222'),
   'UPDATE created_at değerini korur, updated_at sunucu tarafından atanır'
 );
