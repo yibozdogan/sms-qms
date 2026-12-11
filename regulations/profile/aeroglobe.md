@@ -1,12 +1,13 @@
 # Aeroglobe operasyon profili
 
-**Sürüm:** 1 (11.12.2026)
+**Sürüm:** 2 (11.12.2026) — Yusuf teyitleri: işletme adı, kabin görevlisi, dış hat bölgeleri, MRO.
 **Kaynak:** Dropbox `/A000_Aeroglobe` (AOC_WBS_Calisma_v5.md, Filo/TC-KZU belgeleri). "Varsayım" işaretli satırlar Yusuf tarafından teyit edilmelidir; teyit sonrası sürüm artırılır ve ilgili bölümlerin önerileri yeniden üretilir.
 
 ## İşletme
+- Ruhsat başvurusundaki unvan: **MMA HAVACILIK A.Ş.** (Aeroglobe proje/marka adı).
 - Ticari hava taşımacılığı (CAT), hava taksi / business jet, SHY-6A kapsamında AOC başvurusu (hedef AOC 31.03.2027).
 - Tek uçak; yalnızca yolcu taşımacılığı (kargo-only operasyon yok).
-- Yurt içi ve uluslararası uçuşlar (Eurocontrol/CRCO), Kuzey Atlantik dahil.
+- Yurt içi ve uluslararası uçuşlar (Eurocontrol/CRCO), Kuzey Atlantik dahil. İlk dış hat ticari uçuşları AB, Birleşik Krallık ve ABD'ye (EASA Part-TCO, UK TCO ve ABD FAA Part 129 izinleri gerekir) — teyitli.
 
 ## Uçak
 - Bombardier Challenger 650 (CL650), TC-KZU; motorlu uçak (aeroplane), çok motorlu turbofan.
@@ -16,9 +17,9 @@
 
 ## Operasyon
 - IFR, gece uçuşu dahil; iki pilotlu (çok pilotlu) ekip.
-- Kabin görevlisi: zorunlu değil (MOPSC ≤ 19); taşınıp taşınmayacağı **varsayım/teyit bekliyor**.
+- Kabin görevlisi: **taşınmayacak** (teyitli). Kabin ekibine özgü hükümler uygulanmaz.
 - Uçuş harekât: dispatch / flight following hizmeti dışarıdan sözleşmeyle.
-- Bakım: CAMO işletme içinde (SYK), bakım sözleşmeli MRO.
+- Bakım: CAMO işletme içinde (SYK); bakım hem yurt içi SHT-145 onaylı hem yurt dışı (EASA Part-145 vb.) kuruluşlarla sözleşmeli — teyitli. Yurt dışı kuruluşlar için SHGM kabul süreci uygulanır.
 
 ## Özel onaylar (SPA)
 - Planlanan: RVSM, NAT HLA (MNPS), EDTO.
