@@ -1,0 +1,16 @@
+{
+  "authority": { "code": "SHGM", "name": "Sivil Havacılık Genel Müdürlüğü" },
+  "regulation": { "code": "SHT-ORNEK", "title": "Örnek Talimat (deneme)", "kind": "talimat", "phase": "kapsam_disi" },
+  "revision": {
+    "label": "Rev.0",
+    "published_on": "2026-01-01",
+    "effective_on": "2026-01-01",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/ornek/ornek-rev0.pdf"
+  },
+  "requirements": [
+    { "ref": "Madde 1", "heading": "Amaç", "body": "Bu talimatın amacı deneme verisi sağlamaktır." },
+    { "ref": "Madde 2", "heading": "Sorumluluk", "body": "İşletme bir sorumlu yönetici atar." },
+    { "ref": "Madde 2(1)", "body": "Atama yazılı yapılır.", "parent_ref": "Madde 2" },
+    { "ref": "Madde 3", "heading": "Kayıtlar", "body": "Kayıtlar beş yıl saklanır." }
+  ]
+}

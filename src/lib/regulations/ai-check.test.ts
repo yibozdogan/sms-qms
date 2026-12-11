@@ -1,0 +1,85 @@
+import { describe, expect, it } from "vitest";
+import { selectSample, validateAiCheckFile } from "./ai-check";
+
+const refs = ["Madde 1", "Madde 2", "Madde 2(1)", "Madde 3"];
+const valid = {
+  authority_code: "SHGM",
+  regulation_code: "SHT-ORNEK",
+  revision_label: "Rev.0",
+  checker: "doğrulama ajanı",
+  missing_refs: [],
+  results: [
+    { ref: "Madde 1", result: "match" },
+    { ref: "Madde 2", result: "match" },
+    { ref: "Madde 2(1)", result: "match" },
+    { ref: "Madde 3", result: "mismatch", note: "Kaynakta on yıl yazıyor" },
+  ],
+};
+
+function clone() {
+  return JSON.parse(JSON.stringify(valid));
+}
+
+describe("validateAiCheckFile", () => {
+  it("geçerli dosyayı kabul eder", () => {
+    expect(validateAiCheckFile(valid, refs).ok).toBe(true);
+  });
+
+  it("uyumsuz sonuç gerekçe ister", () => {
+    const f = clone();
+    delete f.results[3].note;
+    const r = validateAiCheckFile(f, refs);
+    expect(r.ok).toBe(false);
+    if (!r.ok) expect(r.errors).toContain("results[3]: uyumsuz sonuç için note zorunlu");
+  });
+
+  it("eksik, fazla ve tekrar eden maddeleri bildirir", () => {
+    const f = clone();
+    f.results[0].ref = "Madde 9";
+    f.results.push({ ref: "Madde 2", result: "match" });
+    const r = validateAiCheckFile(f, refs);
+    expect(r.ok).toBe(false);
+    if (!r.ok) {
+      expect(r.errors).toContain("results[0]: 'Madde 9' bu revizyonda yok");
+      expect(r.errors).toContain("results[4]: 'Madde 2' tekrar ediyor");
+      expect(r.errors).toContain("'Madde 1' için sonuç yok");
+    }
+  });
+
+  it("zorunlu alanları ve missing_refs listesini denetler", () => {
+    const f = clone();
+    f.checker = "";
+    f.missing_refs = "Madde 4";
+    const r = validateAiCheckFile(f, refs);
+    expect(r.ok).toBe(false);
+    if (!r.ok) {
+      expect(r.errors).toContain("authority_code, regulation_code, revision_label ve checker zorunlu");
+      expect(r.errors).toContain("missing_refs metin listesi olmalı");
+    }
+  });
+});
+
+describe("selectSample", () => {
+  const many = Array.from({ length: 100 }, (_, i) => `Madde ${i + 1}`);
+
+  it("%10 seçer, en az 3, en fazla küme boyutu", () => {
+    expect(selectSample(many, "rev")).toHaveLength(10);
+    expect(selectSample(many.slice(0, 5), "rev")).toHaveLength(3);
+    expect(selectSample(many.slice(0, 2), "rev")).toHaveLength(2);
+    expect(selectSample([], "rev")).toEqual([]);
+  });
+
+  it("aynı tohumla aynı seçimi yapar, girdi sırasından etkilenmez", () => {
+    const a = selectSample(many, "rev-1");
+    const b = selectSample([...many].reverse(), "rev-1");
+    expect(b).toEqual(a);
+  });
+
+  it("farklı tohum farklı seçim üretir", () => {
+    expect(selectSample(many, "rev-1")).not.toEqual(selectSample(many, "rev-2"));
+  });
+
+  it("yalnızca verilen maddelerden seçer", () => {
+    for (const ref of selectSample(many, "x")) expect(many).toContain(ref);
+  });
+});

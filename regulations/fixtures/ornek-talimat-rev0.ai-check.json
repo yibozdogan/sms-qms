@@ -1,0 +1,13 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-ORNEK",
+  "revision_label": "Rev.0",
+  "checker": "doğrulama ajanı (deneme)",
+  "missing_refs": [],
+  "results": [
+    { "ref": "Madde 1", "result": "match" },
+    { "ref": "Madde 2", "result": "match" },
+    { "ref": "Madde 2(1)", "result": "match" },
+    { "ref": "Madde 3", "result": "mismatch", "note": "Kaynakta saklama süresi on yıl yazıyor; dosyada beş yıl." }
+  ]
+}
