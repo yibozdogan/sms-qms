@@ -1,4 +1,5 @@
 import { Suspense } from "react";
+import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 
 const STATUS_LABEL: Record<string, string> = {
@@ -26,24 +27,31 @@ function formatDate(d: string) {
 async function TasksContent() {
   const supabase = await createClient();
   const { data: { user } } = await supabase.auth.getUser();
+  if (!user) redirect("/login");
 
-  const [{ data: items }, { data: counts }] = await Promise.all([
+  const [{ data: items, error: itemsError }, { data: counts, error: countsError }] = await Promise.all([
     supabase
       .from("due_items_status")
       .select("id, title, kind, due_date, status")
-      .eq("owner_id", user!.id)
+      .eq("owner_id", user.id)
       .eq("state", "open")
       .order("due_date")
       .returns<Item[]>(),
     supabase.rpc("my_due_counts"),
   ]);
 
+  if (itemsError || countsError) {
+    if (itemsError) console.error("due_items_status sorgusu başarısız:", itemsError.message);
+    if (countsError) console.error("my_due_counts çağrısı başarısız:", countsError.message);
+    return <p className="text-red-700">Görevler yüklenemedi, lütfen sayfayı yenileyin.</p>;
+  }
+
   const countRows = (counts ?? []) as { status: string; n: number | string }[];
   const countOf = (s: string) => Number(countRows.find((c) => c.status === s)?.n ?? 0);
 
   return (
     <>
-      <div className="mb-8 grid grid-cols-4 gap-4">
+      <div className="mb-8 grid grid-cols-2 gap-4 md:grid-cols-4">
         {ORDER.map((s) => (
           <div key={s} className={`rounded p-4 ${STATUS_CLASS[s]}`}>
             <div className="text-sm">{STATUS_LABEL[s]}</div>
@@ -61,7 +69,7 @@ async function TasksContent() {
               <tr key={i.id} className="border-b">
                 <td className="py-2">{i.title}</td>
                 <td>{formatDate(i.due_date)}</td>
-                <td><span className={`rounded px-2 py-1 ${STATUS_CLASS[i.status]}`}>{STATUS_LABEL[i.status]}</span></td>
+                <td><span className={`rounded px-2 py-1 ${STATUS_CLASS[i.status]}`}>{STATUS_LABEL[i.status] ?? i.status}</span></td>
               </tr>
             ))}
           </tbody>
