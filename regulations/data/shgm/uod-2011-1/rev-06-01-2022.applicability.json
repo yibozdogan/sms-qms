@@ -1,0 +1,65 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "UOD-2011/1",
+  "revision_label": "Rev. 06.01.2022",
+  "content_sha256": "09c17f846ab44ceb166bdd30e81087fe66a976797641f371f7048c9a8f116aaf",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Amaç hükmü; TC-KZU sicil işlemlerinde sunulacak sözleşmeler için genel hüküm, uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Kapsam; zilyetlik elde etmek üzere sicile başvuran Aeroglobe (işletme sözleşmesi) kapsamdadır."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Dayanak hükmü; genel hüküm, kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "Zilyetlik devrine esas sözleşme aslı SHGM'ye sunulur; işletme sözleşmesinin sicile şerhinde uygulanır."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "applicable",
+      "note": "Filoya alan kişi sözleşmede asgari içeriği sağlamalı; Aeroglobe-malik işletme sözleşmesine uygulanır."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "applicable",
+      "note": "İmza sirküleri, tercüme, yetki belgesi ibrazı; Aeroglobe'un taraf olduğu sözleşme şerhinde uygulanır."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "Fesihte sicil başvurusu malikçe yapılır ama işleticiyi etkiler; teyit gerekli: sözleşmede bildirim sorumluluğu."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "applicable",
+      "note": "Aykırılıkta sözleşme tarafları müteselsilen sorumlu; Aeroglobe taraf olduğundan uygulanır."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "applicable",
+      "note": "Yürürlük hükmü; genel hüküm, kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "applicable",
+      "note": "Yürütme hükmü; genel hüküm, kapsamdaki işletmeye uygulanır."
+    }
+  ]
+}

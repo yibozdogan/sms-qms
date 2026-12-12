@@ -1,7 +1,7 @@
 import re, json, sys
 
-ART = re.compile(r'^(EK MADDE|GEÇİCİ MADDE|MADDE)\s+(\d+)\s*[–-]')
-PREFIX = r'^(?:EK MADDE|GEÇİCİ MADDE|MADDE)\s+\d+\s*[–-]\s*'
+ART = re.compile(r'^(EK MADDE|GEÇİCİ MADDE|MADDE)\s+(\d+(?:/[A-Z])?)\s*[–-]')
+PREFIX = r'^(?:EK MADDE|GEÇİCİ MADDE|MADDE)\s+\d+(?:/[A-Z])?\s*[–-]\s*'
 REFNAME = {'MADDE': 'Madde', 'EK MADDE': 'Ek Madde', 'GEÇİCİ MADDE': 'Geçici Madde'}
 EK = re.compile(r'^EK ?[–-] ?(\d+)\s*$')
 FIKRA = re.compile(r'^\((\d+)\)')
@@ -59,7 +59,7 @@ def split_fikra(ref, heading, body, order):
         items[0]['body'] = tidy(lines[:starts[0]])
     return items
 
-def parse(lines, end_marker=None, ek_titles=True, skip_eks=()):
+def parse(lines, end_marker=None, ek_titles=True, skip_eks=(), split_eks=True):
     arts = [i for i, l in enumerate(lines) if ART.match(l.strip())]
     eks = [i for i, l in enumerate(lines) if EK.match(l.strip())]
     eks = [i for i in eks if i > arts[-1]]
@@ -104,6 +104,6 @@ def parse(lines, end_marker=None, ek_titles=True, skip_eks=()):
             rest = [m.group(1)] + rest
         body = tidy(rest)
         ref = f'Ek-{num}'
-        sp = split_fikra(ref, heading, body, len(reqs))
+        sp = split_fikra(ref, heading, body, len(reqs)) if split_eks else None
         reqs.extend(sp if sp else [{'ref': ref, 'heading': heading, 'body': body}])
     return reqs

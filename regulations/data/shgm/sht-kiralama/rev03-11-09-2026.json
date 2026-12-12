@@ -1,0 +1,455 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "SHT-KİRALAMA",
+    "title": "Hava Aracı Kiralama Usul ve Esasları Talimatı",
+    "kind": "talimat",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "Rev03 (11.09.2026)",
+    "published_on": "2026-09-11",
+    "effective_on": "2026-09-11",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.2_Talimatlar/10.2.2_Operasyon/SHT-KİRALAMA Hava Aracı Kiralama Usul ve Esasları/SHT-KIRALAMA_Rev03.pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Amaç",
+      "body": "MADDE 1 - (1) (Değişik: 11/09/2026-131859) Bu Talimatın amacı, ticari hava taşıma\nişletmelerinin iç ve dış hatlarda tarifeli veya tarifesiz seferlerle ücret karşılığında yolcu ve/veya\nyük taşımak amacıyla hava aracı kiralama ve kiraya verme işlemleri ile Şikago Sözleşmesinin\n83 Bis maddesi kapsamında diğer Akit Devletlerin kendi aralarında akdettiği kiralama ve yetki\ndevri anlaşmalarının Türkiye Cumhuriyeti bakımından tanınmasına ilişkin usul ve esasları\nbelirlemektir."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Kapsam",
+      "body": "MADDE 2 - (1) Bu Talimat, yerli ve yabancı işletmeler ile bu işletmelerde görevli\npersoneli kapsar."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Dayanak",
+      "body": "MADDE 3 - (1) (Değişik: 11/09/2026-131859) Bu Talimat; 14/10/1983 tarihli ve 2920\nsayılı Türk Sivil Havacılık Kanununa, 5/6/1945 tarihli ve 4749 sayılı Kanunla onaylanan\nMilletlerarası Sivil Havacılık Anlaşmasına, 8/5/1991 tarihli ve 3738 sayılı Şikago’da 7 Aralık\n1944 Tarihinde Âkit ve İmza Edilmiş Olan Milletlerarası Sivil Havacılık Anlaşmasına 83 Bis\nMaddesinin Eklenmesinin Onaylanmasının Uygun Bulunduğuna Dair Kanuna, 15/7/2018\ntarihli ve 30479 sayılı Resmî Gazete’de yayımlanarak yürürlüğe giren 4 sayılı Bakanlıklara\nBağlı, İlgili, İlişkili Kurum ve Kuruluşlar ile Diğer Kurum ve Kuruluşların Teşkilatı Hakkında\nCumhurbaşkanlığı Kararnamesinin 437 nci ve 441 inci maddelerine ve 16/11/2013 tarihli ve\n28823 sayılı Resmî Gazete’de yayımlanan Ticari Hava Taşıma İşletmeleri Yönetmeliğinin 42\nnci ve 49 uncu maddelerine dayanılarak hazırlanmıştır."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Tanımlar",
+      "body": "MADDE 4 - (1) Bu Talimatta yer alan;\na) AIP: Havacılık enformasyon (bilgileri) yayınını,\nb) Anlaşma özeti: Bir hava aracının tescil devleti ile işletme devleti arasında Şikago\nSözleşmesi 83 Bis maddesi kapsamında işletilmesi durumunda, Şikago Sözleşmesi 83 Bis yetki\ndevri anlaşması ile birlikte iletilen ve tescil devleti tarafından ticari hava taşımacılığı\noperasyonları için hangi işlev ve görevlerin işletme devletine devredildiğini kısa ve net bir\nşekilde tanımlayan belgeyi,\nc) Dry-lease: Hava aracının, kiracının işletme ruhsatı kapsamında işletildiği kiralama\noperasyonunu,\nç) Efektif Uygulama Puanı: Üye ülkenin USOAP kapsamında yapılan denetim\nsonucunda tatmin edici protokol sayısının, toplam protokol sorusuna yüzdesel oranını,\nd) Genel Müdür: Sivil Havacılık Genel Müdürünü,\ne) Genel Müdürlük: Sivil Havacılık Genel Müdürlüğünü,\nf) Hava Taksi İşletmesi: En fazla on dokuz koltuk kapasitesine sahip hava araçları ile\nticari hava taşımacılığı yapan işletmeleri,\ng) IATA: Uluslararası Hava Taşımacılığı Birliğini,\nğ) ICAO: Uluslararası Sivil Havacılık Teşkilatını,\nh) IOSA: IATA Operasyonel Emniyet Denetimini,\n\nı) Kabin ekibi üyesi: Operasyon esnasında yolcu ve uçuş emniyeti ile ilgili görevler icra\netmek üzere işletici tarafından görevlendirilen uçuş ekibi veya teknik ekip üyesi dışında kalan\nuygun nitelikteki bir ekip üyesini,\ni) (Değişik:25/06/2025-103408) Kısa süreli Wet-Lease: Herhangi bir takvim ayı\niçerisinde, uçuş ve görev süresi sınırlamaları ile dinlenme gerekliliklerine göre, toplamda uçuş\nsüresi olarak en fazla 72 saate kadar yapılan wet-lease kiralama operasyonunu,\nj) Kiracı: Bir kiralama anlaşması ile belirli bir dönem için, bedeli karşılığı bir hava\naracının kullanımını alan ticari hava taşıma işletmesini,\nk) Kiralama anlaşması: Bir ticari hava taşıma işletmesinin, mülkiyet intikali olmaksızın\nbir hava aracının ticari kontrolünü elde ettiği akdi düzenlemeyi,\nl) Kiraya veren: Bir hava aracını belirli bir dönem için, bedeli karşılığı bir diğer ticari\nhava taşıma işletmesi kullanımına veren ticari hava taşıma işletmesini,\nm) (Mülga: 25/06/2025-103408)\nn) SHT-CC: 22/11/2016 tarihinde yayımlanan Kabin Ekibi Talimatını,\no) SHT-FCL: 08/06/2017 tarihinde yayımlanan Uçak, Helikopter, Dikey Kalkışlı Hava\nAracı ve Hava Gemisi Pilotu Lisanslandırma Talimatını,\nö) SHT-OPS: 01/10/2020 tarihinde yayımlanan Uçuş Operasyonlarına Yönelik Usul ve\nEsaslar Talimatı’nı,\np) SHY-6A: 16/11/2013 tarihli ve 28823 sayılı Resmi Gazete’de yayımlanan Ticari\nHava Taşıma İşletmeleri Yönetmeliği’ni,\nr) (Ek: 25/06/2025-103408) SHY-CA: 05/11/2022 tarihli ve 32004 sayılı Resmi\nGazete’de yayımlanan Sürekli Uçuşa Elverişlilik Yönetmeliğini,\ns) SHY-İPC: 29/01/2013 tarihli ve 28543 sayılı Resmi Gazete’de yayımlanan Sivil\nHavacılık Genel Müdürlüğü Tarafından Verilecek İdari Para Cezaları Hakkında Yönetmelik’i,\nş) Şikago Sözleşmesi: 5/6/1945 tarihli ve 4749 sayılı Şikago’da 7 Aralık 1944 tarihinde\nAkit ve İmza Edilmiş Olan Milletlerarası Sivil Havacılık Anlaşması ile Sivil Havacılık Geçici\nSözleşmesi ve Bunların Eklerinin Onanması Hakkında Kanun ile yürürlüğe girmiş sözleşmeyi,\nt) Teknik ekip üyesi: Ticari hava taşımacılığı kapsamındaki helikopter acil durum tıbbi\nhizmet operasyonlarında, helikopter vinç operasyonlarında veya gece görüş görüntüleme\nsistemleri ile yapılan operasyonlarda, uçuş veya kabin ekibi üyeleri dışında, ilgili operasyonlar\nsırasında pilota yardımcı olmak maksadıyla işletici tarafından hava aracındaki veya yerdeki\ngörevler için tayin edilen, özel uçuş ekipmanlarının kullanımı için gerekli ekip üyesini,\nu) Uçuş ekibi üyesi: Bir uçuş görev süresi boyunca, hava aracının işletilmesi ile ilgili\ngörevleri ifa eden pilot lisansına sahip ekip üyesini,\nü) UOD-2017/2: 28/03/2022 tarihinde yayımlanan Yabancı Uyruklu Kabin Ekibi Üyesi\nGörevlendirme Usul Ve Esasları konulu Genelgeyi,\nv) UOD-2019/4: 4/12/2019 tarihinde yayımlanan Uçuş Operasyonlarına Yönelik İlave\nUçuşa Elverişlilik Şartları Konulu Genelge’yi,\ny) USOAP: Küresel Emniyet Gözetim Denetim Programı’nı,\nz) Wet-lease; Hava aracının, kiraya verenin işletme ruhsatı kapsamında işletildiği\nkiralama operasyonunu,\naa) Yabancı işletme: Uluslararası Sivil Havacılık Teşkilatına üye Devletlerin sivil\nhavacılık otoriteleri tarafından Şikago Sözleşmesi Ek 6’ya göre ruhsatlandırılan ve işletme\nruhsatı geçerli olan ticari hava taşıma işletmelerini,\nbb) Yerli işletme: SHY-6A’ya göre ruhsatlandırılan ve işletme ruhsatı geçerli olan ticari\nhava taşıma işletmelerini,\nifade eder."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "Kiralama",
+      "body": "Kiralama"
+    },
+    {
+      "ref": "Madde 5(1)",
+      "parent_ref": "Madde 5",
+      "body": "(1) Bu Talimatın ilgili Ek’lerinde belirtilen gereklilikleri sağlayan yerli ve\nyabancı işletmeler belirli bir süre için, ticari hava taşımacılığı kapsamında filolarında bulunan\nhava araçlarını birbirlerine Wet-Lease, Kısa Süreli Wet-Lease veya Dry-Lease olarak kiraya\nverebilirler."
+    },
+    {
+      "ref": "Madde 5(2)",
+      "parent_ref": "Madde 5",
+      "body": "(2) Wet lease ve kısa süreli Wet-Lease operasyonlarında kira müddeti boyunca yapılan\nuçuş faaliyetlerinin sürekli uçuşa elverişlilik, uçuş operasyon ve diğer idari sorumlulukları hava\naracını kiraya veren işletmeye, ticari sorumluluk ise kiracıya aittir. Bu hususlar kira\nanlaşmasında açıkça ifade edilir."
+    },
+    {
+      "ref": "Madde 5(3)",
+      "parent_ref": "Madde 5",
+      "body": "(3) İki işletme arasında imzalanan anlaşma bu Talimatın 6 ncı maddesine göre yürürlüğe\ngirer."
+    },
+    {
+      "ref": "Madde 5(4)",
+      "parent_ref": "Madde 5",
+      "body": "(4) Finansal kiralama yolu ile yurda ithal edilerek Türk Sivil Hava Aracı Siciline kayıtlı\nbulunan hava araçlarının bir diğer işletmeye kiralanabilmesi için finansal kiralama\nanlaşmalarında hava aracının maliki tarafından kiralamaya müsaade edildiğinin belirtilmiş\nolması gereklidir. Finansal kiralama anlaşmalarında bu hususa ilişkin bir ifade yer almıyor ise,\nhava aracının malikinden müsaade yazısı alınması gereklidir."
+    },
+    {
+      "ref": "Madde 5(5)",
+      "parent_ref": "Madde 5",
+      "body": "(5) Yerli işletmelerin kendi aralarında veya yerli işletmeler tarafından yabancı\nişletmelere yapılan kısa süreli wet lease veya wet lease kiralamalarda kira müddeti boyunca\nyapılan uçuş faaliyetleri sırasında 2920 sayılı Kanun ve 4 numaralı Cumhurbaşkanlığı\nKararnamesi ile bu Kanun ve Kararnameye ilişkin yayımlanan mevzuat hükümlerinin\nuygulanmasından yerli işletmeler sorumludur."
+    },
+    {
+      "ref": "Madde 5(6)",
+      "parent_ref": "Madde 5",
+      "body": "(6) (Değişik: 25/06/2025-103408) Yerli işletmelerin yabancı işletmelere veya yerli\nişletmelerin yabancı işletmelerden yaptığı kısa süreli wet-lease veya wet-lease kiralama\noperasyonlarında yerli ve yabancı işletmeler, Ülkemiz kurum ve kuruluşları tarafından\nhavacılık kapsamında yayımlanmış her türlü mevzuat, düzenleme, yasak, kısıtlama ve\nnotamlara uymakla yükümlüdür."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "Kiralama operasyonları",
+      "body": "MADDE 6 - (1) İşletmelerin yapacakları kiralama operasyonları;\na) İki yerli işletme arasında kısa süreli Wet-Lease; Genel Müdürlükten kiralama izni\nalınmaksızın bu Talimatın Ek-1’inde yer alan gerekliliklerin sağlanması kaydıyla\ngerçekleştirilir.\nb) Yerli işletmelerin yabancı işletmelere kısa süreli Wet-Lease kiralama operasyonları;\nGenel Müdürlükten kiralama izni alınmaksızın bu Talimatın Ek-2’sinde yer alan gerekliliklerin\nsağlanması kaydıyla gerçekleştirilir.\nc) Yerli işletmelerin yabancı işletmelerden kısa süreli Wet-Lease kiralama\noperasyonları; Genel Müdürlükten kiralama izni alınmaksızın bu Talimatın Ek-3’ünde yer alan\ngerekliliklerin sağlanması kaydıyla gerçekleştirilir.\nç) İki yerli işletme arasında Wet-Lease kiralama operasyonu; Genel Müdürlükten\nkiralama izni alınmaksızın bu Talimatın Ek-4’ünde yer alan gerekliliklerin sağlanması kaydıyla\ngerçekleştirilir.\nd) Yerli işletmelerin yabancı işletmelere Wet-Lease kiralama operasyonları; Genel\nMüdürlüğe operasyon başlangıç tarihinden en az 15 gün önce bu Talimatın Ek-5’inde yer alan\ngereklilikleri karşılayacak şekilde, SHGM.UOD.51859319.FR.172 numaralı Taahhüt\n\nFormunun ilgili yönetici personel tarafından imzalanarak başvuru yapılması ve Genel\nMüdürlük tarafından uygun görülen süreyle onay alınması kaydıyla gerçekleştirilir.\nKiralamanın uzatılması durumunda Genel Müdürlüğe operasyon bitiş tarihinden en az 10 gün\nönce yeniden başvuru yapılır.\ne) Yerli işletmelerin yabancı işletmelerden Wet-Lease kiralama operasyonları; Genel\nMüdürlüğe operasyon başlangıç tarihinden en az 15 gün önce bu Talimatın Ek-6’sında yer alan\ngereklilikleri karşılayacak şekilde başvuru yapılarak onay alınmas kaydıyla gerçekleştirilir.\nGenel Müdürlük tarafından bir defada en fazla 8 (sekiz) ay süre ile onay verilir. Kiralamanın\nuzatılması durumunda Genel Müdürlüğe operasyon bitiş tarihinden en az 10 gün önce yeniden\nbaşvuru yapılır.\nf) Yerli işletmelerin yabancı işletmelere Dry-Lease kiralama operasyonları; Genel\nMüdürlük ve yabancı sivil havacılık otoritesi arasında Şikago Sözleşmesi 83 Bis maddesi\nkapsamında imzalanan yetki devri anlaşması ile gerçekleştirilir. Bu tür anlaşmalara ilişkin\ndetaylı açıklamalar bu Talimatın Ek-7’sinde yer almaktadır.\ng) Yerli işletmelerin yabancı işletmelerden Dry-Lease kiralama operasyonları; Genel\nMüdürlük ve yabancı sivil havacılık otoritesi arasında Şikago Sözleşmesi 83 Bis maddesi\nkapsamında imzalanan yetki devri anlaşması ile gerçekleştirilir. Bu tür anlaşmalara ilişkin\ndetaylı açıklamalar bu Talimatın Ek-8’inde yer almaktadır.\nğ) Yerli işletmelerin yabancı işletmelere Wet-Lease kiralama operasyonlarında yabancı\nişletmenin kabin ekibi üyelerinin görevlendirilebilmesine ilişkin gereklilikler, bu Talimatın 9\nuncu ve 10 uncu maddeleri ile UOD-2017/2 sayılı Genelge ile belirlenmiştir."
+    },
+    {
+      "ref": "Madde 6/A",
+      "heading": "Diğer Akit Devletler arasında yapılan 83 Bis yetki devri anlaşmalarının tanınması",
+      "body": "MADDE 6/A - (Ek: 11/09/2026-131859)"
+    },
+    {
+      "ref": "Madde 6/A(1)",
+      "parent_ref": "Madde 6/A",
+      "body": "(1) Şikago Sözleşmesinin 83 Bis maddesi kapsamında tescil devleti ile işletme devleti\narasında akdedilen ve Türkiye Cumhuriyeti’nin taraf olmadığı yetki devri anlaşmaları;\nanlaşmanın ICAO Konseyine tescil edilerek yayımlanmış olması veya anlaşmanın varlığı ve\nkapsamının anlaşmaya taraf Devletlerden biri tarafından Türkiye Cumhuriyeti yetkili\nmakamlarına doğrudan bildirilmiş olması halinde, anlaşma kapsamında devredilen görev ve\nişlevler tanınır."
+    },
+    {
+      "ref": "Madde 6/A(2)",
+      "parent_ref": "Madde 6/A",
+      "body": "(2) Bu maddenin birinci fıkrası kapsamındaki bir anlaşma ile Şikago Sözleşmesinin 12,\n30, 31 ve 32(a) maddelerinden kaynaklanan görev ve işlevlerin tescil devletinden işletme\ndevletine devredilmiş olması halinde; Şikago Sözleşmesinin 33 üncü maddesi ve ilgili\nEklerinde öngörülen asgari standartlara ilişkin hükümler saklı kalmak kaydıyla, işletme devleti\ntarafından düzenlenen veya geçerli kılınan uçuş ekibi lisansları, uçuşa elverişlilik sertifikaları\nve hava aracı radyo istasyonu lisansları, söz konusu yetki devrinin kapsamı ve süresi dâhilinde\ngeçerli kabul edilir."
+    },
+    {
+      "ref": "Madde 6/A(3)",
+      "parent_ref": "Madde 6/A",
+      "body": "(3) Bu madde kapsamında yapılacak tanıma, yetki devri anlaşmasında açıkça devredilen\ngörev ve işlevler ile anlaşma kapsamına alınan hava araçları ve anlaşmanın yürürlük süresiyle\nsınırlıdır. Yetki devri anlaşması kapsamında devredilmeyen görev ve işlevlere ilişkin tescil\ndevletinin sorumluluğu devam eder."
+    },
+    {
+      "ref": "Madde 6/A(4)",
+      "parent_ref": "Madde 6/A",
+      "body": "(4) Yetki devri anlaşmasının değiştirilmesi, sona ermesi veya hava aracının anlaşma\nkapsamından çıkarılması halinde, bu madde kapsamındaki tanıma, güncel yetki devri\nanlaşmasındaki sorumluluk dağılımına göre uygulanır."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "Kiralama anlaşmalarının sona ermesi",
+      "body": "MADDE 7 - (1) Yürürlüğe giren kiralama anlaşmaları;\n\na) İmzalanan anlaşma süresinin dolması ve yenilenmemesi,\nb) İmzalanan anlaşma süresinin dolmasından önce iki işletmenin karşılıklı olarak\nanlaşmayı feshetmesi veya taraflardan birinin anlaşma hükümleri gereğince anlaşmayı\nfeshetmesi,\nc) Yürürlükte bulunan mevzuat kapsamında Genel Müdürlük veya yabancı sivil\nhavacılık otoritesi tarafından kiralama onayının ya da uçuş izninin iptal edilmesi,\nç) İşletmelerden herhangi birinin uçuşlarının durdurulması, işletmelerden birinin\nişletme ruhsatının askıya alınması veya işletme ruhsatının iptal edilmesi,\nd) Yerli işletmeye hava aracını Wet-Lease kiraya veren yabancı işletmenin SAFA\nprogramı kapsamında kara listeye alınması,\ne) Yerli işletme tarafından yabancı işletmeye Dry-Lease kiralama operasyonunda\nyabancı işletmenin SAFA programı kapsamında kara listeye alınması,\nhallerinden herhangi birinin gerçekleşmesi ile sona erer.\n(2) Wet-Lease ve Dry-Lease kiralama operasyonlarının anlaşma tarihlerinden daha\nerken sona ermesi durumu yerli işletme tarafından ivedilikle yazılı olarak Genel Müdürlüğe\nbildirilir."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "Kiralama operasyonlarında yolcuların haberdar edilmesi",
+      "body": "MADDE 8 - (1) (Değişik: 25/06/2025-103408) Yerli işletmeler tarafından başka bir\nyerli işletmeden veya yabancı işletmeden Wet-Lease veya kısa süreli Wet-Lease olarak\nkiralanan hava araçları ile uçuş gerçekleştirilecek ise, yolcular hava aracına alınmadan önce fiili\nişletme hakkında bilgi verilmesi gereklidir. Bu konuda her türlü sorumluluk kiracıya aittir."
+    },
+    {
+      "ref": "Madde 9",
+      "heading": "Kiralama anlaşmaları kapsamında kabin ekibi temel eğitim sertifikasının tanınması",
+      "body": "Kiralama anlaşmaları kapsamında kabin ekibi temel eğitim sertifikasının tanınması"
+    },
+    {
+      "ref": "Madde 9(1)",
+      "parent_ref": "Madde 9",
+      "body": "(1) SHT-CC uyarınca, her bir kabin ekibi üyesinin, geçerli bir kabin ekibi\ntemel eğitim sertifikasına sahip olması gereklidir."
+    },
+    {
+      "ref": "Madde 9(2)",
+      "parent_ref": "Madde 9",
+      "body": "(2) (Değişik: 25/06/2025-103408) Yerli işletme, bu Talimatın Ek-5’i kapsamına giren\ndurumda görev alacak kiracı işletmeye mensup yabancı kabin ekibi üyeleri için\nsertifikalara/lisanslara esas olan aşağıdaki unsurların, Genel Müdürlük tarafından ilgili\nmevzuatlarca belirlenmiş asgari gerekliliklere eşdeğer olduğunu ispatlar:\na) Kabin ekibi temel eğitimini düzenleyen her iki ülke sivil havacılık kurallarının\nkarşılaştırılarak farklılıkların tespiti,\nb) Eğitmen yeterlilik standartları,\nc) Uygulamalı eğitim standartları,\nç) Eğitimin veriliş yöntemi (sınıf içi eğitim, uzaktan eğitim, sanal sınıf eğitimi),\nd) Eğitim programı ve müfredatı,\ne) Ölçme ve değerlendirme kriteri,"
+    },
+    {
+      "ref": "Madde 9(3)",
+      "parent_ref": "Madde 9",
+      "body": "(3) Kiracı işletmenin tabi olduğu Ülkenin Sivil Havacılık Otoritesince düzenlenmiş olan\nkabin ekibi sertifikalarının/lisanslarının geçerli olduğunu gösteren teyit mektubu Genel\nMüdürlüğe yapılacak başvuruda sunulur."
+    },
+    {
+      "ref": "Madde 9(4)",
+      "parent_ref": "Madde 9",
+      "body": "(4) Bu maddenin ikinci fıkrasındaki ispata kanıt teşkil edecek çalışma içerisinde,\nEmniyet Yönetim Sistemi kapsamında tehlike belirleme ve risk analizi çalışmalarını içeren\nemniyet risk değerlendirmesi yer alır. Bu değerlendirme; olası risklerin, ilişkili tehditlerin, köknedenlerin, sonuçların ve önleyici/iyileştirici kontrol ya da bariyerlerin belirlenmesi adımlarını\nihtiva eden balık kılçığı, bowtie gibi bir risk analizi yöntemi ile yapılır."
+    },
+    {
+      "ref": "Madde 9(5)",
+      "parent_ref": "Madde 9",
+      "body": "(5) (Değişik: 25/06/2025-103408) Genel Müdürlük, emniyet risk değerlendirmesi\nkapsamında yapacağı değerlendirme sonucunda, kiracı işletme mensubu yabancı kabin ekibi\nüyesine ait lisansı/sertifikayı tanımadan/kabul etmeden önce, ilgili kabin ekibi üyelerinin\ntamamen ya da kısmen temel eğitim programına tabi olmasını ve/veya yerli işletme veya Genel\nMüdürlük tarafından yapılacak sınav(lar)dan başarılı olmasını isteyebilir."
+    },
+    {
+      "ref": "Madde 10",
+      "heading": "Kiralama anlaşmaları kapsamında kabin ekibi üniforması düzenlemesi",
+      "body": "MADDE 10 - (1) Kiralama anlaşmaları kapsamında, kiraya veren işletmenin\nüniformasının giyilmesi esastır. Ancak, SHT-OPS Ek-3 ORO.CC.210(d) gerekliliğine istisna\nteşkil etmek üzere, aşağıdaki şartların sağlanması durumunda, kabin ekiplerinin mensubu\nolduğu işletmeye bakılmaksızın her iki işletmenin üniforması kullanılabilir:\na) Kiralama anlaşmasında, kabin ekibi üniforması konusunda açık bir hüküm bulunmalı,\nkabin ekibinin giyeceği üniforma açıkça tanımlanmalı ve tarafların karşılıklı mutabakatı\nsağlanmalıdır.\nb) Kiraya veren ve/veya kiracı işletmenin üniformasının kullanılması durumunda,\nemniyet ve hizmet standartlarının korunması sağlanmalı ve buna yönelik yapılacak tehlike\nbelirleme ve risk analizi kapsamında ilave tedbirler belirlenerek uygulamaya konulmalıdır.\nc) Operasyonel sorumluluk kiraya veren işletmede kalmaya devam eder ve bu\nsorumluluk, üniforma seçimi nedeniyle değişiklik göstermez."
+    },
+    {
+      "ref": "Madde 11",
+      "heading": "Denetleme",
+      "body": "Denetleme"
+    },
+    {
+      "ref": "Madde 11(1)",
+      "parent_ref": "Madde 11",
+      "body": "(1) Yerli işletmelerin yabancı işletmelere Wet- Lease kiralama\noperasyonlarında, operasyon süresine uygun olarak, yerli işletmenin Genel Müdürlük\ntarafından oluşturulan risk profiline bağlı olarak belirlenen denetim periyodu içerisinde,\noperasyon üssünde denetim gerçekleştirilir."
+    },
+    {
+      "ref": "Madde 11(2)",
+      "parent_ref": "Madde 11",
+      "body": "(2) Yerli işletmelerin yabancı işletmelerden Wet-Lease kiralama operasyonlarında,\nWet-Lease kiralama operasyonunun onaylanmasını müteakip yabancı işletme, operasyon\nsüresine uygun olarak gerek görülürse Genel Müdürlük tarafından denetlenir."
+    },
+    {
+      "ref": "Madde 11(3)",
+      "parent_ref": "Madde 11",
+      "body": "(3) Yerli işletmelerin yabancı işletmelere Dry-Lease kiralama operasyonlarında, Genel\nMüdürlük tarafından onay işlemlerinden önce yabancı işletmeye ana üssünde denetim\ngerçekleştirilir ve Şikago Sözleşmesi 83 Bis kapsamında imzalanacak yetki devri anlaşmasına\nuygun olarak denetimler tekrarlanır."
+    },
+    {
+      "ref": "Madde 11(4)",
+      "parent_ref": "Madde 11",
+      "body": "(4) Yerli işletmelerin yabancı işletmelerden Dry-Lease kiralama operasyonlarında,\nGenel Müdürlük tarafından onay işlemlerinden önce, yabancı işletmeye ana üssünde\nkiralanacak hava aracına yönelik denetim gerçekleştirilir ve Şikago Sözleşmesi 83 Bis\nkapsamında imzalanacak yetki devri anlaşmasına uygun olarak denetimler tekrarlanır."
+    },
+    {
+      "ref": "Madde 11(5)",
+      "parent_ref": "Madde 11",
+      "body": "(5) (Ek: 11/09/2026-131859) Türkiye Cumhuriyetinin taraf olmadığı ancak Şikago\nSözleşmesinin 83 Bis maddesi kapsamında diğer Akit Devletler arasında akdedilen yetki devri\nanlaşmasına tabi hava araçlarına yönelik denetimlerde; anlaşmanın varlığı ve yürürlük durumu,\nhava aracının anlaşma kapsamında olup olmadığı, devredilen görev ve işlevler ile bu görev ve\nişlevlerden sorumlu Devlet, ICAO tarafından yayımlanan kayıtlar ve/veya hava aracında\nbulundurulan yetki devri anlaşmasının veya anlaşma özetinin İngilizce onaylı gerçek kopyası\nüzerinden doğrulanır."
+    },
+    {
+      "ref": "Madde 12",
+      "heading": "İdari yaptırımlar",
+      "body": "MADDE 12 - (1) (Değişik: 25/06/2025-103408) Bu Talimatta belirtilen kurallara\nuymayanların veya yapılacak denetleme sonucunda uygunsuzluk tespit edilen işletmelerin,\nuygunsuzlukları belirtilen sürelerde gidermedikleri durumda 2920 sayılı Kanunun 27 nci ve 30\nuncu maddeleri gereği mevcut wet-lease veya dry-lease kiralama onayları iptal edilir.\n(2) Bu Talimat kapsamında kiralama operasyonu yapan işletmelerin 2920 sayılı\nKanunun 141 inci maddesinde düzenlenen hususlara aykırı iş veya işlem yapması halinde, cezai\nyaptırımların uygulanması için gerekli işlemler yapılır.\n(3) Bu Talimat hükümlerine aykırı iş veya işlem yapanlara 2920 sayılı Kanunun 143\nüncü maddesi ve SHY-İPC Yönetmeliğine göre idari para cezası yaptırımı uygulanır."
+    },
+    {
+      "ref": "Madde 13",
+      "heading": "Geçiş süreci",
+      "body": "MADDE 13 - (1) Bu Talimatın yayımlanmasından önce Genel Müdürlük tarafından\nonaylanan kiralama anlaşmaları kira müddetinin sonuna kadar geçerlidir.\n(2) Bu Talimatın yürürlüğe girdiği tarihten önce Genel Müdürlüğe başvuru yapan\nişletmeler talep etmeleri halinde, ilgili başvurularına yürürlükten kaldırılan Talimat\nhükümlerine göre işlem yapılır.\n(3) Bu Talimatın yürürlüğe girdiği tarihten önce kira sözleşmesi yapmış olanların kira\nmüddetinin bitimini müteakip yenileme işlemleri bu Talimat hükümlerine göre yapılır.\n(4) (Mülga: 25/06/2025-103408)"
+    },
+    {
+      "ref": "Madde 14",
+      "heading": "Yürürlükten kaldırılan mevzuat",
+      "body": "MADDE 14 - (1) 05/06/2013 tarihinde yürürlüğe giren Hava Aracı Kiralama Usul ve\nEsasları Talimatı yürürlükten kaldırılmıştır."
+    },
+    {
+      "ref": "Madde 15",
+      "heading": "Yürürlük",
+      "body": "MADDE 15 - (1) Bu Talimat yayımı tarihinde yürürlüğe girer."
+    },
+    {
+      "ref": "Madde 16",
+      "heading": "Yürütme",
+      "body": "MADDE 16 -(1) Bu Talimat hükümlerini Genel Müdür yürütür."
+    },
+    {
+      "ref": "Ek-1",
+      "heading": "İki Yerli İşletme Arasında Kısa Süreli Wet-Lease Kiralama Operasyonu",
+      "body": "İki Yerli İşletme Arasında Kısa Süreli Wet-Lease Kiralama Operasyonu"
+    },
+    {
+      "ref": "Ek-1(1)",
+      "parent_ref": "Ek-1",
+      "body": "1) Bu tür kiralamaların yapılabilmesi için, aşağıda belirtilen koşulların sağlanmış olması\ngereklidir. Bu koşulların sağlanması yerli işletmelerin sorumluluğundadır:\na) Her iki işletmeye ait işletme ruhsatının geçerli olması gereklidir.\nb) Operasyon sırasında kullanılacak olan hava aracının uçuşa elverişli durumda olması\ngereklidir.\nc) İşletmelerin kira müddeti boyunca yapılan uçuş faaliyetleri sırasında 2920 sayılı\nKanun ve 4 numaralı Cumhurbaşkanlığı Kararnamesi ile bu Kanun ve Kararnameye ilişkin\nyayımlanan mevzuat hükümlerine uymaları zorunludur.\nç) Finansal kiralama yolu ile yurda ithal edilerek Türk Sivil Hava Aracı Siciline kayıtlı\nbulunan hava aracının bir diğer işletmeye kiralanabilmesi için finansal kiralama anlaşmalarında\nhava aracının maliki tarafından kiralamaya müsaade edildiğinin belirtilmiş olması gereklidir.\nFinansal kiralama anlaşmalarında bu hususa ilişkin bir ifade yer almıyor ise, hava aracının\nmalikinden müsaade yazısı alınması gereklidir.\nd) İki yerli işletme arasındaki kısa süreli Wet-Lease anlaşmasının; uçulacak parkurları,\noperasyon tarihlerini, kiralanacak hava aracını, sürekli uçuşa elverişlilik, uçuş operasyon ve\nsigorta sorumluluklarının iki işletme arasında hangi şekilde dağıldığını kapsaması gereklidir.\ne) (Değişik: 25/06/2025-103408) Türkiye AIP’si gereği, Genel Müdürlüğe önceden\nsunulacak olan geçerli sigorta poliçelerinin her iki işletmeyi kapsaması ve anılan kiralama\noperasyonunda da geçerli olacağına dair açıklamanın sigorta poliçelerinde yer alması\ngereklidir.\nf) (Değişik: 25/06/2025-103408) Kısa süreli Wet-Lease operasyonu süresince ilgili tüm\nbelgelerin doğru, geçerli ve güncel olmasından; işletmelerin Genel Müdürlükten yetkilendirilen\nyetkili/yönetici personeli ve Sorumlu Müdürleri sorumludur."
+    },
+    {
+      "ref": "Ek-1(2)",
+      "parent_ref": "Ek-1",
+      "body": "2) İki yerli işletme arasında gerçekleştirilen kısa süreli Wet-Lease kiralama\noperasyonları;\na) Genel Müdürlükten onay alınmaksızın yürürlüğe girer. Başvuru sahibinin talebi\nüzerine, yabancı Ülkelere verilmek üzere, Genel Müdürlük tarafından İngilizce bir uygunluk\nyazısı hazırlanabilir.\nb) Her iki işletme tarafından her takvim ayının 10’una kadar bir önceki takvim ayı\niçerisinde gerçekleştirilen bu kiralama operasyonları hakkında Ek-9’da yer alan tablo\ndoldurularak Genel Müdürlüğe sunulmalı ve ayrıca uodops@shgm.gov.tr adresine e- posta\nolarak gönderilmelidir."
+    },
+    {
+      "ref": "Ek-2",
+      "heading": "Yerli İşletmelerin Yabancı İşletmelere Kısa Süreli Wet-Lease Kiralama Operasyonu",
+      "body": "Yerli İşletmelerin Yabancı İşletmelere Kısa Süreli Wet-Lease Kiralama Operasyonu"
+    },
+    {
+      "ref": "Ek-2(1)",
+      "parent_ref": "Ek-2",
+      "body": "1) Bu tür kiralamaların yapılabilmesi için, aşağıda belirtilen koşulların sağlanması\ngereklidir. Bu koşulların sağlanması işletmelerin sorumluluğundadır:\na) Her iki işletmeye ait işletme ruhsatının geçerli olması ve yabancı işletmenin ICAO\nüyesi bir devletin sivil havacılık otoritesi tarafından ruhsatlandırılmış olması gereklidir.\nb) Operasyon sırasında kullanılacak olan hava aracının operasyon boyunca uçuşa\nelverişli durumda olması gereklidir.\nc) Finansal kiralama yolu ile yurda ithal edilerek Türk Sivil Hava Aracı Siciline kayıtlı\nbulunan hava aracının bir diğer işletmeye kiralanabilmesi için finansal kiralama anlaşmasında\nhava aracının maliki tarafından kiralamaya müsaade edildiğinin belirtilmiş olması gereklidir.\nFinansal kiralama anlaşmasında bu hususa ilişkin bir ifade yer almıyor ise, hava aracının\nmalikinden müsaade yazısı alınması gereklidir.\nç) 2920 sayılı Kanun ve 4 numaralı Cumhurbaşkanlığı Kararnamesi ile bu Kanun ve\nKararname kapsamında yayınlanmış olan sivil havacılık mevzuatı kapsamında yerli işletmenin\nsorumluluklarını eksiksiz olarak yerine getirmesi gereklidir.\nd) İki işletme arasında kısa süreli Wet-Lease kiralama anlaşmasının uçulacak parkurları,\noperasyon tarihlerini, kiralanacak hava aracını, sürekli uçuşa elverişlilik, uçuş operasyon ve\nsigorta sorumluluklarının iki işletme arasında hangi şekilde dağıldığını kapsaması gereklidir.\ne) (Değişik: 25/06/2025-103408) Her iki işletmeye ait sigorta poliçelerinin, yapılacak\nolan kısa süreli Wet-Lease operasyonu kapsamında imzalanmış kiralama anlaşmasında\nbelirtilen sigorta sorumluluklarına uygun olarak düzenlenmiş olması ve anılan kiralama\noperasyonunda da geçerli olacağına dair açıklamaların sigorta poliçelerinde yer alması\ngereklidir.\nf) Kısa süreli Wet-Lease operasyonu süresince ilgili tüm belgelerin doğru, geçerli ve\ngüncel olmasından; işletmelerin ilgili personeli, temsil-gözetim şirketleri personeli, işletmelerin\nSorumlu Müdürleri sorumludur."
+    },
+    {
+      "ref": "Ek-2(2)",
+      "parent_ref": "Ek-2",
+      "body": "2) Yerli işletmelerin yabancı işletmelere kısa süreli Wet-Lease kiralama operasyonları;\na) Genel Müdürlükten onay alınmaksızın yürürlüğe girer. Başvuru sahibinin talebi\nüzerine, yabancı Ülkelere verilmek üzere, Genel Müdürlük tarafından İngilizce bir uygunluk\nyazısı hazırlanabilir.\nb) Yerli işletme tarafından her takvim ayının 10’una kadar bir önceki takvim ayı\niçerisinde gerçekleştirilen bu kiralama operasyonları hakkında Ek-9’da yer alan tablo\ndoldurularak Genel Müdürlüğe sunulmalı ve ayrıca uodops@shgm.gov.tr adresine e-posta\nolarak gönderilmelidir.\nc) (Değişik: 25/06/2025-103408) Bir yerli işletme tarafından aynı yabancı işletmeye\nkısa süreli Wet-Lease kiralama operasyonu yapılabilir. 72 saatten fazla yapılması durumunda\nbu kiralama Wet-Lease kiralama operasyonu olarak kabul edilerek, bu Talimatın 6 ncı\nmaddesinin birinci fıkrasının (d) bendinde ve bu Talimatın Ek-5’inde belirlenen şartlara uygun\nolarak başvuru yapılarak Genel Müdürlükten onay alınması gerekir."
+    },
+    {
+      "ref": "Ek-3",
+      "heading": "Yerli İşletmelerin Yabancı İşletmelerden Kısa Süreli Wet Lease Kiralama Operasyonu",
+      "body": "Yerli İşletmelerin Yabancı İşletmelerden Kısa Süreli Wet Lease Kiralama Operasyonu"
+    },
+    {
+      "ref": "Ek-3(1)",
+      "parent_ref": "Ek-3",
+      "body": "1) Bu tür kiralamaların yapılabilmesi için, aşağıda belirtilen koşulların sağlanması\ngereklidir. Bu koşulların sağlanması işletmelerin sorumluluğundadır:\na) Daha önceden izinlendirilmiş bir uçuş için yabancı işletmelerin filolarında bulunan\nhava araçları ile kısa süreli Wet-Lease kiralama yapılabilir.\nb) Kiraya veren yabancı işletmenin, ICAO üyesi bir ülke tarafından ruhsatlandırılmış ve\ngeçerli bir işletme ruhsatına sahip olması gereklidir.\nc) Son 12 aylık SAFA bulgu ortalamasının 1,20’den az olması ve\n(1) IATA IOSA belgesine veya\n(2) EASA üyesi ülke tarafından verilmiş işletme ruhsatına sahip olması veya\n(3) EASA TCO yetki belgesine sahip olması veya\n(4) İşletmeyi ruhsatlandıran ülke otoritesinin efektif uygulama puanının % 70 ve\nüzerinde olması,\ngereklidir. Hava taksi işletmeleri için SAFA bulgu ortalaması gerekliliği ile (1), (2), (3)\nve (4)’te listelenen şartlar aranmaz.\nç) Kiralanacak hava aracının Şikago Sözleşmesi Ek 16 1. Cilt standartlarını sağlayan\ngürültü sertifikasına sahip olması gereklidir.\nd) Kiralanması planlanan hava aracının, FAR 22, 23, 25, 27, 29 veya EASA CS-22, 23,\n25, 27, 29 sertifikasyon şartnameleri kapsamında sertifikalandırılmış ve Şikago Sözleşmesi Ek\n8 gerekliliklerine göre geçerli ve standart uçuşa elverişlilik sertifikasına sahip olması gereklidir.\ne) (Değişik: 25/06/2025-103408) İki işletme arasında kısa süreli Wet-Lease\nanlaşmasının; uçulacak parkurları, operasyon tarihlerini, kiralanacak hava aracını, sürekli uçuşa\nelverişlilik, uçuş operasyon ve sigorta sorumluluklarının iki işletme arasında hangi şekilde\ndağıldığını kapsaması gereklidir. Her iki işletmeye ait sigorta poliçelerinin yapılacak olan kısa\nsüreli Wet-Lease operasyonu kapsamında imzalanmış kiralama anlaşmasında belirtilen sigorta\nsorumluluklarına uygun olarak düzenlenmiş olması ve anılan kiralama operasyonunda da\ngeçerli olacağına dair açıklamaların sigorta poliçelerinde yer alması gereklidir.\nf) Kısa süreli Wet-Lease operasyonu süresince ilgili tüm belgelerin doğru, geçerli ve\ngüncel olmasından; işletmelerin ilgili personeli, temsil-gözetim şirketleri personeli, işletmelerin\nSorumlu Müdürleri sorumludur."
+    },
+    {
+      "ref": "Ek-3(2)",
+      "parent_ref": "Ek-3",
+      "body": "2) Yerli işletmelerin yabancı işletmelerden kısa süreli Wet-Lease kiralama\noperasyonları;\na) Genel Müdürlükten onay alınmaksızın yürürlüğe girer. Başvuru sahibinin talebi\nüzerine, yabancı Ülkelere verilmek üzere, Genel Müdürlük tarafından İngilizce bir uygunluk\nyazısı hazırlanabilir.\nb) Yerli işletme tarafından her takvim ayının 10’una kadar bir önceki takvim ayı\niçerisinde gerçekleştirilen bu kiralama operasyonları hakkında Ek-9’da yer alan tablo\ndoldurularak Genel Müdürlüğe sunulmalı ve ayrıca uodops@shgm.gov.tr adresine e-posta\nolarak gönderilmelidir.\nc) (Değişik: 25/06/2025-103408) Bir yerli işletme tarafından aynı yabancı işletmeye\nkısa süreli Wet-Lease kiralama operasyonu yapılabilir. 72 saatten fazla yapılması durumunda\nbu kiralama Wet-Lease kiralama operasyonu olarak kabul edilerek, bu Talimatın 6 ncı\nmaddesinin birinci fıkrasının (e) maddesinde ve bu Talimatın Ek-6’sında belirlenen yerli\nişletmelerin yabancı işletmelerden Wet-Lease kiralama şartlarına uygun olarak başvuru\nyapılarak Genel Müdürlükten onay alınması gerekir."
+    },
+    {
+      "ref": "Ek-4",
+      "heading": "İki Yerli İşletme Arasında Gerçekleştirilecek Wet-Lease Kiralama Operasyonu",
+      "body": "İki Yerli İşletme Arasında Gerçekleştirilecek Wet-Lease Kiralama Operasyonu"
+    },
+    {
+      "ref": "Ek-4(1)",
+      "parent_ref": "Ek-4",
+      "body": "1) Bu tür kiralamaların yapılabilmesi için, aşağıda belirtilen koşulların sağlanması\ngereklidir. Bu koşulların sağlanması işletmelerin sorumluluğundadır:\na) Her iki işletmeye ait işletme ruhsatının geçerli olması gereklidir.\nb) Operasyon sırasında kullanılacak olan hava aracının uçuşa elverişli durumda olması\ngereklidir.\nc) Yerli işletmelerin kendi aralarında yapılan Wet-Lease kiralamasında kira müddeti\nboyunca yapılan uçuş faaliyetleri sırasında 2920 sayılı Kanun ve 4 numaralı Cumhurbaşkanlığı\nKararnamesi ile bu Kanun ve Kararnameye ilişkin yayımlanan mevzuat hükümlerinin\nuygulanmasından işletmeler sorumludur.\nç) Finansal kiralama yolu ile yurda ithal edilerek Türk Sivil Hava Aracı Siciline kayıtlı\nbulunan hava aracının bir diğer işletmeye kiralanabilmesi için finansal kiralama anlaşmasında\nhava aracının maliki tarafından kiralamaya müsaade edildiğinin belirtilmiş olması gereklidir.\nFinansal kiralama anlaşmasında bu hususa ilişkin bir ifade yer almıyor ise, hava aracının\nmalikinden müsaade yazısı alınması gereklidir.\nd) İki yerli işletme arasında wet-lease anlaşmasının; operasyon üssünü, operasyon\ntarihlerini, kiralanacak hava aracını, sürekli uçuşa elverişlilik, uçuş operasyon ve sigorta\nsorumluluklarının iki işletme arasında hangi şekilde dağıldığını kapsaması gereklidir.\ne) (Değişik: 25/06/2025-103408) Türkiye AIP’si gereği, Genel Müdürlüğe önceden\nsunulacak olan geçerli sigorta poliçelerinin her iki işletmeyi kapsaması ve anılan kiralama\noperasyonunda da geçerli olacağına dair açıklamaların bu sigorta poliçelerinde yer alması\ngereklidir.\nf) (Değişik: 25/06/2025-103408) Wet-Lease başvurularında işletmeler tarafından\ngönderilen tüm belgelerin doğru, geçerli ve güncel olmasından; işletmelerin Genel\nMüdürlükten yetkilendirilen yetkili/yönetici personeli ve Sorumlu Müdürleri sorumludur."
+    },
+    {
+      "ref": "Ek-4(2)",
+      "parent_ref": "Ek-4",
+      "body": "2) İki yerli işletme arasında Wet-Lease kiralama operasyonları;\na) Genel Müdürlükten onay alınmaksızın yürürlüğe girer. Başvuru sahibinin talebi\nüzerine, yabancı Ülkelere verilmek üzere, Genel Müdürlük tarafından İngilizce bir uygunluk\nyazısı hazırlanabilir.\nb) Yerli işletme tarafından her takvim ayının 10’una kadar bir önceki takvim ayı\niçerisinde gerçekleştirilen bu kiralama operasyonları hakkında bu Talimatın Ek-9’unda yer alan\ntablo doldurularak Genel Müdürlüğe sunulmalı ve ayrıca uodops@shgm.gov.tr adresine e-posta\nolarak gönderilmelidir."
+    },
+    {
+      "ref": "Ek-5",
+      "heading": "Yerli İşletmelerin Yabancı İşletmelere Wet-Lease Kiralama Operasyonu",
+      "body": "Yerli İşletmelerin Yabancı İşletmelere Wet-Lease Kiralama Operasyonu"
+    },
+    {
+      "ref": "Ek-5(1)",
+      "parent_ref": "Ek-5",
+      "body": "1) Bu tür kiralamaların yapılabilmesi için, aşağıda belirtilen koşulların sağlanması\ngereklidir. Bu koşulların sağlanması işletmelerin sorumluluğundadır.\na) Her iki işletmeye ait işletme ruhsatının geçerli olması ve yabancı işletmenin ICAO\nüyesi bir devletin sivil havacılık otoritesi tarafından ruhsatlandırılmış olması gereklidir.\nb) Operasyon sırasında kullanılacak olan hava aracının uçuşa elverişli durumda olması\ngereklidir.\nc) Finansal kiralama yolu ile yurda ithal edilerek Türk Sivil Hava Aracı Siciline kayıtlı\nbulunan hava aracının bir diğer işletmeye kiralanabilmesi için finansal kiralama anlaşmasında\nhava aracının maliki tarafından kiralamaya müsaade edildiğinin belirtilmiş olması gereklidir.\nFinansal kiralama anlaşmasında bu hususa ilişkin bir ifade yer almıyor ise, hava aracının\nmalikinden müsaade yazısı alınması gereklidir.\nç) Yerli işletmeler tarafından yabancı işletmelere Wet-Lease kiralamalarında kira\nmüddeti boyunca yapılan uçuş faaliyetleri sırasında 2920 sayılı Kanun ve 4 numaralı\nCumhurbaşkanlığı Kararnamesi ile bu Kanun ve Kararnameye ilişkin yayımlanan mevzuat\nhükümlerinin uygulanmasından yerli işletmeler sorumludur. Bununla birlikte, ulusal\ngerekliliklerin karşılanması koşuluyla, yabancı işletme sivil havacılık otoritesi talebi\ndoğrultusunda yabancı işletme sivil havacılık otoritesi mevzuatı da kullanılabilir.\nd) İki işletme arasında Wet-Lease anlaşmasının operasyon üssünü, operasyon\ntarihlerini, kiralanacak hava aracını, sürekli uçuşa elverişlilik, uçuş operasyon ve sigorta\nsorumluluklarının iki işletme arasında hangi şekilde dağıldığını kapsaması gereklidir.\ne) (Değişik: 25/06/2025-103408) Her iki işletmeye ait sigorta poliçelerinin yapılacak\nolan Wet-Lease operasyonu kapsamında imzalanmış kiralama anlaşmasında belirtilen sigorta\nsorumluluklarına uygun olarak düzenlenmiş olması ve anılan kiralama operasyonunda da\ngeçerli olacağına dair açıklamaların sigorta poliçelerinde yer alması gereklidir.\nf) Operasyon üssüne ve uçuş yapılacak meydanlara ilişkin, görev yapacak ekip için tüm\nfiziksel koşullar ile eğitim gerekliliklerinin sağlanması gereklidir.\ng) (Değişik: 25/06/2025-103408) Wet Lease kiralama süresi boyunca, her türlü sürekli\nuçuşa elverişlilik faaliyetlerinin SHY-CA’ya uygun gerçekleştirilmesi gereklidir.\nğ) Wet-Lease kiralama başvurularında işletmeler tarafından gönderilen tüm belgelerin\ndoğru, geçerli ve güncel olmasından; işletmelerin ilgili personeli, temsil-gözetim şirketleri\npersoneli, işletmelerin Sorumlu Müdürleri sorumludur."
+    },
+    {
+      "ref": "Ek-5(2)",
+      "parent_ref": "Ek-5",
+      "body": "2) Operasyon bitişi veya iptaline ilişkin bilgilendirme, zaman kaybedilmeden Genel\nMüdürlüğe yapılmalıdır."
+    },
+    {
+      "ref": "Ek-6",
+      "heading": "Yerli İşletmelerin Yabancı İşletmelerden Wet-Lease Kiralama Operasyonu",
+      "body": "Yerli İşletmelerin Yabancı İşletmelerden Wet-Lease Kiralama Operasyonu"
+    },
+    {
+      "ref": "Ek-6(1)",
+      "parent_ref": "Ek-6",
+      "body": "1) Bu tür kiralamaların yapılabilmesi ve Genel Müdürlük tarafından onaylanabilmesi\niçin, aşağıda belirtilen koşulların sağlanması gereklidir. Bu koşulların sağlanması işletmelerin\nsorumluluğundadır.\na) Yerli ve yabancı işletmeye ait işletme ruhsatlarının geçerli olması gereklidir.\nb) Kiraya veren yabancı işletmenin, ICAO üyesi bir ülke tarafından ruhsatlandırılmış ve\ngeçerli bir işletme ruhsatına sahip olması gereklidir.\nc) Son 12 aylık SAFA bulgu ortalamasının 1,20’den az olması ve\n(1) IATA IOSA belgesine veya\n(2) EASA üyesi ülke tarafından verilmiş işletme ruhsatına sahip olması veya\n(3) EASA TCO yetki belgesine sahip olması veya\n(4) İşletmeyi ruhsatlandıran ülke otoritesinin efektif uygulama puanının % 70 ve\nüzerinde olması\ngereklidir. Hava taksi işletmeleri için SAFA bulgu ortalaması gerekliliği ile (1), (2), (3)\nve (4)’te listelenen şartlar aranmaz.\nç) (Ek: 25/06/2025-103408) Kiralanacak hava aracının, FAR 22, 23, 25, 27, 29 veya\nEASA CS-22, 23, 25, 27, 29 sertifikasyon şartnameleri kapsamında sertifikalandırılmış olması\nve Şikago Sözleşmesi Ek 8 gerekliliklerine göre geçerli ve standart uçuşa elverişlilik\nsertifikasına sahip olması gereklidir.\nd) Kiralanacak hava aracının Şikago Sözleşmesi Ek 16 1. Cilt standartlarını sağlayan\ngürültü sertifikasına sahip olması gereklidir.\ne) (25/06/2025-103408) Kiralanacak hava aracının bakımları ve bakım yönetimi, tescil\nülkesi otoritesi tarafından kabul edilen onaylı kuruluşlar tarafından yapılacaktır.\nf) Yerli işletmelerin yabancı işletmelerden Wet-Lease operasyonları, Genel Müdürlük\nonay tarihinden itibaren en fazla 8 ayı kapsayacak şekilde onaylanır.\ng) (Değişik: 25/06/2025-103408) Hava aracını kiraya veren yabancı işletmenin asgari 1\nyıl işletme ruhsatı sahibi olması gereklidir. Asgari bir yıl işletme ruhsatı sahibi olunması\ngerekliliğini karşılayamayan işletmelere, yerli işletmenin talebi üzerine yabancı işletmenin ana\nüssünde Genel Müdürlük tarafından operasyon ve sürekli uçuşa elverişlilik konularında\ndenetim gerçekleştirilerek, denetim sonucuna göre başvurunun uygunluğu değerlendirilir.\nğ) Yerli işletmeler, yabancı işletmelerin üçüncü bir taraftan Wet-Lease ile kiraladığı bir\nhava aracını kiralayamaz.\nh) İşletmeler, filolarında bulunan hava aracı sayısının;\n(1) 20 ve daha az olması durumunda, filosunda bulunan hava aracı sayısı kadar,\n(2) (Değişik: 25/06/2025-103408) 20’den fazla olması durumunda, 21 adete veya\nfilosunda bulunan hava aracı sayısının %50’sine kadar, hava aracını Wet-lease olarak\nkiralayabilir.\nı) Genel Müdürlük gerekliliklerine göre uçağı kiraya veren yabancı işletmenin emniyet,\ngüvenlik ve kiralama anlaşmasındaki sorumluluklarının yerli işletme tarafından denetlenmesi\nve denetleme raporunun Genel Müdürlüğe sunulması gereklidir. Bu kapsamda yapılan\ndenetlemeler 12 ay geçerlidir.\ni) Hava aracını kiraya veren yabancı işletme; işletme ruhsatında belirtilen tüm işlev ve\nsorumluluklarının devam etmesi kaydıyla, hava aracının işleticisi olarak kalacaktır. Hava\naracını kiraya veren yabancı işletme;\n(1) Hava aracının operasyonu,\n(2) Uçuş ve kabin ekibinin eğitimi ve yeterliliği,\n\n(3) Operasyonel kontrol,\n(4) Dispeç ve uçuşun takibi,\n(5) Ekip üyelerinin uçuşlara planlanması,\n(6) (Değişik: 25/06/2025-103408) Hava aracının bakımı ve bakım yönetimini kapsayan\nsürekli uçuşa elverişliliği ve benzeri tüm konularda sorumludur. Yerli işletme, sadece ticari\nsorumluluğu alır. Bu hükmün kiralama anlaşmasında açıkça belirtilmesi gereklidir.\nj) Şikago Sözleşmesi Ek 6 gereği, hava aracını kiraya veren yabancı işletmenin\noperasyonel prosedürlerinin, uygun olduğu durumlarda, aşağıdaki onayları ele aldığından yerli\nişletme tarafından emin olunur:\n(1) Asgari uçuş irtifalarını belirleme yöntemi;\n(2) Havaalanı asgari operasyon limitlerini belirleme yöntemi;\n(3) Uçuş süresi, uçuş görev süreleri ve dinlenme süreleri;\n(4) ETOPS;\n(5) Hava aracına özgü asgari teçhizat listesi (MEL);\n(6) Performansa dayalı seyrüsefer operasyonları;\n(7) RVSM operasyonları;\n(8) Elektronik seyrüsefer veri yönetimi için prosedürler;\n(9) Tehlikeli maddeleri taşınmasına yönelik eğitim;\n(10) Sorumlu kaptan pilotun, alan, rota ve havaalanı yeterlilikleri; ve\n(11) Uçuş simülasyonu eğitim cihazlarının kullanımı.\nk) Kiracının söz konusu hava aracını üçüncü şahıslara alt-kiralama yoluyla tahsis\netmesine müsaade edilmez.\nl) İki işletme arasında Wet-Lease anlaşmasının; operasyon üssünü, operasyon\ntarihlerini, kiralanacak hava aracını, sürekli uçuşa elverişlilik, uçuş operasyon ve sigorta\nsorumluluklarının iki işletme arasında hangi şekilde dağıldığını kapsaması gereklidir.\nm) Yerli işletmelerin yabancı işletmelerden Wet-Lease kiralama anlaşmasında,\nanlaşmanın Genel Müdürlük ve yabancı işletme sivil havacılık otoritesi tarafından onaylanması\nsonucu yürürlüğe gireceğini belirten hüküm bulunması gereklidir.\nn) Yabancı işletme sivil havacılık otoritesinden Genel Müdürlüğe hitaben imzalanan\nanlaşma kapsamında yapılacak olan tüm operasyon sorumluluğunun yabancı işletmede olacağı\nve bu süre içerisinde yabancı işletmenin sürekli uçuşa elverişlilik ve operasyonel gözetiminin\nkendileri tarafından ICAO kurallarına uygun olarak yapılacağını gösteren yazının Genel\nMüdürlüğe sunulması gereklidir.\no) (Değişik: 25/06/2025-103408) Her iki işletmeye ait sigorta poliçelerinin yapılacak\nolan Wet-Lease operasyonu kapsamında imzalanmış kiralama anlaşmasında belirtilen sigorta\nsorumluluklarına uygun olarak düzenlenmiş olması ve anılan kiralama operasyonunda da\ngeçerli olacağına dair açıklamaların sigorta sertifikalarında yer alması gereklidir.\nö) Yabancı işletme sivil havacılık otoritesi tarafından tanzim edilen tüm belgelerin\nİngilizce olması veya orijinal dilinde ise yeminli tercüme bürosu tarafından yapılmış Türkçe\nveya İngilizce çevirisinin ibrazı gereklidir.\np) Wet lease operasyonlarında SAFA gerekliliğini karşılayamayan işletmeler için,\nyabancı işletmenin ana üssünde Genel Müdürlük tarafından operasyon ve/veya sürekli uçuşa\nelverişlilik konularında denetim gerçekleştirilerek, denetim sonucuna göre başvurunun\nuygunluğu değerlendirilir."
+    },
+    {
+      "ref": "Ek-6(2)",
+      "parent_ref": "Ek-6",
+      "body": "2) Operasyon bitişi veya iptaline ilişkin bilgilendirme, zaman kaybedilmeden Genel\nMüdürlüğe yapılmalıdır."
+    },
+    {
+      "ref": "Ek-6(3)",
+      "parent_ref": "Ek-6",
+      "body": "3) 2920 sayılı Türk Sivil Havacılık Kanunu’nun 31’inci maddesine istinaden, yabancı\nbir işletmeden Wet-Lease olarak kiralanan koltuk kapasitesi 100 (yüz) ve üzeri olan uçaklarla\nveya sadece yük taşımacılığı yapmak amacıyla düzenlenmiş uçaklarla aşağıdaki koşulların\nsağlanması kaydıyla, Türkiye Cumhuriyeti ülkesi içinde, Genel Müdürlük tarafından\nruhsatlandırılmış işletmeler tarafından iki nokta arasında ticari amaçla yolcu, posta ve yük\ntaşımacılığı yapılabilir:\na) Kiralamanın öncelikle yerli işletmelerden yapılması esastır. Aksi durumda; kiracı,\nihtiyaç duyduğu hava aracının yerli işletme kaynaklarından temininin mümkün veya makul\nolmadığını gösterir kanıt, kayıt ve/veya raporları Genel Müdürlüğe ibraz etmekle yükümlüdür.\nb) (Değişik: 25/06/2025-103408) Kiralama operasyonunda kullanılacak hava aracında\ngörev yapmak üzere, SHT-OPS Ek-3 ORO.CC.100 gereği belirlenmiş asgari sayıdaki kabin\nekibi üyelerinin çoğunluğunun ve kabin amirinin Türkiye Cumhuriyeti vatandaşı olması\ngereklidir. 5901 sayılı Kanunun 28 nci maddesi kapsamında Mavi Kart sahibi kişilerde, T.C.\nvatandaşı olma şartı aranmaz."
+    },
+    {
+      "ref": "Ek-7",
+      "heading": "Yerli İşletmelerin Yabancı İşletmelere Dry-Lease Kiralama Operasyonu",
+      "body": "Yerli İşletmelerin Yabancı İşletmelere Dry-Lease Kiralama Operasyonu"
+    },
+    {
+      "ref": "Ek-7(1)",
+      "parent_ref": "Ek-7",
+      "body": "1) Yerli işletmeler bu Ek’te yer alan koşulların sağlanması ve Genel Müdürlükten ön\nonay alınması sonucu ICAO üyesi bir devletin sivil havacılık otoritesi tarafından\nruhsatlandırılmış yabancı bir işletmeye ticari hava taşımacılığında kullanılmak üzere\nmülkiyetinde bulunan bir hava aracını Dry-Lease olarak kiralanmasına yönelik anlaşma\nimzalayabilir. Operasyon başlama tarihinden asgari 90 gün önce Genel Müdürlüğe bilgi\nverilmelidir."
+    },
+    {
+      "ref": "Ek-7(2)",
+      "parent_ref": "Ek-7",
+      "body": "2) (Değişik: 25/06/2025-103408) Yerli işletmelerin yabancı işletmelere Dry-Lease hava\naracı kiraya verme anlaşması, ICAO Doc. 10059’a uygun olarak Şikago Sözleşmesi 12, 30, 31\nve 32 (a) maddelerinde belirtilen tescil ülkesi olma yetki ve sorumluluklarının tamamının veya\nbir kısmının Genel Müdürlük tarafından yabancı sivil havacılık otoritesine devredilebilmesine\nyönelik imzalanan Şikago Sözleşmesi 83 Bis yetki devri anlaşması ile yürürlüğe girer. Genel\nMüdürlük, yetki devri yapılacak yabancı sivil havacılık otoritesinin, anlaşma süresince\ndevredilecek düzenleyici sorumlulukları yerine getirebilecek bir sivil havacılık emniyet\ngözetim sistemine sahip olduğunun teyidi için bir değerlendirme yapar.\nİlk değerlendirmede aşağıda listelenen hususlar incelenir:\na) Aşağıdakileri içeren son ICAO USOAP denetim bulguları:\n(1) Devletin mevzuat\nve\ndüzenlemelerinin,\nŞikago Sözleşmesi\nve\nEklerine uyumluluğu,\n(2) Anlaşmayı etkileyebilecek devlet emniyet politikası,\n(3) Yetki devrine bağlı ICAO Eklerine uyumda herhangi bir eksiklik veya anlaşmayı\netkileyebilecek ICAO’ya sunulan herhangi bir farklılık,\n(4) Sivil havacılık otoritesinin anlaşma kapsamındaki düzenleyici gerekliliklere uyma\nkabiliyeti,\n(5) Sivil havacılık otoritesinin personel lisanslama, uçuşa elverişlilik ve uçuş\noperasyonları konularındaki deneyimi ve kaynakları,\n(6) Sivil havacılık otoritesinin hava kurallarını uygulama kabiliyeti,\nb) Sivil havacılık otoritesinin tesis ve kaynaklarının yeterliliği.\nBu kapsamda, yetki devri yapılacak yabancı sivil havacılık otoritesinin Devleti için\naşağıdaki tabloya göre risk değerlendirmesi yapılır:\nNo\n\n1\n\n2\n\nKriter\nPuanı\n\nRisk\nPuanı\n\nGenel Etkin Uyum Seviyesi\nDeğer\n(%)\n\nDeğer\n\nGereklilik\n\nKriter\n\nDevletin mevzuat ve\ndüzenlemelerinin, Şikago\nSözleşmesi ve Eklerine\nuyumluluğu\nAnlaşmayı etkileyebilecek devlet\nemniyet politikası\n\nYok\n\n70\n\nVar\n\n49\n\n3\n\nEFOD sayısı 4 veya daha az 70\nYetki devrine bağlı ICAO Eklerine\nuyumda herhangi bir eksiklik veya\nEFOD sayısı 5-8 arası\n60\nanlaşmayı etkileyebilecek ICAO’ya\nsunulan herhangi bir farklılık\nEFOD sayısı 9 veya daha\n49\nfazla\nAnlaşma yapılan ülke sayısı 9\n70\nveya daha fazla\n\n4\n\nSivil havacılık otoritesinin anlaşma\nAnlaşma yapılan ülke sayısı\nkapsamındaki\ndüzenleyici\n60\n5-8 arası\ngerekliliklere uyma kabiliyeti\nAnlaşma yapılan ülke sayısı 4\n49\nveya daha az\n\n5\n\nSivil havacılık otoritesinin personel\nPEL Alanındaki Etkin Uyum\nlisanslama konusundaki deneyimi\nDeğer\nSeviyesi (%)\nve kaynakları\n\nDeğer\n\n6\n\nSivil havacılık otoritesinin uçuşa\nAIR Alanındaki Etkin Uyum\nelverişlilik konusundaki deneyimi\nDeğer\nSeviyesi (%)\nve kaynakları\n\nDeğer\n\n7\n\nSivil havacılık otoritesinin uçuş\nOPS Alanındaki Etkin Uyum\noperasyonları\nkonusundaki\nDeğer\nSeviyesi (%)\ndeneyimi ve kaynakları\n\nDeğer\n\n8\n\nSivil havacılık otoritesinin hava LEG Alanındaki Etkin Uyum\nDeğer\nkurallarını uygulama kabiliyeti\nSeviyesi (%)\n\nDeğer\n\n9\n\nSivil havacılık otoritesinin tesis ve ORG Alanındaki Etkin Uyum\nDeğer\nkaynaklarının yeterliliği.\nSeviyesi (%)\n\nDeğer\n\n1. Risk puanı toplamı (9x70), 630 veya daha fazla ise gözetim sorumluluğu\ndevredilebilir.\n2. Risk puanı toplamı (630-9x50), 630 (dahil değil)-450 (dahil) aralığında ise gözetim\nsorumluluğunun devredilebilmesi için yabancı devletin SAFA bulgu ortalamasının 1,2 veya\ndaha az olması aranır.\n3. Risk puanı toplamı 450’den az ise etkin uyum seviyesi %50’nin altında kalan alanda\ngözetim sorumluluğu devredilemez. İstisnai olarak, risk puanına bakılmaksızın, bu Talimatın\nEk 7 (5)(a) gerekliliğinin sağlanamaması durumunda, PEL alanı kiralama anlaşması\nkapsamına alınmaz.\n4. Yukarıdaki kriterlerle uyumlu olunmaması durumunda kiralama anlaşması\nyapılamaz.\n5. Yukarıdaki tabloda yer alan;\n\na) Genel Etkin Uyum Seviyesi: Üye ülkenin, ICAO'nun Küresel Emniyet Gözetim\nDenetim Programı (USOAP) kapsamında yapılan denetimi sonucunda bulgu açılmamış\nprotokol soru sayısının, toplam protokol soru sayısına yüzdesel oranını,\nb) EFOD: Farklılıkların Elektronik Bildirimini,\nc) PEL: ICAO’nun havacılık personelinin lisanslandırılması konusundaki mevzuat\nve uygulamaların bütününü,\nç) AIR: ICAO’nun hava araçlarının uçuşa elverişliliği ile ilgili mevzuat ve uygulamaların\nbütününü,\n\nd) OPS: ICAO’nun hava taşıma işletmelerinin, uçuş operasyonlarını düzenleyen\nmevzuat ve uygulamaların bütününü,\ne) LEG: ICAO’nun sivil havacılık faaliyetlerini düzenleyen ulusal ve uluslararası\nmevzuat altyapısının bütününü,\nifade eder."
+    },
+    {
+      "ref": "Ek-7(3)",
+      "parent_ref": "Ek-7",
+      "body": "3) (Ek: 25/06/2025-103408) İlk değerlendirmenin olumlu tamamlanmasını müteakip,\naşağıda listelenen konuların nasıl yürütüleceği anlaşma kapsamında detaylı olarak\ndeğerlendirilir:\na) Yabancı devletin Şikago Sözleşmesi 83 bis Maddesi ile ilgili yayınlanmış\ngereklilikleri ve prosedürlerin yeterliliği,\nb) Şikago Sözleşmesi Ek-6 ve Ek-8’in çakıştığı alanlarla ilgili Tescil Devleti ve İşletici\nDevleti sorumlulukları, görevleri ve işlevleri, (örneğin teknik kayıt, asgari teçhizat listesi\n(MEL), özel operasyon onayları, modifikasyon ve majör tamir onayları, olay raporlaması ve\nbakım kuruluşlarının onayı, sürekli uçuşa elverişlilik yönetimi faaliyetleri, uçuşa elverişlilik\nsertifikalarının validasyonu, telsiz ruhsatının validasyonu)\nc) Tescil Devleti ile İşletici Devleti arasında bildirim ve veri transferi için kabul\nedilebilir düzenlemeler üzerinde mutabakat,\nç) Yetki devri alanlarında irtibat noktalarının belirlenmesi ve irtibat kurulabilecek\nkişiler,\nd) Anlaşma süresince etkin teknik irtibatın sağlanabilirliği,\ne) Şikago Sözleşmesi 83 bis yetki devri anlaşması kapsamında yönetilen bir işletmenin\nfilosunun büyüklüğüne ilişkin bir sınırlama veya bir işletme içindeki herhangi bir emniyet\nendişesini ele almak için risk yönetiminin kontrolünü sağlamak amacına yönelik koşullar ve\nsınırlamalar,\nf) Anlaşmanın gözden geçirilmesini ve amaca uygun olacak şekilde değiştirilmesini\nsağlamak için Tescil Devleti ile İşletici Devleti arasında düzenli olarak tutanak altına alınan\ntoplantılar düzenlenmesi,\ng) İlgili emniyet bilgilerine erişim için bir prosedür oluşturması."
+    },
+    {
+      "ref": "Ek-7(4)",
+      "parent_ref": "Ek-7",
+      "body": "4) Yerli ve yabancı işletmeye ait işletme ruhsatının geçerli olması ve yabancı işletmenin\nICAO üyesi bir devletin sivil havacılık otoritesi tarafından ruhsatlandırılmış olması gereklidir."
+    },
+    {
+      "ref": "Ek-7(5)",
+      "parent_ref": "Ek-7",
+      "body": "5) (Değişik: 25/06/2025-103408) Yerli ve yabancı işletme arasında yapılacak anlaşma\niçerisinde, bu Talimatın Ek-7(3)’ündeki maddelere ilaveten aşağıdaki hususlar açık bir şekilde\nbelirtilir:\na) Kiralanacak olan hava aracının anlaşma müddeti boyunca operasyon ve sürekli uçuşa\nelverişlilik sorumluluğunun yabancı işletmeye ait olacağı,\n\nb) Kiralanması planlanan hava\naracının bakımının, Genel Müdürlük\ntarafından kabul edilen onaylı bir bakım kuruluşu tarafından yapılacağı,\nc) Kira müddeti boyunca yapılan uçuş faaliyetleri sırasında meydana gelebilecek olan\nkaza ve olaylar ile uçuşa elverişliliği etkileyen olaylar hakkında yerli ve yabancı işletme\ntarafından Genel Müdürlüğe 48 saat içinde bilgi verileceği ve daha sonra ayrıntılı teknik\nraporun sunulacağı,\nç) ICAO’ya bildirim sorumluluğunun iki taraftan hangisinde olacağı,\nd) Şikago Sözleşmesi 83 Bis yetki devri anlaşmasının veya anlaşma özetinin İngilizce\nonaylı gerçek kopyasının, anlaşma kapsamında yer alan her bir hava aracında taşınacağı."
+    },
+    {
+      "ref": "Ek-7(6)",
+      "parent_ref": "Ek-7",
+      "body": "6) (Değişik: 25/06/2025-103408) Şikago Sözleşmesi’nin 33 üncü maddesi gereği, yetki\ndevri anlaşması kapsamındaki hava aracında görevlendirilecek uçuş ve kabin ekiplerinin lisans\nve sertifikaları, aşağıdaki koşulların sağlanması durumunda Genel Müdürlük tarafından\ntanınabilir:\na) Yabancı lisanslı uçuş ekibinin, ICAO Küresel Emniyet Gözetim Denetim Programı USOAP kapsamında yapılan denetimler sonucunda ortaya çıkan Genel Etkin Uyum Seviyesinin\nveya “Personel Lisanslandırma ve Eğitim-PEL” başlığında Etkin Uyum Seviyesinin yurt dışı\notoritesince tanzim edildiği tarih itibariyle, 70’in üzerinde olan bir ICAO üyesi ülke tarafından\ndüzenlenen lisansa sahip olması gerekmektedir.\nb) Yabancı kabin ekibinin;\n(1) Kabin ekibi üyelerinin ilgili görevi yerine getirebilecek yetkinlikte olduğunu\ngösteren Otorite veya hava taşıma işletmesi tarafından tanzim edilmiş lisans/sertifikaya,\n(2) Kabin ekibi üyelerinin kendilerine yüklenilen emniyet görevlerini ve\nsorumluluklarını yerine getirmelerini engelleyebilecek, inkapasiteye neden olabilecek fiziksel\nveya zihinsel herhangi bir hastalıktan muzdarip olmadıklarını kanıtlayan sağlık\nsertifikası/raporuna sahip olması gerekmektedir."
+    },
+    {
+      "ref": "Ek-7(7)",
+      "parent_ref": "Ek-7",
+      "body": "7) Şikago Sözleşmesi 83 Bis yetki devri anlaşması imzalanmasından önce, Genel\nMüdürlük tarafından yabancı işletmeye kiralanacak hava aracı tipine yönelik olarak uçuş\noperasyon ve sürekli uçuşa elverişlilik konularında yeterlilik denetimi gerçekleştirilir. Yapılan\ndenetimde yabancı işletmenin yeterli bulunması durumunda yetki devri anlaşması, ilk yürürlüğe\ngiriş tarihinden itibaren en fazla 12 ay olacak şekilde imzalanır."
+    },
+    {
+      "ref": "Ek-7(8)",
+      "parent_ref": "Ek-7",
+      "body": "8) Şikago Sözleşmesi 83 Bis yetki devri anlaşmasının imzalanmasını müteakip, hava\naracı tescil işareti değiştirilmeden, yerli işletmenin işletme ruhsatından geçici olarak çıkarılır."
+    },
+    {
+      "ref": "Ek-7(9)",
+      "parent_ref": "Ek-7",
+      "body": "9) (4)(ç) gereği bildirim sorumluluğunun Ülkemizde olması durumunda, söz konusu\nbildirim, ICAO’ya anlaşmanın imzalanmasını müteakip en geç 1 ay içerisinde yapılır."
+    },
+    {
+      "ref": "Ek-7(10)",
+      "parent_ref": "Ek-7",
+      "body": "10) Yetki devri anlaşmasının imzalanmasını müteakip yabancı işletme sivil havacılık\notoritesi ile anlaşmada belirtilen sürelerde kiralanan hava aracına yönelik değerlendirme\ntoplantıları yapılır ve yabancı işletme ve hava aracı denetlenir."
+    },
+    {
+      "ref": "Ek-7(11)",
+      "parent_ref": "Ek-7",
+      "body": "11) Yetki devri anlaşması bitiş tarihinden önce iki ülke sivil havacılık otoritesi arasında\nkarşılıklı görüşme veya yazışma ile anlaşma, azami 12 aylık süre göz önüne alınarak\nuzatılabilir."
+    },
+    {
+      "ref": "Ek-7(12)",
+      "parent_ref": "Ek-7",
+      "body": "12) Şikago Sözleşmesi 83 Bis yetki devri anlaşmasının veya anlaşma özetinin İngilizce\nonaylı gerçek kopyası, anlaşma kapsamında yer alan her bir hava aracında taşınır."
+    },
+    {
+      "ref": "Ek-7(13)",
+      "parent_ref": "Ek-7",
+      "body": "13) (Ek: 25/06/2025-103408) Şikago Sözleşmesi’nin 33 üncü maddesi gereği, yetki\ndevri anlaşması yapılacak hava aracı işleticisinin yayınladığı uçuşa elverişlilik sertifikalarının\nve hava araçlarına ait radyo lisanslarının tanınması, aşağıdaki koşulların sağlanması durumunda\nGenel Müdürlük tarafından kabul edilebilir:\na) Yabancı devletin, ICAO USOAP kapsamında yapılan denetimler sonucunda ortaya\nçıkan AIR alanındaki etkin uyum seviyesi %70 ve üzerinde olmalıdır.\nb) AIR alanındaki etkin uyum seviyesi %50-%70 (dahil değil) aralığında olan yabancı\ndevletlerdeki işletmelerin son 12 aylık dönemdeki SAFA bulgu ortalamasının 1,2 veya daha az\nolması aranır.\nc) Etkin uyum seviyesi %50’den daha düşük ve SAFA bulgu ortalaması 1,2’den daha\nyüksek ise, yabancı işletme ve/veya sürekli uçuşa elverişlilikten sorumlu kuruluş, kapasite,\nkabiliyet ve yeterlilikleri açısından Genel Müdürlük tarafından denetlenerek değerlendirilir."
+    },
+    {
+      "ref": "Ek-8",
+      "heading": "Yerli İşletmelerin Yabancı İşletmelerden Dry-Lease Kiralama Operasyonu",
+      "body": "Yerli İşletmelerin Yabancı İşletmelerden Dry-Lease Kiralama Operasyonu"
+    },
+    {
+      "ref": "Ek-8(1)",
+      "parent_ref": "Ek-8",
+      "body": "1) Yerli işletmeler bu Ek’te yer alan koşulların sağlanması ve Genel Müdürlükten ön\nonay alınması sonucu ICAO üyesi bir Devletin sivil havacılık otoritesi tarafından\nruhsatlandırılmış yabancı bir işletmenin filosunda bulunan bir hava aracını ticari hava\ntaşımacılığında kullanmak üzere Dry-Lease olarak kiralamaya yönelik anlaşma imzalayabilir.\nOperasyon başlama tarihinden asgari 90 gün önce Genel Müdürlüğe ön onay için başvuru\nyapılmalıdır."
+    },
+    {
+      "ref": "Ek-8(2)",
+      "parent_ref": "Ek-8",
+      "body": "2) Yerli işletmelerin yabancı işletmelerden Dry-Lease hava aracı kiralama anlaşması,\nICAO Doc. 10059’a uygun olarak Şikago Sözleşmesi 12, 30, 31 ve 32 (a) maddelerinde\nbelirtilen tescil ülkesi olma yetki ve sorumluluklarının tamamının veya bir kısmının yabancı\nsivil havacılık otoritesi tarafından Genel Müdürlüğe devredilebilmesine yönelik imzalanan\nŞikago Sözleşmesi 83 Bis yetki devri anlaşması ile yürürlüğe girer."
+    },
+    {
+      "ref": "Ek-8(3)",
+      "parent_ref": "Ek-8",
+      "body": "3) Yerli ve yabancı işletmeye ait işletme ruhsatının geçerli olması ve yabancı işletmenin\nICAO üyesi bir devletin sivil havacılık otoritesi tarafından ruhsatlandırılmış olması gereklidir."
+    },
+    {
+      "ref": "Ek-8(4)",
+      "parent_ref": "Ek-8",
+      "body": "4) (Değişik: 25/06/2025-103408) Kiralanması planlanan hava aracının, FAR 22, 23,\n25, 27, 29 veya EASA CS-22, 23, 25, 27, 29 sertifikasyon şartnameleri kapsamında\nsertifikalandırılmış ve Şikago Sözleşmesi Ek 8 gerekliliklerine göre geçerli ve standart uçuşa\nelverişlilik sertifikasına sahip olması gereklidir."
+    },
+    {
+      "ref": "Ek-8(5)",
+      "parent_ref": "Ek-8",
+      "body": "5) Kiralanması planlanan hava aracının, SHT OPS Ek-4 CAT.IDE ve UOD-2019/4\nsayılı Genelge gerekliliklerini karşılaması gereklidir."
+    },
+    {
+      "ref": "Ek-8(6)",
+      "parent_ref": "Ek-8",
+      "body": "6) Kiralanacak hava aracının Şikago Sözleşmesi Ek 16 1.Cilt standartlarını sağlayan\ngürültü sertifikasına sahip olması gereklidir."
+    },
+    {
+      "ref": "Ek-8(7)",
+      "parent_ref": "Ek-8",
+      "body": "7) Şikago Sözleşmesi 83 Bis yetki devri anlaşmasının imzalanmasından önce Genel\nMüdürlük tarafından hava aracını kiralayacak olan yerli işletmeye kiralanacak hava aracı tipine\nyönelik uçuş operasyon ve sürekli uçuşa elverişlilik konularında denetim yapılır."
+    },
+    {
+      "ref": "Ek-8(8)",
+      "parent_ref": "Ek-8",
+      "body": "8) Yerli işletmelerin Dry-Lease kiralama operasyonlarında kira müddeti boyunca\nyapılan uçuş faaliyetleri sırasında 2920 sayılı Kanun ve 4 numaralı Cumhurbaşkanlığı\nKararnamesi ile bu Kanun ve Kararnameye ilişkin yayımlanan mevzuat hükümlerinin\nuygulanmasında sorumluluk sözleşmenin ilgili maddesine muhatap taraf işletme veya\nişletmelerdedir."
+    },
+    {
+      "ref": "Ek-8(9)",
+      "parent_ref": "Ek-8",
+      "body": "9) Şikago Sözleşmesi 83 Bis yetki devri anlaşması imzalanmasından önce, Genel\nMüdürlük tarafından yabancı işletme ana üssünde kiralanacak hava aracına yönelik denetim\ngerçekleştirilir. Yapılan denetimde kiralanacak hava aracının yeterli bulunması durumunda\nyetki devri anlaşması, ilk yürürlüğe giriş tarihinden itibaren birbirini takip eden 12 takvim ayı\niçerisinde en fazla 7 ay olacak şekilde imzalanır."
+    },
+    {
+      "ref": "Ek-8(10)",
+      "parent_ref": "Ek-8",
+      "body": "10) Yetki devri anlaşmasında veya başka bir belgede, ICAO’ya bildirim\nsorumluluğunun iki taraftan hangisinde olduğu belirtilir. Bildirim sorumluluğunun Ülkemizde\nolması durumunda, söz konusu bildirim, ICAO’ya anlaşmanın imzalanmasını müteakip en geç\n1 ay içerisinde yapılır."
+    },
+    {
+      "ref": "Ek-8(11)",
+      "parent_ref": "Ek-8",
+      "body": "11) Şikago Sözleşmesi 83 Bis yetki devri anlaşmasının imzalanmasını müteakip, hava\naracı tescil işareti değiştirilmeden hava aracı yabancı işletmenin, işletme ruhsatından çıkarılarak\nyerli işletmenin işletme ruhsatına eklenir."
+    },
+    {
+      "ref": "Ek-8(12)",
+      "parent_ref": "Ek-8",
+      "body": "12) Yetki devri anlaşması imzalanmasını müteakip yabancı işletme sivil havacılık\notoritesi ile anlaşmada belirtilen sürelerde kiralanan hava aracına yönelik değerlendirme\ntoplantıları yapılır."
+    },
+    {
+      "ref": "Ek-8(13)",
+      "parent_ref": "Ek-8",
+      "body": "13) Yetki devri anlaşmaları bitiş tarihinden önce iki ülke sivil havacılık otoritesi\narasında karşılıklı görüşme veya yazışma ile anlaşma, bu Ek’in 9 uncu maddesindeki süre göz\nönüne alınarak uzatılır."
+    },
+    {
+      "ref": "Ek-8(14)",
+      "parent_ref": "Ek-8",
+      "body": "14) 2920 sayılı Kanunun 31’inci maddesine istinaden, yabancı bir işletmeden DryLease olarak kiralanan ve koltuk kapasitesi 100 (yüz) ve üzeri olan uçaklarla veya sadece yük\ntaşımacılığı yapmak amacıyla düzenlenmiş uçaklarla, Türkiye Cumhuriyeti içinde, Genel\nMüdürlük tarafından ruhsatlandırılmış işletmeler tarafından iki nokta arasında ticari amaçla\nyolcu, posta ve yük taşımacılığı yapılabilir. Kiralamanın öncelikle yerli işletmelerden yapılması\nesastır. Aksi durumda; kiracı, ihtiyaç duyduğu hava araçlarının yerli işletme kaynaklarından\ntemininin mümkün veya makul olmadığını gösterir kanıt, kayıt ve/veya raporları Genel\nMüdürlüğe ibraz etmekle yükümlüdür."
+    },
+    {
+      "ref": "Ek-8(15)",
+      "parent_ref": "Ek-8",
+      "body": "15) SHT-OPS Ek-4 CAT.GEN.MPA.180(a)(23) gereği, Şikago Sözleşmesi 83 Bis yetki\ndevri anlaşmasının veya anlaşma özetinin İngilizce onaylı gerçek kopyası, anlaşma kapsamında\nyer alan her bir hava aracında taşınır."
+    },
+    {
+      "ref": "Ek-8(16)",
+      "parent_ref": "Ek-8",
+      "body": "16) (Ek: 06/05/2026-123806) Şikago Sözleşmesi’nin 33 üncü maddesi gereği, yetki\ndevri anlaşması yapılacak hava aracı işleticisinin yayınladığı uçuşa elverişlilik sertifikalarının\nve hava araçlarına ait radyo lisanslarının tanınması, aşağıdaki koşulların sağlanması durumunda\nGenel Müdürlük tarafından kabul edilebilir:\na) Yabancı devletin, ICAO USOAP kapsamında yapılan denetimler sonucunda ortaya\nçıkan AIR alanındaki etkin uyum seviyesi %70 ve üzerinde olmalıdır.\nb) AIR alanındaki etkin uyum seviyesi %50-%70 (dahil değil) aralığında olan yabancı\ndevletlerdeki işletmelerin son 12 aylık dönemdeki SAFA bulgu ortalamasının 1,2 veya daha az\nolması aranır.\nc) Etkin uyum seviyesi %50’den daha düşük ve SAFA bulgu ortalaması 1,2’den daha\nyüksek ise, yabancı işletme ve/veya sürekli uçuşa elverişlilikten sorumlu kuruluş, kapasite,\nkabiliyet ve yeterlilikleri açısından Genel Müdürlük tarafından denetlenerek değerlendirilir."
+    }
+  ]
+}

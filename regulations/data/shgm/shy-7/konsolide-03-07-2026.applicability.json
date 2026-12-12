@@ -1,0 +1,160 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHY-7",
+  "revision_label": "Konsolide 03.07.2026",
+  "content_sha256": "b588d546a794105accd362fc798e687d17d446fac8805152ad09bf4e6e21b550",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Amaç hükmü; genel hüküm, TC-KZU sicilli işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Kapsam; SHGM siciline kayıtlı TC-KZU (CL650) kapsamdadır."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Dayanak hükmü; genel hüküm, kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "Ek-1 sınıflandırması genel hüküm; CL650 havadan ağır motorlu uçak sınıfındadır."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "applicable",
+      "note": "Başlık; tescil işareti genel hükümleri, kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 6(1)",
+      "suggestion": "applicable",
+      "note": "TC-KZU işaretinin TC + üç karakter formatına uygunluğu; uçağın taşıdığı işaret için uygulanır."
+    },
+    {
+      "ref": "Madde 6(2)",
+      "suggestion": "not_applicable",
+      "note": "Tescil işareti rezervi GM usulü; TC-KZU zaten tescilli, işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "Madde 6(3)",
+      "suggestion": "not_applicable",
+      "note": "Yalnız insansız hava araçlarına özgü işaret kuralı; işletmede İHA yok."
+    },
+    {
+      "ref": "Madde 6(4)",
+      "suggestion": "applicable",
+      "note": "Türkiye milliyet işareti TC; TC-KZU üzerinde taşınan milliyet işareti için uygulanır."
+    },
+    {
+      "ref": "Madde 6(5)",
+      "suggestion": "not_applicable",
+      "note": "Sınıfa göre işaret harfi tahsisi GM usulü; TC-KZU tahsis edilmiş, işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "Madde 6(6)",
+      "suggestion": "not_applicable",
+      "note": "İHA Kayıt Sistemi hükmü; işletmede insansız hava aracı yok."
+    },
+    {
+      "ref": "Madde 6(7)",
+      "suggestion": "not_applicable",
+      "note": "750 kg altı hafif hava araçlarına özgü; CL650 MTOM 21.863 kg."
+    },
+    {
+      "ref": "Madde 6(8)",
+      "suggestion": "not_applicable",
+      "note": "İşaret kombinasyonu seçimi GM tahsis usulü; işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "Madde 6(9)",
+      "suggestion": "not_applicable",
+      "note": "Terkin edilen işaretlerin yeniden kullanımı GM sicil usulü; işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "Madde 6(10)",
+      "suggestion": "not_applicable",
+      "note": "İşaret değişikliği GM değerlendirmesi; planlanan değişiklik yok, işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "applicable",
+      "note": "Başlık; işaretlerin yerleri CL650 üzerinde uygulanır."
+    },
+    {
+      "ref": "Madde 7(1)",
+      "suggestion": "applicable",
+      "note": "TC-KZU üzerinde işaret boyalı/kalıcı, temiz ve görülebilir olmalı; işletici uyumlu işletmekle yükümlü."
+    },
+    {
+      "ref": "Madde 7(2)",
+      "suggestion": "not_applicable",
+      "note": "Yalnız hava gemilerine özgü işaret yeri; CL650 havadan ağır uçaktır."
+    },
+    {
+      "ref": "Madde 7(3)",
+      "suggestion": "applicable",
+      "note": "Havadan ağır uçak: kanat alt yüzeyi, gövde/dikey kuyruk işaret yerleri CL650 için uygulanır."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "Havadan ağır uçak işaret ölçüleri (kanat ≥50 cm, gövde ≥30 cm) CL650 için uygulanır; balon kısmı hariç."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "applicable",
+      "note": "Harf tipi, oran, kontrast ve gövdede Türk Bayrağı şartları TC-KZU için uygulanır."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "applicable",
+      "note": "Sicil kaydı GM işlemi; teyit gerekli: AOC günü işletici değişikliğinin sicile kaydı takibi."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "applicable",
+      "note": "Tescil sertifikası (AOC günü işletici güncellenmiş) TC-KZU'da bulundurulmalı."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "TC-KZU'da ana giriş yakınında yanmaz kimlik plakası bulunmalı."
+    },
+    {
+      "ref": "Geçici Madde 1",
+      "suggestion": "not_applicable",
+      "note": "Yönetmelik yayımı öncesi işaretli araçlara altı aylık uyum geçişi; süresi dolmuş geçiş hükmü."
+    },
+    {
+      "ref": "Geçici Madde 2",
+      "suggestion": "not_applicable",
+      "note": "Başlangıç harfi uygun olmayan eski tescillere özgü; TC-KZU genel sınıf işaretine sahip."
+    },
+    {
+      "ref": "Geçici Madde 3",
+      "suggestion": "not_applicable",
+      "note": "Önceden İHA kayıt sistemindeki insansız hava araçlarına özgü; işletmede İHA yok."
+    },
+    {
+      "ref": "Madde 13",
+      "suggestion": "applicable",
+      "note": "Yürürlük hükmü; genel hüküm, kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 14",
+      "suggestion": "applicable",
+      "note": "Yürütme hükmü; genel hüküm, kapsamdaki işletmeye uygulanır."
+    }
+  ]
+}

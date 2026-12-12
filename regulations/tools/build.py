@@ -70,6 +70,44 @@ def strip_tail(reqs, ref, lines, keep_last=None):
     r['body'] = r['body'][:-len(tail)].rstrip() + ('\n' + keep_last if keep_last else '')
     return reqs
 
+def ek_inline_headings(lines):
+    # "Ek 1 - Başlık" satırını parse.py'nin beklediği "EK-1" + başlık satırına çevirir; başlığın tek kelimelik
+    # devam satırı ("Operasyonu", "Formu") başlığa eklenir. Ek başlığının önündeki değişiklik notu başlıkta kalır.
+    out, i = [], 0
+    while i < len(lines):
+        m = re.match(r'^(\(Değişik[^)]*\)\s*)?Ek (\d+) - (.+)$', lines[i].strip())
+        if m:
+            title = (m.group(1) or '') + m.group(3).strip()
+            if i + 1 < len(lines) and re.fullmatch(r'[A-ZÇĞİÖŞÜa-zçğıöşü]+', lines[i + 1].strip()):
+                title += ' ' + lines[i + 1].strip(); i += 1
+            out += [f'EK-{m.group(2)}', title]
+        else:
+            out.append(lines[i])
+        i += 1
+    return out
+
+def split_numbered_items(reqs, limit=1500):
+    # Uzun eklerde "1)", "2)" ... ile başlayan maddeleri ayrı kayıt yapar (fıkra bölmesine denk).
+    out = []
+    for r in reqs:
+        if not r['ref'].startswith('Ek-') or 'parent_ref' in r or len(r['body']) <= limit:
+            out.append(r); continue
+        lines = r['body'].split('\n')
+        starts, expect = [], 1
+        for i, l in enumerate(lines):
+            m = re.match(r'^(\d+)\)\s', l)
+            if m and int(m.group(1)) == expect:
+                starts.append(i); expect += 1
+        if len(starts) < 2:
+            out.append(r); continue
+        from parse import tidy
+        head = tidy(lines[:starts[0]])
+        out.append({'ref': r['ref'], 'heading': r['heading'], 'body': head if head else r['heading']})
+        for k, st in enumerate(starts):
+            e = starts[k + 1] if k + 1 < len(starts) else len(lines)
+            out.append({'ref': f"{r['ref']}({k + 1})", 'parent_ref': r['ref'], 'body': tidy(lines[st:e])})
+    return out
+
 docs = {
   'shy-sms': dict(
     lines=lambda: clean_pages(open(f'{R}/shy-sms.txt').read(), header_end='YÖNETMELİK', drop=[r'Sayfa \d+ / \d+']),
@@ -183,6 +221,35 @@ docs = {
     kw={},
     # YEDİNCİ BÖLÜM'ün adı iki satır olduğundan BÖLÜM başlığı Madde 40'ın gövdesine karışır.
     post=lambda reqs: strip_tail(reqs, 'Madde 40', ['YEDİNCİ BÖLÜM', 'Tehlikeli Maddelerin Hava Yoluyla Taşınmasında Yer Alan Diğer Tarafların', 'Sorumlulukları'])),
+  'sht-kiralama': dict(
+    # SHGM SHT-KIRALAMA_Rev03.pdf (11.09.2026). Ek 9 boş bilgilendirme formudur, alınmaz.
+    lines=lambda: ek_inline_headings(clean_pages(open(f'{R}/sht-kiralama.txt').read(), drop=[r'Sayfa \d+ / 23'])),
+    reg={"code": "SHT-KİRALAMA", "title": "Hava Aracı Kiralama Usul ve Esasları Talimatı", "kind": "talimat", "phase": "faz_1a"},
+    rev={"label": "Rev03 (11.09.2026)", "published_on": "2026-09-11", "effective_on": "2026-09-11",
+         "source_path": BASE + "10.2_Talimatlar/10.2.2_Operasyon/SHT-KİRALAMA Hava Aracı Kiralama Usul ve Esasları/SHT-KIRALAMA_Rev03.pdf"},
+    # Ekler '(N)' alt listeleri içerdiğinden fıkra bölmesi kapalı; ekler '1)', '2)' maddelerine bölünür.
+    kw={'skip_eks': ('9',), 'split_eks': False},
+    post=lambda reqs: split_numbered_items(fix_two_line_heading(reqs, 'Madde 8', 'Madde 9', 'Kiralama anlaşmaları kapsamında kabin ekibi temel eğitim sertifikasının'))),
+  'uod-2021-1': dict(
+    lines=lambda: clean_pages(open(f'{R}/uod-2021-1.txt').read(), drop=[r'\d/4']),
+    reg={"code": "UOD-2021/1", "title": "Adi Kiralama Anlaşması ve/veya İşletme Sözleşmesi Genelgesi", "kind": "genelge", "phase": "faz_1a"},
+    rev={"label": "30.04.2021", "published_on": "2021-04-30", "effective_on": "2021-04-30",
+         "source_path": BASE + "10.3_Genelgeler/10.3.3_Operasyon/UOD-2021-1 Adi Kiralama ve İşletme Sözleşmesi/UOD-2021-1 (30.04.2021).pdf"},
+    kw={'end_marker': r'^Bilgilerinizi ve gereğini'}),
+  'uod-2011-1': dict(
+    lines=lambda: clean_pages(open(f'{R}/uod-2011-1.txt').read(), drop=[r'\d/4']),
+    reg={"code": "UOD-2011/1", "title": "Hava Aracı Tescil Sözleşmeleri Genelgesi", "kind": "genelge", "phase": "faz_1a"},
+    rev={"label": "Rev. 06.01.2022", "published_on": "2022-01-06", "effective_on": "2022-01-06",
+         "source_path": BASE + "10.3_Genelgeler/10.3.3_Operasyon/UOD-2011-1 Hava Aracı Tescil Sözleşmeleri/UOD-2011-1 (06.01.2022).pdf"},
+    kw={'end_marker': r'^Bilgilerinizi ve gereğini'}),
+  'shy-7': dict(
+    # mevzuat.gov.tr konsolide docx (7.5.34702, son değişiklik RG 03.07.2026-33299: Ek-2 ve Ek-3 kaldırıldı); python-docx ile çıkarılmış metin.
+    # "GEÇİCİ MADDE-3 (Ek:...)" tire ile yazılmış; ayrıştırıcının tanıması için "GEÇİCİ MADDE 3 –" biçimine getirilir.
+    lines=lambda: [re.sub(r'^GEÇİCİ MADDE-3 ', 'GEÇİCİ MADDE 3 – ', l.rstrip()) for l in open(f'{R}/shy-7.txt').read().split('\n')],
+    reg={"code": "SHY-7", "title": "Hava Aracı Milliyeti ve Tescil İşaretleri Yönetmeliği", "kind": "yonetmelik", "phase": "faz_1a"},
+    rev={"label": "Konsolide 03.07.2026", "published_on": "2026-07-03", "effective_on": "2026-07-03",
+         "source_path": BASE + "10.1_Yönetmelikler/10.1.2_Hava Aracı Tescil/SHY-7 Milliyet ve Tescil İşaretleri/SHY-7 Tescil 7.5.34702.docx"},
+    kw={'end_marker': r'^Ekleri için tıklayınız'}),
 }
 
 for code, d in docs.items():
