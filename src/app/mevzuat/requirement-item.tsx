@@ -33,6 +33,7 @@ export type RequirementView = {
   applicability_suggestion_note: string | null;
   change: Change;
   depth: number;
+  correction: { date: string; reason: string } | null;
 };
 
 const initial: ActionState = { error: null };
@@ -89,6 +90,11 @@ export function RequirementItem({
         <span className="rounded bg-blue-50 px-2 py-0.5 text-xs text-blue-800">{APPLICABILITY_LABEL[item.applicability]}</span>
       </div>
       <p className="mt-2 whitespace-pre-wrap text-sm">{item.body}</p>
+      {item.correction && (
+        <p className="mt-1 text-xs text-slate-600">
+          Metin düzeltildi ({item.correction.date}): {item.correction.reason}
+        </p>
+      )}
       {item.ai_check_note && <p className="mt-1 text-xs text-orange-800">Ajan notu: {item.ai_check_note}</p>}
       {item.second_check === "mismatch" && item.second_check_note && (
         <p className="mt-1 text-xs text-orange-800">2. ajan notu: {item.second_check_note}</p>

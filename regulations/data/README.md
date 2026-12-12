@@ -29,6 +29,22 @@ Kaynak dosyalar Dropbox'taki `/A000_Aeroglobe/10_Mevzuat/` klasöründedir (her 
 `--out` verilmezse `regulations/data/shgm` üzerine yazar; çıktının commit'tekiyle aynı olduğunu `diff -r` ile doğrulayın.
 Ara temiz metinler (`<kod>.txt`) ham klasörün bir üstüne yazılır.
 
+## Yürürlükteki revizyonda metin düzeltmesi
+
+Yürürlüğe alınmış bir revizyonun metninde **ayrıştırma hatası** bulunursa (mevzuat değişmedi, bizim metnimiz eksik/yanlış) yeni revizyon açılmaz; `import:regulation` yürürlükteki revizyonu değiştirmeyi zaten reddeder. Düzeltilmiş JSON ile:
+
+```bash
+npm run correct:revision -- regulations/data/<otorite>/<mevzuat>/<revizyon>.json --reason "<gerekçe>"
+npm run record:ai-check -- <revizyon>.ai-check.json          # yeniden damgalanmış kontrol dosyası
+npm run record:second-check -- <revizyon>.second-check.json  # yeni örneklemin ikinci ajan kontrolü
+npm run record:applicability -- <revizyon>.applicability.json
+```
+
+- Madde kümesi (ref'ler ve üst maddeler) veritabanındakiyle birebir aynı olmalı; yalnız başlığı/gövdesi farklı maddeler düzeltilir. Fark yoksa komut hiçbir şey yapmaz. Taslak revizyon için `import:regulation -- <dosya> --replace` kullanılır.
+- Düzeltme tek işlemde `correct_requirement_texts` veritabanı fonksiyonuyla yapılır: eski/yeni metin, gerekçe, önceki uygulanabilirlik kararı ve düzelteni `requirement_text_corrections` tablosuna (ve `audit_log`'a) yazar. Revizyon geçmişinde yeni revizyon görünmez; durum ve yürürlüğe alma bilgisi değişmez. Mevzuat ekranında maddenin altında "Metin düzeltildi (tarih): gerekçe" notu görünür.
+- Düzeltilen maddenin ajan kontrolü, ikinci kontrolü, uygulanabilirlik önerisi ve insan kararı sıfırlanır (önceki karar düzeltme kaydında kalır); değişmeyen maddelerin kararlarına dokunulmaz. Revizyon, kontroller bitene kadar "yeniden kontrol" durumundadır: `record:ai-check` ve `record:second-check` yalnız bu durumda yürürlükteki revizyona yazabilir ve tüm kontroller kapanınca kilidi kendileri yeniden kapatır. Sonra düzeltilen maddelerin uygulanabilirliği ekrandan yeniden onaylanır.
+- **Mevzuat değişikliği için kullanılmaz.** SHGM yeni bir değişiklik/revizyon yayımladıysa yeni revizyon olarak `import:regulation` ile yüklenir.
+
 ## Ajan doğrulaması
 
 | Mevzuat | Revizyon | Madde | Uyumlu | Uyumsuz | Örneklem | İnsan incelemesi |
