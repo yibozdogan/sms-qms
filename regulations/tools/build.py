@@ -22,6 +22,8 @@ def fix_two_line_heading(reqs, prev_ref, ref, first_line):
     assert prev['body'].endswith('\n' + first_line), prev['ref']
     prev['body'] = prev['body'][:-len(first_line) - 1].rstrip()
     cur = next(r for r in reqs if r['ref'] == ref)
+    if cur['body'] == cur['heading']:  # fıkralara bölünmüş maddede üst maddenin gövdesi başlıktır
+        cur['body'] = first_line + ' ' + cur['heading']
     cur['heading'] = first_line + ' ' + cur['heading']
     return reqs
 
@@ -62,6 +64,19 @@ docs = {
     reg={"code": "SHY-CA", "title": "Sürekli Uçuşa Elverişlilik Yönetmeliği", "kind": "yonetmelik", "phase": "faz_1a"},
     rev={"label": "RG 05.11.2022 / 32004", "published_on": "2022-11-05", "effective_on": "2023-02-05",
          "source_path": BASE + "10.1_Yönetmelikler/10.1.4_CAMO/SHY-CA Sürekli Uçuşa Elverişlilik/SHY-CA.pdf"},
+    kw={}),
+  'shy-guvenlik': dict(
+    lines=lambda: clean_pages(open(f'{R}/shy-guvenlik.txt').read()),
+    reg={"code": "SHY-GÜVENLİK", "title": "Sivil Havacılık Güvenliği Yönetmeliği", "kind": "yonetmelik", "phase": "faz_1a"},
+    rev={"label": "RG 22.05.2026", "published_on": "2026-05-22", "effective_on": "2026-05-22",
+         "source_path": BASE + "10.1_Yönetmelikler/10.1.7_Güvenlik/SHY-GÜVENLİK Sivil Havacılık Güvenliği/SHY-GÜVENLİK.pdf"},
+    kw={},
+    post=lambda reqs: fix_two_line_heading(reqs, 'Madde 51', 'Madde 52', 'Ulusal havacılık güvenliği denetim görevlisi çalışma, usul ve esasları ile görev, yetki ve')),
+  'sht-17-3': dict(
+    lines=lambda: clean_pages(open(f'{R}/sht-17-3.txt').read()),
+    reg={"code": "SHT-17.3", "title": "Havacılık İşletmeleri Güvenlik Yönetim Sistemi (SeMS) Talimatı", "kind": "talimat", "phase": "faz_1a"},
+    rev={"label": "17.12.2014", "published_on": "2014-12-17", "effective_on": "2014-12-17",
+         "source_path": BASE + "10.2_Talimatlar/10.2.9_Güvenlik/SHT-17.3 Güvenlik Yönetim Sistemi (SeMS)/SHT-17.3 (17.12.2014).pdf"},
     kw={}),
 }
 

@@ -1,0 +1,33 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-17.3",
+  "revision_label": "17.12.2014",
+  "content_sha256": "b1f5adec058fadbfddc8c8690bf1351a0bbb81031b47c1735b103b3526798a9e",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "Madde 30(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 17(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Geçici Madde 1",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 30(9)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 30(7)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 30(2)",
+      "result": "match"
+    }
+  ]
+}

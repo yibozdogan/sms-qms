@@ -1,0 +1,65 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHY-GÜVENLİK",
+  "revision_label": "RG 22.05.2026",
+  "content_sha256": "09381d347a833a628118f761b305f05246829c43e82b3d8f2bb4e7596cb7095b",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "Madde 55",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 52",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 53",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 29(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 50",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 32(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 51",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 48(7)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 54(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 53(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 53(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 54(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 43(3)",
+      "result": "match"
+    }
+  ]
+}

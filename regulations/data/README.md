@@ -41,7 +41,9 @@ Ara temiz metinler (`<kod>.txt`) ham klasörün bir üstüne yazılır.
 | SHT-FTL/HG | Rev.00 (13.04.2018) | 55 | 55 | 0 | 6 | 6 |
 | SHY-CA | RG 05.11.2022 / 32004 | 143 | 143 | 0 | 15 | 15 |
 | SHT-CAM | Rev.09 (11.09.2026) | 236 | 236 | 0 | 24 | 24 |
-| **Toplam** | | **1809** | **1809** | **0** | **185** | **185** |
+| SHY-GÜVENLİK | RG 22.05.2026 | 132 | 132 | 0 | 14 | 14 |
+| SHT-17.3 | 17.12.2014 | 54 | 54 | 0 | 6 | 6 |
+| **Toplam** | | **1995** | **1995** | **0** | **205** | **205** |
 
 İlk turda ajanlar iki gerçek ayrıştırma hatası buldu; ikisi de düzeltilip yeni bir ajanla yeniden doğrulandı:
 - SHY-6A: `EK MADDE 1` ve `GEÇİCİ MADDE 1–4` tanınmamış, Madde 50'nin içine karışmıştı (8 uyumsuz, 5 eksik madde).
@@ -80,3 +82,10 @@ Ara temiz metinler (`<kod>.txt`) ham klasörün bir üstüne yazılır.
 - SHT-FTL/HG: Madde 11'in başlığı kaynakta iki satıra taşar; ilk satır Madde 10'un gövdesinden alınıp başlığa eklenir (`fix_two_line_heading`). Tablo 1 ve 2 pdftotext hücre sırasıyla gelir.
 - SHY-CA: Resmî Gazete metni; tek başına duran sayfa numaraları atıldı. Yürürlük tarihi yayımdan 3 ay sonradır (05.02.2023).
 - İnsan incelemesi sütunu ikinci ajan kontrolünü gösterir (örneklemi insan yerine ikinci ajan kontrol eder).
+
+### SHY-GÜVENLİK ve SHT-17.3
+
+- `build.py` ile ayrıştırıldı. Kaynak PDF'lerde sayfa künyesi yok.
+- SHY-GÜVENLİK: yayım ve yürürlük 22.05.2026 (mevzuat.gov.tr; PDF'te tarih yok). Madde 52'nin başlığı iki satırdır. İlk ajan, fıkralara bölünen bu maddenin üst kaydında başlığın yalnız ikinci satırının kaldığını buldu. `fix_two_line_heading` üst kaydın gövdesini de düzeltecek şekilde güncellendi; Madde 51–52 yeni bir ajanla yeniden kontrol edildi (10/10 uyumlu).
+- SHT-17.3: SHGM mevzuat dizinindeki bağlantı hâlâ 17.12.2014 metnine gidiyor (dizindeki son değişiklik tarihi 15.05.2026, metni yayımlanmamış). İşletme kararıyla bu metin esas alındı (12.12.2026).
+- MSHGP gizli olduğu için kütüphanede yok.
