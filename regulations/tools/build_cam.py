@@ -5,6 +5,8 @@ from parse_cam import parse_cam
 raw = os.environ.get('MEVZUAT_RAW', '/tmp/mevzuat-kaynak/raw')
 out = os.environ.get('MEVZUAT_OUT', str(Path(__file__).resolve().parents[1] / 'data' / 'shgm'))
 reqs = parse_cam(open(f'{raw}/sht-cam.layout.txt').read())
+# EK-1.6 (Olay Raporlama ve Takip raporu) boş form şablonudur; SHT-SMS Ek-4 gibi aktarılmaz.
+reqs = [r for r in reqs if r['ref'] != 'Ek-1.6' and r.get('parent_ref') != 'Ek-1.6']
 doc = {
   "authority": {"code": "SHGM", "name": "Sivil Havacılık Genel Müdürlüğü"},
   "regulation": {"code": "SHT-CAM", "title": "Sürekli Uçuşa Elverişlilik Yönetimi Talimatı", "kind": "talimat", "phase": "faz_1a"},

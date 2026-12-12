@@ -1,0 +1,295 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "SHT-FTL/HG",
+    "title": "Hava Taksi ve Genel Havacılık İşletmeleri için Uçuş ve Görev Süresi Sınırlamaları ile Dinlenme Gereklilikleri Talimatı",
+    "kind": "talimat",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "Rev.00 (13.04.2018)",
+    "published_on": "2018-04-13",
+    "effective_on": "2018-04-13",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.2_Talimatlar/10.2.2_Operasyon/SHT-FTL-HG Hava Taksi Uçuş ve Görev Süreleri/SHT-FTL-HG.pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Amaç",
+      "body": "MADDE 1 – (1) Bu Talimatın amacı, uçuş emniyetinin sağlanması için uçuş ve kabin\nekibi üyeleri ile işleticinin uyması zorunlu olan uçuş ve kabin ekibi üyelerine yönelik uçuş ve\ngörev süresi sınırlamaları ile dinlenme gerekliliklerine ilişkin esas ve usulleri belirlemek ve bu\nkonudaki faaliyetleri düzenlemektir."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Kapsam",
+      "body": "MADDE 2 – (1) Bu Talimat, Bakanlık tarafından ruhsatlandırılmış hava taksi ve genel\nhavacılık işletmelerini, söz konusu işletmelerde görevli ilgili yönetici personeli ve geçerli lisans\nve/veya sertifika sahibi olan uçuş ve kabin ekibi üyelerini kapsar."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Dayanak",
+      "body": "MADDE 3 – (1) Bu Talimat, 14/10/1983 tarih ve 2920 sayılı Türk Sivil Havacılık\nKanunu, 10/11/2005 tarih ve 5431 sayılı Sivil Havacılık Genel Müdürlüğü Teşkilat ve\nGörevleri Hakkında Kanun, 16/06/1984 sayılı ve 18433 sayılı Resmi Gazete’de yayımlanan\nTicari Hava Taşıma İşletmeleri Yönetmeliğine (SHY 6A) ve 14/05/2013 tarihli ve 28647 sayılı\nResmi Gazete’de yayımlanan Genel Havacılık Yönetmeliği (SHY 6B) dayanılarak\nhazırlanmıştır."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Tanımlar ve kısaltmalar",
+      "body": "MADDE 4 – (1) Bu Talimatta geçen;\na) Ana üs: İlgili uçuş ve kabin ekibi üyesinin genel olarak bir görev süresine veya görev\nsüreleri serisine başladığı veya son verdiği ve normal koşullar altında işleticinin ilgili uçuş ve\nkabin ekibi üyesinin konaklamasından sorumlu olmadığı, işletici tarafından uçuş ve kabin ekibi\nüyesine tayin edilen mahalli,\nb) Artırılmış uçuş ekibi: İlgili hava aracını işletmek üzere gerekli olan asgari sayının\nüzerinde uçuş ekibi üyesinden oluşan, her bir uçuş ekibi üyesine tayin edildiği görev yerinden\nayrılma ve uygun nitelikte kalifiye başka bir uçuş ekibi üyesi ile değiştirilme imkânı veren uçuş\nekibini,\nc) Bakanlık: Ulaştırma, Denizcilik ve Haberleşme Bakanlığı’nı,\nç) Diğer nöbet: Evdeki veya uygun konaklama tesisindeki nöbeti,\nd) Dinlenme süresi: Ekip üyesinin tüm görevlerden ve nöbetten muaf olduğu, görev\nsonrasındaki veya görev öncesindeki, sürekli, kesintisiz ve tanımlanmış süre zarfını,\ne) FTSS: Uçuş ve UGS sınırlamaları ile dinlenme gereklilikleri prosedürü,\nf) Geçici üs: Ana üs dışında, uçuş harekâtının devamlılığı için, uçuş ve kabin ekibi\nüyesinin UGS’nin başlayıp sona erdiği ve ekip üyesine işleticinin uygun konaklama tesisi ve\n\niaşe imkânı sağlamakla yükümlü olduğu, uçuş ve kabin ekibi üyelerinin geçici bir süre kalacağı\nve aynı zamanda işleticinin filosunda yer alan asgari bir hava aracının konuşlandığı işleticiler\ntarafından tayin edilen yurt içi ve/veya yurt dışındaki mahali,\ng) Genel Müdürlük: Sivil Havacılık Genel Müdürlüğü’nü,\nğ) Görev: Uçuş görevi, idari görevler, eğitim vermek veya almak ve kontrolleri\ngerçekleştirmek, konumlandırma ve bir takım nöbet unsurları dâhil olmak üzere, ekip üyesinin\nişletici için icra ettiği herhangi bir görevi,\nh) Görev süresi: Herhangi bir ekip üyesinin işletici tarafından bir görev için görev\nyerinde hazır bulunduğu anda başlayan ve söz konusu kişinin, uçuş sonrası görevi de dâhil\nolmak üzere tüm görevlerden muaf olduğu anda sona eren süreyi,\nı) Görevli ekip üyesi: Bir uçuş sırasında veya uçuşun bir bölümünde hava aracında\ngörev yapan ekip üyesini,\ni) Havaalanı nöbeti: Havaalanında icra edilen nöbeti,\nj) Hava işi: Önceden belirlenmiş bir hava sahasında ve belirlenmiş bir amaca yönelik\nolarak gerçekleştirilen operasyonları,\nk) HEMS: Helikopterle gerçekleştirilen acil durum tıbbi hizmet operasyonlarını,\nl) İntibak edilmiş: Herhangi bir ekip üyesinin günlük biyolojik saatinin, söz konusu ekip\nüyesinin bulunduğu zaman dilimine senkronize edildiği hali,\nm) Kabin ekibi üyesi: İşletici tarafından operasyonlar sırasında yolcular ile uçuşun\nemniyetine ilişkin görevler verilen, uçuş ekibi ya da teknik ekip üyesi dışındaki uygun\nniteliklere sahip bir ekip üyesini,\nn) Konumlandırma: Kişiye özel dinlenme yerinden tayin edilen göreve intikal yerine\nkadarki ve tayin edilen göreve başlama yerinden kişiye özel dinlenme yerine kadarki seyahat\nsüresi ile dinlenme yerinden görevin başlamasına ve görevin başlamasından dinlenme yerine\nkadarki yerel ulaşım için geçen zaman hariç olmak üzere, görevli olmayan uçuş ve kabin ekibi\nüyesinin işleticinin emriyle bir yerden başka bir yere ulaştırılmasını,\no) Mola: Herhangi bir UGS dâhilindeki, görev olarak sayılan ve uçuş ve kabin ekibi\nüyesinin bu sırada tüm görevlerden muaf tutulduğu, dinlenme süresinden daha kısa olan bir\nsüre zarfını,\nö) Nöbet: Herhangi bir uçuş ve kabin ekibi üyesinin işletici tarafından herhangi bir uçuş,\nkonumlandırma veya araya giren dinlenme süresi olmadan sair görev için görevlendirme almak\nüzere hazır bulunmasının gerekli görüldüğü önceden bildirilmiş ve tanımlanmış süreyi,\np) Rotasyon: Ana üs’te veya geçici üste başlayan ve işleticinin söz konusu ekip üyesinin\nkonaklamasından artık sorumlu olmadığı bir dinlenme süresi için ana üsse veya geçici üsse geri\ndöndüğünde sona eren, asgari bir uçuş görevini ve ana üs veya geçici üs dışındaki dinlenme\nsürelerini içeren görev veya görevler serisini,\nr) Sektör: UGS’nin bir parçası olarak, hava aracının kalkış amacıyla ilk hareketinden\nitibaren, iniş sonrasında tayin edilmiş park pozisyonunda tamamıyla duruncaya kadar geçen\nuçuşu,\ns) SHT G-VFR-H: 21.09.2012 tarihli “Gece Görerek Şartlarda Helikopterlerin HEMS,\nAmbulans, Arama Kurtarma ve İnsani Yardım Maksatlı Uçuşlarına İlişkin Talimat’ı,\nş) SHY-İPC: 29.01.2013 tarihli ve 28543 sayılı Resmi Gazete’de yayımlanan Sivil\nHavacılık Genel Müdürlüğü Tarafından Verilecek İdari Para Cezaları Hakkında Yönetmelik’i,\nt) SHY 6B: 14.05.2013 tarihli ve 28647 sayılı Resmi Gazete’de yayımlanan Genel\nHavacılık Yönetmeliği’ni,\nu) SKPK: Sorumlu kaptan pilot kararını,\nü) Tek boş gün: Önceden tebliğ edilen, bir yerel günden ve iki yerel geceden oluşan,\ntüm görevlerden ve nöbet görevinden muaf olunan süreyi (Dinlenme süresi, boş gün kapsamına\ndâhil edilebilir),\nv) Turnaround: Sektörler arasındaki hazırlığı,\ny) Uçuş ekibi üyesi: Bir UGS boyunca, hava aracının işletilmesi ile ilgili görevleri ifa\neden pilot lisansına sahip ekip üyesini,\nz) Uçuş görev süresi: Herhangi bir uçuş ve kabin ekibi üyesinin görev yerinde hazır\nbulunmasıyla başlayan, bir sektör veya sektörler serisini kapsayan ve söz konusu uçuş ve kabin\nekibi üyesinin görevli ekip üyesi olarak hareket ettiği son sektörün sonunda hava aracının nihai\nolarak durduğu, uçaklar için motorların kapatıldığı veya helikopterler için pallerin durduğu\nanda sona eren süreyi,\naa) Uçuş süresi-sabit kanat: Hava aracının kalkış amacıyla park yerinden ilk hareket\nettiği andan belirlenmiş park yerinde durmasına ve tüm motorların veya pervanelerin\nkapatılmasına kadar geçen zamanı,\nbb) Uçuş süresi-döner kanat: Helikopter pallerinin dönmeye başladığı andan, uçuş\nsonunda park yerinde motorun susturularak pallerin durduğu ana kadar geçen toplam süreyi,\ncc) UGS: Uçuş görev süresini,\nçç) US: Uçuş süresi (block time)’ni,\ndd) Uygun konaklama tesisi: Nöbet görevi, açık mesai ve dinlenme kapsamındaki anlam\ndoğrultusunda, her bir uçuş ve kabin ekip üyesi için sessiz bir ortama sahip ve bir yatakla\ndonatılmış, yeterli şekilde havalandırmaya, sıcaklığın ve ışık yoğunluğunun ayarlanmasına\nilişkin bir cihaza ve yiyecek ile içeceğe erişim imkânına sahip olan ayrı bir odayı,\nee) Uzun menzil uçuşu: Bir UGS içinde, asgari 4 saatlik zaman dilimi geçilen bir uçuş\ngörevini,\nff) Yerel gece: Yerel saatle 22.00 ila 08.00 arasına tekabül eden herhangi bir 8 saatlik\nsüreyi,\ngg) Yerel gün: Yerel saatle 00.00’da başlayan 24 saatlik süreyi,\nifade eder."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "Boş gün",
+      "body": "MADDE 5 – (1) Bu Talimatta tanımlanan amaç doğrultusunda, ekip üyelerine\nişletmeler tarafından verilecek boş günlere yönelik uygulamaların;\na) Biribirini takip eden 6 günü müteakip asgari 1 tek boş gün,\nb) Her bir takvim ayı için asgari 7 yerel gün ve\nc) Her bir takvim yılı için asgari 96 yerel gün olacak şekilde gerçekleştirilmesi\ngerekmektedir.\n(2) Boş günler, çalışılan gün sayısı ile orantılı olarak verilir.\n(3) Boş günler, kullanıldığı ay içine ve ayın iki yarısına dengeli dağıtılır.\n(4) Bir takvim ayı içerisinde verilmesi gereken asgari 7 yerel gün, 2+2+1+1+1 şeklinde\ngruplanarak planlanır."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "Sorumluluklar",
+      "body": "MADDE 6 – (1) Bu Talimatta belirtilen esas ve sınırlamaların planlanmasından sorumlu\nolmak üzere işletmeler tarafından asgari bir personel görevlendirilmesi gerekmektedir.\n(2) Ayrıca, bu Talimatta yer alan gerekliliklerin yerine getirilmesinden ve kontrolünden\nişletmeler ve ekip üyeleri Genel Müdürlüğe karşı sorumludurlar."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "İşletici sorumlulukları",
+      "body": "MADDE 7 - (1) İşletici;\na) Her bir ekip üyesi için bir ana üs belirleyecektir.\nb) Uçuş görev süreleri ve dinlenme sürelerinin sıklıkları ve biçimleri arasındaki ilişkiyi\ndikkate alacak ve minimum dinlenme verilmiş uzun görevlerin ekip üyeleri üzerinde\noluşturacağı etkiyi göz önünde bulunduracaktır.\nc) Boş günler planlayacak ve bunları ekip üyelerine asgari 24 saat önceden önceden\nbildirecektir.\nç) Ekip üyelerine, ekip üyelerinin önceki görevlerin etkilerinin üstesinden gelmelerine\nve bir sonraki UGS’nin başlangıcı itibariyle dinlenmiş olmalarına imkân verecek şekilde yeterli\nsüreye sahip dinlenme süreleri temin edecektir.\nd) Görev çizelgelerini, ekip üyelerinin yeterli dinlenmeyi planlamalarına imkân verecek\nşekilde yayınlayacaktır.\ne) Uçuş görevlerini, uçuş öncesi görevler, sektör, turnaround süreleri için gerekli zamanı\ngöz önünde bulundurarak müsaade edilen UGS dâhilinde planlayacaktır."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "Ekip üyesi sorumlulukları",
+      "body": "MADDE 8 - (1) Ekip üyesi,\na) Verilen dinlenmeye ilişkin imkanlardan ve kolaylıklardan optimal bir şekilde\nfaydalanacak ve dinlenme sürelerini uygun bir şekilde planlayacak ve kullanacaktır.\nb) Aşırı yorgun olduğu durumlarda hava aracında görevli olmayacaktır."
+    },
+    {
+      "ref": "Madde 9",
+      "heading": "Faaliyet kapsamı",
+      "body": "MADDE 9 – (1) İşleticinin sahip olduğu mevcut ruhsat kapsamına bakılmaksızın,\ngerçekleştirmekte olduğu operasyon faaliyetine ilişkin olarak bu Talimat içerisinde yer alan\nilgili faaliyet hükümleri geçerli olacaktır."
+    },
+    {
+      "ref": "Madde 10",
+      "heading": "Bildirim süreleri",
+      "body": "MADDE 10 – (1) İşletici tarafından yer görevlerine ilişkin bildirim süreleri için\naşağıdaki hükümler geçerli olacaktır:\na) UGS kapsamında, bir uçuş görevi için hazırlık yapılması ile ilk uçuş süresinin\nbaşlaması arasında geçen süre, asgari 60 dakikadır.\nb) Görev süresi kapsamında, uçuş/uçuş serilerinin sona ermesinden itibaren geçen süre\nasgari 30 dakikadır.\nc) Bu fıkranın (b) bendine istisna teşkil etmek üzere, görev süresi kapsamındaki uçuş\nsonrası bildirim süresi, simülatör görevleri ve eğitim faaliyetleri için asgari 60, sabit kanat hava\nambulans görevleri için asgari 15 dakikadır.\nç) Bu fıkranın (a) bendine istisna teşkil etmek üzere, UGS kapsamındaki uçuş öncesi\nbildirim süresi, helikopter hava ambulans görevleri için asgari 15, sabit kanat hava ambulans\ngörevleri için 45 dakikadır."
+    },
+    {
+      "ref": "Madde 11",
+      "heading": "Sabit kanat operasyonları kapsamında uçuş sırasındaki dinlenmeye bağlı olarak azami günlük UGS’nin uzatılması",
+      "body": "MADDE 11 - (1) Uçuş sırasındaki dinlenme olanağı, hava aracı kabinindeki veya\nkokpitteki, dikey yönde geri yaslanabilen ve istirahat eden ekip üyesi için konforlu bir koltuk\nanlamına gelmektedir.\n(2) UGS, 3 sektör ile sınırlıdır.\n(3) Uçuş sırasında asgari dinlenme süresi her bir ekip üyesi için ardışık 90 dakika ve son\ninişi yapacak uçuş ekibi üyeleri için ardışık 2 saattir.\n(4) Azami günlük UGS limitleri, uçuş ekibi için uçuş sırasında dinlenmeye bağlı olarak\nbir ilave uçuş ekibi üyesi ile 2 saat, iki ilave uçuş ekibi üyesi ile 3 saat uzatılabilecektir.\n(5) Dinlenme olanağında geçirilen tüm zaman, UGS’den sayılır."
+    },
+    {
+      "ref": "Madde 12",
+      "heading": "Uçuş operasyonlarında öngörülemeyen haller – SKPK",
+      "body": "Uçuş operasyonlarında öngörülemeyen haller – SKPK"
+    },
+    {
+      "ref": "Madde 12(1)",
+      "parent_ref": "Madde 12",
+      "body": "(1) Aşağıda belirtilen hususlara uygun olmak kaydıyla, görev başlangıcı\nsonrasında başlayan, uçuş operasyonlarındaki öngörülemeyen hallerde, UGS’ye ve dinlenme\nsürelerine ilişkin limitler, diğer ekip üyeleri ile de istişare edildikten sonra sorumlu kaptan pilot\ntarafından değiştirilebilir.\na) Bu Talimat hükümleri kapsamında belirlenen azami UGS limitleri, azami 2 saat\narttırılabilir. Artırılmış uçuş ekibi olması durumunda ise, azami UGS limitleri azami 3 saat\narttırılabilir. Son sektörde, izin verilen artışın kalkış sonrasında öngörülemeyen haller sebebiyle\naşılması durumunda, uçuş planlanmış varış noktasına veya yedek havaalanına devam edilebilir.\nb) Ciddi aşırı yorgunluğa sebebiyet verebilecek öngörülemeyen haller durumunda,\nsorumlu kaptan pilot, uçuş emniyeti üzerindeki her nevi yıkıcı etkiyi ortadan kaldırmak\namacıyla gerçek UGS’yi kısaltacak ve/veya dinleme süresini arttıracaktır.\nc) İşletici aşağıdakileri sağlamalıdır:\n1) Sorumlu kaptan pilot tarafından, herhangi bir UGS kendi takdir hakkı ve yetkisi\ndoğrultusunda arttırıldığında veya dinlenme süresi kısaltıldığında işleticiye bir rapor sunulur.\n\n2) Gerçekleştirilen UGS’nin artırılmasının veya dinlenme süresinin kısaltılmasının 1\nsaati aştığı hallerde, işletici tarafından, işleticinin kendi yorumları ile birlikte kaptan raporunun\nbir kopyası söz konusu olaydan en geç 28 gün içerisinde Genel Müdürlüğe gönderilir."
+    },
+    {
+      "ref": "Madde 12(2)",
+      "parent_ref": "Madde 12",
+      "body": "(2) Dinlenme süresinin kısaltılması, sadece yapılacak olan planlı uçuş görevinin\nzamanında icrasının şüpheli duruma geldiği zamanlarda uygulanabilir. Dinlenme süresi, azami\n2 saat kısaltılabilir. Kısaltılması durumunda, müteakip görev sonrasındaki hak edilen dinlenme\nsüresi, kısaltılan miktarın 2 katı kadar arttırılacaktır. Ancak, bu Talimat hükümleri kapsamında\nbelirtilen hak edilen dinlenme süresi 10 saatin altına kısaltılamaz."
+    },
+    {
+      "ref": "Madde 12(3)",
+      "parent_ref": "Madde 12",
+      "body": "(3) UGS’nin SKPK ile uzatılmasını müteakip dinlenme süresi kısaltılamaz."
+    },
+    {
+      "ref": "Madde 13",
+      "heading": "Uçuş ve görev süresi sınırlamaları",
+      "body": "MADDE 13 - (1) Herhangi bir ekip üyesinin görevlendirildiği toplam görev süresi\naşağıdakileri aşmayacaktır:\na) Birbirini izleyen herhangi 7 gün içerisinde 60 saat görev süresi;\nb) Birbirini izleyen herhangi 14 gün içerisinde 110 saat görev süresi;\nc) Birbirini izleyen herhangi 28 gün içerisinde 190 saat görev süresi, bu süre boyunca\nuygulanabildiği ölçüde eşit oranda yayılmış;\nç) Herhangi bir takvim yılı içerisinde 2000 saat görev süresi.\n(2) Herhangi bir ekip üyesinin görevlendirildiği sektörlerin toplam uçuş süresi\naşağıdakileri aşmayacaktır:\na) Birbirini izleyen herhangi 28 gün içerisinde, sabit kanat için 100 saatlik uçuş süresi,\ndöner kanat için 90 saatlik uçuş süresi;\nb) Birbirini izleyen herhangi 12 takvim ayı içerisinde 1000 saatlik uçuş süresi;\nc) Döner kanat operasyonları için birbirini izleyen herhangi 7 gün içerisinde 30 saatlik\nuçuş süresi."
+    },
+    {
+      "ref": "Madde 14",
+      "heading": "Konumlandırma",
+      "body": "MADDE 14 - (1) Konumlandırmaya ilişkin hususlarda aşağıdaki hükümler geçerli\nolacaktır:\na) Konumlandırmalarda harcanan tüm zaman, görev süresi olarak kayıt altına\nalınacaktır.\nb) Uçuş görev başlangıç ve sonrasındaki konumlandırmalar sektör sayılmayacaktır.\nAncak, uçuş operasyonu öncesindeki konumlandırma UGS olarak sayılacaktır;\nc) Uçuş görevi sonrasındaki konumlandırma, bu Talimat hükümlerinde belirtilen hak\nedilen dinlenme süreleri hesaplanırken dikkate alınır."
+    },
+    {
+      "ref": "Madde 15",
+      "heading": "Açık mesai",
+      "body": "MADDE 15 - (1) Yerde verilen bir molaya bağlı olarak azami günlük UGS’nin\nuzatılmasına ilişkin koşullar aşağıdaki hususlar doğrultusunda olacaktır:\na) UGS dâhilindeki, uygun konaklama tesisinde gerçekleştirilen mola asgari ardışık 3\nsaatlik bir süreye sahiptir.\nb) Bu Talimat kapsamında belirtilen azami uçuş görev süreleri, molanın %50’sine kadar\narttırılabilecektir ancak bu süre hiçbir şekilde 4 saati aşamaz.\n\nc) Yerde verilen mola, bütünüyle UGS olarak sayılacaktır;\nç) Uygun konaklama tesisi sağlanır.\nd) Açık mesai, uçuş sırasındaki dinlenme ile birleştirilemez.\ne) Uçuş sonrası ve uçuş öncesi görevleri ile seyahat haline ilişkin asgari toplam süre 60\ndakikadır."
+    },
+    {
+      "ref": "Madde 16",
+      "heading": "Dinlenme süreleri",
+      "body": "MADDE 16 - (1) Ana üs’te başlayan herhangi bir UGS’nin öncesinde sağlanan asgari\ndinlenme süresi en azından, hangisi daha uzun ise, bir önceki görev süresi kadar veya 12 saattir.\n(2) Ana üs dışında başlayan herhangi bir UGS’nin öncesinde sağlanan asgari dinlenme\nsüresi en azından, hangisi daha uzun ise, bir önceki görev süresi kadar veya 10 saattir. Bu süre,\nseyahat ve fizyolojik ihtiyaçlar için olan süreye ilaveten 8 saatlik uyku imkânını kapsayacaktır.\nFizyolojik ihtiyaçlar için izin verilen süre 1 saattir. Dolayısıyla, uygun konaklama tesisine\nseyahat süresinin 30 dakikanın üzerinde olması halinde, işletici dinlenme süresini, 30 dakikanın\nüzerindeki seyahat süresinin farkının iki katı kadar artırmalıdır.\n(3) Uzun menzil uçuşlarına ilişkin dinlenme süreleri ile ilgili aşağıdaki hükümler geçerli\nolacaktır:\na) Varış noktasındaki asgari dinlenme, hangisi daha uzunsa, en az bir önceki görev\nsüresi kadar veya 14 saattir.\nb) İlgili ekip üyelerine, ana üs veya geçici üs’se döndükten sonra 2 yerel geceyi\nkapsayan asgari 48 saatlik dinlenme süresi verilir."
+    },
+    {
+      "ref": "Madde 17",
+      "heading": "Nöbet",
+      "body": "Nöbet"
+    },
+    {
+      "ref": "Madde 17(1)",
+      "parent_ref": "Madde 17",
+      "body": "(1) Havaalanı nöbetine ilişkin hususlarda aşağıdaki hükümler geçerli\nolacaktır:\na) Ekip üyesinin, bildirim noktasında bildirimde bulunmasından itibaren tebliğ edilen\nhavaalanında nöbet süresinin sonuna kadar havaalanında nöbette olduğu sayılır.\nb) Havaalanı nöbeti, görev süresine dâhil edilir.\nc) UGS, UGS’nin başlangıcından itibaren sayılır. Azami UGS, nöbette geçirilen 4 saatin\nüzerindeki süre kadar kısaltılır.\nç) Havaalanı nöbetinin ve tahsis edilmiş UGS’nin azami birleşik süresi 16 saattir. Böyle\nbir durumda havaalanı nöbeti, bu Talimat hükümlerinde belirtilen asgari dinlenme süresi\nhesaplamalarında dikkate alınması için görev süresine eklenir.\nd) UGS’nin tahsisine yol açmaması halinde, havaalanında nöbet sonrasında, bu\nTalimatın 16ncı maddesinde belirtildiği üzere bir dinlenme süresi gelir.\ne) Havaalanında nöbetteyken, işletici ekip üyesine halka açık olmayan, yiyecek ile\niçeceğe erişim imkânına sahip sessiz ve konforlu bir yer sağlar."
+    },
+    {
+      "ref": "Madde 17(2)",
+      "parent_ref": "Madde 17",
+      "body": "(2) Havaalanı harici nöbete ilişkin aşağıdaki hükümler geçerli olacaktır:\na) Havaalanı harici nöbetin azami süresi 16 saattir.\nb) Nöbet sonrasında, görev verilmediyse, asgari 8 saatlik dinlenme süresi gelir.\nc) Nöbet, ekip üyesi için UGS’nin başlanmasıyla sona erer.\nç) Nöbetin ilk 6 saat içerisinde sona ermesi halinde, azami UGS, uçuş görevi\nbaşlangıcından itibaren işler.\n\nd) Nöbetin ilk 6 saat sonrasında sona ermesi halinde, azami UGS, 6 saati aşan nöbet\nsüresi miktarı oranında kısaltılır.\ne) UGS’nin uçuş sırasındaki dinlenmeye bağlı olarak veya açık mesaiye bağlı olarak\nuzatılması halinde, bu fıkranın (ç) ve (d) bentlerinde belirtilen 6 saatlik süre 8 saate uzatılır.\nf) İşletici ekip üyesine uygun konaklama tesisi imkânlarına sahip bir yer sağlar.\ng) Havaalanı haricindeki nöbette harcanan sürenin %25’i, bu Talimatın ilgili hükümleri\nkapsamında görev süresi olarak sayılır;"
+    },
+    {
+      "ref": "Madde 18",
+      "heading": "Uçuş görevi, görev ve dinlenme süresi kayıtları",
+      "body": "MADDE 18 - (1) İşletici, ekip üyelerine ait aşağıdaki kayıtları muhafaza eder:\na) Uçuş (blok) süreleri;\nb) Her bir görev süresinin ve UGS’nin başlangıcı, süresi ve bitişi;\nc) Dinlenme süreleri ve tüm görevlerden muaf olarak geçirilen boş günler.\n(2) Ayrıca bu kayıtlar bu Talimatta belirtilen gerekliliklere uygun olarak tutulur ve talep\nüzerine, işletici, söz konusu kayıtların münferit kopyalarını ilgili ekip üyesine temin eder.\n(3) Bu maddenin 1inci fıkrasında yer alan kayıtlar ekip üyesinin tüm uçuş görev, görev\nve dinlenme sürelerini kapsamıyorsa, ilgili ekip üyesi aşağıdaki kayıtları kendi muhafaza eder:\na) Uçuş (blok) süreleri;\nb) Her bir görev süresinin ve UGS’nin başlangıcı, süresi ve bitişi;\nc) Dinlenme süreleri ve tüm görevlerden muaf olarak geçirilen boş günler.\n(4) Ekip üyesi, görevli olduğu işleticiye uçuş görevlerine başlamadan önce ilgili\nkayıtlarını temin eder.\n(5) Kayıtlar, asgari 24 ay süresince muhafaza edilir.\n(6) Ayrıca, işletici, SKPK’lara ilişkin raporlar asgari 24 ay boyunca muhafaza edilir.\n(7) Bu maddede bahsi geçen aylık kayıtlar, takip eden ayın 10’una kadar, Genel\nMüdürlüğe elektronik ortamda gönderilecektir. Ayrıca, Genel Müdürlük tarafından gerekli\ngörülmesi durumunda, bu kayıtlar her zaman talep edilebilir."
+    },
+    {
+      "ref": "Madde 19",
+      "heading": "İstisnai ve özel durumlar",
+      "body": "MADDE 19 – (1) Genel Müdürlük, işleticilerin detaylı gerekçeleri ile birlikte müracaatı\nüzerine bu Talimatta belirtilen hususlarla ilgili sınırlamaların, sürelerin ve bununla ilgili\nuygulamaların dışına çıkılmasına müsaade edebilir.\n(2) Bu Talimatta belirtilen gerekliliklere, arama/kurtarma faaliyetleri, sel, yangın,\ndeprem ve benzeri durumlardaki doğal afetler ile Devlet görevleri için, Genel Müdürlüğün izni\nve/veya bilgisi dâhilinde istisnai uygulamalar yapılabilir."
+    },
+    {
+      "ref": "Madde 20",
+      "heading": "Gözetim ve denetim",
+      "body": "MADDE 20 – (1) Bu Talimat hükümlerinin uygulanmasına yönelik Genel Müdürlük\ndenetim yapmaya yetkilidir. Bu denetimlerde işletmelerin uçuş kayıtları, uçuş ekiplerinin şahsi\nuçuş kayıtları ve/veya kule kayıtları dikkate alınır. Bu amaçla yapılacak denetimlerde\ngösterilmek üzere uçuş ekiplerinin şahsi uçuş kayıt defterleri, her yılsonunda işleticiler\ntarafından kontrol edildiğini gösterecek şekilde imzalanarak onaylanır.\n(2) Bu Talimatta belirtilen hususlara çeşitli nedenlerle gerçekleşen uyumsuzluklar veya\nihlallerin tespit tarihinden itibaren Genel Müdürlüğe 7 (yedi) iş günü içerisinde bildirilir."
+    },
+    {
+      "ref": "Madde 21",
+      "heading": "FTSS başvuru ve onayı",
+      "body": "MADDE 21 – (1) FTSS onay ve/veya değişiklik başvurusu, işleticiler tarafından bu\nTalimat ve bu konuda Genel Müdürlük tarafından yayımlanan mevzuatın usul ve esaslarına\nuygun şekilde yapılacaktır.\n(2) İşletici, bu Talimat gerekliliklerine uyduğunu kanıtladığı takdirde, Genel Müdürlük\ntarafından işleticinin FTSS’si onaylanacaktır."
+    },
+    {
+      "ref": "Madde 22",
+      "heading": "Azami günlük uçuş süresi, görev süresi ve UGS limitleri",
+      "body": "Azami günlük uçuş süresi, görev süresi ve UGS limitleri"
+    },
+    {
+      "ref": "Madde 22(1)",
+      "parent_ref": "Madde 22",
+      "body": "(1) Ekip üyesinin, kalkış noktasındaki yerel saati çevreleyen 2 saat\ngenişliğine sahip zaman dilimindeki bir meydana uçuş görevi icrası sonrasında asgari dinlenme\nsüresini müteakiben gerçekleştirilecek ilk görev için o meydanın yerel saatine intibak ettiği\nsayılır.\nAzami günlük UGS’nin hesaplanması için, görevin başladığı yerdeki yerel saatin bir sonraki\ngörevin başladığı yerdeki yerel saatten 2 saatin üzerinde farklılık gösterdiği durumlarda, ilgili\nekip üyesi ana üs veya geçici üs dışında 24 saatten daha az dinlendiğinde ilk kalkış meydanına\nintibak ettiği, 24 saat veya daha fazla dinlendiğinde mevcut kalkış meydanına intibak etmiş\nsayılır."
+    },
+    {
+      "ref": "Madde 22(2)",
+      "parent_ref": "Madde 22",
+      "body": "(2) Sabit kanat operasyonlarına ilişkin azami günlük UGS limitleri, Tablo 1’de belirtilen\nlimitlerdir.\nTablo 1 – Günlük Azami Uçuş Görev Süreleri\nGörev başlangıç\nsaati (yerel)\n06:00 – 15:00\n15:01 – 18:00\n18:01 – 05:59\n\n1-4 sektör\nTek\nÇift\nPilot\nPilot\n11:00 13:30\n10:00 12:30\n09:00 11:30\n\n5 sektör\nTek\nÇift\nPilot\nPilot\n10:00\n12:30\n09:00\n11:30\n08:00\n10:30\n\n6 sektör ve üzeri\nTek\nÇift\nPilot\nPilot\n09:00\n11:30\n08:00\n10:30\n07:00\n09:30"
+    },
+    {
+      "ref": "Madde 22(3)",
+      "parent_ref": "Madde 22",
+      "body": "(3) Sabit kanat operasyonları kapsamında standart sayıda uçuş ekibi üyesi ile\ngerçekleştirilen uzun menzil uçuşları için azami günlük UGS 14 saattir."
+    },
+    {
+      "ref": "Madde 22(4)",
+      "parent_ref": "Madde 22",
+      "body": "(4) Döner kanat operasyonlarına ilişkin azami günlük uçuş görev ve uçuş süresi limitleri,\nTablo 2’de belirtilen limitlerdir.\nTablo 2 – Günlük Azami Uçuş Görev ve Uçuş Süreleri\nTek Pilot\nÇift Pilot\nGörev başlangıç\nsaati (yerel)\nUGS\nUS\nUGS\nUS\n05:00 – 05:59\n10\n5\n11\n6\n06:00 – 13:59\n10\n6\n12\n7\n14:00 – 20:59\n10\n5\n11\n6\n21:00 – 04:59\n9\n4\n10\n5"
+    },
+    {
+      "ref": "Madde 22(5)",
+      "parent_ref": "Madde 22",
+      "body": "(5) Döner kanat operasyonlarına ilişkin ilave limitler aşağıda belirtildiği gibidir.\na) 3 saatlik bir uçuş süresi sonrasında, saat başına ortalama 10 ve daha fazla iniş-kalkış\niçeren kısa mesafeli uçuşlarda uçuş ekibi üyelerine, tüm görevlerden muaf olacak şekilde ancak\nUGS içerisinde mütalaa edilen asgari 30 dakika mola verilecektir.\nb) 3 saatlik bir uçuş süresi sonrasında, helikopterle icra edilecek harici yük ve vinç gibi\nzorlu operasyonlarda uçuş ekibi üyelerine, tüm görevlerden muaf olacak şekilde ancak UGS\niçerisinde mütalaa edilen asgari 30 dakika mola verilecektir.\nc) 3 saatlik bir uçuş süresi sonrasında, offshore operasyonlarında görevli uçuş ekibi\nüyelerine, tüm görevlerden muaf olacak şekilde ancak UGS içerisinde mütalaa edilen asgari 30\ndakika mola verilecektir.\nç) Helikopterle yapılan ve hayatta kalma kıyafetinin (survival suits) giyilmesinin\nzorunlu olduğu operasyonlarda; uçuş ekibi yük ve bagaj taşıma gibi fiziksel yorgunluğa sebeb\nolacak işlerden uzak duracak ve bu faaliyetleri sadece gözlemleyecektir. Hayatta kalma kıyafeti\nile gerçekleştirilen azami 3 saatlik bir uçuşun ardından, uçuş ekibi üyelerine tüm görevlerden\nmuaf olacak şekilde ancak UGS içerisinde mütalaa edilen asgari 30 dakika mola verilecektir."
+    },
+    {
+      "ref": "Madde 22(6)",
+      "parent_ref": "Madde 22",
+      "body": "(6) Gece görerek şartlarda helikopterler ile HEMS, ambulans, arama kurtarma ve insani\nyardım maksatlı gerçekleştirilecek uçuşlar için SHT G-VFR-H gereklilikleri geçerli olacaktır."
+    },
+    {
+      "ref": "Madde 23",
+      "heading": "Karma operasyonlar",
+      "body": "MADDE 23 - (1) Bir ekip üyesinin aynı görev periyodu içerisinde, hem simülatörde\neğitim/kontrol maksatlı ve/veya uçuş öğretmeni/kontrol pilotu olarak, hem de hava aracında\nuçuş için görevlendirilmesi durumunda, simülatörde görevlendirilen sürenin tamamı UGS’ye\ndâhil edilecek, ancak sektör olarak sayılmayacaktır.\n(2) Bir görev periyodu içerisinde birden fazla farklı operasyon tipinde (tek pilot/çok\npilot, sabit kanat/döner kanat vb.) uçuş yapılması durumunda daha kısıtlayıcı olan UGS/US\nlimitleri geçerli olacaktır."
+    },
+    {
+      "ref": "Madde 24",
+      "heading": "Uçuş ve görev süresi prosedürü",
+      "body": "MADDE 24 – (1) İşletici, SHY-6B kapsamında hazırladığı “İşletme El Kitabı”\niçerisinde bu Talimata yönelik prosedürlerini oluşturur."
+    },
+    {
+      "ref": "Madde 25",
+      "heading": "Genel havacılık faaliyetleri",
+      "body": "MADDE 25 – (1) Genel havacılık faaliyetleri, ticari amaç dışında yapılan tüm havacılık\nfaaliyetlerini kapsamakta olup, günlük sınırlamalara ilişkin detaylar aşağıda yer almaktadır.\na) Sabit kanat hava araçları için;\n1) Tek pilot: UGS, 12 saattir.\n2) Çift pilot: UGS, 14 saattir.\nb) Döner kanat ve diğer hava araçları için;\n1) Tek pilot: 10 saat UGS, 5 saat uçuş süresi.\n2) Çift pilot: 12 saat UGS, 7 saat uçuş süresi."
+    },
+    {
+      "ref": "Madde 26",
+      "heading": "Hava işi faaliyetleri",
+      "body": "MADDE 26 - (1) SHY 6B’nin 5inci maddesinde belirtilen hava işi operasyonlarına\nyönelik limitler, hava taksi faaliyetleri için ilgili maddelerde belirtilen limitler olacaktır."
+    },
+    {
+      "ref": "Madde 27",
+      "heading": "Eğitim faaliyetleri",
+      "body": "MADDE 27 - (1) Kontrol pilotları, öğretmen pilotlar, adaylar ve onaylı eğitim\norganizasyonları tarafından yapılacak eğitim faaliyetlerinde aşağıdaki sınırlamalar geçerli\nolacaktır:\na) Gerçekleştirilen günlük uçuşlarda aşağıdaki tabloda belirtilen gerekliliklere uyulur.\nEğitim Alan Pilot ve Pilot Adayları\nPPL, CPL, IR, Sınıf/Tip Eğitimleri\nKalkış Meydanından farklı meydanlara inişi\niçeren seyrüsefer eğitimleri\nEn az PPL lisansı sahibi pilotların\ngerçekleştirecekleri tüm yalnız ve PIC uçuşlar\nTüm Sentetik Uçuş Eğitimleri\n\nAzami Uçuş Süresi\n4 saat\n\nAzami UGS\n12 saat\n\n6 saat\n\n12 saat\n\n6 saat\n\n12 saat\n\n4 saat\n\n12 saat\n\nb) Öğretmen pilotlar ve kontrol pilotları için günlük uçuş süresi 6 saati, UGS ise 12 saati\ngeçemez.\nc) Teorik eğitim faaliyetleri, günlük 8 saat ve birbirin takip eden 7 gün içerisinde 40\nsaati geçemez.\nç) Aynı gün içerisinde uçuş/simülatör ve teorik eğitim gerçekleştirilmesi durumunda,\nyukarıdaki tabloda belirtilen azami uçuş sürelerinin yarısı uygulanır. Ancak, bir günlük süre\niçerisinde uçuş/simülatör ve teorik eğitim toplamı 8 saati geçemez."
+    },
+    {
+      "ref": "Madde 28",
+      "heading": "Hava ambulans maksatlı uçuşlar",
+      "body": "Hava ambulans maksatlı uçuşlar"
+    },
+    {
+      "ref": "Madde 28(1)",
+      "parent_ref": "Madde 28",
+      "body": "(1) Bu bölüm, Sağlık Bakanlığı tarafından hava ambulans faaliyetleri\nyapmaya yetkilendirilmiş işleticilerin tescil edilmiş hava araçları ile gerçekleştirilen\noperasyonlar için geçerlidir."
+    },
+    {
+      "ref": "Madde 28(2)",
+      "parent_ref": "Madde 28",
+      "body": "(2) Hava ambulans operasyonları gerçekleştirilirken, aşağıdaki koşulların oluşması\ndurumunda bu Talimatın 22nci maddesinde belirtilen azami UGS limitleri, 2 saate kadar\nuzatılabilir.\n\na) Ekip üyeleri, hava ambulans uçuşuna başlamadan önceki göreviyle ilgili bu Talimatta\nyer alan dinlenme gerekliliklerini karşılamış olmalıdır.\nb) UGS’nin, müsaade edilen 2 saatlik uzatma hakkına ilaveten SKPK ile uzatılması\nsadece hasta ya da organ naklinin nihai teslim noktasına gerçekleştirilmesi maksadıyla\nkullanılabilir. SKPK, hasta teslimi ya da organ nakli görevinin bitiminden sonra kullanılamaz.\nSKPK raporu işletici tarafından, işleticinin kendi yorumları ile birlikte kaptan raporunun bir\nkopyası söz konusu olaydan en geç 28 gün içerisinde Genel Müdürlüğe gönderilir.\nc) Hava ambulans görevlerinden sonra bu Talimatta yer alan dinlenme gereklilikleri\nekibe sağlanmalıdır.\nç) Uzatılmış iki hava ambulans görevleri arasında asgari 48 saat olmalıdır. 2 veya daha\nfazla uzatılmış UGS gerektiren ambulans operasyonlarında (ilki bir hasta alımı ya da organ\nnakli için pozisyon uçuşu gerektiren), 48 saatlik dinlenme süresi ana üs’se dönene kadar\nertelenebilir. Bu durumda, Sorumlu Kaptan ilk UGS’ye ilişkin dinlenme süresini, uygun\nkonaklama tesisinin kullanılması kaydıyla, azami 3 saate kadar kısaltılabilir veya 10 saat olarak\nuygulayabilir (hangisi daha uzun ise).\nd) Bir uçuş ekibi üyesi, birbirini takip eden 28 gün içerisinde sadece 3 kez uzatılmış\nhava ambulans görevleri icra edebilir. Bu husus, görev arttırımının 1,5 saati aştığı durumlarda\ngeçerli olacaktır.\ne) İlgi görev kayıtları, UGS’nin bu bölüm gereği uygulandığını gösterecek şekilde\ndüzenlenmelidir.\nf) UGS, açık mesai ile uzatılamaz."
+    },
+    {
+      "ref": "Madde 29",
+      "heading": "Farklı görev tiplerinin kullanılması",
+      "body": "MADDE 29 – (1) İşletici, herhangi bir gün içerisinde, bir uçağı ve uçuş ekibini, hava\nambulans ve farklı bir uçuş faaliyetinde kullanmak istediğinde, bu Talimatın 28inci maddesinin\n2nci fıkrasında yer alan uygulama hariç olmak üzere, bu Talimatta belirtilen ilgili azami UGS\nlimitlerine tabi olacaktır. İzin verilen UGS limitleri, açık mesai ve SKPK ile uzatılabilir. Bu\ndurumda, hava ambulans faaliyetleri için izin verilen uzatma limitleri geçerli değildir."
+    },
+    {
+      "ref": "Madde 30",
+      "heading": "Arttırılmış uçuş ekibi",
+      "body": "Arttırılmış uçuş ekibi"
+    },
+    {
+      "ref": "Madde 30(1)",
+      "parent_ref": "Madde 30",
+      "body": "(1) Bu Talimatın 11inci madde gerekliliklerine istisna teşkil etmek üzere,\narttırılmış uçuş ekibi ile gerçekleştirilen görevlere ilişkin ilave gereklilikler kapsamında\naşağıdaki koşullar sağlandığı takdirde, hava ambulans operasyonlarında azami UGS limitleri,\nizin verilen 2 saate ilave olarak 2 saat daha arttırılabilir.\na) Uçuşta, üçüncü uçuş ekibi üyesi olarak uygun niteliklere sahip Kaptan pilot yer\nalacaktır.\nb) İstirahat eden ekip üyesi için bir sedye ya da konforlu geri yaslanan koltuk\nsağlanmalıdır.\nc) Azami UGS 16 saat veya bu Talimatın 22nci maddesinde belirtilen azami UGS\nlimitlerine 4 saat ilave edildiğinde tespit edilen süre olacaktır (hangisi daha kısa ise).\nç) Hava ambulans operasyonu, hastanın teslimi ya da organ nakli sonrasında sona\nerecektir ve ekipler bu noktada tam dinlenme hakkına sahip olacaklardır.\nd) İlave “tek boş gün” (2 yerel gece içerecek şekilde asgari 34 saat), tam dinlenme\nhakkının tamamlanmasını müteakip sağlanacaktır.\ne) Tüm ilave ekip görevleri, Genel Müdürlüğe raporlanacaktır."
+    },
+    {
+      "ref": "Madde 30(2)",
+      "parent_ref": "Madde 30",
+      "body": "(2) Arttırılmış uçuş ekibi ile gerçekleştirilen görevlere ilişkin kümülatif görev süresi\nsınırlamaları ile ilgili olarak, bu Talimatın 13üncü maddesinin 1inci fıkrasının (c) bendi ile 2nci\nfıkrasının (a) ve (c) bentlerine istisna teşkil etmek üzere, aşağıdaki hükümler geçerli olacaktır:\na) Birbirini takip eden 28 gün içerisinde sadece 2 kez arttırılmış uçuş ekibi ile\ngerçekleştirilecek görevlere izin verilmektedir.\nb) Birbirini takip eden 28 gün içerisinde;\n1) Asgari 10 boş gün sağlanacaktır.\n2) Azami görev süresi, 160 saati aşmayacaktır.\n3) Azami uçuş süresi, 75 saat ile sınırlıdır.\n4) Birbirini takip eden 28 günlük 3 periyod içerisinde ortalama uçuş süresi, azami 60\nsaat olacaktır.\n5) Bu ve benzer periyodlar bahse konu operasyonları içeriyorsa, 12 takvim ayı\niçerisinde izin verilen uçuş saatleri 700 saat ile sınırlıdır."
+    },
+    {
+      "ref": "Madde 31",
+      "heading": "Hava ambulans maksatlı uçuşlar",
+      "body": "Hava ambulans maksatlı uçuşlar"
+    },
+    {
+      "ref": "Madde 31(1)",
+      "parent_ref": "Madde 31",
+      "body": "(1) Bu bölüm, Sağlık Bakanlığı tarafından hava ambulans faaliyetleri\nyapmaya yetkilendirilmiş işleticilerin filosunda yer alan hava araçları ile gerçekleştirilen çift\npilotlu operasyonlar için geçerlidir. Tek pilotlu operasyonlar için bu Talimatta döner kanat hava\naraçları için belirlenen gereklilikler geçerli olacaktır."
+    },
+    {
+      "ref": "Madde 31(2)",
+      "parent_ref": "Madde 31",
+      "body": "(2) Hava ambulans operasyonları için günlük azami UGS limiti 12, uçuş süresi 7 saattir."
+    },
+    {
+      "ref": "Madde 31(3)",
+      "parent_ref": "Madde 31",
+      "body": "(3) Hava ambulans operasyonları gerçekleştirilirken bu maddenin 2nci fıkrasında\nbelirtilen UGS, aşağıdaki koşullara göre 15 saate artırılabilecektir.\na) Görevlendirme kapsamı ardışık asgari 2 günü, azami 4 günü içerecektir. Bu\ngörevlendirmelerde, asgari dinlenme süresi 8 saat olarak uygulanacaktır.\nb) Görevli ekip üyelerine, uçuş görevi esnasında asgari 1 kez dinlenme verilecek ve bu\ndinlenme kesintisiz olacak şekilde asgari 1 saatlik bir süreye sahip olacaktır.\nc) Uygun konaklama tesisi sağlanacaktır.\nç) Ekip üyeleri, hava ambulans uçuşuna başlamadan önceki göreviyle ilgili bu Talimatta\nyer alan dinlenme gerekliliklerini karşılamış olmalıdır.\nd) UGS’nin, müsaade edilen uzatma hakkına ilaveten SKPK ile uzatılması sadece hasta\nya da organ naklinin nihai teslim noktasına gerçekleştirilmesi maksadıyla kullanılabilir. SKPK,\nhasta teslimi ya da organ nakli görevinin bitiminden sonra kullanılamaz.\ne) İlgi görev kayıtları, UGS’nin bu bölüm gereği uygulandığını gösterecek şekilde\ndüzenlenmelidir."
+    },
+    {
+      "ref": "Madde 31(4)",
+      "parent_ref": "Madde 31",
+      "body": "(4) Ekip üyelerine, bu maddenin 3üncü fıkrasının (a) bendinde yapılacak görevlendirme\nsonrasında söz konusu görevlendirme günü kadar ardışık boş gün dinlenme verilecektir. Söz\nkonusu ardışık boş gün dinlenmelerinin uygulanmasında, bu Talimatın 5inci maddesinin 3üncü\nfıkrasının amir hükmü geçerli olacaktır."
+    },
+    {
+      "ref": "Madde 31(5)",
+      "parent_ref": "Madde 31",
+      "body": "(5) Helikopter ambulans operasyonlarında, herhangi bir ekip üyesinin görevlendirildiği\ntoplam görev süresi için bu Talimatın 13üncü maddesinin 1inci fıkrasındaki limitler ya da bu\nTalimatın 13üncü maddesinin 1inci fıkrasının (ç) bendi hükmü ile birlikte aşağıdaki hükümler\ngeçerli olacaktır.\na) Birbirini izleyen herhangi 14 gün içerisinde 110 saat görev süresi; veya\nb) Birbirini izleyen herhangi 28 gün içerisinde 190 saat görev süresi, bu süre boyunca\nuygulanabildiği ölçüde eşit oranda yayılmış."
+    },
+    {
+      "ref": "Madde 32",
+      "heading": "Aykırı davranışlar ve idari yaptırımlar",
+      "body": "MADDE 32 – (1) Bu Talimat hükümlerine aykırı davranışlarda bulunan işleticiler, ilgili\nSorumlu Yönetici Personel ve ekip üyeleri hakkında 2920 Sayılı Kanun’un 143üncü maddesi\nve/veya SHY-İPC gereğince gerekli idari para cezası uygulanır.\n(2) Kusur derecesi de göz önünde bulundurularak bu Talimat hükümlerine aykırı\nhususların devamı ve/veya tekrarı halinde ayrıca;\na) İlgili Yönetici Personelin onay belgesi iptal edilebilir, ve/veya\nb) İlgili ekip üyelerinin lisansı veya sertifikası azami 6 (altı) ay süre ile askıya alınabilir\nveya iptal edilebilir."
+    },
+    {
+      "ref": "Madde 33",
+      "heading": "Yürürlükten kaldırılan mevzuat",
+      "body": "MADDE 33 – (1) 07.06.2005 tarihli “Uçucu Ekip Uçuş Görev ve Dinlenme Süreleri ile\nUygulama Esasları Talimatı (SHT-6A.50)”, bu Talimatın yayımlanmasını müteakip\nyürürlükten kaldırılacaktır."
+    },
+    {
+      "ref": "Madde 34",
+      "heading": "Yürürlük",
+      "body": "MADDE 34 – (1) Bu Talimat 1 Temmuz 2018 tarihinde yürürlüğe girer.\n(2) 1 Temmuz 2018 tarihine kadar işletmelerin mevcut onaylı işletme el kitaplarında yer\nalan uçuş görev ve uçuş süresi limitleri ile dinlenme gereklilikleri prosedürleri geçerli olacaktır.\n(3) Döner kanat hava ambulans faaliyetlerine ilişkin gereklilikler, 1 Ekim 2018 tarihinde\nyürürlüğe girecektir."
+    },
+    {
+      "ref": "Madde 35",
+      "heading": "Yürütme",
+      "body": "MADDE 35 – (1) Bu Talimat hükümlerini Genel Müdür yürütür."
+    }
+  ]
+}
