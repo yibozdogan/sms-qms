@@ -51,7 +51,11 @@ Ara temiz metinler (`<kod>.txt`) ham klasörün bir üstüne yazılır.
 | SHT-OLAY | Değ. 02 (02.09.2015) | 39 | 39 | 0 | 4 | 4 |
 | HKY-13 (UAB) | RG 08.11.2022 / 32007 | 85 | 85 | 0 | 9 | 9 |
 | SHT-18 | 04.06.2025 | 75 | 75 | 0 | 8 | 8 |
-| **Toplam** | | **2286** | **2286** | **0** | **242** | **242** |
+| SHT-KİRALAMA | Rev03 (11.09.2026) | 87 | 87 | 0 | 9 | 9 |
+| UOD-2021/1 | 30.04.2021 | 14 | 14 | 0 | 3 | 3 |
+| UOD-2011/1 | Rev. 06.01.2022 | 11 | 11 | 0 | 3 | 3 |
+| SHY-7 | Konsolide 03.07.2026 | 30 | 30 | 0 | 3 | 3 |
+| **Toplam** | | **2428** | **2428** | **0** | **260** | **260** |
 
 İlk turda ajanlar iki gerçek ayrıştırma hatası buldu; ikisi de düzeltilip yeni bir ajanla yeniden doğrulandı:
 - SHY-6A: `EK MADDE 1` ve `GEÇİCİ MADDE 1–4` tanınmamış, Madde 50'nin içine karışmıştı (8 uyumsuz, 5 eksik madde).
@@ -134,3 +138,13 @@ Ara temiz metinler (`<kod>.txt`) ham klasörün bir üstüne yazılır.
 - YEDİNCİ BÖLÜM'ün iki satırlık adı Madde 40'ın gövdesine karışıyordu; `strip_tail` ile atıldı.
 - Ek-1 iki sütunlu bir tablodur (izne tabi sınıflar / yetkili bakanlıklar); metinde önce sol, sonra sağ sütun gelir, satır eşleşmesi kaynak PDF'ten okunmalıdır.
 - Uygulanabilirlik önerisi (profil 2.2: DG taşıma onayı yok, kargo/posta yok): 39 uygulanır, 36 uygulanmaz. DG kargo kabulü, yükleme ve gönderici hükümleri "teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır" notuyla uygulanmaz. İşletme kendi malzemesini (COMAT) hava yoluyla gönderirse gönderici hükümleri (md. 22–29) yeniden değerlendirilmelidir.
+
+### SHT-KİRALAMA, UOD-2021/1, UOD-2011/1, SHY-7
+
+- Kaynaklar: SHT-KİRALAMA, UOD-2021/1 ve UOD-2011/1 SHGM sitesinden (`SHT-KIRALAMA_Rev03.pdf`, `UOD-2021-1.pdf`, `UOD-2011-1.pdf`); `source_path` Dropbox'taki hedef konumu gösterir. SHY-7 Dropbox'taki mevzuat.gov.tr konsolide docx'inden (7.5.34702; RG 03.07.2026-33299 ile Ek-2 ve Ek-3 kaldırıldı).
+- SHT-KİRALAMA: ekler kaynakta "Ek N - Başlık" tek satırıdır (`ek_inline_headings`). Ekler "(N)" fıkralarına değil "1)", "2)" maddelerine bölünür (`split_eks=False` + `split_numbered_items`); a), (1)… alt listeler aynı kayıtta kalır. Ek 9 boş bilgilendirme formu olduğundan alınmadı. Madde 9'un iki satırlık başlığı düzeltildi; "MADDE 6/A" için ayrıştırıcı `N/A` madde numarasını tanır.
+- UOD genelgelerinde kapanış ve imza ("Bilgilerinizi ve gereğini…", E-ONAYLI) `end_marker` ile atıldı. SHY-7'de tireli "GEÇİCİ MADDE-3" normalize edildi.
+- Uygulanabilirlik önerisi (profil 2.2; uçak sahibinden işletme sözleşmesiyle alınıyor, tescildeki işletici değişikliği AOC günü):
+  - UOD-2021/1 14/14 ve UOD-2011/1 11/11 uygulanır.
+  - SHT-KİRALAMA 70 uygulanır, 17 uygulanmaz. Kiralama operasyonu hükümleri "teyit gerekli: kiralama operasyonu yapılırsa" notuyla uygulanır. Uygulanmazlar: kabin ekibi (md. 9–10, kabin ekibi bulundurulmuyor), 100+ koltuk/kargo, otoriteler arası 83 Bis usulleri, geçiş hükmü.
+  - SHY-7 18 uygulanır, 12 uygulanmaz. Uygulanmazlar: İHA, hafif hava aracı ve hava gemisine özgü hükümler, Genel Müdürlüğün işaret tahsis usulleri ve geçici maddeler.

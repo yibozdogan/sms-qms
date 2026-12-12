@@ -1,0 +1,75 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "UOD-2011/1",
+    "title": "Hava Aracı Tescil Sözleşmeleri Genelgesi",
+    "kind": "genelge",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "Rev. 06.01.2022",
+    "published_on": "2022-01-06",
+    "effective_on": "2022-01-06",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.3_Genelgeler/10.3.3_Operasyon/UOD-2011-1 Hava Aracı Tescil Sözleşmeleri/UOD-2011-1 (06.01.2022).pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Amaç",
+      "body": "MADDE 1 - (1) ( Ek: 06/01/2022 - 12705 ) Bu Genelgenin Amacı, Satın alma, Finansal\nKiralama veya Adi Kiralama yoluyla yurda getirilerek Türk Sivil Hava Aracı Siciline kaydedilecek\nveya yurt dışına gönderilerek Sicilden kaydı silinecek hava araçlarının tescil ve terkin işlemleri\nsırasında Genel Müdürlüğe ibraz edilecek sözleşmelere ilişkin usul ve esasları düzenlemektir."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Kapsam",
+      "body": "MADDE 2 - (1) ( Ek: 06/01/2022 - 12705 ) Bu Genelge hava aracı mülkiyeti ve/veya\nzilyetliği elde etmek üzere veya elinde bulundurduğu mülkiyet ve/veya zilyetliği devretmek üzere\nsicile başvuru yapan tüm gerçek ve tüzel kişilikleri kapsar."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Dayanak",
+      "body": "MADDE 3 - (1) ( Ek: 06/01/2022 - 12705 ) Bu Genelge; 14/10/1983 tarihli ve 2920 sayılı\nTürk Sivil Havacılık Kanunu'nun 49, 55, 61 ve 66 ncı maddelerine ve 15/7/2018 tarihli ve 30479\nsayılı Resmî Gazete'de yayımlanan 4 No.lu Bakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar ile\nDiğer Kurum ve Kuruluşların Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi'nin 437 nci ve 796\nncı maddelerine dayanılarak hazırlanmıştır."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Tanımlar ve kısaltmalar",
+      "body": "MADDE 4 - (1) ( Ek: 06/01/2022 - 12705 ) Bu Genelge'de geçen;\na) ( Ek: 06/01/2022 - 12705 ) Adi kiralama sözleşmesi : Kiraya verenin, bir hava aracının\nkullanılmasını veya kullanmayla birlikte ondan yararlanılmasını kiracıya bırakmayı, kiracının da buna\nkarşılık kararlaştırılan kira bedelini ödemeyi üstlendiği sözleşmeyi,\nb) ( Ek: 06/01/2022 - 12705 ) Apostil: Yurt dışı menşeli bir belgenin gerçekliğinin tasdik\nedilerek başka bir ülkede yasal\nolarak kabul görmesini ve/veya kullanımını sağlayan belge onay sistemini,\nc) ( Ek: 06/01/2022 - 12705 ) Finansal Kiralama Sözleşmesi : Kiralayanın, kiracının talebi\nve seçimi üzerine, üçüncü bir kişiden veya bizzat kiracıdan satın aldığı veya başka bir suretle temin\nettiği veya daha önce mülkiyetine geçirmiş bulunduğu bir hava aracının zilyetliğini, her türlü faydayı\nsağlamak üzere kira bedeli karşılığında kiracıya bırakmasını ön gören sözleşmeyi,\nç) ( Ek: 06/01/2022 - 12705 ) Genel Müdürlük : Sivil Havacılık Genel Müdürlüğü'nü\n\nd) ( Ek: 06/01/2022 - 12705 ) Satış/satın alma sözleşmesi : Satıcının, bir hava aracının\nzilyetlik ve mülkiyetini alıcıya devretme , alıcının ise buna karşılık bir bedel ödeme borcunu\nüstlendiği, aksi kararlaştırılmadıkça veya aksine bir adet bulunmadıkça satıcı ve alıcının borçlarını\naynı anda ifa etmekle yükümlü olduğu sözleşmeyi,\ne) ( Ek: 06/01/2022 - 12705 ) Sözleşme hitamı: Bir sözleşmenin mevcut geçerlilik\nsüresinin sona ermesi ile birlikte yürürlükten kalkmasını ve geçerliliğini yitirmesini,\nf) ( Ek: 06/01/2022 - 12705 ) Zilyetlik: Mülkiyet devri olmaksızın taşınır veya taşınmaz bir\nmal üzerindeki fiili hakimiyet ve kullanım hakkını,\ng) ( Ek: 06/01/2022 - 12705 ) 2920 Sayılı Kanun: 14/10/1983 tarihli ve 2920 sayılı Türk\nSivil Havacılık Kanunu'nu ifade eder."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "Başvuru usulleri",
+      "body": "MADDE 5 - (1) ( Ek: 06/01/2022 - 12705 ) Adi kiralama, finansal kiralama veya satın alma\nyöntemi ile kullanım hakkı ve/veya mülkiyet hakkı elde edilmek veya devredilmek üzere Türk Sivil\nHava Aracı Siciline kaydedilecek hava araçları için tescil işlemine esas teşkil edecek yazılı\nsözleşmenin aslının Genel Müdürlüğe sunulması gerekmektedir."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "Sözleşme içeriği ve gereklilikleri",
+      "body": "MADDE 6 - (1) ( Ek: 06/01/2022 - 12705 ) Bir hava aracını işletme filosuna ve/veya\nenvanterine dahil etmeyi planlayan gerçek veya tüzel kişiler, hava aracının kullanım hakkını\n(zilyetliğini) ve/veya mülkiyetini elde etme gerekçesini tesis eden kiralama ve/veya satış / satın alma\nsözleşmesinin içeriğinde asgari olarak aşağıda belirtilen muhteva ve unsurların yer almasını\nsağlayacaktır.\na) ( Ek: 06/01/2022 - 12705 ) Eksiksiz ve doğru biçimde, sözleşmeye taraf gerçek ve/veya\ntüzel kişilerin isim ve/veya ticari unvan bilgileri ile güncel tebligat adresleri,\nb) ( Ek: 06/01/2022 - 12705 ) Açık ve anlaşılır biçimde, sözleşmeye konu hava aracının tip,\ntescil ve seri numarası gibi temel bilgileri,\nc) ( Ek: 06/01/2022 - 12705 ) Açık ve anlaşılır şekilde, sözleşmenin geçerlilik süresi ve bu\ngeçerliliği ortadan kaldıran sona erme koşulları,\nç) ( Ek: 06/01/2022 - 12705 ) Sözleşmeye konu hava aracının kullanım hakkının ve/veya\nmülkiyetinin devredildiğine /devralındığına ilişkin teminat / taahhüt metni,\n(2) ( Ek: 06/01/2022 - 12705 ) Finansal Kiralama Sözleşmelerine konu tescil ve terkin\nişlemlerinde Finansal Kurumlar Birliği onayı aranır."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "İbrazı zorunlu evraklar",
+      "body": "MADDE 7 - (1) ( Ek: 06/01/2022 - 12705 ) Adi kiralama ve/veya satış / satın alma\nsözleşmesine konu hava aracının tescil / terkin işlemlerinin tamamlanabilmesi için iş bu Genelgenin\n6 ncı maddesinde belirtilen hususlar çerçevesinde düzenlenmiş adi kiralama ve/veya satış / satın alma\nsözleşmesinin aslı ile birlikte aşağıda belirtilen evrakların Genel Müdürlüğe sunulması\ngerekmektedir.\na) ( Ek: 06/01/2022 - 12705 ) Adi kiralama ve/veya satış / satın alma sözleşmesinde imzası\n\nbulunan tarafların, ilgili gerçek veya tüzel kişiliği temsil etme ve/veya imza yetkisine haiz olduğunu\ngösterir imza sirküleri ve imza beyannamesi, yetki belgesi,\nb) ( Ek: 06/01/2022 - 12705 ) Sözleşme yabancı bir dilde düzenlenmiş ise ilgili sözleşmenin\nnoter onaylı Türkçe tercümesi\nc) ( Ek: 06/01/2022 - 12705 ) Sözleşmede imzası bulunan yabancı tarafın, söz konusu\nsözleşmeye imza atmaya yetkili olduğunu gösteren belgenin \"apostil\" onaylı aslı ve noter onaylı\nTürkçe çevirisi,\nç) ( Ek: 06/01/2022 - 12705 ) Sözleşmeden doğan damga vergisinin ödenme / tahakkuk\nmakbuzu."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "Sözleşme fesih, iptal veya hitamı",
+      "body": "MADDE 8 - (1) ( Ek: 06/01/2022 - 12705 ) Adi kiralama sözleşmesinin feshedilmesi / sona\nermesi durumunda, Türk Sivil Hava Aracı sicilinde yapılması gereken işlemler için hava aracı mülk\nsahibi tarafından fesih / sona erme tarihini müteakip 15 (on-beş) gün içerisinde Genel Müdürlüğe\nbaşvuruda bulunulması gerekmektedir."
+    },
+    {
+      "ref": "Madde 9",
+      "heading": "İdari yaptırımlar",
+      "body": "MADDE 9 - (1) ( Ek: 06/01/2022 - 12705 ) Bu Genelgede yer alan hükümlere aykırı şekilde\nhareket edildiğinin ya da Genel Müdürlüğe ibraz edilen resmi sözleşmelerde belirtilen hükümlerin\nihlal edildiğinin tespiti halinde, tüm yasal yükümlülükler sözleşme ile kayıt altına alınmamış ise\nsözleşmede imzası bulunan taraflar müteselsilen sorumlu tutulur ve 2920 sayılı Türk Sivil Havacılık\nKanunu'nun 143 üncü maddesi uyarınca idari para cezası ve/veya Genel Müdürlük tarafından işlem\ntesis edilir."
+    },
+    {
+      "ref": "Madde 10",
+      "heading": "Yürürlük",
+      "body": "MADDE 10 - (1) ( Ek: 06/01/2022 - 12705 ) Bu Genelge, yayımlandığı tarihte yürürlüğe\ngirer."
+    },
+    {
+      "ref": "Madde 11",
+      "heading": "Yürütme",
+      "body": "MADDE 11 - (1) ( Ek: 06/01/2022 - 12705 ) Bu Genelge hükümlerini Sivil Havacılık Genel\nMüdürü yürütür."
+    }
+  ]
+}

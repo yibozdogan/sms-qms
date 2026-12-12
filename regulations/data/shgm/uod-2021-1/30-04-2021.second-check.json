@@ -1,0 +1,21 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "UOD-2021/1",
+  "revision_label": "30.04.2021",
+  "content_sha256": "404e427af1c0799e26b19e791a0e5382a0e807a0a7759e784a9da987ec1a2527",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "Madde 3",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 2",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5",
+      "result": "match"
+    }
+  ]
+}

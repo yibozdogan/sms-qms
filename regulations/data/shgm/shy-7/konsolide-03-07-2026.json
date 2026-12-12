@@ -1,0 +1,170 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "SHY-7",
+    "title": "Hava Aracı Milliyeti ve Tescil İşaretleri Yönetmeliği",
+    "kind": "yonetmelik",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "Konsolide 03.07.2026",
+    "published_on": "2026-07-03",
+    "effective_on": "2026-07-03",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.1_Yönetmelikler/10.1.2_Hava Aracı Tescil/SHY-7 Milliyet ve Tescil İşaretleri/SHY-7 Tescil 7.5.34702.docx"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Amaç",
+      "body": "MADDE 1 – (1) Bu Yönetmeliğin amacı; hava araçlarında kullanılacak milliyet ve tescil işaretini, yerlerini, ölçülerini, karakter tiplerini, tescilini, (Değişik ibare:RG-15/9/2023-32310) tescil ve terkin sertifikaları ile kimlik plakasını belirlemeye ilişkin usul ve esasları düzenlemektir."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Kapsam",
+      "body": "MADDE 2 – (1) (Değişik:RG-15/9/2023-32310) Bu Yönetmelik; Uluslararası Sivil Havacılık Teşkilatı (ICAO) tarafından yayımlanan Uluslararası Sivil Havacılık Konvansiyonunun Hava Aracı Milliyeti ve Tescil İşaretleri isimli 7 numaralı Ek (Ek-7)'i gereklilikleri esas alınarak, 500 gram altında azami kalkış ağırlığı olan insansız hava araçları ve meteorolojik amaçla kullanılan meteoroloji balonları hariç olmak üzere Sivil Havacılık Genel Müdürlüğü tarafından hava aracı siciline kaydedilmiş ve kaydedilecek hava araçlarını kapsar.\n(2) Ülkemizde üretilen hava araçları, ilgili mevzuat hükümleri saklı kalmak kaydıyla, ülkemizde ya da yurt dışında tescil edilene kadar sicile geçici olarak tescil olunabilir."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Dayanak",
+      "body": "MADDE 3 – (1) Bu Yönetmelik, 14/10/1983 tarihli ve 2920 sayılı Türk Sivil Havacılık Kanununun 64 üncü maddesi ile 15/7/2018 tarihli ve 30479 sayılı Resmî Gazete'de yayımlanan 4 sayılı Bakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar ile Diğer Kurum ve Kuruluşların Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin 437 ve 796 ncı maddelerine dayanılarak hazırlanmıştır."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Tanımlar ve kısaltmalar",
+      "body": "MADDE 4 – (Değişik:RG-15/9/2023-32310)\n(1) Bu Yönetmelikte geçen;\na) Balon: Havadan hafif motorsuz hava aracını,\nb) Çok hafif hava aracı-Döner kanat (Gyroplane): Havanın büyük ölçüde dikey eksenler üzerinde serbestçe dönen bir veya daha fazla rotor üzerindeki reaksiyonlarıyla uçuş sırasında desteklenen havadan ağır hava aracını,\nc) Çok hafif hava aracı-Esnek kanat (Microlight): Motor teçhizatına sahip, hareketli ağırlık merkezi ile iki eksende kumanda edilebilen azami kalkış ağırlığı 500 kg ve altında olan esnek kanatlı havadan ağır hava aracını,\nç) Çok hafif hava aracı-Sabit kanat (Ultralight): Motor teçhizatına sahip, azami kalkış ağırlığı 750 kg ve altında olan sabit kanatlı havadan ağır hava aracını,\nd) Deneysel hava aracı: Bir tip sertifikasına sahip olmayan veya kalıcı ya da bir modifikasyona istinaden geçici olarak mevcut tip sertifikasına uyumunu kaybetmiş veya yalnızca araştırma ve geliştirme faaliyetleri için tasarlanıp üretilmiş ve emniyetli operasyon yapabilmek için gerekli özellik ve niteliklere sahip olduğu gösterilebilen hava aracını,\ne) Döner kanatlı hava aracı-Rotorkraft: Kaldırma kuvvetini havanın bir veya daha fazla rotordaki tepkisinden alan havadan ağır hava aracını,\nf) Genel Müdürlük: Sivil Havacılık Genel Müdürlüğünü,\ng) Hafif hava aracı 1: Motor teçhizatına sahip, azami kalkış ağırlığı 1200 kg ve altında olan çok hafif hava aracı kapsamına girmeyen havadan ağır hava araçlarını,\nğ) Hafif hava aracı 2: Motor teçhizatına sahip, azami kalkış ağırlığı 1200 kg üzerinde ve 2000 kg ve altında olan havadan ağır hava araçlarını,\nh) Hava aracı: Havalanabilen ve havada seyredebilme kabiliyetine sahip her türlü hava aracını,\nı) Hava gemisi: Havadan hafif motorlu hava aracını,\ni) Havadan ağır hava aracı: Uçuş sırasındaki kaldırma kuvvetini başlıca aerodinamik güçlerden alan herhangi bir hava aracını,\nj) Havadan hafif hava aracı: Uçuş sırasındaki tutunma gücünü, başlıca havada süzülebilme kabiliyetinden alan herhangi bir hava aracını,\nk) Helikopter: Kaldırma kuvvetini büyük ölçüde havanın yatay eksen etrafında dönen bir veya daha fazla motorlu rotorla tepkisinden alan havadan ağır hava aracını,\nl) ICAO: Uluslararası Sivil Havacılık Teşkilatını,\nm) İnsansız hava aracı: Uzak bir pilot istasyonundan yönetilen insansız hava aracını,\nn) Kimlik plakası: Hava aracının asgari olarak uyruğu ile birlikte tescil işaretinin yazılı olduğu yanmaz materyalden oluşan plakayı,\no) Ornitopter: Kaldırma kuvvetini büyük ölçüde havanın kanat çırpma hareketi yapan kanatlarla tepkisinden alan havadan ağır hava aracını,\nö) Planör: Kaldırma kuvvetini büyük ölçüde verilen uçuş şartlarında sabit kalan yüzeylerdeki aerodinamik tepkilerden alan havadan ağır motorsuz hava aracını,\np) Tescil ülkesi: Hava aracının siciline kayıt edildiği ülkeyi,\nr) Türk sivil hava aracı: Devlet hava araçları tanımı dışında kalan ve mülkiyeti Türk Devletine veya kamu tüzel kişilerine veya Türk vatandaşlarına ait araçları,\ns) Uçak: Uçuş sırasındaki kaldırma kuvvetini, büyük ölçüde verilen uçuş durumlarında sabit kalan yüzeylerdeki aerodinamik tepkilerden alan havadan ağır motorlu hava aracını,\nş) Yanmaz materyal: Isıya dayanıklılığı çelik kadar veya daha iyi olan, her iki durumdaki boyutları özel amaca uygun olan materyali,\nifade eder."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "Hava araçları sınıflandırması",
+      "body": "MADDE 5 – (1) Hava araçları sınıflandırması Ek-1’de yer alan tabloya göre yapılır.\n(2) Pilotsuz olarak kullanılmak istenen bir hava aracı, insansız hava aracı olarak sınıflandırılır."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "Kullanılacak milliyet ve tescil işaretleri",
+      "body": "MADDE 6 – (Değişik:RG-15/9/2023-32310)"
+    },
+    {
+      "ref": "Madde 6(1)",
+      "parent_ref": "Madde 6",
+      "body": "(1) Ek-1'de yer alan tabloda açıklanan hava araçlarına, Tescil Milliyeti ile başlayan ve kısa çizgi (-) işaretinden sonra herhangi üç karakter ile devam eden tescil işareti verilir."
+    },
+    {
+      "ref": "Madde 6(2)",
+      "parent_ref": "Madde 6",
+      "body": "(2) Kullanılacak tescil işareti için Genel Müdürlükten tescil işareti rezervi onayı alınır. Tescil işareti rezervleri bir yıl süre ile muhafaza edilir."
+    },
+    {
+      "ref": "Madde 6(3)",
+      "parent_ref": "Madde 6",
+      "body": "(3) İnsansız hava araçlarının tescil işaretlerinde harf ile birlikte rakam kombinasyonu kullanılır."
+    },
+    {
+      "ref": "Madde 6(4)",
+      "parent_ref": "Madde 6",
+      "body": "(4) Uluslararası Telekomünikasyon Birliğince tescil ülkesine tahsis edilmiş telsiz çağrı işaretlerinde yer alan Türkiye'nin milliyet işareti TC'dir."
+    },
+    {
+      "ref": "Madde 6(5)",
+      "parent_ref": "Madde 6",
+      "body": "(5) Türk sivil hava araçları için tescil işareti; Ç, Ğ, İ, Ö, Ş, Ü harfleri dışında kalan Türk alfabesindeki harf, rakam veya bunların kombinasyonlarından oluşur. Tescil işareti olarak milliyet işaretinden sonra Ek-1'de yer alan hava aracı sınıflarına göre, çok hafif hava araçları için U, balon için B, helikopter için H, zirai amaçlı hava araçları için Z ve planörler için P harfi ile başlayan üçlü karakter kombinasyonları kullanılır. Belirtilen hava araçları için tahsis edilen bu harflerin dışında kalan diğer harfler genel hava aracı sınıfları için kullanılır. İstisnai durumlar Genel Müdürlükçe değerlendirilir."
+    },
+    {
+      "ref": "Madde 6(6)",
+      "parent_ref": "Madde 6",
+      "body": "(6) Azami kalkış ağırlığı 500 gram ve üzeri olan insansız hava araçları, insansız hava aracı satan şirketlerin sorumlu işleticileri ve sorumlu yöneticileri tarafından Genel Müdürlük İHA Kayıt Sistemine usulüne uygun şekilde kaydedilir. Söz konusu sistemde, bu maddenin birinci fıkrasına istisna teşkil etmek üzere İHA'lar için tescil/kayıt işareti (I) harfi ile başlayıp sıralı rakam ile devam eder. Tip sertifikasına sahip İHA'lar için genel hava aracı sınıfları usulü uygulanır."
+    },
+    {
+      "ref": "Madde 6(7)",
+      "parent_ref": "Madde 6",
+      "body": "(7) Maksimum kalkış ağırlığı 750 kg ve altında olup üretici firma tarafından \"Çok Hafif Hava Aracı\" olarak tanımlanmamış hava araçlarına, isteğe bağlı olarak \"U\" harfi ile başlayan tescil işareti verilir."
+    },
+    {
+      "ref": "Madde 6(8)",
+      "parent_ref": "Madde 6",
+      "body": "(8) Tescil işaretinde, Uluslararası Sinyal Kodları Bölüm II'de kullanılan beş harfli kombinasyonlarla; PAN, TTT ve SOS gibi acil durum sinyalleri ile karıştırılacak kombinasyonlar kullanılmaz."
+    },
+    {
+      "ref": "Madde 6(9)",
+      "parent_ref": "Madde 6",
+      "body": "(9) Sicilden terkin edilen balonlara ait tescil işaretleri iki yıl, diğer hava araçlarına ait tescil işaretleri beş yıl süre ile tekrar kullandırılmaz. Bu hüküm, kamu kurum ve kuruluşları hakkında uygulanmaz."
+    },
+    {
+      "ref": "Madde 6(10)",
+      "parent_ref": "Madde 6",
+      "body": "(10) Sicile kayıtlı hava araçlarının tescil işareti değişikliği, bu madde hükümleri gerekliliklerinin karşılanması ve makul gerekçeler olması koşuluyla Genel Müdürlükçe değerlendirilir."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "Milliyet ve tescil işaretlerinin yerleri",
+      "body": "Milliyet ve tescil işaretlerinin yerleri"
+    },
+    {
+      "ref": "Madde 7(1)",
+      "parent_ref": "Madde 7",
+      "body": "(1) Genel hava araçlarında, milliyet ve tescil işareti hava aracı üstüne (Değişik ibare:RG-15/9/2023-32310) boyanmalı veya benzer seviyede kalıcı olacak şekilde (Değişik ibare:RG-15/9/2023-32310) takılmalıdır. İşaretlerin her zaman temiz ve görülebilir nitelikte olması gerekir."
+    },
+    {
+      "ref": "Madde 7(2)",
+      "parent_ref": "Madde 7",
+      "body": "(2) Aşağıda sınıfları belirtilen hava araçlarında, açıklanan noktalara tescil işareti (Değişik ibare:RG-15/9/2023-32310) yerleştirilmelidir:\na) Hava gemilerinde işaretler gövdede veya sabitleyici yüzeylerde olabilir. İşaretler gövdede olduğunda uzunlamasına gövdenin her iki tarafına ve simetri çizgisinde üst yüzeye de yerleştirilir. İşaretler sabitleyici yüzeydeyse yatay ve dikey sabitleyicilerde olur. Yatay sabitleyicilerdeki işaretler, üst yüzeyin sağ yarısına ve alt yüzeyin sol yarısına, harflerin ve numaraların üstleri hücum kenarına doğru olacak şekilde; dikey sabitleyicilerdeki işaretler, dipteki yarı sabitleyicinin iki tarafında harfler ve numaralar yatay olacak şekilde yerleştirilir.\nb) Küresel balonlarda, tescil işareti her bir balon üzerine ikisi yanlarda en az bir panel büyüklüğünde; biri de üstte en az üç panel büyüklüğünde olacak şekilde, kolaylıkla okunacak renkte yazılır.\nc) Küresel olmayan balonlarda, tescil işaretleri her iki tarafta da bulunur. Tescil işaretleri, balonun maksimum yatay kesitine yakın teçhizat bandının veya sepet bağlanma kablosunun bağlanma noktasının hemen üstüne yerleştirilir.\nç) Havadan hafif hava aracında, kenar işaretlerinin hem kenarlardan hem de yerden görülebilir olması gerekir.\nd) İnsansız hava aracında, işaretler hava aracı kolayca tanımlanabilecek şekilde yerleştirilir."
+    },
+    {
+      "ref": "Madde 7(3)",
+      "parent_ref": "Madde 7",
+      "body": "(3) Havadan ağır hava araçlarında, tescil işareti aşağıda açıklanan kısımlara yerleştirilir:\na) Kanatlar: Havadan ağır hava araçlarında işaretlerin öncelikle kanat yapısının alt yüzeyinde olması gerekir. Kanadın alt yüzeyinin tamamı boyunca uzanmadıkça kanadın sol yarısının alt kısmında da söz konusu işaretlerin olması gerekir. İşaretler mümkün olduğunca kanatların ön ve arka kenarlarına eşit mesafede olur. Harflerin üstleri kanadın hücum kenarına doğru olacak şekilde yerleştirilir.\nb) Gövde veya gövdeye eşdeğer yapı ve dikey kuyruk yüzeyleri: Havadan ağır hava araçlarında işaretler, gövdenin her iki tarafında, kanatlar ve kuyruk yüzeyi arasında veya dikey kuyruk yüzeylerinin üst yarılarında olur. Sadece tek bir dikey kuyruk yüzeyinde olduğunda her iki tarafta da bulunur. Birden fazla dikey kuyruk yüzeyinde olduğunda işaretlerin, dış yüzeylerin dışarı bakan kısımlarında olması gerekir.\nc) Özel durumlar: Havadan ağır bir hava aracı (a) ve (b) bentlerinde belirtilen parçalara sahip değilse işaretler, hava aracının kolayca tanımlanabileceği şekilde yerleştirilir."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "Milliyet ve tescil işaretlerinin ölçüleri",
+      "body": "MADDE 8 – (1) Tescil işaretlerinde kullanılan harf ve numaraların eşit yükseklikte olması gerekir.\n(2) Havadan hafif hava araçlarında birinci fıkrada istenilen ölçülere ilişkin esaslar şunlardır:\na) Havadan hafif hava araçlarında işaretler en az 50 santimetre yüksekliğinde olur.\nb) Eğer havadan hafif bir hava aracı (a) bendinde belirtilen işaretleri taşıyacak büyüklükte parçalara sahip değilse tescil işareti, hava aracının kolaylıkla tanınabilmesini sağlayacak şekilde yazılır.\n(3) Havadan ağır hava araçlarında birinci fıkrada istenilen ölçülere ilişkin esaslar şunlardır:\na) Kanatlar: Havadan ağır hava araçlarının kanatlarındaki işaretlerin yüksekliğinin en az 50 santimetre olması gerekir.\nb) Gövde veya gövdeye eşdeğer yapı ve dikey kuyruk yüzeyleri: Havadan ağır hava araçlarının gövde ve dikey kuyruk yüzeylerindeki işaretlerin yüksekliğinin en az 30 santimetre olması gerekir.\nc) Özel durumlar: Eğer havadan ağır bir hava aracı (a) ve (b) bentlerinde belirtilen işaretleri taşıyacak büyüklükte parçalara sahip değilse işaretlerin ölçülerinin, hava aracının tanınabilmesini sağlayacak şekilde ve sahip olduğu parça ebatlarına uygun ölçülerde olması gerekir."
+    },
+    {
+      "ref": "Madde 9",
+      "heading": "Milliyet ve tescil işaretlerinin nitelikleri",
+      "body": "MADDE 9 – (1) Harflerin Roma harfi tipinde, süslemesiz ve büyük harf olması ve numaraların süslemesiz normal rakamlar olması gerekir.\n(2) I harfi ve 1 sayısı hariç olmak üzere; her bir harfin genişliğinin ve kısa çizgi (-) işaretinin uzunluğunun, harflerin boyunun üçte ikisi kadar olması gerekir.\n(3) Harfler ve çizgiler düz çizgilerden oluşur ve arka fonla kontrast oluşturacak bir renkte olur. Çizginin kalınlığının harfin yüksekliğinin altıda biri olması gerekir.\n(4) Her bir harf, takip ettiği veya önüne geldiği harften, harf genişliğinin dörtte birinden az olamayacak kadar bir mesafede yer alır. Kısa çizgi (-) de bu amaçla bir karakter olarak değerlendirilir.\n(5) Gövde üzerinde hava aracı standartlarına uygun olarak hazırlanmış Türk Bayrağı resmi bulunur."
+    },
+    {
+      "ref": "Madde 10",
+      "heading": "Milliyet ve tescil işaretlerinin tescili",
+      "body": "MADDE 10 – (1) Tescil belgesi düzenlenmiş olan her bir hava aracının güncel bilgi ve belgeleri Genel Müdürlük tarafından tutulan hava aracı siciline kaydedilir."
+    },
+    {
+      "ref": "Madde 11",
+      "heading": "Tescil ve terkin sertifikaları",
+      "body": "MADDE 11- (Başlığı ile Birlikte Değişik:RG-15/9/2023-32310)\n(1) Genel Müdürlük tarafından, içeriği ve şekli uluslararası sivil havacılık kuruluşları ve/veya organizasyonları ile uyumlu olacak şekilde, hava araçları için tescil ve terkin sertifikaları düzenlenir.\n(2) Tescil ve terkin sertifikalarındaki bilgilerin İngilizce karşılığı da yazılır.\n(3) Tescil sertifikasının hava aracında bulundurulması zorunludur."
+    },
+    {
+      "ref": "Madde 12",
+      "heading": "Kimlik plakası",
+      "body": "MADDE 12 – (1) Her hava aracında kimlik plakası bulunması zorunludur. Plakanın, yanmaz metalden veya diğer uygun fiziksel özelliklere sahip yanmaz materyalden yapılmış olması gerekir.\n(2) Kimlik plakası, hava aracında ana giriş yakınında kolay görünür bir yerde bulunur.\n(3) Kimlik plakasının, insansız hava araçlarında ana giriş veya bölmeye yakın bir pozisyonda ya da ana giriş veya bölme yoksa hava aracının dış kısmında takılı olması gerekir."
+    },
+    {
+      "ref": "Geçici Madde 1",
+      "heading": "Mevcut hava araçlarının yeni şartlara uyumu",
+      "body": "GEÇİCİ MADDE 1 – (1) Bu Yönetmeliğin yayımı tarihinden önce tescil işareti verilmiş hava araçlarının, bu Yönetmeliğin yürürlüğe girdiği tarihten itibaren en geç altı ay içerisinde gerekli tüm şartları karşılar duruma getirilmesi zorunludur."
+    },
+    {
+      "ref": "Geçici Madde 2",
+      "heading": "Tescil işareti başlangıç harflerine uygun olmayan hava araçları",
+      "body": "GEÇİCİ MADDE 2 – (1) Genel Müdürlük değerlendirmesi dışında olup 6 ncı maddenin beşinci fıkrasında belirtilen tescil işareti başlangıç harflerine uygun olmayan hava araçları için hava aracı sahibi tarafından başvuru yapılması durumunda, gerekliliğe uygun şekilde tescil işareti düzenlenir."
+    },
+    {
+      "ref": "Geçici Madde 3",
+      "heading": "İHA tescil kaydı",
+      "body": "GEÇİCİ MADDE 3 – (Ek:RG-15/9/2023-32310)\n(1) Bu maddenin yayımı tarihinden önce halihazırda İHA kayıt sisteminde kayıtlı bulunan insansız hava araçlarına 6 ncı maddenin altıncı fıkrası hükmü uygulanmaz."
+    },
+    {
+      "ref": "Madde 13",
+      "heading": "Yürürlük",
+      "body": "MADDE 13 – (1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer."
+    },
+    {
+      "ref": "Madde 14",
+      "heading": "Yürütme",
+      "body": "MADDE 14 – (1) Bu Yönetmelik hükümlerini Sivil Havacılık Genel Müdürü yürütür."
+    }
+  ]
+}

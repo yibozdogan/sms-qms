@@ -1,0 +1,445 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-KİRALAMA",
+  "revision_label": "Rev03 (11.09.2026)",
+  "content_sha256": "477b0ff5084bfad17d0f9a51110ea358f4acc9ec72bd00bb5f7c1646f877dec2",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Amaç hükmü; genel hüküm, yerli CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Kapsam; yerli işletmeler ve personeli kapsanır, Aeroglobe yerli hava taksi işletmesidir."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Dayanak hükmü; genel hüküm, kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "Başlık; kiralama genel esasları; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Madde 5(1)",
+      "suggestion": "applicable",
+      "note": "Yerli işletmeler arası wet/dry-lease genel izni; bugün planlı kiralama yok; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Madde 5(2)",
+      "suggestion": "applicable",
+      "note": "Wet-lease'de sorumluluk dağılımı kira anlaşmasında yazılmalı; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Madde 5(3)",
+      "suggestion": "applicable",
+      "note": "Anlaşmanın Madde 6'ya göre yürürlüğe girmesi; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Madde 5(4)",
+      "suggestion": "applicable",
+      "note": "Finansal kiralamalı uçağın yeniden kiralanmasında malik izni; teyit gerekli: kiralama operasyonu yapılırsa; TC-KZU mülkiyet yapısı da teyit edilmeli."
+    },
+    {
+      "ref": "Madde 5(5)",
+      "suggestion": "applicable",
+      "note": "Yerli işletmenin kiraya verdiği wet-lease uçuşlarında Türk mevzuatı sorumluluğu; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Madde 5(6)",
+      "suggestion": "applicable",
+      "note": "Yabancı işletmeyle wet-lease'de Türk mevzuatı, yasak ve NOTAM'lara uyum; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "applicable",
+      "note": "Kiralama türlerine göre izin/onay ve başvuru süreleri (15 gün, 90 gün); teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Madde 6/A",
+      "suggestion": "applicable",
+      "note": "Başlık; diğer devletler arası 83 Bis anlaşmalarının tanınması; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Madde 6/A(1)",
+      "suggestion": "applicable",
+      "note": "83 Bis kapsamındaki yabancı uçağın kiralanmasında devredilen görevlerin tanınması; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Madde 6/A(2)",
+      "suggestion": "applicable",
+      "note": "83 Bis ile devredilen lisans/sertifikaların geçerliliği; böyle bir uçak kiralanırsa; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Madde 6/A(3)",
+      "suggestion": "applicable",
+      "note": "Tanımanın anlaşma kapsamı/süresiyle sınırlı olması; kiralanacak uçak için; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Madde 6/A(4)",
+      "suggestion": "applicable",
+      "note": "Anlaşma değişir/sona ererse tanımanın güncel sorumluluk dağılımına göre uygulanması; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "applicable",
+      "note": "Kiralamanın sona erme halleri ve erken bitişin SHGM'ye ivedi yazılı bildirimi; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "Kiralanan uçakla uçuşta yolculara fiili işletici bilgisi verilmesi; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2); kabin ekibi bulundurulursa yeniden değerlendirilir."
+    },
+    {
+      "ref": "Madde 9(1)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2); kabin ekibi bulundurulursa yeniden değerlendirilir."
+    },
+    {
+      "ref": "Madde 9(2)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2); kabin ekibi bulundurulursa yeniden değerlendirilir."
+    },
+    {
+      "ref": "Madde 9(3)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2); kabin ekibi bulundurulursa yeniden değerlendirilir."
+    },
+    {
+      "ref": "Madde 9(4)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2); kabin ekibi bulundurulursa yeniden değerlendirilir."
+    },
+    {
+      "ref": "Madde 9(5)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2); kabin ekibi bulundurulursa yeniden değerlendirilir."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2); kabin ekibi bulundurulursa yeniden değerlendirilir."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "applicable",
+      "note": "Başlık; kiralama operasyonlarında SHGM denetimi; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Madde 11(1)",
+      "suggestion": "applicable",
+      "note": "Yabancıya wet-lease'de yerli işletmenin operasyon üssünde denetlenmesi; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Madde 11(2)",
+      "suggestion": "applicable",
+      "note": "Yabancıdan wet-lease'de kiraya veren işletmenin denetlenmesi; Aeroglobe başvuran taraf; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Madde 11(3)",
+      "suggestion": "applicable",
+      "note": "Yabancıya dry-lease öncesi ve 83 Bis kapsamında denetimler; Aeroglobe kiraya veren taraf; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Madde 11(4)",
+      "suggestion": "applicable",
+      "note": "Yabancıdan dry-lease öncesi kiralanacak uçağın denetimi; Aeroglobe kiracı taraf; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Madde 11(5)",
+      "suggestion": "not_applicable",
+      "note": "Diğer devletler arası 83 Bis uçaklarının denetimde doğrulanması SHGM iç denetim usulüdür."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "Talimata aykırılıkta onay iptali ve idari para cezası; genel yaptırım hükmü."
+    },
+    {
+      "ref": "Madde 13",
+      "suggestion": "not_applicable",
+      "note": "Talimat öncesi onaylı/başvurulmuş kiralamalara geçiş hükmü; Aeroglobe'un böyle kiralaması yok."
+    },
+    {
+      "ref": "Madde 14",
+      "suggestion": "applicable",
+      "note": "Yürürlükten kaldırılan mevzuat; genel hüküm, kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 15",
+      "suggestion": "applicable",
+      "note": "Yürürlük hükmü; genel hüküm, kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 16",
+      "suggestion": "applicable",
+      "note": "Yürütme hükmü; genel hüküm, kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Ek-1",
+      "suggestion": "applicable",
+      "note": "Başlık; iki yerli işletme arası kısa süreli wet-lease; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-1(1)",
+      "suggestion": "applicable",
+      "note": "Kısa süreli yerli-yerli wet-lease koşulları (ruhsat, uçuşa elverişlilik, mevzuat); teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-1(2)",
+      "suggestion": "applicable",
+      "note": "Onaysız yürürlük ve aylık Ek-9 tablosu ile SHGM'ye bildirim; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-2",
+      "suggestion": "applicable",
+      "note": "Başlık; yerli işletmenin yabancıya kısa süreli wet-lease vermesi; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-2(1)",
+      "suggestion": "applicable",
+      "note": "Yabancıya kısa süreli wet-lease koşulları; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-2(2)",
+      "suggestion": "applicable",
+      "note": "Onaysız yürürlük ve aylık Ek-9 bildirim yükümlülüğü; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-3",
+      "suggestion": "applicable",
+      "note": "Başlık; yerli işletmenin yabancıdan kısa süreli wet-lease alması; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-3(1)",
+      "suggestion": "applicable",
+      "note": "Yabancıdan kısa süreli wet-lease koşulları (ruhsat, SAFA vb.); teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-3(2)",
+      "suggestion": "applicable",
+      "note": "Onaysız yürürlük ve aylık Ek-9 bildirim yükümlülüğü; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-4",
+      "suggestion": "applicable",
+      "note": "Başlık; iki yerli işletme arası wet-lease; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-4(1)",
+      "suggestion": "applicable",
+      "note": "Yerli-yerli wet-lease koşulları; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-4(2)",
+      "suggestion": "applicable",
+      "note": "Onaysız yürürlük ve aylık Ek-9 bildirim yükümlülüğü; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-5",
+      "suggestion": "applicable",
+      "note": "Başlık; yerli işletmenin yabancıya wet-lease vermesi; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-5(1)",
+      "suggestion": "applicable",
+      "note": "Yabancıya wet-lease koşulları ve taahhüt formu; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-5(2)",
+      "suggestion": "applicable",
+      "note": "Operasyon bitişi/iptalinin SHGM'ye gecikmeksizin bildirimi; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-6",
+      "suggestion": "applicable",
+      "note": "Başlık; yerli işletmenin yabancıdan wet-lease alması; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-6(1)",
+      "suggestion": "applicable",
+      "note": "Yabancıdan wet-lease onay koşulları; hava taksi için SAFA/IOSA şartı aranmaz; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-6(2)",
+      "suggestion": "applicable",
+      "note": "Operasyon bitişi/iptalinin SHGM'ye gecikmeksizin bildirimi; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-6(3)",
+      "suggestion": "not_applicable",
+      "note": "100+ koltuklu veya kargo uçağı wet-lease ile iç hat taşıma; hava taksi (MOPSC≤19) profili dışında."
+    },
+    {
+      "ref": "Ek-7",
+      "suggestion": "applicable",
+      "note": "Başlık; yerli işletmenin yabancıya dry-lease vermesi; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-7(1)",
+      "suggestion": "applicable",
+      "note": "SHGM ön onayı ve operasyondan 90 gün önce bilgi verilmesi; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-7(2)",
+      "suggestion": "applicable",
+      "note": "Dry-lease'in 83 Bis yetki devri anlaşmasıyla yürürlüğe girmesi; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-7(3)",
+      "suggestion": "applicable",
+      "note": "83 Bis anlaşmasında değerlendirilecek sorumluluk konuları (MEL, teknik kayıt vb.); teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-7(4)",
+      "suggestion": "applicable",
+      "note": "Yerli ve yabancı işletme ruhsatlarının geçerli olması; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-7(5)",
+      "suggestion": "applicable",
+      "note": "Anlaşmada operasyon/uçuşa elverişlilik sorumluluğu, onaylı bakım vb. hükümler; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-7(6)",
+      "suggestion": "applicable",
+      "note": "83 Bis uçağında yabancı uçuş/kabin ekibi lisanslarının tanınma koşulları; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-7(7)",
+      "suggestion": "applicable",
+      "note": "83 Bis öncesi yabancı işletmenin SHGM yeterlilik denetimi; en fazla 12 ay; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-7(8)",
+      "suggestion": "applicable",
+      "note": "83 Bis imzası sonrası uçağın yerli işletmenin ruhsatından geçici çıkarılması; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-7(9)",
+      "suggestion": "not_applicable",
+      "note": "83 Bis anlaşmasının ICAO'ya bildirimi otoriteler arası usuldür; işletmeyi bağlamaz."
+    },
+    {
+      "ref": "Ek-7(10)",
+      "suggestion": "not_applicable",
+      "note": "Yabancı otoriteyle değerlendirme toplantıları ve denetim SHGM iç usulüdür."
+    },
+    {
+      "ref": "Ek-7(11)",
+      "suggestion": "not_applicable",
+      "note": "Yetki devri anlaşmasının uzatılması iki ülke otoritesi arasındadır; otorite usulü."
+    },
+    {
+      "ref": "Ek-7(12)",
+      "suggestion": "applicable",
+      "note": "83 Bis anlaşması/özetinin onaylı İngilizce kopyası uçakta taşınır; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-7(13)",
+      "suggestion": "applicable",
+      "note": "Yabancı işleticinin uçuşa elverişlilik/radyo lisanslarının tanınma koşulları; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-8",
+      "suggestion": "applicable",
+      "note": "Başlık; yerli işletmenin yabancıdan dry-lease alması; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-8(1)",
+      "suggestion": "applicable",
+      "note": "SHGM ön onayı; operasyondan en az 90 gün önce başvuru; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-8(2)",
+      "suggestion": "applicable",
+      "note": "Dry-lease'in 83 Bis yetki devri anlaşmasıyla yürürlüğe girmesi; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-8(3)",
+      "suggestion": "applicable",
+      "note": "Yerli ve yabancı işletme ruhsatlarının geçerli olması; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-8(4)",
+      "suggestion": "applicable",
+      "note": "Kiralanacak uçağın CS/FAR 25 vb. sertifikası ve standart uçuşa elverişlilik sertifikası; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-8(5)",
+      "suggestion": "applicable",
+      "note": "Kiralanacak uçağın CAT.IDE ve UOD-2019/4 teçhizat şartlarını karşılaması; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-8(6)",
+      "suggestion": "applicable",
+      "note": "Kiralanacak uçağın Ek-16 gürültü sertifikası; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-8(7)",
+      "suggestion": "applicable",
+      "note": "83 Bis öncesi kiracı yerli işletmenin tip bazında SHGM denetimi; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-8(8)",
+      "suggestion": "applicable",
+      "note": "Dry-lease süresince mevzuat sorumluluğu sözleşmedeki taraf işletmededir; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-8(9)",
+      "suggestion": "applicable",
+      "note": "83 Bis öncesi uçağın denetimi; anlaşma 12 ayda en fazla 7 ay; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-8(10)",
+      "suggestion": "not_applicable",
+      "note": "ICAO'ya 83 Bis bildirimi otoriteler arası usuldür; işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "Ek-8(11)",
+      "suggestion": "applicable",
+      "note": "83 Bis sonrası uçağın yerli işletmenin ruhsatına eklenmesi; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-8(12)",
+      "suggestion": "not_applicable",
+      "note": "Yabancı otoriteyle değerlendirme toplantıları SHGM iç usulüdür."
+    },
+    {
+      "ref": "Ek-8(13)",
+      "suggestion": "not_applicable",
+      "note": "Yetki devri anlaşmasının uzatılması iki ülke otoritesi arasındadır; otorite usulü."
+    },
+    {
+      "ref": "Ek-8(14)",
+      "suggestion": "not_applicable",
+      "note": "100+ koltuklu veya kargo uçağı dry-lease ile iç hat taşıma; hava taksi (MOPSC≤19) profili dışında."
+    },
+    {
+      "ref": "Ek-8(15)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.180 gereği 83 Bis anlaşması/özeti kopyası uçakta taşınır; teyit gerekli: kiralama operasyonu yapılırsa."
+    },
+    {
+      "ref": "Ek-8(16)",
+      "suggestion": "applicable",
+      "note": "Yabancı işleticinin uçuşa elverişlilik/radyo lisanslarının tanınma koşulları; teyit gerekli: kiralama operasyonu yapılırsa."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "UOD-2021/1",
+  "revision_label": "30.04.2021",
+  "content_sha256": "404e427af1c0799e26b19e791a0e5382a0e807a0a7759e784a9da987ec1a2527",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Amaç hükmü; TC-KZU işletme sözleşmesiyle filoya alınacağından işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Kapsam hükmü; SHY-6A kapsamında ruhsat alacak işletme ve uçağın sahibi kapsamdadır."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Dayanak hükmü; genel hüküm, kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; işletme sözleşmesi tanımı Aeroglobe-malik ilişkisini doğrudan karşılar."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "TC-KZU işletme sözleşmesi aslı sicil şerhi için SHGM'ye sunulmalı; AOC öncesi doğrudan uygulanır."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "applicable",
+      "note": "İşletme sözleşmesi bu içerik ve sigorta taahhütlerini (işletme, bakım, sigorta sorumluluğu) içermeli."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "applicable",
+      "note": "Başlık; ibrazı zorunlu evraklar TC-KZU işletme sözleşmesi şerhi için uygulanır."
+    },
+    {
+      "ref": "Madde 7(1)",
+      "suggestion": "applicable",
+      "note": "Sözleşmeyle birlikte imza sirküleri, damga vergisi makbuzu ve mali mesuliyet/3. şahıs poliçeleri sunulmalı."
+    },
+    {
+      "ref": "Madde 7(2)",
+      "suggestion": "applicable",
+      "note": "Yurt dışından adi kiralamayla ithal uçak için ek evrak; malik yabancıysa veya sözleşme yabancı dildeyse uygulanır."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "Sözleşme fesih/hitamında SHGM'ye bildirim işletici tarafın sorumluluğu; uçuşlar durdurulur."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "applicable",
+      "note": "Genelgeye aykırılıkta işletme ve malik müteselsilen sorumlu; idari yaptırım hükmü uygulanır."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "applicable",
+      "note": "Yürürlükten kaldırılan mevzuat; genel hüküm, kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "applicable",
+      "note": "Yürürlük hükmü; genel hüküm, kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "Yürütme hükmü; genel hüküm, kapsamdaki işletmeye uygulanır."
+    }
+  ]
+}

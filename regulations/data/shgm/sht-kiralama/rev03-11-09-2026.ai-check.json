@@ -1,0 +1,358 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-KİRALAMA",
+  "revision_label": "Rev03 (11.09.2026)",
+  "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı",
+  "content_sha256": "477b0ff5084bfad17d0f9a51110ea358f4acc9ec72bd00bb5f7c1646f877dec2",
+  "missing_refs": [],
+  "results": [
+    {
+      "ref": "Madde 1",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 2",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 3",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 4",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5(6)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6/A",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6/A(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6/A(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6/A(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6/A(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 12",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 13",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 14",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 15",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 16",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-2",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-2(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-2(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-3",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-3(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-3(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-4",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-4(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-4(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-5",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-5(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-5(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-6",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-6(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-6(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-6(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-7",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-7(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-7(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-7(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-7(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-7(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-7(6)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-7(7)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-7(8)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-7(9)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-7(10)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-7(11)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-7(12)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-7(13)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-8",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-8(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-8(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-8(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-8(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-8(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-8(6)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-8(7)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-8(8)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-8(9)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-8(10)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-8(11)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-8(12)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-8(13)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-8(14)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-8(15)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-8(16)",
+      "result": "match"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-KİRALAMA",
+  "revision_label": "Rev03 (11.09.2026)",
+  "content_sha256": "477b0ff5084bfad17d0f9a51110ea358f4acc9ec72bd00bb5f7c1646f877dec2",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "Ek-8(11)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-6(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6/A",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-7(10)",
+      "result": "match"
+    }
+  ]
+}
