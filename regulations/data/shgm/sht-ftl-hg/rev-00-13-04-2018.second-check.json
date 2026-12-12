@@ -1,0 +1,33 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-FTL/HG",
+  "revision_label": "Rev.00 (13.04.2018)",
+  "content_sha256": "66d33031ea36ff3af89f85c47bbf9d60c5cb6c01f7f089226fda304c534eafaf",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "Madde 30(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 12(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6",
+      "result": "match"
+    }
+  ]
+}

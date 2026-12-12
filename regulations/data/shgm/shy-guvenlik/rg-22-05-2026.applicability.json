@@ -1,0 +1,670 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHY-GÜVENLİK",
+  "revision_label": "RG 22.05.2026",
+  "content_sha256": "09381d347a833a628118f761b305f05246829c43e82b3d8f2bb4e7596cb7095b",
+  "profile_version": "2.1",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Kapsam: hava taksi işletmesi dahil tüm sivil havacılık işletmelerini kapsar."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4(1)",
+      "suggestion": "applicable",
+      "note": "Tanımlar; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4(2)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "MSHGP genel hükmü; OSP MSHGP'ye uygun hazırlanır, işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5(1)",
+      "suggestion": "applicable",
+      "note": "Tüm kuruluşlar MSHGP tedbirlerine uyar; Aeroglobe OSP'si MSHGP'ye dayanır (MSHGP gizli, sistemde yok)."
+    },
+    {
+      "ref": "Madde 5(2)",
+      "suggestion": "not_applicable",
+      "note": "MSHGP değişiklik usulü Genel Müdürlük/Merkez Güvenlik Kurulu iç usulü; otorite hükmü."
+    },
+    {
+      "ref": "Madde 5(3)",
+      "suggestion": "not_applicable",
+      "note": "MSHGP'nin güncellenmesi otorite yükümlülüğü; işletmeye doğrudan yükümlülük yok."
+    },
+    {
+      "ref": "Madde 5(4)",
+      "suggestion": "applicable",
+      "note": "Uçuş yapılan ülke talebiyle ilave tedbirler işleticinin uçuşlarına uygulanabilir (AB/UK/ABD uçuşları)."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "not_applicable",
+      "note": "Genel Müdürlüğün görev ve yetkileri; otorite hükmü."
+    },
+    {
+      "ref": "Madde 6(1)",
+      "suggestion": "not_applicable",
+      "note": "Yetkili otorite tanımı/görevleri; otorite hükmü, işletmeye yükümlülük yok."
+    },
+    {
+      "ref": "Madde 6(2)",
+      "suggestion": "not_applicable",
+      "note": "Genel Müdürlük görevleri (OSP onayı dahil); otorite iç yükümlülüğü."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "not_applicable",
+      "note": "İçişleri Bakanlığı görev ve yetkileri; başka kurum yükümlülüğü."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "not_applicable",
+      "note": "Ticaret Bakanlığı görev ve yetkileri; başka kurum yükümlülüğü."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "not_applicable",
+      "note": "DHMİ görev ve yetkileri; başka kurum yükümlülüğü."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "applicable",
+      "note": "Havayolu işletmeleri sözleşme ve sorumluluk dağılım protokolüne göre sorumluluk üstlenir; uygulanır."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "not_applicable",
+      "note": "Merkez Güvenlik Kurulu yapısı/görevleri; otorite/kurul hükmü."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "not_applicable",
+      "note": "EADUK kurulu; Genel Müdürlük koordinasyonundaki kurul hükmü."
+    },
+    {
+      "ref": "Madde 13",
+      "suggestion": "not_applicable",
+      "note": "Havaalanı mülki idare amirinin görevleri; başka kurum yükümlülüğü."
+    },
+    {
+      "ref": "Madde 14",
+      "suggestion": "not_applicable",
+      "note": "Havaalanı güvenlik komisyonu; mülki idare yapısı, işletmeye yükümlülük yok."
+    },
+    {
+      "ref": "Madde 15",
+      "suggestion": "not_applicable",
+      "note": "Havaalanı GEADB birimi; havaalanı/mülki idare yapısı."
+    },
+    {
+      "ref": "Madde 16",
+      "suggestion": "not_applicable",
+      "note": "Kontrol noktası amirinin görevleri; başka kurum yükümlülüğü."
+    },
+    {
+      "ref": "Madde 17",
+      "suggestion": "applicable",
+      "note": "Tedbirden sorumlu işletmeler müştereken sorumlu; yasaklı maddeler hava aracı için de geçerli."
+    },
+    {
+      "ref": "Madde 18",
+      "suggestion": "applicable",
+      "note": "Güvenlik maliyetleri ruhsatlı işletmelere ait; AOC sahibi Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "Madde 19",
+      "suggestion": "not_applicable",
+      "note": "Havaalanı tasarım/planlama gereklilikleri; havaalanı işletmecisi ve mülki idare yükümlülüğü."
+    },
+    {
+      "ref": "Madde 20",
+      "suggestion": "applicable",
+      "note": "Giriş kontrol başlığı; personelin tahditli alan erişimine ilişkin alt fıkralar işleticiyi bağlar."
+    },
+    {
+      "ref": "Madde 20(1)",
+      "suggestion": "not_applicable",
+      "note": "Giriş kontrol sistemlerini havaalanı işletmesi kurar; havaalanı işletmecisi yükümlülüğü."
+    },
+    {
+      "ref": "Madde 20(2)",
+      "suggestion": "not_applicable",
+      "note": "Havaalanı giriş kartları yönergesi havaalanı bazında düzenlenir; havaalanı yükümlülüğü."
+    },
+    {
+      "ref": "Madde 20(3)",
+      "suggestion": "not_applicable",
+      "note": "Yetkilendirmenin giriş noktasında kontrolü; havaalanı/kontrol noktası yükümlülüğü."
+    },
+    {
+      "ref": "Madde 20(4)",
+      "suggestion": "applicable",
+      "note": "Ekip/personelin refakatsiz erişimi güvenlik soruşturması şartına bağlı; işletme personeline uygulanır."
+    },
+    {
+      "ref": "Madde 20(5)",
+      "suggestion": "applicable",
+      "note": "İşveren olarak Aeroglobe, tahditli alana erişecek personelin istihdam/eğitim kayıtlarını kontrol eder."
+    },
+    {
+      "ref": "Madde 20(6)",
+      "suggestion": "applicable",
+      "note": "Soruşturması olumsuz personele erişim verilmez/iptal edilir; işletme personeline uygulanır."
+    },
+    {
+      "ref": "Madde 20(7)",
+      "suggestion": "not_applicable",
+      "note": "Tahditli alanda hareketlerin gözetimi havaalanı işletmesi yükümlülüğü."
+    },
+    {
+      "ref": "Madde 20(8)",
+      "suggestion": "not_applicable",
+      "note": "Tahditli alan dışı giriş yetkilendirmesi mülki idare amirliği yetkisi."
+    },
+    {
+      "ref": "Madde 20(9)",
+      "suggestion": "not_applicable",
+      "note": "Giriş yetkilendirme usulü havaalanı giriş kartları yönergesinde; havaalanı hükmü."
+    },
+    {
+      "ref": "Madde 21",
+      "suggestion": "not_applicable",
+      "note": "Kara tarafı güvenliği mülki idare ve kurullarca belirlenir; havaalanı hükmü."
+    },
+    {
+      "ref": "Madde 22",
+      "suggestion": "not_applicable",
+      "note": "Yolcu dışındaki kişilerin taranması havaalanı işletmesi yükümlülüğü."
+    },
+    {
+      "ref": "Madde 23",
+      "suggestion": "not_applicable",
+      "note": "Tahditli alana giren araçların aranması havaalanı işletmesi yükümlülüğü."
+    },
+    {
+      "ref": "Madde 24",
+      "suggestion": "not_applicable",
+      "note": "Havaalanı gözetim/devriye mülki idare amiri sorumluluğunda; havaalanı hükmü."
+    },
+    {
+      "ref": "Madde 25",
+      "suggestion": "not_applicable",
+      "note": "Havaalanında demarke alanlar mülki idare/havaalanı işletmesi yükümlülüğü."
+    },
+    {
+      "ref": "Madde 26",
+      "suggestion": "applicable",
+      "note": "Her kalkış öncesi hava aracı güvenlik kontrolü/aramasından havayolu işletmesi sorumlu."
+    },
+    {
+      "ref": "Madde 27",
+      "suggestion": "applicable",
+      "note": "Hava aracının korunması ve kokpit erişiminin önlenmesinden havayolu işletmesi sorumlu."
+    },
+    {
+      "ref": "Madde 28",
+      "suggestion": "not_applicable",
+      "note": "MANPADS tedbirleri mülki idare, Genel Müdürlük ve havaalanı işletmecisi yükümlülüğü."
+    },
+    {
+      "ref": "Madde 29",
+      "suggestion": "applicable",
+      "note": "Yolcu/kabin bagajı taraması başlığı; taranmamış yolcunun uçağa alınmaması işleticiyi bağlar."
+    },
+    {
+      "ref": "Madde 29(1)",
+      "suggestion": "not_applicable",
+      "note": "Yolcu ve kabin bagajı taramasından havaalanı işletmesi sorumlu; havaalanı yükümlülüğü."
+    },
+    {
+      "ref": "Madde 29(2)",
+      "suggestion": "applicable",
+      "note": "Tüm giden yolcular taranır; işletici taranmamış yolcu/bagajı hava aracına almamalı."
+    },
+    {
+      "ref": "Madde 29(3)",
+      "suggestion": "not_applicable",
+      "note": "Patlayıcı tespiti için tarama yöntemleri; tarama yapan havaalanı işletmesi yükümlülüğü."
+    },
+    {
+      "ref": "Madde 29(4)",
+      "suggestion": "not_applicable",
+      "note": "Tarama yöntem usulleri MSHGP ile belirlenir; tarama yapan kuruluş hükmü."
+    },
+    {
+      "ref": "Madde 29(5)",
+      "suggestion": "not_applicable",
+      "note": "Tarayıcı personelin bagaj ret/yeniden tarama yükümlülüğü; tarama kuruluşu hükmü."
+    },
+    {
+      "ref": "Madde 29(6)",
+      "suggestion": "not_applicable",
+      "note": "Transfer yolcu tarama muafiyeti Genel Müdürlük risk değerlendirmesi; otorite kararı."
+    },
+    {
+      "ref": "Madde 29(7)",
+      "suggestion": "not_applicable",
+      "note": "Transit yolcu tarama muafiyeti Genel Müdürlük kararı; otorite hükmü."
+    },
+    {
+      "ref": "Madde 29(8)",
+      "suggestion": "not_applicable",
+      "note": "Transit yolcu kontrol esaslarını Genel Müdürlük belirler; otorite hükmü."
+    },
+    {
+      "ref": "Madde 30",
+      "suggestion": "not_applicable",
+      "note": "Taranmış yolcu ve bagajın binişe kadar korunması havaalanı işletmesi yükümlülüğü."
+    },
+    {
+      "ref": "Madde 31",
+      "suggestion": "applicable",
+      "note": "Potansiyel tehlikeli yolcu: havayolu kaptanı bilgilendirir, OSP'de tedbirler yer alır."
+    },
+    {
+      "ref": "Madde 32",
+      "suggestion": "applicable",
+      "note": "Uçak altı bagaj taraması başlığı; taranmamış bagajın yüklenmemesi işleticiyi bağlar."
+    },
+    {
+      "ref": "Madde 32(1)",
+      "suggestion": "not_applicable",
+      "note": "Uçak altı bagaj taramasından havaalanı işletmesi sorumlu; havaalanı yükümlülüğü."
+    },
+    {
+      "ref": "Madde 32(2)",
+      "suggestion": "applicable",
+      "note": "Tüm uçak altı bagaj yüklenmeden önce taranır; işletici taranmamış bagajı yüklememeli."
+    },
+    {
+      "ref": "Madde 32(3)",
+      "suggestion": "not_applicable",
+      "note": "Transfer bagaj tarama muafiyeti Genel Müdürlük kararı; otorite hükmü."
+    },
+    {
+      "ref": "Madde 32(4)",
+      "suggestion": "applicable",
+      "note": "Uçakta kalan transit bagajın korunması/şüphede taranması işleticinin uçuşlarını etkiler."
+    },
+    {
+      "ref": "Madde 32(5)",
+      "suggestion": "not_applicable",
+      "note": "Tarayıcı personelin bagaj ret/yeniden kontrol yükümlülüğü; tarama kuruluşu hükmü."
+    },
+    {
+      "ref": "Madde 33",
+      "suggestion": "applicable",
+      "note": "Kabul edilen uçak altı bagajın korunmasından havayolu işletmesi sorumlu."
+    },
+    {
+      "ref": "Madde 34",
+      "suggestion": "applicable",
+      "note": "Kişi–bagaj eşleşmesinden havayolu işletmesi sorumlu; yolcu taşıyan Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "Madde 35",
+      "suggestion": "applicable",
+      "note": "Eşliksiz bagajın taranmasından havayolu işletmesi sorumlu."
+    },
+    {
+      "ref": "Madde 36",
+      "suggestion": "applicable",
+      "note": "Kargo/postanın güvenlik kontrolünden havayolu işletmesi sorumlu; teyit gerekli: kargo/posta kabul edilecek mi."
+    },
+    {
+      "ref": "Madde 37",
+      "suggestion": "applicable",
+      "note": "Güvenli tedarik zinciri; işletici yalnız güvenli kargo/posta kabul eder; teyit gerekli: kargo/posta kabul edilecek mi."
+    },
+    {
+      "ref": "Madde 38",
+      "suggestion": "applicable",
+      "note": "Kargo/posta taramasından havayolu işletmesi sorumlu; teyit gerekli: kargo/posta kabul edilecek mi."
+    },
+    {
+      "ref": "Madde 39",
+      "suggestion": "applicable",
+      "note": "Kargo/postanın ayrılışa kadar korunmasından havayolu işletmesi sorumlu; teyit gerekli: kargo/posta kabul edilecek mi."
+    },
+    {
+      "ref": "Madde 40",
+      "suggestion": "applicable",
+      "note": "Yüksek riskli kargo/posta ilave kontrolünden havayolu işletmesi sorumlu; teyit gerekli: kargo/posta kabul edilecek mi."
+    },
+    {
+      "ref": "Madde 41",
+      "suggestion": "applicable",
+      "note": "Havayolu postası ve malzemelerinin kontrol ve korunmasını havayolu işletmesi sağlar."
+    },
+    {
+      "ref": "Madde 42",
+      "suggestion": "applicable",
+      "note": "Yolcu/bagaj işlemlerinde kullanılan havayolu malzemelerinin korunmasından havayolu işletmesi sorumlu."
+    },
+    {
+      "ref": "Madde 43",
+      "suggestion": "applicable",
+      "note": "Uçuş tedarikleri başlığı; ikram/tedarik güvenliği işleticiyi bağlar."
+    },
+    {
+      "ref": "Madde 43(1)",
+      "suggestion": "applicable",
+      "note": "Uçuş tedariklerinin kontrol ve korunmasından havayolu işletmesi de sorumlu."
+    },
+    {
+      "ref": "Madde 43(2)",
+      "suggestion": "not_applicable",
+      "note": "Yetkili tedarikçi onayı tedarikçi ve Genel Müdürlük arasındaki süreç; ikram kuruluşu hükmü."
+    },
+    {
+      "ref": "Madde 43(3)",
+      "suggestion": "applicable",
+      "note": "Kendi uçağına tedarikleri kendisi kontrol eden işletici yetkili tedarikçi onayından muaf; uygulanır."
+    },
+    {
+      "ref": "Madde 43(4)",
+      "suggestion": "applicable",
+      "note": "İşletici, standartları teyit ederek bilinen tedarikçi atayabilir; uygulanır."
+    },
+    {
+      "ref": "Madde 43(5)",
+      "suggestion": "applicable",
+      "note": "Bilinen tedarikçiden gelmeyen tedariklerin taranması işleticinin tedarik sürecini etkiler."
+    },
+    {
+      "ref": "Madde 43(6)",
+      "suggestion": "applicable",
+      "note": "Havayolu işletmesi yalnız yetkili tedarikçiden uçuş tedariki kabul eder."
+    },
+    {
+      "ref": "Madde 44",
+      "suggestion": "not_applicable",
+      "note": "Havaalanı tedariklerinin kontrolü havaalanı işletmesi ve tedarikçi yükümlülüğü."
+    },
+    {
+      "ref": "Madde 45",
+      "suggestion": "applicable",
+      "note": "Uçuş esnasında yasadışı eylemlere karşı tedbirlerden havayolu işletmesi sorumlu."
+    },
+    {
+      "ref": "Madde 46",
+      "suggestion": "applicable",
+      "note": "Silah/mühimmat taşıma yasağı ve yolcu ruhsatlı silah kuralları işleticiye uygulanır."
+    },
+    {
+      "ref": "Madde 47",
+      "suggestion": "applicable",
+      "note": "Güvenlik eğitimi, sertifikasyon ve güvenlik kültürü işletmelere uygulanır."
+    },
+    {
+      "ref": "Madde 47(1)",
+      "suggestion": "applicable",
+      "note": "Havayolu işletmeleri başlangıç/tazeleme güvenlik eğitimlerini sağlamakla yükümlü."
+    },
+    {
+      "ref": "Madde 47(2)",
+      "suggestion": "applicable",
+      "note": "Güvenlik eğitimleri onaylı içerik/sertifikalı eğitmenlerle verilir; işletme eğitim programına uygulanır."
+    },
+    {
+      "ref": "Madde 47(3)",
+      "suggestion": "applicable",
+      "note": "Güvenlik görevli/tahditli alan erişimli personel için soruşturma ve eğitim şartı işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 47(4)",
+      "suggestion": "applicable",
+      "note": "Soruşturması olumsuz personelin yetkileri sonlandırılır; işletme personeline uygulanır."
+    },
+    {
+      "ref": "Madde 47(5)",
+      "suggestion": "applicable",
+      "note": "Tarayıcı personel sertifikasyonu; teyit gerekli: işletme kendi tarama/arama personeli kullanacak mı."
+    },
+    {
+      "ref": "Madde 47(6)",
+      "suggestion": "applicable",
+      "note": "Hava tarafına refakatsiz erişen personel güvenlik bilinci eğitimi alır; ekip ve personele uygulanır."
+    },
+    {
+      "ref": "Madde 48",
+      "suggestion": "applicable",
+      "note": "Güvenlik sistem ve cihazları; havayolu işletmelerini de kapsar."
+    },
+    {
+      "ref": "Madde 48(1)",
+      "suggestion": "applicable",
+      "note": "Yerli havayolu işletmeleri yalnız standartlara uygun güvenlik cihazı kullanabilir."
+    },
+    {
+      "ref": "Madde 48(2)",
+      "suggestion": "applicable",
+      "note": "Sorumlu işletmeler gerekli güvenlik cihazlarını temin/bakımını sağlar; teyit gerekli: cihaz kullanılacak mı."
+    },
+    {
+      "ref": "Madde 48(3)",
+      "suggestion": "applicable",
+      "note": "Cihazla tedbir uygulayan işletmeler müşterek sorumlu; teyit gerekli: işletme cihaz kullanacak mı."
+    },
+    {
+      "ref": "Madde 48(4)",
+      "suggestion": "not_applicable",
+      "note": "Onaya tabi cihazların belirlenmesi ve sertifikasyonu Genel Müdürlük yetkisi."
+    },
+    {
+      "ref": "Madde 48(5)",
+      "suggestion": "applicable",
+      "note": "Güvenlik cihazları onaylı işletim talimatına göre kullanılır; cihaz kullanan işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 48(6)",
+      "suggestion": "applicable",
+      "note": "Cihazların kalite kontrol/çalışma testlerinden işleten havayolu işletmesi sorumlu; teyit gerekli: cihaz kullanımı."
+    },
+    {
+      "ref": "Madde 48(7)",
+      "suggestion": "not_applicable",
+      "note": "Kontrol noktası kayıtlarının Ar-Ge kullanımına izin Genel Müdürlük yetkisi."
+    },
+    {
+      "ref": "Madde 49",
+      "suggestion": "not_applicable",
+      "note": "ATM güvenliği hava seyrüsefer hizmet sağlayıcısı yükümlülüğü; ATM kuruluşu hükmü."
+    },
+    {
+      "ref": "Madde 50",
+      "suggestion": "applicable",
+      "note": "Tüm işletmeler kritik bilgi/operasyonel sistemleri için siber güvenlik tedbirleri alır."
+    },
+    {
+      "ref": "Madde 51",
+      "suggestion": "applicable",
+      "note": "MSHGKKP başlığı; işletme otorite gözetimine tabidir ve alt yüklenicilerini denetler."
+    },
+    {
+      "ref": "Madde 51(1)",
+      "suggestion": "not_applicable",
+      "note": "MSHGKKP'nin oluşturulması ve yürütülmesi Genel Müdürlük yükümlülüğü."
+    },
+    {
+      "ref": "Madde 51(2)",
+      "suggestion": "applicable",
+      "note": "Yerli işletmeler Genel Müdürlük denetim ve testlerine tabidir; eksiklikler hızla giderilir."
+    },
+    {
+      "ref": "Madde 51(3)",
+      "suggestion": "not_applicable",
+      "note": "MSHGKKP içeriği Genel Müdürlük programının unsurları; otorite hükmü."
+    },
+    {
+      "ref": "Madde 51(4)",
+      "suggestion": "applicable",
+      "note": "Dışarıdan alınan güvenlik hizmetlerinin uygunluğunu işletme düzenli denetler."
+    },
+    {
+      "ref": "Madde 52",
+      "suggestion": "applicable",
+      "note": "Ulusal denetim görevlileri başlığı; işletme denetçilerin erişimine olanak sağlar."
+    },
+    {
+      "ref": "Madde 52(1)",
+      "suggestion": "not_applicable",
+      "note": "Denetim faaliyetlerinin yetkili denetçilerce yapılması; otorite iç usulü."
+    },
+    {
+      "ref": "Madde 52(2)",
+      "suggestion": "not_applicable",
+      "note": "Ulusal denetim görevlilerinin sorumlulukları; otorite personeli hükmü."
+    },
+    {
+      "ref": "Madde 52(3)",
+      "suggestion": "applicable",
+      "note": "Denetçiler hava aracı, kayıt ve personele erişebilir; işletme bu erişimi sağlamalı."
+    },
+    {
+      "ref": "Madde 52(4)",
+      "suggestion": "not_applicable",
+      "note": "Denetim raporlarının İçişleri Bakanlığına iletilmesi Genel Müdürlük yükümlülüğü."
+    },
+    {
+      "ref": "Madde 53",
+      "suggestion": "applicable",
+      "note": "Hava aracına yönelik tehditler başlığı; bilgilendirme, arama ve raporlama işleticiyi bağlar."
+    },
+    {
+      "ref": "Madde 53(1)",
+      "suggestion": "applicable",
+      "note": "Hava aracına tehdit bilgisi halinde koruma ve bilgilendirme; işleticinin hava aracını ilgilendirir."
+    },
+    {
+      "ref": "Madde 53(2)",
+      "suggestion": "applicable",
+      "note": "Tehdit halinde hava aracı aranır ve havayolu işletmecisi bilgilendirilir; uygulanır."
+    },
+    {
+      "ref": "Madde 53(3)",
+      "suggestion": "not_applicable",
+      "note": "Şüpheli cihazların etkisizleştirilmesi düzenlemeleri havaalanı işletmesi yükümlülüğü."
+    },
+    {
+      "ref": "Madde 53(4)",
+      "suggestion": "not_applicable",
+      "note": "Muhtemel harekât tarzı planı mülki idare amiri yükümlülüğü."
+    },
+    {
+      "ref": "Madde 53(5)",
+      "suggestion": "not_applicable",
+      "note": "Yasadışı eyleme müdahale kolluk ve mülki idare yükümlülüğü."
+    },
+    {
+      "ref": "Madde 53(6)",
+      "suggestion": "applicable",
+      "note": "Hazırlık dahil yasadışı eylemlerin derhal mülki idare ve kolluğa raporlanması işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 54",
+      "suggestion": "not_applicable",
+      "note": "Yasadışı eyleme maruz hava aracına karşılık; mülki idare, ATS ve Genel Müdürlük yükümlülükleri."
+    },
+    {
+      "ref": "Madde 54(1)",
+      "suggestion": "not_applicable",
+      "note": "Yolcu ve mürettebat emniyeti için tedbirler mülki idare amiri yükümlülüğü."
+    },
+    {
+      "ref": "Madde 54(2)",
+      "suggestion": "not_applicable",
+      "note": "Uçuş bilgilerinin diğer ülkelere iletilmesi ATS/Genel Müdürlük yükümlülüğü."
+    },
+    {
+      "ref": "Madde 54(3)",
+      "suggestion": "not_applicable",
+      "note": "Ele geçirilmiş hava aracına yardım Genel Müdürlük koordinasyonunda; otorite hükmü."
+    },
+    {
+      "ref": "Madde 54(4)",
+      "suggestion": "not_applicable",
+      "note": "Ele geçirilmiş hava aracının yerde tutulması mülki idare amiri yükümlülüğü."
+    },
+    {
+      "ref": "Madde 54(5)",
+      "suggestion": "not_applicable",
+      "note": "İlgili devletlere ve ICAO'ya bildirim Genel Müdürlük yükümlülüğü."
+    },
+    {
+      "ref": "Madde 55",
+      "suggestion": "not_applicable",
+      "note": "ICAO ile bilgi paylaşımı ve sonrası önlemler Genel Müdürlük yükümlülüğü."
+    },
+    {
+      "ref": "Madde 56",
+      "suggestion": "not_applicable",
+      "note": "Ulusal iş birliği/bilgi paylaşımına Genel Müdürlük karar verir; otorite hükmü."
+    },
+    {
+      "ref": "Madde 57",
+      "suggestion": "not_applicable",
+      "note": "Uluslararası temsil ve iş birliği Genel Müdürlük görevi; otorite hükmü."
+    },
+    {
+      "ref": "Madde 58",
+      "suggestion": "applicable",
+      "note": "Genel Müdürlük havayolu işletmelerinden ilave tedbir isteyebilir; dış hat uçuşlarını etkiler."
+    },
+    {
+      "ref": "Madde 59",
+      "suggestion": "applicable",
+      "note": "Alternatif/ilave tedbirler operasyon türüne uygulanabilir; teyit gerekli: işletmeye alternatif tedbir öngörülecek mi."
+    },
+    {
+      "ref": "Madde 60",
+      "suggestion": "applicable",
+      "note": "İşletme risk değerlendirmesiyle standarda eş tedbir talep edebilir; uygulanır."
+    },
+    {
+      "ref": "Madde 61",
+      "suggestion": "applicable",
+      "note": "Muafiyetler Genel Müdürlük görüşüyle uygulanır; teyit gerekli: işletme muafiyet talep edecek mi."
+    },
+    {
+      "ref": "Madde 62",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 63",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 64",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    }
+  ]
+}

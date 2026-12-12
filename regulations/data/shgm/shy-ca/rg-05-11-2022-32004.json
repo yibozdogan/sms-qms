@@ -1,0 +1,735 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "SHY-CA",
+    "title": "Sürekli Uçuşa Elverişlilik Yönetmeliği",
+    "kind": "yonetmelik",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "RG 05.11.2022 / 32004",
+    "published_on": "2022-11-05",
+    "effective_on": "2023-02-05",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.1_Yönetmelikler/10.1.4_CAMO/SHY-CA Sürekli Uçuşa Elverişlilik/SHY-CA.pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Amaç",
+      "body": "MADDE 1 – (1) Bu Yönetmeliğin amacı, ülkemizin sivil hava aracı siciline kayıtlı veya\nkayıt edilecek hava araçlarının ve onlara takılacak komponentlerin sürekli uçuşa elverişliliğinin\nsağlanmasına ilişkin faaliyetler ile bu faaliyetleri gerçekleştirecek kişi ve kuruluşların\nlisanslandırılmaları veya yetkilendirilmelerine ilişkin usul ve esasları düzenlemektir."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Kapsam",
+      "body": "MADDE 2 – (1) Bu Yönetmelik aşağıda belirtilenleri kapsar;\na) Sivil hava araçlarının sahiplerini ve işleticilerini,\nb) Hava aracı bakım personellerini,\nc) Sivil hava araçlarının sürekli uçuşa elverişliliğini yönetmek üzere yetkilendirilmiş\nkuruluşları,\nç) Sivil hava araçlarına ve onlara takılacak komponentlere bakım hizmeti vermek üzere\nyetkilendirilmiş kuruluşları,\nd) Yetkilendirilmiş hava aracı bakım eğitim kuruluşlarını, tanınan okul veya dil\nyeterliliği hizmet sağlayıcı kuruluşları,\ne) (a), (c), (ç) ve (d) bentlerinde belirtilen kuruluşlarda görev yapan yönetici ve\npersoneli,\nkapsar.\n(2) Genel Müdürlükçe yayımlanan veya kabulü yapılan bir tip sertifikasına sahip\nolmayan hava araçları ile bu hava araçlarının uçuşa elverişliliğini sağlayacak kişi veya\nkuruluşlar, 20/8/2013 tarihli ve 28741 sayılı Resmî Gazete’de yayımlanan Hava Aracı ve İlgili\nÜrün, Parça ve Cihazın Uçuşa Elverişlilik ve Çevresel Sertifikasyonu Yönetmeliği (SHY-21)\nkapsamındadır."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Dayanak",
+      "body": "MADDE 3 – (1) Bu Yönetmelik, 5/6/1945 tarihli ve 4749 sayılı Kanun ile onanan\n7/12/1944 tarihli Şikago Konvansiyonu’nun personel lisansları konulu Ek-1, hava aracı\noperasyonu konulu Ek-6, uçuşa elverişlilik konulu Ek-8’ine, 14/10/1983 tarihli ve 2920 sayılı\nTürk Sivil Havacılık Kanununa, 4 sayılı Bakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar\nile Diğer Kurum ve Kuruluşların Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin 437\nnci ve 441 inci maddelerine dayanılarak hazırlanmıştır."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Tanımlar",
+      "body": "Tanımlar"
+    },
+    {
+      "ref": "Madde 4(1)",
+      "parent_ref": "Madde 4",
+      "body": "(1) Bu Yönetmelikte yer alan;\na) Bakanlık: Ulaştırma ve Altyapı Bakanlığını,\nb) Bakım: Uçuş öncesi kontrol hariç olmak üzere, birlikte veya ayrı yapılmak üzere hava\naracı veya komponentin muayenesini, revizyonunu, parça değiştirmesini, onarımını, arıza veya\nhasar giderme işlemini,\nc) Bakım çıkış sertifikası: Hava aracı veya komponentine uygulanan bakım işlemi\nsonrasında işlemi gerçekleştiren bakım kuruluşu veya kişi tarafından yayımlanan ve hava\naracının veya komponentinin servise verilmeye hazır olduğunu gösteren belgeyi,\nç) EASA: Avrupa Birliği Havacılık Emniyeti Ajansını,\n\nd) Genel Müdür: Sivil Havacılık Genel Müdürünü,\ne) Genel Müdürlük: Sivil Havacılık Genel Müdürlüğünü,\nf) Hat bakım: Hava aracının veya hava aracı parçasının onaylanmış standartlara uygun\nolarak hangar gerektirmeyen bakım, onarım, parça değiştirme ve hasar giderme işlemlerinin\nyapılmasını,\ng) Hava aracı: Havalanabilen ve havada seyredebilme kabiliyetine sahip her türlü\naracını,\nğ) Hava aracı bakım lisansı: İçeriğinde belirtilen herhangi bir hava aracı temel kategori\nve hava aracı tipi için, bilgi ve bakım deneyimi olarak bu Yönetmeliğin gereksinimlerini\nkarşılayan personelin niteliğini gösteren belgeyi,\nh) Hava aracı tipleri listesi: Kapsamın belirlenmesi ve standardın sağlanması amacıyla,\nhava aracı bakım lisanslarına işlenebilecek hava aracı tiplerinin belirtildiği ve gerektiğinde\ngüncellenen listeyi,\nı) Hava aracı sahibi: Hava aracının mülkiyetine sahip olan kişi veya kuruluşu,\ni) HBL-66 Lisansı: Bu Yönetmelik gereklerine uygun olarak düzenlenmiş olan hava\naracı bakım personeli lisansını,\nj) ICAO: Uluslararası Sivil Havacılık Teşkilatını,\nk) İşletme: Hava aracı ile uçuş operasyonları yapmak üzere Bakanlık veya Genel\nMüdürlük tarafından ruhsatlandırılmış gerçek kişi veya tüzel kişi niteliğindeki havacılık\nkuruluşunu,\nl) Komponent: Herhangi bir motor, pervane, parça veya cihazı,\nm) SHY-21 Yönetmeliği: 20/8/2013 tarihli ve 28741 sayılı Resmî Gazete’de\nyayımlanan Hava Aracı ve İlgili Ürün, Parça ve Cihazın Uçuşa Elverişlilik ve Çevresel\nSertifikasyonu Yönetmeliğini,\nn) Sürekli uçuşa elverişlilik: Hava aracı, motor, pervane, parça veya cihazın işletim\nömründeki herhangi bir zamanda yürürlükteki uçuşa elverişlilik gerekliliklerine uygun ve\nemniyetli işletim için elverişli bir durumda olmasını sağlayan süreçleri,\no) Tip sertifikası: Hava aracı, motor veya pervane için tasarım kriterlerine ve uçuşa\nelverişlilik kurallarına uygunluğu belirleyen, tip tasarımını, teknik özellikleri ile işletme\nlimitlerini içeren ve tasarımın gerçekleştirildiği ülke otoritesi tarafından verilen belgeyi,\nö) Uçuşa elverişlilik: Hava aracı, motor, pervane, parça veya cihazın Genel Müdürlükçe\nkabul edilen bir tip sertifikasına veya onaylı tasarım verilerine uygun ve emniyetli operasyon\nyapabilir durumda olmasını,\nifade eder."
+    },
+    {
+      "ref": "Madde 4(2)",
+      "parent_ref": "Madde 4",
+      "body": "(2) Bu Yönetmelikte yer almayan tanımlar için, 2920 sayılı Kanun ile 10/11/2015 tarihli\nve 5431 sayılı Sivil Havacılık Genel Müdürlüğü ile İlgili Bazı Düzenlemeler Hakkında Kanun\nile ilgili yönetmelikler, ülkemizin üyesi bulunduğu Uluslararası Sivil Havacılık Organizasyonu\n(ICAO) ve EASA tarafından yayımlanan belgelerde belirtilen tanımlar esas alınır."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "Sorumluluk",
+      "body": "Sorumluluk"
+    },
+    {
+      "ref": "Madde 5(1)",
+      "parent_ref": "Madde 5",
+      "body": "(1) Bir hava aracının Genel Müdürlükçe belirlenen standartlara göre uçuşa\nelverişli tutulmasından hava aracı sahibi sorumlu olmakla beraber hava aracı sahibi ile\nişleticisinin farklı olduğu durumlarda sorumluluk işleticiye aittir. Hava aracının kiraya verilmiş\nolması halinde, sorumluluk kiralama anlaşması kapsamında kiracıya devredilir."
+    },
+    {
+      "ref": "Madde 5(2)",
+      "parent_ref": "Madde 5",
+      "body": "(2) Hava aracının uçuşa elverişliliğinden sorumlu kişi ya da kuruluş, hava aracının ve\nkomponentlerinin bakımlarının Genel Müdürlükçe belirlenen standartlara, onaylanan bakım\nprogramına veya üreticinin yayımladığı talimatlara göre icra edilmesini ve bakımının ardından\nbir bakım çıkış sertifikası yayımlanmış olmasını sağlar."
+    },
+    {
+      "ref": "Madde 5(3)",
+      "parent_ref": "Madde 5",
+      "body": "(3) Bakımı uygulayan her bir gerçek veya tüzel kişi, uyguladığı bakım işlemlerinden\nmüteselsil olarak sorumludur."
+    },
+    {
+      "ref": "Madde 5(4)",
+      "parent_ref": "Madde 5",
+      "body": "(4) Uçuşa elverişli durumda olmayan hava araçlarının uçuşlarına SHY-21 Yönetmeliği\ngereklerine uygun olarak yapılacak değerlendirme sonrası Genel Müdürlükçe izin verilebilir.\nAksi halde uçuş gerçekleştirilemez."
+    },
+    {
+      "ref": "Madde 5(5)",
+      "parent_ref": "Madde 5",
+      "body": "(5) Hava aracı sahibi veya işleticisi hava aracının sürekli uçuşa elverişliliğinin Genel\nMüdürlük tarafından belirlenen şartlara uygun şekilde yönetilmesini sağlamak üzere;\na) Sürekli uçuşa elverişliliğin sağlanmasını teminen yeterli sayıda ve nitelikte personel\nistihdam eder veya\nb) Genel Müdürlükçe belirlenen gereklilikleri yerine getirerek sürekli uçuşa elverişlilik\nyönetimi kuruluşu veya birleşik uçuşa elverişlilik kuruluşu onayı alır veya\nc) Genel Müdürlükçe onaylı veya kabul edilen bir sürekli uçuşa elverişlilik yönetimi\nkuruluşu veya birleşik uçuşa elverişlilik kuruluşu ile sözleşme yapar."
+    },
+    {
+      "ref": "Madde 5(6)",
+      "parent_ref": "Madde 5",
+      "body": "(6) Hava aracı sahibi veya işletici, bu Yönetmelik ve diğer düzenlemelere uygunluğun\nkontrolü ile hava aracının uçuşa elverişlilik durumunun kontrolü için Genel Müdürlük\ntarafından gerçekleştirilecek denetimlerde ilgili tesisler, belgeler ve hava araçlarına erişimi\nsağlamak zorundadır."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "Olay bildirimi",
+      "body": "MADDE 6 – (1) Hava aracı, motor, pervane, parça veya cihazın uçuşa elverişliliğinden\nsorumlu olan gerçek ve tüzel kişiler ile bunların bakımını gerçekleştirenler tespit edilen, tip\ntasarımına uygun olmayan ve uçuş emniyetini tehlikeye düşüren olay veya durumları; Genel\nMüdürlüğe, hava aracı sahibine, işleticisine, sürekli uçuşa elverişlilik yönetimi kuruluşuna veya\nbirleşik uçuşa elverişlilik kuruluşu ile tip sertifikası sahibine durumun saptanmasından itibaren\n72 saat içerisinde rapor eder."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "Uçuşa elverişlilik sertifikası",
+      "body": "MADDE 7 – (1) Ülkemiz siciline kayıt edilecek Genel Müdürlükçe tip sertifikası\nyayımlanan veya kabul edilen her bir hava aracı için bir uçuşa elverişlilik sertifikası tanzim\nedilir veya geçerli kılınır."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "Sürekli uçuşa elverişlilik",
+      "body": "MADDE 8 – (1) Bir hava aracının sürekli uçuşa elverişliliği ile operasyonel ve acil\ndurum ekipmanlarının kullanılabilirliğini sağlamak için aşağıdaki hususlar yerine getirilir:\na) Uçuş öncesi kontrollerin yapılması.\nb) Emniyetli operasyona etki eden her bir arıza veya hasarın Genel Müdürlükçe uygun\nbulunan onaylı veriler doğrultusunda yetkili personelce giderilmesi.\nc) Hava aracı ve komponentlerin bakımlarının Genel Müdürlükçe onaylanan bakım\nprogramına veya üreticinin yayımladığı ya da Genel Müdürlükçe uygun bulunan talimatlara\ngöre gerçekleştirilmesi.\nç) Uçuşa elverişlilik direktifleri ile Genel Müdürlükçe yayımlanan diğer uçuşa\nelverişlilik talimatlarının aksi Genel Müdürlükçe uygun bulunmadığı takdirde yerine\ngetirilmesi.\nd) Modifikasyon ve tamirlerin Genel Müdürlükçe kabul edilen onaylı verilere göre\nuygulanması.\ne) Hava aracı için Genel Müdürlükçe gerekli görülmesi durumunda kontrol uçuşlarının\nyapılması.\nf) Modifikasyonlar ve tamirler de dahil olmak üzere tüm bakım uygulamalarında, hava\naracı bakımını uygulayan gerçek veya tüzel kişi tarafından, geçerli bakım verilerine erişim\nimkanına sahip olunması ve bu verileri kullanarak uygun tesislerde bakımın gerçekleştirilmesi,\nsonrasında da bakım çıkış sertifikasının yayımlanması."
+    },
+    {
+      "ref": "Madde 9",
+      "heading": "Sürekli uçuşa elverişlilik kayıt sistemi",
+      "body": "MADDE 9 – (1) Hava aracı ve komponentlere ait sürekli uçuşa elverişlilik kayıtları,\nGenel Müdürlük tarafından belirtilen usul ve sürelere göre hava aracı sahibi, işleticisi, sürekli\nuçuşa elverişlilik yönetimi kuruluşu veya birleşik uçuşa elverişlilik kuruluşu tarafından\nkaydedilir, güncellenir ve muhafaza edilir.\n(2) Söz konusu kayıtlar hava aracı sahibi veya Genel Müdürlükçe yetki verilen personel\ntarafından, kontrol edilir ve talep edilmesi halinde Genel Müdürlüğe sunulur.\n(3) Ticari hava taşımacılığında, sürekli uçuşa elverişlilik kayıtlarına ek olarak işletmeci,\nher bir hava aracı için Genel Müdürlük tarafından onaylanmış bir hava aracı teknik kayıt sistemi\nkullanır.\n(4) Hava aracı sahibi veya işletmecisi hava aracını başka bir gerçek veya tüzel kişiye\nkalıcı olarak devrettiğinde, sürekli uçuşa elverişlilik kayıtlarının ve geçerli olduğunda teknik\nkayıt sisteminin de devredilmesini sağlar.\n(5) Hava aracının yeni sahibi, işletmecisi, sürekli uçuşa elverişlilik yönetimi kuruluşu\nveya birleşik uçuşa elverişlilik kuruluşu, kayıtların muhafaza edilmesi için Genel Müdürlük\ntarafından belirlenen sürelere uymaya devam eder."
+    },
+    {
+      "ref": "Madde 10",
+      "heading": "Komponentler",
+      "body": "MADDE 10 – (1) Genel Müdürlükçe belirlenen gerekliliklere uygun olan SHGM Form\n1 veya eşdeğer bir başka doküman düzenlenmiş komponentler dışında hiçbir komponent, aksi\nGenel Müdürlükçe uygun bulunduğu durumlar haricinde hava aracına takılamaz.\n(2) Bir komponentin hava aracına takılması öncesinde, söz konusu kişi veya bakım\nkuruluşu, farklı modifikasyon, tamir veya uçuşa elverişlilik direktifi gereklerinin geçerli\nolabileceği durumlarda bahse konu komponentin takılmaya uygun olmasından sorumludur.\n(3) Uçuşa elverişli olmayan, üretici ve Genel Müdürlük talimatları doğrultusunda\nhizmet süresini tamamlamış, hasarlı veya gayri faal durumda olan komponentler ile uçuşa\nelverişlilik durumuna etki edebilecek olaya karışmış komponentler hava aracına takılamaz.\n(4) Söz konusu komponentler, bakımı gerçekleştiren kişi veya kuruluşlarca, uçuşa\nelverişlilik açısından nihai değerlendirme sonuçlanana kadar Genel Müdürlükçe uygun bulunan\nkoşullarda muhafaza edilir ve değerlendirme sonucuna göre faal hale getirilir veya kal edilir."
+    },
+    {
+      "ref": "Madde 11",
+      "heading": "Sürekli uçuşa elverişlilik yönetimi kuruluşları",
+      "body": "Sürekli uçuşa elverişlilik yönetimi kuruluşları"
+    },
+    {
+      "ref": "Madde 11(1)",
+      "parent_ref": "Madde 11",
+      "body": "(1) Bu Yönetmeliğin bu bölümünde belirtilen gereklerinin yerine\ngetirilmesi için hava aracı sahibinin veya işleticisinin sürekli uçuşa elverişlilik yönetimi\nkuruluşu veya birleşik uçuşa elverişlilik kuruluşu onayı alması ya da onaylı bir kuruluşla\nanlaşma imzalaması gerektiği durumlarda başvuru, Genel Müdürlük tarafından belirlenmiş\nyöntem ve form ile yapılır."
+    },
+    {
+      "ref": "Madde 11(2)",
+      "parent_ref": "Madde 11",
+      "body": "(2) Bu kapsamda verilen onay ve onayın içeriği Genel Müdürlük tarafından düzenlenen\nsertifika üzerinde belirtilir ve kuruluş Genel Müdürlükçe onaylanacak el kitabında onay\nkapsamına ilişkin detayları ve çalışma usullerini belirtir."
+    },
+    {
+      "ref": "Madde 11(3)",
+      "parent_ref": "Madde 11",
+      "body": "(3) Ticari hava taşımacılığı için söz konusu onay, Genel Müdürlük tarafından\ndüzenlenen işletme ruhsatının bir parçasıdır ve işletme şartlarında belirtilen hava aracı tipleri\niçin verilir."
+    },
+    {
+      "ref": "Madde 11(4)",
+      "parent_ref": "Madde 11",
+      "body": "(4) Kuruluşun onay kapsamında yer alan faaliyetleri gerçekleştirmek için Genel\nMüdürlükçe uygun görülecek tesislere, gerekli olduğu durumda hava aracı üs bakımı, hat\nbakımı ve motor bakımı için geçerli olan bir bakım anlaşmasına, yeterli sayıda ve yetkinlikte,\nsürekli uçuşa elverişlilik konusunda bilgi ve tecrübeye sahip personele sahip olması gerekir."
+    },
+    {
+      "ref": "Madde 11(5)",
+      "parent_ref": "Madde 11",
+      "body": "(5) Sürekli uçuşa elverişlilik faaliyetlerinin finanse edilebilmesinin ve bu Yönetmelik\ndoğrultusunda icra edilebilmesinin sağlanması için kurumsal yetkiye sahip olan bir sorumlu\nyönetici tayin edilmesi gerekmekte olup ayrıca faaliyetlerin bu Yönetmelik gereklerine daima\n\nuygunluğunun sağlanmasından sorumlu olacak bir kişi veya kişiler grubu isim olarak atanır. Bu\nkişi veya kişiler sorumlu yöneticiye karşı sorumludur."
+    },
+    {
+      "ref": "Madde 11(6)",
+      "parent_ref": "Madde 11",
+      "body": "(6) Genel Müdürlük tarafından özellikle kabul edilmediği sürece, beşinci fıkrada\nbelirtilen yetkililer, işletmeye anlaşmalı olarak hizmet veren bir kuruluş tarafından istihdam\nedilemez."
+    },
+    {
+      "ref": "Madde 11(7)",
+      "parent_ref": "Madde 11",
+      "body": "(7) Kuruluşun uçuşa elverişlilik gözden geçirme faaliyetlerini gerçekleştirmek ve\ngerektiğinde özel uçuş izni düzenlemek üzere onay alabilmesi için uçuşa elverişlilik gözden\ngeçirme personeline sahip olması gerekmektedir. Uçuşa elverişlilik gözden geçirme personeli\nbu kapsamda Genel Müdürlük tarafından yapılan değerlendirme sonrası onaylanır."
+    },
+    {
+      "ref": "Madde 11(8)",
+      "parent_ref": "Madde 11",
+      "body": "(8) Kuruluş istihdam ettiği personeli Genel Müdürlük tarafından kabul edilen bir\nprosedür ve standart doğrultusunda belirlemekten ve bu personelin yetkinliğini aynı şekilde\nkontrol etmekten sorumludur. Buna ilişkin usuller ve gereklilikler kuruluşun el kitabında\nbelirtilir."
+    },
+    {
+      "ref": "Madde 11(9)",
+      "parent_ref": "Madde 11",
+      "body": "(9) Kuruluş, bu Yönetmelik gerekliliklerinin karşılanmaya devam etmesini sağlamak ve\nhava araçlarının uçuşa elverişliliğini sürdürmek için gerekli olan prosedürlerin yeterliliğini ve\nyürütülen faaliyetlerin bu prosedürlere uygunluğunu takip etmek üzere bir kalite sistemi veya\nemniyet yönetim sistemi kurar, bunun için Genel Müdürlükçe uygun görülecek yeterli sayıda\nve yetkinlikte yönetici personel tayin eder. Uygunluğun takibi, gerektiğinde düzeltici faaliyetin\ngerçekleştirilmesi için sorumlu yöneticiye yönelik geri bildirim sistemi içerir."
+    },
+    {
+      "ref": "Madde 11(10)",
+      "parent_ref": "Madde 11",
+      "body": "(10) Kuruluş, unvan, adres, tesisler, sorumlu yöneticiler, onaya etki edebilecek\nprosedürler, iş kapsamı ve personel gibi değişikliklerden herhangi birinin gerçekleştirilmesine\nilişkin her tür öneriyi bu gibi değişiklikler gerçekleşmeden önce Genel Müdürlüğe bildirmekten\nsorumludur."
+    },
+    {
+      "ref": "Madde 11(11)",
+      "parent_ref": "Madde 11",
+      "body": "(11) Personel ile ilgili olarak önerilen değişikliklerden yönetimin önceden bilgisi\nolmaması durumunda, bu değişiklikler mümkün olan ilk fırsatta ancak her durumda haber\nalındıktan en geç 72 saat içinde bildirilir."
+    },
+    {
+      "ref": "Madde 11(12)",
+      "parent_ref": "Madde 11",
+      "body": "(12) Kuruluş, yapılan çalışmaya ilişkin tüm detayları kayıt altına alır. Genel Müdürlük\ntarafından gerekli görülen kayıtlar belirlenen süreler boyunca, belirlenen esas ve usullere göre\nmuhafaza altına alınır."
+    },
+    {
+      "ref": "Madde 11(13)",
+      "parent_ref": "Madde 11",
+      "body": "(13) Kuruluşlara, bu Yönetmeliğe uygunluğun sürdürülmesi ve uygunluğun\nsürekliliğini tespit etmek amacıyla kuruluşa erişim hakkının verilmesi, onayın askıya\nalınmaması veya iptal edilmemesi şartlarıyla süresiz olarak onay verilir. Onayın askıya alınması\nveya iptal edilmesi sonrasında onay sertifikası Genel Müdürlüğe iade edilir."
+    },
+    {
+      "ref": "Madde 12",
+      "heading": "Uçuşa elverişlilik gözden geçirme sertifikası",
+      "body": "Uçuşa elverişlilik gözden geçirme sertifikası"
+    },
+    {
+      "ref": "Madde 12(1)",
+      "parent_ref": "Madde 12",
+      "body": "(1) Sivil hava araçlarının; Türk uçak siciline tescil edilmeden önce ve\ntescilden sonra da belirlenmiş bulunan hallerde, uçuşa elverişlilik yönünden muayene ve\nkontrol edilmesine ilişkin esaslar Genel Müdürlükçe düzenlenir. Hava aracının uçuşa\nelverişlilik sertifikasının geçerliliğini sağlamak için, hava aracının ve sürekli uçuşa elverişlilik\nkayıtlarının gözden geçirme işlemi Genel Müdürlük veya Genel Müdürlükçe yetkilendirilen\nkişi veya kuruluşlar tarafından belirlenen periyotlarla yapılır."
+    },
+    {
+      "ref": "Madde 12(2)",
+      "parent_ref": "Madde 12",
+      "body": "(2) Uçuşa elverişlilik gözden geçirme sertifikası, uçuşa elverişliliğin gözden geçirme\nişleminin gerek evrak üzerinden gerekse fiziki kontrol yöntemiyle yeterli bir şekilde\ntamamlanması sonrasında Genel Müdürlük tarafından belirlenen düzenlemeler doğrultusunda\nyayımlanır."
+    },
+    {
+      "ref": "Madde 12(3)",
+      "parent_ref": "Madde 12",
+      "body": "(3) Koşulların olası bir emniyet tehdidinin varlığını ortaya çıkardığı durumlarda, Genel\nMüdürlük uçuşa elverişlilik gözden geçirme işlemini yapar ve uçuşa elverişlilik gözden geçirme\nsertifikasını kendisi yayımlar."
+    },
+    {
+      "ref": "Madde 12(4)",
+      "parent_ref": "Madde 12",
+      "body": "(4) Hava aracı sahibi veya işleticisi uçuşa elverişlilik gözden geçirme işleminin yeterli\nbir şekilde yapılmasını temin etmek için ihtiyaç duyulan belgeleri ve tesisleri, fiziki kontrol için\nhava aracına erişimi sağlamaktan sorumludur."
+    },
+    {
+      "ref": "Madde 12(5)",
+      "parent_ref": "Madde 12",
+      "body": "(5) Hava aracının uçuşa elverişli olmadığına dair bir kanıtın veya bu yönde düşünülmesi\niçin sebebin bulunması durumunda uçuşa elverişlilik gözden geçirme sertifikası yayımlanamaz\nveya söz konusu sertifikanın süresi uzatılamaz."
+    },
+    {
+      "ref": "Madde 12(6)",
+      "parent_ref": "Madde 12",
+      "body": "(6) Uçuşa elverişlilik gözden geçirme sertifikası aşağıdaki durumlardan en az birisinin\ngerçekleşmesi halinde geçersizdir:\na) Uçuşa elverişlilik gözden geçirme sertifikasının askıya alınması veya iptal edilmesi.\nb) Uçuşa elverişlilik sertifikasının askıya alınması veya iptal edilmesi.\nc) Söz konusu hava aracının Türkiye Cumhuriyeti hava aracı sicilinde tescilli olmaması.\nç) Söz konusu uçuşa elverişlilik sertifikasının bağlı olduğu tip sertifikasının askıya\nalınması veya iptal edilmesi."
+    },
+    {
+      "ref": "Madde 12(7)",
+      "parent_ref": "Madde 12",
+      "body": "(7) Uçuşa elverişlilik gözden geçirme sertifikasının geçersiz olması durumunda veya\naşağıdaki durumların herhangi birisinin gerçekleşmesi halinde hava aracının uçuş yapmasına\nizin verilmez:\na) Hava aracının veya söz konusu hava aracına takılı herhangi bir komponentin sürekli\nuçuşa elverişliliğinin bu Yönetmeliğin gerekliliklerini karşılamaması.\nb) Hava aracının, Genel Müdürlük tarafından kabul edilen tip tasarımı ile uygun\nolmaması.\nc) Hava aracının Genel Müdürlükçe uygun bulunan gerekli önlemler alınmadan, onaylı\nuçuş el kitabının veya uçuşa elverişlilik sertifikasının sınırlamalarının ötesinde işletiliyor\nolması.\nç) Hava aracının uçuşa elverişliliğine etki eden bir olaya veya kazaya karışmasının\nakabinde uçuşa elverişlilik gereklerini sağlamaması.\nd) Bir modifikasyonun veya tamirin Genel Müdürlükçe uygun bulunmadan\nuygulanması."
+    },
+    {
+      "ref": "Madde 12(8)",
+      "parent_ref": "Madde 12",
+      "body": "(8) Uçuşa elverişlilik gözden geçirme sertifikasına dair onayın geri alınması veya iptal\nedilmesi sonrasında uçuşa elverişlilik ve uçuşa elverişlilik gözden geçirme sertifikası Genel\nMüdürlüğe iade edilir."
+    },
+    {
+      "ref": "Madde 13",
+      "heading": "Hava aracının ithali, yurt içinde devri ve ihracı",
+      "body": "Hava aracının ithali, yurt içinde devri ve ihracı"
+    },
+    {
+      "ref": "Madde 13(1)",
+      "parent_ref": "Madde 13",
+      "body": "(1) Türkiye’ye herhangi bir ülkeden bir hava aracı ithal ederken başvuru\nsahibi, Genel Müdürlük tarafından belirlenen düzenlemeler doğrultusunda Genel Müdürlüğe\nbaşvuruda bulunur. Hava aracının kullanılmış olduğu durumda veya yeni olması durumunda\nGenel Müdürlükçe gerekli bulunursa uçuşa elverişlilik gözden geçirme işlemi, Genel\nMüdürlükçe uygun bulunan bakım programına veya üretici talimatları ile operasyonel\ndüzenlemelere uygun şekilde bakımlarının yapılması ve bakım çıkış sertifikası yayımlaması\nsonrasında gerçekleştirilir."
+    },
+    {
+      "ref": "Madde 13(2)",
+      "parent_ref": "Madde 13",
+      "body": "(2) Hava aracının ilgili gereklilikler kapsamında öngörülen şartları taşıdığına kanaat\ngetirildiğinde, Genel Müdürlük tarafından uçuşa elverişlilik sertifikası süresiz olarak ve uçuşa\nelverişlilik gözden geçirme sertifikası geçerlik tarihini sınırlandırmayı gerektirecek emniyete\nilişkin bir neden bulunmadığı sürece bir yıllık süreyle geçerli olmak üzere yayımlanır."
+    },
+    {
+      "ref": "Madde 13(3)",
+      "parent_ref": "Madde 13",
+      "body": "(3) Hava aracının yurt dışına ihraç edilmesi durumunda, hava aracı sahibinin veya\nişleticisinin talebi üzerine, hava aracının kullanılmış olduğu durumda veya yeni olması\ndurumunda Genel Müdürlükçe gerekli bulunursa uçuşa elverişlilik gözden geçirme işlemi,\nGenel Müdürlükçe uygun bulunan bakım programına veya üretici talimatları ile operasyonel\ndüzenlemelere uygun şekilde bakımlarının yapılması ve bakım çıkış sertifikası yayımlaması\nsonrasında gerçekleştirilir. Hava aracının ilgili gereklilikler kapsamında öngörülen şartları\ntaşıdığına kanaat getirildiğinde, Genel Müdürlük tarafından ihraç uçuşa elverişlilik sertifikası\nyayımlanır."
+    },
+    {
+      "ref": "Madde 13(4)",
+      "parent_ref": "Madde 13",
+      "body": "(4) Hava aracının ithali veya ihracı durumlarında uçuşa elverişlilik gözden geçirme\nişleminin Genel Müdürlüğün yetki verdiği kişi veya kuruluşlarca gerçekleştirildiği durumda\nsöz konusu kişi veya kuruluş Genel Müdürlüğe başvuru ekinde denetime ilişkin ilgili tüm\n\nkanıtlarla birlikte bir tavsiye raporu gönderir. Söz konusu tavsiye raporunun değerlendirilmesi\nve uygun bulunduğu durumda söz konusu sertifikaların yayımlanması Genel Müdürlükçe\ngerçekleştirilir."
+    },
+    {
+      "ref": "Madde 13(5)",
+      "parent_ref": "Madde 13",
+      "body": "(5) Türkiye Cumhuriyeti tescilli olan bir hava aracı yurt içinde devredilirken, hava\naracının eskiden tescilli olduğu sahibi veya işletme ve tesciline alacak olan yeni sahibi veya\nişletme tarafından Genel Müdürlüğün onayı alınır. Genel Müdürlükçe yapılan değerlendirme\nsonrasında uygun bulunması halinde mevcut uçuşa elverişlilik gözden geçirme sertifikası son\ngeçerlilik tarihine kadar geçerlidir. Tescil işaretinin değişmesi durumunda son geçerlilik tarihi\nkorunarak yeni bir uçuşa elverişlilik gözden geçirme sertifikası yayımlanır."
+    },
+    {
+      "ref": "Madde 14",
+      "heading": "Bakım kuruluşu onayı",
+      "body": "Bakım kuruluşu onayı"
+    },
+    {
+      "ref": "Madde 14(1)",
+      "parent_ref": "Madde 14",
+      "body": "(1) Bu Yönetmeliğin ikinci bölümünde belirtilen gerekliliklerin yerine\ngetirilmesi için gerçek veya tüzel kişilerin bakım kuruluşu onayı alması gerektiği durumlarda\nbaşvuru, Genel Müdürlük tarafından belirlenmiş yöntem ve form ile yapılır."
+    },
+    {
+      "ref": "Madde 14(2)",
+      "parent_ref": "Madde 14",
+      "body": "(2) Bu kapsamda verilen onay ve onayın içeriği Genel Müdürlük tarafından düzenlenen\nsertifika üzerinde belirtilir ve kuruluş Genel Müdürlükçe onaylanacak el kitabında onay\nkapsamına ilişkin detayları ve çalışma usullerini belirtir."
+    },
+    {
+      "ref": "Madde 14(3)",
+      "parent_ref": "Madde 14",
+      "body": "(3) Kuruluşun onay kapsamında yer alan faaliyetleri gerçekleştirmek için Genel\nMüdürlükçe uygun görülecek tesislere, yeterli sayıda ve yetkinlikte, hava aracı bakımı\nkonusunda bilgi ve tecrübeye sahip personele sahip olması gerekir."
+    },
+    {
+      "ref": "Madde 14(4)",
+      "parent_ref": "Madde 14",
+      "body": "(4) Söz konusu faaliyetlerin finanse edilebilmesinin ve bu Yönetmelik doğrultusunda\nicra edilebilmesinin sağlanması için kurumsal yetkiye sahip olan bir sorumlu yönetici tayin\nedilmesi gerekmekte olup ayrıca faaliyetlerin bu Yönetmelik gereklerine daima uygunluğunun\nsağlanmasından sorumlu olacak bir kişi veya kişiler grubu isim olarak atanır. Bu kişi veya\nkişiler sorumlu yöneticiye karşı sorumludur."
+    },
+    {
+      "ref": "Madde 14(5)",
+      "parent_ref": "Madde 14",
+      "body": "(5) Kuruluş istihdam ettiği personeli Genel Müdürlük tarafından kabul edilen bir\nprosedür ve standart doğrultusunda belirlemekten ve bu personelin yetkinliğini aynı şekilde\nkontrol etmekten sorumludur. Buna ilişkin usuller ve gereklilikler kuruluşun el kitabında\nbelirtilir."
+    },
+    {
+      "ref": "Madde 14(6)",
+      "parent_ref": "Madde 14",
+      "body": "(6) Kuruluş, bu Yönetmelik gerekliliklerinin karşılanmaya devam etmesini sağlamak ve\nhava araçlarının uçuşa elverişliliğini sürdürmek için gerekli olan prosedürlerin yeterliliğini ve\nyürütülen faaliyetlerin bu prosedürlere uygunluğunu takip etmek üzere bir kalite sistemi veya\nemniyet yönetim sistemi kurar; bunun için Genel Müdürlükçe uygun görülecek yeterli sayıda\nve yetkinlikte yönetici personel tayin eder. Uygunluğun takibi, gerektiğinde düzeltici faaliyetin\ngerçekleştirilmesi için sorumlu yöneticiye yönelik geri bildirim sistemi içerir."
+    },
+    {
+      "ref": "Madde 14(7)",
+      "parent_ref": "Madde 14",
+      "body": "(7) Kuruluş, hava aracı veya komponentlerinin sürekli uçuşa elverişliliğine yönelik\ntahribatsız muayene işlemi yapacak veya kontrol edecek olan personelin Genel Müdürlük\ntarafından belirlenen standarda göre vasıflandırılmasını sağlar."
+    },
+    {
+      "ref": "Madde 14(8)",
+      "parent_ref": "Madde 14",
+      "body": "(8) Hava aracı hat bakımı yapan bakım kuruluşu, ilgili hava aracı tipinde kategori B1,\nB2, B2L, B3 veya L olarak yetkilendirilen yeterli sayıda onaylayıcı personeli bulundurur."
+    },
+    {
+      "ref": "Madde 14(9)",
+      "parent_ref": "Madde 14",
+      "body": "(9) Hava araçlarına üs bakım yapan bakım kuruluşları ilgili hava aracı tipinde kategori\nC, B1, B2, B2L, B3 veya L olarak yetkilendirilen yeterli sayıda onaylayıcı ve destek personeli\nbulundurur."
+    },
+    {
+      "ref": "Madde 14(10)",
+      "parent_ref": "Madde 14",
+      "body": "(10) Kuruluş, unvan, adres, tesisler, sorumlu yöneticiler, onaya etki edebilecek\nprosedürler, iş kapsamı ve personel gibi değişikliklerden herhangi birinin gerçekleştirilmesine\nilişkin her tür öneriyi bu gibi değişiklikler gerçekleşmeden önce Genel Müdürlüğe bildirmekten\nsorumludur."
+    },
+    {
+      "ref": "Madde 14(11)",
+      "parent_ref": "Madde 14",
+      "body": "(11) Personel ile ilgili olarak önerilen değişikliklerden yönetimin önceden bilgisi\nolmaması durumunda, bu değişiklikler mümkün olan ilk fırsatta ancak her durumda haber\nalındıktan en geç 72 saat içinde bildirilir."
+    },
+    {
+      "ref": "Madde 14(12)",
+      "parent_ref": "Madde 14",
+      "body": "(12) Kuruluş, onay kapsamındaki bakımları yapmak için gerekli alet, ekipman ve\nmalzemeyi temin ederek, standartlara uygun şekilde kontrol ve kalibre edilmesini sağlar ve\nkullanıma hazır bulundurur. Bu tür kalibrasyon ve izlenebilirliği mevcut alet, ekipman ve\nmalzemelere ait kayıtlar kuruluş tarafından muhafaza edilir."
+    },
+    {
+      "ref": "Madde 14(13)",
+      "parent_ref": "Madde 14",
+      "body": "(13) Kuruluş, ilgili prosedürlerini kendi el kitabında tanımlamış olmak koşuluyla, kendi\ntesislerinde yürütülen işler sırasında kullanılan sınırlı alanlardaki parçaları imal edebilir."
+    },
+    {
+      "ref": "Madde 14(14)",
+      "parent_ref": "Madde 14",
+      "body": "(14) Üreticisi tarafından belirlenen ömürleri dolmuş veya tamir edilemeyecek bir\narızaya sahip komponentler, kurtarılamaz olarak sınıflandırılır ve ömürleri uzatılana veya Genel\nMüdürlük veya onaylı bir tasarım kuruluşu tarafından bir tamir çözümü onaylanana kadar bu\nkomponentlerin, komponent tedarik sistemine tekrar girmelerine izin verilmez."
+    },
+    {
+      "ref": "Madde 14(15)",
+      "parent_ref": "Madde 14",
+      "body": "(15) Kuruluş, modifikasyon veya tamirler dahil olmak üzere, gerekli olan, geçerli ve\ngüncel tüm bakım verilerini bakımın gerçekleştirilmesi sırasında hazır bulundurur ve kullanır.\nBakım amaçlı kullanılacak her türlü verinin uygunluğu Genel Müdürlük tarafından belirlenir."
+    },
+    {
+      "ref": "Madde 14(16)",
+      "parent_ref": "Madde 14",
+      "body": "(16) Kuruluş, bakım personeli tarafından kullanılan bakım verilerinde yer alan hatalı,\neksik veya anlaşılmaz prosedür, uygulama, bilgi veya bakım talimatlarının tespit edilmesi\nhalinde, kayıt altına alınmasını ve söz konusu bakım verisini yayımlayan kuruluşa\nbildirilmesini ve geri bildirim yapılmasını içeren prosedürler oluşturur."
+    },
+    {
+      "ref": "Madde 14(17)",
+      "parent_ref": "Madde 14",
+      "body": "(17) Kuruluş, bakımın emniyetli bir şekilde tamamlanmasını sağlamak amacıyla, gerekli\nbütün personel, alet, ekipman, malzeme, bakım verisi ve tesislerin kullanılmasını planlamak\niçin işin hacmine ve karmaşıklığına uygun bir sistem oluşturur."
+    },
+    {
+      "ref": "Madde 14(18)",
+      "parent_ref": "Madde 14",
+      "body": "(18) Bakım çıkış sertifikası, hava aracı sahibi, işleticisi, sürekli uçuşa elverişlilik\nyönetimi kuruluşu veya birleşik uçuşa elverişlilik kuruluşunun talep ettiği tüm bakımın, bakım\nkuruluşu tarafından onaylı el kitabında belirtilen prosedürlerine uygun olarak gerçekleştirildiği\nve uçuş emniyetini tehlikeye atacağı bilinen hiçbir uygunsuzluğun bulunmadığı\ndoğrulandığında, bakım kuruluşu adına yetkilendirilmiş onaylayıcı personel tarafından,\nbakımın tamamlanmasının ardından ve uçuştan önce düzenlenir."
+    },
+    {
+      "ref": "Madde 14(19)",
+      "parent_ref": "Madde 14",
+      "body": "(19) Bakım sırasında tespit edilen yeni arızalar veya tamamlanamayan bakım iş emirleri,\nbu tür arızaların giderilmesi veya bakım iş emirlerinin eksikliklerinin tamamlanmasına yönelik\nmutabakat alınması amacıyla hava aracı sahibi, işleticisi, sürekli uçuşa elverişlilik yönetimi\nkuruluşu veya birleşik uçuşa elverişlilik kuruluşunun dikkatine sunulur."
+    },
+    {
+      "ref": "Madde 14(20)",
+      "parent_ref": "Madde 14",
+      "body": "(20) Hava aracına takılı olmayan bir komponente yapılan herhangi bir bakımın\ntamamlanmasının ardından bakım çıkış sertifikası düzenlenir."
+    },
+    {
+      "ref": "Madde 14(21)",
+      "parent_ref": "Madde 14",
+      "body": "(21) Bakım kuruluşunun; hava aracı sahibi, işleticisi, sürekli uçuşa elverişlilik yönetimi\nkuruluşu veya birleşik uçuşa elverişlilik kuruluşu tarafından talep edilen tüm bakımları\ntamamlayamadığı durumlarda, sadece onaylanmış hava aracı sınırlamaları dâhilinde bir bakım\nçıkış sertifikası düzenleyebilir. Kuruluş, bu hususu düzenlediği hava aracı bakım çıkış\nsertifikasında belirtir."
+    },
+    {
+      "ref": "Madde 14(22)",
+      "parent_ref": "Madde 14",
+      "body": "(22) Kuruluş, yapılan çalışmaya ilişkin tüm detayları kayıt altına alır. Genel Müdürlük\ntarafından gerekli görülen kayıtlar belirlenen süreler boyunca, belirlenen esas ve usullere göre\nmuhafaza altına alınır ve hava aracı sahibi, işleticisi, sürekli uçuşa elverişlilik yönetimi kuruluşu\nveya birleşik uçuşa elverişlilik kuruluşunun talebi üzerine ilgililer ile paylaşılır."
+    },
+    {
+      "ref": "Madde 14(23)",
+      "parent_ref": "Madde 14",
+      "body": "(23) Kuruluşlara, bu Yönetmeliğe uygunluğun sürdürülmesi ve uygunluğun\nsürekliliğini tespit etmek amacıyla kuruluşa erişim hakkının verilmesi, onayın askıya\nalınmaması veya iptal edilmemesi şartlarıyla süresiz olarak onay verilir. Onayın askıya alınması\nveya iptal edilmesi sonrasında onay sertifikası Genel Müdürlüğe iade edilir."
+    },
+    {
+      "ref": "Madde 15",
+      "heading": "Yetki belgesi zorunluluğu",
+      "body": "MADDE 15 – (1) Bu Yönetmelik kapsamında yurt içinde hat bakımı veya komponent\nbakımı yapmak üzere Genel Müdürlük tarafından yetkilendirilmiş bakım kuruluşlarının\n23/8/2016 tarihli ve 29810 sayılı Resmî Gazete’de yayımlanan Havalimanları/Havaalanları Yer\nHizmetleri Yönetmeliği (SHY-22) kapsamında hat bakımla ilgili çalışma ruhsatı almalarına\ngerek yoktur."
+    },
+    {
+      "ref": "Madde 16",
+      "heading": "Hava aracı bakım personeli lisansı",
+      "body": "Hava aracı bakım personeli lisansı"
+    },
+    {
+      "ref": "Madde 16(1)",
+      "parent_ref": "Madde 16",
+      "body": "(1) Hava aracı bakım lisansları aşağıdaki kategorileri içermektedir:\na) Kategori A.\nb) Kategori B1.\nc) Kategori B2.\nç) Kategori B2L.\nd) Kategori B3.\ne) Kategori L.\nf) Kategori C."
+    },
+    {
+      "ref": "Madde 16(2)",
+      "parent_ref": "Madde 16",
+      "body": "(2) Hava aracı bakım lisansları hava aracı tiplerine göre aşağıdaki gruplarda\nsınıflandırılır:\na) Grup 1.\nb) Grup 2: Aşağıdaki alt gruplara ait ve Grup 1’den farklı olan hava araçları:\n1) Alt grup 2a.\n2) Alt grup 2b.\n3) Alt grup 2c.\nc) Grup 3.\nç) Grup 4."
+    },
+    {
+      "ref": "Madde 16(3)",
+      "parent_ref": "Madde 16",
+      "body": "(3) Bu Yönetmelik gereklerine uygun olarak hava aracı bakım personeli lisansı almak,\nmevcut lisansta değişiklik yapmak veya geçerlilik süresini uzatmak amacıyla yapılan\nbaşvurular için Genel Müdürlükçe belirlenen usullere uygun başvuru formu kullanılır ve\nbaşvuruya ilişkin tüm destekleyici belgeler başvuru formu ile birlikte Genel Müdürlüğe\nsunulur."
+    },
+    {
+      "ref": "Madde 16(4)",
+      "parent_ref": "Madde 16",
+      "body": "(4) Genel Müdürlük haricindeki sivil havacılık otoriteleri tarafından verilmiş hava aracı\nbakım lisansları için değişiklik ve uzatma başvurusu talepleri ilgili otoritelere yapılır. Söz\nkonusu lisansların Genel Müdürlükçe geçerli kılınması, bu hususta diğer ülkeler ile imzalanan\nikili anlaşma hükümleri dikkate alınarak Genel Müdürlüğün uygun bulması sonrası\nmümkündür."
+    },
+    {
+      "ref": "Madde 16(5)",
+      "parent_ref": "Madde 16",
+      "body": "(5) Hava aracı bakım lisansı başvuru sahibinin 18 yaşını doldurmuş olması gerekir."
+    },
+    {
+      "ref": "Madde 16(6)",
+      "parent_ref": "Madde 16",
+      "body": "(6) Hava aracı bakım lisansı Genel Müdürlükçe askıya alma, iptal etme veya cezai\nsınırlandırma işlemi yapılmadığı sürece, tanzim edildiği tarihten itibaren 5 yıl süreyle\ngeçerlidir. Lisans sahibi lisansının geçerlilik süresini uzatmak için Genel Müdürlüğe başvuruda\nbulunmak zorundadır. Genel Müdürlük, hava aracı bakım lisansında bulunan bilgiler ile kendi\nkayıtlarında bulunan bilgileri doğruladıktan sonra, hava aracı bakım lisansını 5 yıl süre ile\nuzatır."
+    },
+    {
+      "ref": "Madde 16(7)",
+      "parent_ref": "Madde 16",
+      "body": "(7) Uzatma veya değişikliklerde, hava aracı bakım lisansı sahibi, başvuru formunu\ndoldurarak ekinde lisans aslı ile birlikte Genel Müdürlüğe başvuruda bulunur. Ancak, lisans\nsahibi onaylı bir bakım kuruluşunda çalışıyor ve söz konusu kuruluşun onaylı el kitabında\nuygun bir prosedür bulunuyorsa bakım kuruluşu lisans sahibi yerine gerekli dokümanlarla\nGenel Müdürlüğe başvuruda bulunabilir."
+    },
+    {
+      "ref": "Madde 16(8)",
+      "parent_ref": "Madde 16",
+      "body": "(8) Hava aracı bakım lisansı geçerliliğini yitirdiğinde lisans ile ilgili tüm imtiyazlar da\nortadan kalkar."
+    },
+    {
+      "ref": "Madde 16(9)",
+      "parent_ref": "Madde 16",
+      "body": "(9) Hava aracı bakım lisansı almak veya mevcut lisansına bir kategori/alt kategori ilave\nedilmesi için başvuruda bulunan kişi, bu Yönetmelik hükümlerine uygun ve Genel Müdürlük\ntarafından belirlenen uygun modüllerdeki bilgi seviyesinin yeterli olduğunu sınav yoluyla\ngösterir. Söz konusu sınavlar, bu Yönetmelik gereğince onaylanmış bir eğitim kuruluşu veya\nGenel Müdürlük tarafından icra edilir."
+    },
+    {
+      "ref": "Madde 16(10)",
+      "parent_ref": "Madde 16",
+      "body": "(10) Hava aracı bakım lisansı almak veya mevcut lisansına bir kategori/alt kategori ilave\nedilmesi için başvuruda bulunan kişinin, başvurudan önceki 10 yıl içerisinde, eğitimlerini ve\nsınavlarını başarıyla tamamlamış olması gerekir. Bunun haricinde Genel Müdürlüğün uygun\nbulacağı usulde sınav kredilendirilmesi yapılabilir. Bu kapsamda, Genel Müdürlük tarafından\ndüzenlenen kredilendirme formu, düzenlendiği tarihten itibaren 10 yıl süreyle geçerlidir."
+    },
+    {
+      "ref": "Madde 16(11)",
+      "parent_ref": "Madde 16",
+      "body": "(11) Hava aracı bakım lisansına başvuran kişilerin, Genel Müdürlük tarafından\nbelirlenen gerekliliklere uygun deneyim şartlarını sağlamaları gerekir."
+    },
+    {
+      "ref": "Madde 16(12)",
+      "parent_ref": "Madde 16",
+      "body": "(12) Sivil uçak bakımı konusunda gerekli tecrübenin varlığından emin olmak adına sivil\ntescilli hava aracı bakım ortamı dışında kazanılan hava aracı bakım deneyiminin kabul\nedilebilmesi için ilave deneyim istenebilir."
+    },
+    {
+      "ref": "Madde 16(13)",
+      "parent_ref": "Madde 16",
+      "body": "(13) Hava aracı bakım lisansı almak veya hava aracı bakım lisansına kategori/alt\nkategori ilave edilmesi için gerekli olan deneyimin, başvuru tarihinden önceki 10 yıl içerisinde\nkazanılmış olması gerekir."
+    },
+    {
+      "ref": "Madde 16(14)",
+      "parent_ref": "Madde 16",
+      "body": "(14) Bu Yönetmelik hükümlerine göre düzenlenmiş hava aracı bakım lisansına sahip bir\nkişinin, belirli bir hava aracı tipi üzerinde yetkilerini kullanabilmesi için, Genel Müdürlükçe\nuygun bulunan ilgili uçak tipinin lisansına işlenmiş olması gereklidir."
+    },
+    {
+      "ref": "Madde 16(15)",
+      "parent_ref": "Madde 16",
+      "body": "(15) Lisansa hava aracı tipinin işlenmesi için ilgili kategoride hava aracı tip eğitiminin\nbaşarılı bir şekilde tamamlanması gereklidir."
+    },
+    {
+      "ref": "Madde 16(16)",
+      "parent_ref": "Madde 16",
+      "body": "(16) İlgili kategori ve alt kategoride, lisansa ilk defa hava aracı tipinin işlenmesi için\naksi uygun bulunmadıkça esasları Genel Müdürlükçe belirlenen ilgili iş başı eğitiminin\ntamamlanması gereklidir."
+    },
+    {
+      "ref": "Madde 16(17)",
+      "parent_ref": "Madde 16",
+      "body": "(17) Hava aracı bakım lisansı üzerinde belirtilen sınırlamalar, lisans sahibinin sahip\nolduğu yetki imtiyazlarının ilgili sınırlamalar için geçerli olmadığını gösterir ve hava aracının\nbütünü için geçerlidir. Söz konusu sınırlamalar, Genel Müdürlük tarafından yapılan\ndeğerlendirme sonrası lisans sahibinin yeterli bulunması durumunda kaldırılır."
+    },
+    {
+      "ref": "Madde 16(18)",
+      "parent_ref": "Madde 16",
+      "body": "(18) Lisans yetkilerini kullanan personel ve destek personeli, yetkili kişiler tarafından\ntalep edilmesi durumunda lisansını 24 saat içerisinde ibraz etmek zorundadır."
+    },
+    {
+      "ref": "Madde 17",
+      "heading": "Hava aracı bakım personeli lisansının imtiyazları",
+      "body": "Hava aracı bakım personeli lisansının imtiyazları"
+    },
+    {
+      "ref": "Madde 17(1)",
+      "parent_ref": "Madde 17",
+      "body": "(1) Kategori A hava aracı bakım lisansı, sahibine yetkilendirme\nbelgesinde belirtilen sınırlamalar dâhilinde kalmak kaydıyla, sahibinin bizzat yaptığı plânlı\nküçük hat bakım ve basit arıza giderme işlemleri sonrasında bakım çıkış sertifikası\ndüzenleyebilme yetkisi verir. Lisans sahibinin yetkileri, yetkilendirme belgesini tanzim eden\nbakım kuruluşunda gerçekleştirdiği işler ile sınırlandırılır."
+    },
+    {
+      "ref": "Madde 17(2)",
+      "parent_ref": "Madde 17",
+      "body": "(2) Kategori B1 hava aracı bakım lisansı, sahibine aşağıda belirtilen konularda bakım\nçıkış sertifikası düzenleyebilme ve B1 destek personeli olarak;\na) Hava aracının yapısı, güç ünitesi, mekanik ve elektrik sistemleri üzerinde bakım\nfaaliyetleri yapma,\nb) Arıza tespiti ve arıza giderme işlemleri hariç, faal olup olmadığının tespit edilmesi\namacıyla sadece basit testler gerektiren aviyonik sistemler üzerinde çalışma,\nyetkisi verir."
+    },
+    {
+      "ref": "Madde 17(3)",
+      "parent_ref": "Madde 17",
+      "body": "(3) Kategori B1 lisansı, sahibine doğrudan ilgili A alt kategorisinin imtiyazlarını\nkullanma yetkisini de verir."
+    },
+    {
+      "ref": "Madde 17(4)",
+      "parent_ref": "Madde 17",
+      "body": "(4) Kategori B2 hava aracı bakım lisansı, sahibine aşağıda belirtilen konularda bakım\nçıkış sertifikası düzenleyebilme ve B2 destek personeli olarak;\na) Aviyonik ve elektrik sistemleri üzerinde bakım yapma,\nb) Güç sistemleri ve mekanik sistemler üzerinde, faal olup olmadıklarının tespit\nedilmesi amacıyla sadece basit testler gerektiren elektrik ve aviyonik işlemleri yapma,\nyetkisi verir."
+    },
+    {
+      "ref": "Madde 17(5)",
+      "parent_ref": "Madde 17",
+      "body": "(5) Kategori B2 lisansı, sahibine bu Yönetmelik kapsamında düzenlenmiş yetkilendirme\nbelgesinde belirtilen sınırlamalar dâhilinde kalmak kaydıyla, plânlı küçük hat bakım ve basit\narıza giderme işlemleri sonrasında bakım çıkış sertifikası düzenleyebilme yetkisi verir. Lisans\nsahibinin yetkileri, yetkilendirme belgesini tanzim eden bakım kuruluşunda gerçekleştirdiği\nişler ve B2 lisansında bulunan hava aracı tipleri ile sınırlandırılır."
+    },
+    {
+      "ref": "Madde 17(6)",
+      "parent_ref": "Madde 17",
+      "body": "(6) Kategori B2 lisansı hiçbir A alt kategorisini içermez."
+    },
+    {
+      "ref": "Madde 17(7)",
+      "parent_ref": "Madde 17",
+      "body": "(7) Kategori B2L hava aracı bakım lisansı, sahibine aşağıda belirtilen konularda bakım\nçıkış sertifikası düzenleyebilme ve B2L destek personeli olarak;\na) Elektrik sistemleri üzerinde bakım yapma,\nb) Lisansında işli sistem konusu ile sınırlı olmak üzere aviyonik sistemler üzerinde\nbakım yapma,\nc) Lisansında “gövde sistemleri” sistem konusunun işli olması halinde, güç sistemleri\nve mekanik sistemler üzerinde, faal olup olmadıklarının tespit edilmesi amacıyla sadece basit\ntestler gerektiren elektrik ve aviyonik işlemleri yapma,\nyetkisi verir."
+    },
+    {
+      "ref": "Madde 17(8)",
+      "parent_ref": "Madde 17",
+      "body": "(8) Kategori B3 hava aracı bakım lisansı, sahibine aşağıda belirtilen konularda bakım\nçıkış sertifikası düzenleyebilme ve B3 destek personeli olarak;\na) Uçağın yapısı, güç ünitesi, mekanik ve elektrik sistemleri üzerinde bakım faaliyetleri\nyapma,\nb) Arıza tespiti ve arıza giderme işlemleri hariç, faal olup olmadıklarının tespit edilmesi\namacıyla sadece basit testler gerektiren aviyonik sistemler üzerinde çalışma,\nyetkisi verir."
+    },
+    {
+      "ref": "Madde 17(9)",
+      "parent_ref": "Madde 17",
+      "body": "(9) Kategori L hava aracı bakım lisansı, sahibine aşağıda belirtilen konularda bakım\nçıkış sertifikası düzenleyebilme ve L Kategori destek personeli olarak;\na) Hava aracının yapısı, güç ünitesi, mekanik ve elektrik sistemleri üzerinde bakım\nfaaliyetleri yapma,\nb) Haberleşme, Acil Durum Vericisi (ELT) ve transponder üzerinde çalışma,\nc) Faal olup olmadıklarının tespit edilmesi amacıyla sadece basit testler gerektiren diğer\naviyonik sistemler üzerinde çalışma,\nyetkisi verir."
+    },
+    {
+      "ref": "Madde 17(10)",
+      "parent_ref": "Madde 17",
+      "body": "(10) Kategori C hava aracı bakım lisansı, sahibine hava aracı üzerinde gerçekleştirilen\nüs bakımı sonrasında bakım çıkış sertifikası düzenleme yetkisi verir. Kategori C hava aracı\nbakım lisansının imtiyazları hava aracının bütünü için uygulanır."
+    },
+    {
+      "ref": "Madde 17(11)",
+      "parent_ref": "Madde 17",
+      "body": "(11) Hava aracı bakım lisansı sahibi yetkilerini, bu Yönetmelik gerekliliklerine uygun\nolarak kullanır."
+    },
+    {
+      "ref": "Madde 18",
+      "heading": "Bakım eğitimi kuruluşu",
+      "body": "Bakım eğitimi kuruluşu"
+    },
+    {
+      "ref": "Madde 18(1)",
+      "parent_ref": "Madde 18",
+      "body": "(1) Bu Yönetmelikte belirtilen hava aracı bakım personeline yönelik\ndüzenlenecek temel eğitim kursu, hava aracı tip kursu ve bu konularda gerçekleştirilecek\nsınavlar ile dil yeterliliği sınavı faaliyetlerinin yerine getirilmesi için gerçek veya tüzel kişilerin\nhava aracı bakım eğitimi kuruluşu, tanınan okul veya dil yeterliliği hizmet sağlayıcı onayı\n\nalmak istediği durumlarda başvuru, Genel Müdürlük tarafından belirlenmiş yöntem ve form ile\nyapılır."
+    },
+    {
+      "ref": "Madde 18(2)",
+      "parent_ref": "Madde 18",
+      "body": "(2) Bu kapsamda verilen onay ve onayın içeriği Genel Müdürlük tarafından düzenlenen\nsertifika üzerinde belirtilir ve kuruluş Genel Müdürlükçe onaylanacak el kitabında veya\nprosedürlerinde onay kapsamına ilişkin detayları ve çalışma usullerini belirtir."
+    },
+    {
+      "ref": "Madde 18(3)",
+      "parent_ref": "Madde 18",
+      "body": "(3) Kuruluşun onay kapsamında yer alan faaliyetleri gerçekleştirmek için Genel\nMüdürlükçe uygun görülecek tesislere, yeterli sayıda ve yetkinlikte, hava aracı bakım eğitimi\nveya yabancı dil yeterliliği konusunda bilgi ve tecrübeye sahip personele sahip olması gerekir."
+    },
+    {
+      "ref": "Madde 18(4)",
+      "parent_ref": "Madde 18",
+      "body": "(4) Bakım eğitimi faaliyetlerinin finanse edilebilmesinin ve bu Yönetmelik\ndoğrultusunda icra edilebilmesinin sağlanması için kurumsal yetkiye sahip olan bir sorumlu\nyönetici tayin edilmesi gerekmekte olup, ayrıca faaliyetlerin bu Yönetmelik gereklerine daima\nuygunluğunun sağlanmasından sorumlu olacak bir kişi veya kişiler grubu isim olarak atanır. Bu\nkişi veya kişiler sorumlu yöneticiye karşı sorumludur."
+    },
+    {
+      "ref": "Madde 18(5)",
+      "parent_ref": "Madde 18",
+      "body": "(5) Kuruluş istihdam ettiği personeli Genel Müdürlük tarafından kabul edilen bir\nprosedür ve standart doğrultusunda belirlemekten ve bu personelin yetkinliğini aynı şekilde\nkontrol etmekten sorumludur. Buna ilişkin usuller ve gereklilikler kuruluşun el kitabında veya\nprosedürlerinde belirtilir."
+    },
+    {
+      "ref": "Madde 18(6)",
+      "parent_ref": "Madde 18",
+      "body": "(6) Hava aracı bakım eğitim kuruluşu, bu Yönetmelik gerekliliklerinin karşılanmaya\ndevam etmesini sağlamak ve hava araçlarının uçuşa elverişliliğini sürdürmek için gerekli olan\nprosedürlerin yeterliliğini ve yürütülen faaliyetlerin bu prosedürlere uygunluğunu takip etmek\nüzere bir kalite sistemi veya emniyet yönetim sistemi kurar ve bunun için Genel Müdürlükçe\nuygun görülecek yeterli sayıda ve yetkinlikte yönetici personel tayin eder. Uygunluğun takibi,\ngerektiğinde düzeltici faaliyetin gerçekleştirilmesi için sorumlu yöneticiye yönelik geri bildirim\nsistemi içerir."
+    },
+    {
+      "ref": "Madde 18(7)",
+      "parent_ref": "Madde 18",
+      "body": "(7) Kuruluş, unvan, adres, tesisler, sorumlu yöneticiler, onaya etki edebilecek\nprosedürler, iş kapsamı ve personel gibi değişikliklerden herhangi birinin gerçekleştirilmesine\nilişkin her tür öneriyi bu gibi değişiklikler gerçekleşmeden önce Genel Müdürlüğe bildirmekten\nsorumludur."
+    },
+    {
+      "ref": "Madde 18(8)",
+      "parent_ref": "Madde 18",
+      "body": "(8) Personel ile ilgili olarak önerilen değişikliklerden yönetimin önceden bilgisi\nolmaması durumunda, bu değişiklikler mümkün olan ilk fırsatta ancak her durumda haber\nalındıktan en geç 72 saat içinde bildirilir."
+    },
+    {
+      "ref": "Madde 18(9)",
+      "parent_ref": "Madde 18",
+      "body": "(9) Hava aracı bakım eğitim veya tanınan okul kuruluşu tarafından, bakım eğitimi\nsırasında gereksinim duyulacak hava aracı, komponentler veya gereçler, eğitim alınmak istenen\nlisans kategorisi, alt kategorisi, hava aracı tip eğitimi ile hava aracı bakım personeli\nyetkilendirilmesine ilişkin diğer tüm ilgili gerekliliklerde belirtilen ve Genel Müdürlükçe uygun\nbulunan müfredata uygun olarak güncel ve kullanıma hazır olarak bulundurulur."
+    },
+    {
+      "ref": "Madde 18(10)",
+      "parent_ref": "Madde 18",
+      "body": "(10) Hava aracı bakım eğitim veya tanınan okul kuruluşu, uygulamalı bazı eğitimleri ve\nçalışmaları gerçekleştirmeye yeterli altyapısı olmadığı durumlarda; söz konusu eğitimleri ve\nçalışmaları Genel Müdürlüğün uygun bulacağı bu altyapıya sahip olan başka kuruluşlarla\nyapacağı anlaşma hükümlerine uygun olarak anlaşma yaptığı başka kuruluşta gerçekleştirebilir."
+    },
+    {
+      "ref": "Madde 18(11)",
+      "parent_ref": "Madde 18",
+      "body": "(11) Hava aracı bakım eğitim veya tanınan okul kuruluşu, bünyesinde verilen\neğitimlerin ardından, öğrencilerin bilgi düzeylerinin tespiti amacıyla onaylı el kitabında\nbelirtilen usullere uygun olarak sınav düzenlemek ve bu sınavların güvenliğine yönelik gerekli\nönlemleri almak zorundadır."
+    },
+    {
+      "ref": "Madde 18(12)",
+      "parent_ref": "Madde 18",
+      "body": "(12) Sadece bu Yönetmelik çerçevesinde yetkilendirilen hava aracı bakım eğitim veya\ntanınan okul kuruluşları hava aracı bakım personeli eğitimi verme, teorik bilgi sınavı ve\nuygulama değerlendirmesi yapma ve yetkileri kapsamında katılım veya başarı belgesi\ndüzenleme hakkına sahiptirler."
+    },
+    {
+      "ref": "Madde 18(13)",
+      "parent_ref": "Madde 18",
+      "body": "(13) Sadece bu Yönetmelik çerçevesinde yetkilendirilen hizmet sağlayıcı kuruluşlar,\nhava aracı bakım personeli yabancı dil yeterliliği sınavlarını gerçekleştirme, yetkileri\nkapsamında sonuç ya da başarı belgesi düzenleme hakkına sahiptirler."
+    },
+    {
+      "ref": "Madde 18(14)",
+      "parent_ref": "Madde 18",
+      "body": "(14) Kuruluş, yapılan çalışmaya ilişkin tüm detayları kayıt altına alır. Genel Müdürlük\ntarafından gerekli görülen kayıtlar belirlenen süreler boyunca, belirlenen esas ve usullere göre\nmuhafaza altına alınır ve Genel Müdürlüğün talebi üzerine ilgililer ile paylaşılır."
+    },
+    {
+      "ref": "Madde 18(15)",
+      "parent_ref": "Madde 18",
+      "body": "(15) Hava aracı bakım eğitim veya tanınan okul kuruluşlarına, bu Yönetmeliğe\nuygunluğun sürdürülmesi ve uygunluğun sürekliliğini tespit etmek amacıyla kuruluşa erişim\nhakkının verilmesi, onayın askıya alınmaması veya iptal edilmemesi şartlarıyla süresiz olarak\nonay verilir. Onayın askıya alınması veya iptal edilmesi sonrasında, onay sertifikası Genel\nMüdürlüğe iade edilir."
+    },
+    {
+      "ref": "Madde 18(16)",
+      "parent_ref": "Madde 18",
+      "body": "(16) Dil yeterliliği hizmet sağlayıcı kuruluşlara, bu Yönetmeliğe uygunluğun\nsürdürülmesi ve uygunluğun sürekliliğini tespit etmek amacıyla kuruluşa erişim hakkının\nverilmesi, onayın askıya alınmaması veya iptal edilmemesi şartlarıyla 2 yıl süreli olarak onay\nverilir. Onayın askıya alınması veya iptal edilmesi sonrasında, onay sertifikası Genel\nMüdürlüğe iade edilir."
+    },
+    {
+      "ref": "Madde 19",
+      "heading": "Avrupa Birliği mevzuatına uyum",
+      "body": "MADDE 19- (1) Bu Yönetmeliğin hazırlanmasında, Hava Aracı ve Havacılık Ürün,\nParça ve Cihazlarının Sürekli Uçuşa Elverişliliği ile Bu Görevlerde Yer Alan Kuruluşlar ve\nPersonelin Onayı konulu 26/11/2014 tarihli ve (AB) 1321/2014 sayılı Komisyon Tüzüğü\ndikkate alınmıştır."
+    },
+    {
+      "ref": "Madde 20",
+      "heading": "Teknik düzenlemeler",
+      "body": "MADDE 20 – (1) Bu Yönetmelikte yer almayan ve istisnai özellik arz eden teknik\nkonular ile bu Yönetmelikte belirtilen konulara ilişkin uygulama detayları, ICAO ve EASA\ntarafından bu konulara ilişkin olarak yapılan uygulamalara paralel olarak Genel Müdürlük\ntarafından hazırlanacak talimatlar ile düzenlenir."
+    },
+    {
+      "ref": "Madde 21",
+      "heading": "Yönetim teşkilatı ve karşılıklı tanınma",
+      "body": "MADDE 21 – (1) Yönetim teşkilatı Türkiye içerisinde yerleşik bulunan kuruluşlara, bu\nYönetmelikte belirtilen usul ve esaslara uygun olmaları durumunda Genel Müdürlük tarafından\nonay verilir.\n(2) Yurt dışında bulunan kuruluşların bu Yönetmelik kapsamındaki onay talepleri,\nGenel Müdürlük tarafından söz konusu ülke ile imzalanan ikili anlaşma hükümleri saklı kalmak\nkoşuluyla değerlendirmeye alınır. Gerekli görülmesi halinde, yerinde denetim ve inceleme\nyapılarak bu Yönetmelikle istenen gerekliliklerin uygunluğundan emin olunur. Genel\nMüdürlük bu başvuruyu kabul etmeden kuruluşların onay belgesine olan ihtiyacının\ndoğruluğunu inceleme hakkını saklı tutar."
+    },
+    {
+      "ref": "Madde 22",
+      "heading": "Bulgular",
+      "body": "MADDE 22 – (1) Kuruluşlar, bulgulara ilişkin bildirimin alınması sonrasında mutabık\nkalınan süre içerisinde bir düzeltici faaliyet planı sunar ve düzeltici işlemlerin uygunluğunu\nonaylanmak üzere kök-neden analizleriyle birlikte Genel Müdürlüğe sunar.\n(2) Denetlemeler veya diğer uygulamalar sırasında bu Yönetmeliğe uygunsuzluğu\ngösteren kanıtlar tespit edildiğinde, söz konusu uygunsuzluklar Genel Müdürlük tarafından\naşağıdaki şekilde sınıflandırılır:\na) Seviye 1: Bu Yönetmelik gereklilikleri ile emniyet standardını düşüren ve uçuş\nemniyetini ciddi şekilde tehlikeye atan her tür önemli uygunsuzluk durumu.\nb) Seviye 2: Bu Yönetmelik gereklilikleri ile emniyet standardını düşüren ve uçuş\nemniyetini tehlikeye atması olası olan her tür önemli uygunsuzluk durumu."
+    },
+    {
+      "ref": "Madde 23",
+      "heading": "İdari yaptırımlar",
+      "body": "İdari yaptırımlar"
+    },
+    {
+      "ref": "Madde 23(1)",
+      "parent_ref": "Madde 23",
+      "body": "(1) Bu Yönetmeliğe aykırı iş ve işlem yapan kuruluşa ve ilgili personele\n2920 sayılı Kanunun 143 üncü maddesine veya 29/1/2013 tarihli ve 28543 sayılı Resmî\nGazete’de yayımlanan Sivil Havacılık Genel Müdürlüğü Tarafından Verilecek İdari Para\nCezaları Hakkında Yönetmelik (SHY-İPC) hükümlerine göre işlem yapılır."
+    },
+    {
+      "ref": "Madde 23(2)",
+      "parent_ref": "Madde 23",
+      "body": "(2) Denetimler ve teknik incelemeler sırasında ve Genel Müdürlüğe yapılan olay\nbildirimlerine dayanarak bu Yönetmeliğe aykırılık teşkil eden uygunsuzluklar tespit\nedildiğinde,\nGenel Müdürlük;\na) Emniyet standardını düşüren ve uçuş emniyetini doğrudan ciddi şekilde etkileyen\nönemli bir yetersizliğe veya kusura ait düzeltici faaliyeti gerçekleştirene kadar kuruluşun\nyetkisini ve yönetici personel onaylarını askıya alır.\nb) Uçuş emniyetini doğrudan etkilemeyen ancak bu Yönetmelik gereklerine\nuygunsuzluk yaratan bulguların kapatılması için gerekli düzeltici işlemleri verilen süre\niçerisinde yapmayan hava aracı sahibine veya kuruluşa, idari para cezasına yönelik işlemleri\nyapar."
+    },
+    {
+      "ref": "Madde 23(3)",
+      "parent_ref": "Madde 23",
+      "body": "(3) Yönetici personelde eksiklik olması durumunda, kuruluş el kitaplarında belirtilen\nvekalet süresi içerisinde yönetici personel adayını Genel Müdürlüğe sunmayan kuruluşun\nyetkisi askıya alınır. Bununla birlikte, yönetici personel adayının, eksikliğin bildirildiği tarihten\nitibaren en fazla 45 gün içerisinde Genel Müdürlüğe sunulması gerekir aksi halde kuruluşun\nyetki belgesi askıya alınır."
+    },
+    {
+      "ref": "Madde 23(4)",
+      "parent_ref": "Madde 23",
+      "body": "(4) Kuruluşun yetkisinin askıya alınması veya iptal edilmesi durumunda yetki belgesini,\nyönetici personel onay formlarını Genel Müdürlüğe iade etmeyen sorumlu müdür, en az iki yıl\nsüreyle herhangi bir havacılık kuruluşunda yönetici olarak görev yapamaz."
+    },
+    {
+      "ref": "Madde 23(5)",
+      "parent_ref": "Madde 23",
+      "body": "(5) Yetkisi askıya alınmasına veya iptal edilmesine rağmen faaliyetini yürüten\nkuruluşun sorumlu yöneticisi ve diğer yönetici personeli en az iki yıl süreyle herhangi bir\nhavacılık kuruluşunda yönetici olarak görev yapamaz."
+    },
+    {
+      "ref": "Madde 23(6)",
+      "parent_ref": "Madde 23",
+      "body": "(6) Yönetici personelden herhangi birisinin onayının Genel Müdürlük tarafından iptal\nedilmesi halinde, bu personel en az iki yıl süreyle herhangi bir havacılık kuruluşunda yönetici\nolarak görev yapamaz."
+    },
+    {
+      "ref": "Madde 23(7)",
+      "parent_ref": "Madde 23",
+      "body": "(7) Kuruluşun yetkisi olmayan alanda iş ve işlem yapması halinde yönetici personele\nuyarı cezası verilir ve tekrarı halinde yönetici personel onayları iptal edilir. Bu durumda bu\npersonel en az iki yıl süreyle herhangi bir havacılık kuruluşunda yönetici olarak görev yapamaz."
+    },
+    {
+      "ref": "Madde 23(8)",
+      "parent_ref": "Madde 23",
+      "body": "(8) Herhangi bir belgede tahrifat yaparak, sahte belge ibraz ederek, gerçeğe aykırı\nbeyanda bulunarak alınan tüm yetkiler iptal edilir ve en az üç yıl süreyle tekrar yetkilendirme\ntalebinde bulunulamaz."
+    },
+    {
+      "ref": "Madde 23(9)",
+      "parent_ref": "Madde 23",
+      "body": "(9) İşlem yapan personelin kusuruyla veya ihmaliyle oluşan bir arızayı veya kazayı,\nilgili taraflara zamanında bildirmeyen personelin ve varsa bağlı olduğu kuruluşun yetkileri üç\nay süreyle askıya alınır. Tekrarında ise kuruluşa ve personele idari para cezasına yönelik\nişlemler yapılır. Üçüncü kez bu fiilin işlenmesi halinde kuruluşun yetkileri iptal edilir."
+    },
+    {
+      "ref": "Madde 23(10)",
+      "parent_ref": "Madde 23",
+      "body": "(10) Bakım kayıtlarında tahrifat yaparak, yapılmayan bakım işlerini yapılır göstererek\nbakım çıkış sertifikası tanzim eden onaylayıcı personelin yetkisi altı ay süreyle askıya alınır,\ntekrarında ise lisansı iptal edilir."
+    },
+    {
+      "ref": "Madde 23(11)",
+      "parent_ref": "Madde 23",
+      "body": "(11) Bakım işlemlerini alkol, uyuşturucu ve diğer uyarıcı maddelerin olumsuz etkileri\naltında gerçekleştiren hava aracı bakım lisansına sahip personelin lisansı altı ay süreyle askıya\nalınır, tekrarında ise lisansı iptal edilir."
+    },
+    {
+      "ref": "Madde 23(12)",
+      "parent_ref": "Madde 23",
+      "body": "(12) Başka bir personel adına herhangi bir evrakı imzalayan/mühürleyen personelin ve\ndiğerinin yetkileri, altı ay süre ile askıya alınır ve tekrarında ise her iki personele idari para\ncezasına yönelik işlemler yapılır ve ayrıca üçüncü kez aynı fiilin işlenmesi halinde her iki\npersonelin lisansı iptal edilir."
+    },
+    {
+      "ref": "Madde 23(13)",
+      "parent_ref": "Madde 23",
+      "body": "(13) Yapılan değerlendirmeler sonucunda hava aracı bakım lisansında yer alan\nyetkilerden bir veya birkaçının bu Yönetmelik şartlarını sağlamadığının tespit edilmesi\ndurumunda söz konusu personelin ilgili yetkileri üzerinde sınırlandırma yapılır."
+    },
+    {
+      "ref": "Madde 23(14)",
+      "parent_ref": "Madde 23",
+      "body": "(14) Genel Müdürlük tarafından yapılacak planlı/plansız denetimlerde, tesislere erişimin\nengellenmesi, dokümanların paylaşılmaması, denetim sırasında yönetici personelin görev\nalanında bulunmaması durumunda sorumlu yöneticiye uyarı cezası verilir ve tekrarı halinde bu\nkişi, en az iki yıl süreyle herhangi bir havacılık kuruluşunda yönetici personel olarak görev\nyapamaz."
+    },
+    {
+      "ref": "Madde 24",
+      "heading": "Yürürlükten kaldırılan yönetmelikler",
+      "body": "MADDE 24 – (1) Aşağıda belirtilen yönetmelikler yürürlükten kaldırılmıştır.\na) 18/8/2012 tarihli ve 28388 sayılı Resmî Gazete'de yayımlanan Hava Aracı Bakım\nEğitimi Kuruluşları Yönetmeliği (SHY-147).\nb) 20/12/2012 tarihli ve 28503 sayılı Resmî Gazete'de yayımlanan Sürekli Uçuşa\nElverişlilik ve Bakım Sorumluluğu Yönetmeliği (SHY-M).\nc) 11/6/2013 tarihli ve 28674 sayılı Resmî Gazete'de yayımlanan Onaylı Hava Aracı\nBakım Kuruluşları Yönetmeliği (SHY-145).\nç) 30/10/2013 tarihli ve 28806 sayılı Resmî Gazete'de yayımlanan Hava Aracı Bakım\nPersoneli Lisans Yönetmeliği (SHY-66)."
+    },
+    {
+      "ref": "Geçici Madde 1",
+      "heading": "Mevcut lisansların ve onayların geçerliliği",
+      "body": "GEÇİCİ MADDE 1 – (1) 24 üncü maddenin birinci fıkrasının (ç) bendi ile yürürlükten\nkaldırılan yönetmelik uyarınca verilen mevcut SHY-66 Lisansları geçerlilik süresi sonuna\nkadar geçerliliğini korur. Söz konusu lisanslar Genel Müdürlüğe herhangi bir amaçla yapılacak\nbaşvuru üzerine HBL-66 Lisansı olarak yayımlanır.\n(2) Mevcut SHD-T-35 ve SHT-66U Lisanslarının, 31/12/2024 tarihine kadar HBL-66\nlisansına dönüştürülmesi gerekir. Söz konusu lisanslara bu Yönetmeliğin yürürlüğe girdiği\ntarihten itibaren dönüşüm haricinde işlem yapılmaz. SHD-T-35 ve SHT-66U lisansının bu\nYönetmelik gerekliliklerine uygun hava aracı bakım personeli lisansına dönüştürülmesi\nişlemlerinde, Genel Müdürlük tarafından belirlenen bilgi, sınav, eğitim veya deneyim\ngereklilikleri arasındaki farklılıkları yansıtmak üzere dönüştürülen lisanslara sınırlamalar\ngetirilebilir. Sınırlamalar ancak, söz konusu gerekliliklerdeki farklılıkların lisans sahibi\ntarafından başarılı bir şekilde tamamlanması halinde kaldırılır.\n(3) 24 üncü madde ile yürürlükten kaldırılan yönetmeliklerde belirtilen gerekliliklere\nuygun olarak düzenlenmiş, hava aracı bakım lisansı dışındaki onay, sertifika ve yetki\nbelgelerinin bu Yönetmelik gereklerine uyumu, bu Yönetmeliğin yürürlük tarihinden itibaren\n3 yıl içerisinde gerçekleştirilecek değerlendirme veya denetimlerle doğrulanır. Gerçekleştirilen\ndeğerlendirme veya denetimlerde tespit edilen uygunsuzluklar bu Yönetmelik hükümlerine\nuygun olarak giderilir."
+    },
+    {
+      "ref": "Madde 25",
+      "heading": "Yürürlük",
+      "body": "MADDE 25 – (1) Bu Yönetmelik yayımlandığı tarihten üç ay sonra yürürlüğe girer."
+    },
+    {
+      "ref": "Madde 26",
+      "heading": "Yürütme",
+      "body": "MADDE 26 – (1) Bu Yönetmelik hükümlerini Sivil Havacılık Genel Müdürü yürütür."
+    }
+  ]
+}

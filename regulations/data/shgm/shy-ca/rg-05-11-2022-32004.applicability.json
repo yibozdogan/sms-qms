@@ -1,0 +1,725 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHY-CA",
+  "revision_label": "RG 05.11.2022 / 32004",
+  "content_sha256": "2ca62bbdd772cc4f8c6e4bf404ce55b058fbce44a5c15366e755123156b1a8c4",
+  "profile_version": "2.1",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Kapsam; hava aracı işleticisi ve CAMO olarak Aeroglobe kapsamdadır."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4(1)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4(2)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt fıkralar ayrıca değerlendirildi."
+    },
+    {
+      "ref": "Madde 5(1)",
+      "suggestion": "applicable",
+      "note": "Uçuşa elverişlilik sorumluluğu işleticiye aittir; Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "Madde 5(2)",
+      "suggestion": "applicable",
+      "note": "Onaylı program/CRS ile bakımın sağlanması işletici/CAMO yükümlülüğüdür."
+    },
+    {
+      "ref": "Madde 5(3)",
+      "suggestion": "applicable",
+      "note": "Bakım uygulayanın sorumluluğu; sözleşmeli bakım kuruluşu arayüzünde dikkate alınır."
+    },
+    {
+      "ref": "Madde 5(4)",
+      "suggestion": "applicable",
+      "note": "Uçuşa elverişli olmayan uçağın uçuş izni (SHY-21) işleticiye uygulanır."
+    },
+    {
+      "ref": "Madde 5(5)",
+      "suggestion": "applicable",
+      "note": "Sürekli uçuşa elverişlilik yönetimi için CAMO kurulması; Aeroglobe SYK alacak."
+    },
+    {
+      "ref": "Madde 5(6)",
+      "suggestion": "applicable",
+      "note": "Genel Müdürlük denetimlerine erişim sağlama yükümlülüğü işleticiye uygulanır."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "applicable",
+      "note": "Uçuşa elverişlilik olaylarının 72 saatte bildirimi işletici/CAMO'ya uygulanır."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "applicable",
+      "note": "TC-KZU için uçuşa elverişlilik sertifikası gerekliliği uygulanır."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "Sürekli uçuşa elverişlilik görevleri (AD, program, arıza) işletici/CAMO'ya uygulanır."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "applicable",
+      "note": "Sürekli uçuşa elverişlilik kayıt sistemi CAMO tarafından tutulur."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "applicable",
+      "note": "Form 1'siz komponent takılmaması; CAMO komponent kabulünde uygulanır."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "applicable",
+      "note": "CAMO onay gereklilikleri; Aeroglobe SYK onayı alacak."
+    },
+    {
+      "ref": "Madde 11(1)",
+      "suggestion": "applicable",
+      "note": "CAMO onay/işleyiş gerekliliği; Aeroglobe SYK onayına uygulanır."
+    },
+    {
+      "ref": "Madde 11(2)",
+      "suggestion": "applicable",
+      "note": "CAMO onay/işleyiş gerekliliği; Aeroglobe SYK onayına uygulanır."
+    },
+    {
+      "ref": "Madde 11(3)",
+      "suggestion": "applicable",
+      "note": "CAT'ta CAMO onayı AOC'nin parçasıdır; Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "Madde 11(4)",
+      "suggestion": "applicable",
+      "note": "Tesis, personel ve üs/hat/motor bakım anlaşması gerekliliği CAMO'ya uygulanır."
+    },
+    {
+      "ref": "Madde 11(5)",
+      "suggestion": "applicable",
+      "note": "Sorumlu yönetici ve atanmış sorumlu kişiler CAMO için uygulanır."
+    },
+    {
+      "ref": "Madde 11(6)",
+      "suggestion": "applicable",
+      "note": "Atanmış yöneticilerin sözleşmeli kuruluşta istihdam edilmemesi CAMO'ya uygulanır."
+    },
+    {
+      "ref": "Madde 11(7)",
+      "suggestion": "applicable",
+      "note": "ARC gözden geçirme personeli; ARC CAMO tarafından yapılacağından uygulanır."
+    },
+    {
+      "ref": "Madde 11(8)",
+      "suggestion": "applicable",
+      "note": "CAMO onay/işleyiş gerekliliği; Aeroglobe SYK onayına uygulanır."
+    },
+    {
+      "ref": "Madde 11(9)",
+      "suggestion": "applicable",
+      "note": "CAMO kalite/emniyet yönetim sistemi kurulması uygulanır."
+    },
+    {
+      "ref": "Madde 11(10)",
+      "suggestion": "applicable",
+      "note": "CAMO değişikliklerinin önceden bildirimi uygulanır."
+    },
+    {
+      "ref": "Madde 11(11)",
+      "suggestion": "applicable",
+      "note": "Plansız personel değişikliğinin 72 saatte bildirimi CAMO'ya uygulanır."
+    },
+    {
+      "ref": "Madde 11(12)",
+      "suggestion": "applicable",
+      "note": "CAMO çalışma kayıtlarının muhafazası uygulanır."
+    },
+    {
+      "ref": "Madde 11(13)",
+      "suggestion": "applicable",
+      "note": "CAMO onayının süresizliği ve iade koşulları uygulanır."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "ARC gözden geçirme; CAMO tarafından yapılacağından uygulanır."
+    },
+    {
+      "ref": "Madde 12(1)",
+      "suggestion": "applicable",
+      "note": "ARC düzenleme/geçerlilik hükmü; TC-KZU ve CAMO gözden geçirme sürecine uygulanır."
+    },
+    {
+      "ref": "Madde 12(2)",
+      "suggestion": "applicable",
+      "note": "ARC düzenleme/geçerlilik hükmü; TC-KZU ve CAMO gözden geçirme sürecine uygulanır."
+    },
+    {
+      "ref": "Madde 12(3)",
+      "suggestion": "applicable",
+      "note": "ARC düzenleme/geçerlilik hükmü; TC-KZU ve CAMO gözden geçirme sürecine uygulanır."
+    },
+    {
+      "ref": "Madde 12(4)",
+      "suggestion": "applicable",
+      "note": "ARC için belge, tesis ve uçağa erişim sağlama işleticiye uygulanır."
+    },
+    {
+      "ref": "Madde 12(5)",
+      "suggestion": "applicable",
+      "note": "ARC düzenleme/geçerlilik hükmü; TC-KZU ve CAMO gözden geçirme sürecine uygulanır."
+    },
+    {
+      "ref": "Madde 12(6)",
+      "suggestion": "applicable",
+      "note": "ARC düzenleme/geçerlilik hükmü; TC-KZU ve CAMO gözden geçirme sürecine uygulanır."
+    },
+    {
+      "ref": "Madde 12(7)",
+      "suggestion": "applicable",
+      "note": "ARC düzenleme/geçerlilik hükmü; TC-KZU ve CAMO gözden geçirme sürecine uygulanır."
+    },
+    {
+      "ref": "Madde 12(8)",
+      "suggestion": "applicable",
+      "note": "ARC düzenleme/geçerlilik hükmü; TC-KZU ve CAMO gözden geçirme sürecine uygulanır."
+    },
+    {
+      "ref": "Madde 13",
+      "suggestion": "applicable",
+      "note": "İthal/devir/ihraç hükümleri; TC-KZU tescil işlemleri için uygulanır."
+    },
+    {
+      "ref": "Madde 13(1)",
+      "suggestion": "applicable",
+      "note": "İthal/devir/ihraç uçuşa elverişlilik işlemi; TC-KZU sahibi/işleticisine uygulanır."
+    },
+    {
+      "ref": "Madde 13(2)",
+      "suggestion": "applicable",
+      "note": "İthal/devir/ihraç uçuşa elverişlilik işlemi; TC-KZU sahibi/işleticisine uygulanır."
+    },
+    {
+      "ref": "Madde 13(3)",
+      "suggestion": "applicable",
+      "note": "İthal/devir/ihraç uçuşa elverişlilik işlemi; TC-KZU sahibi/işleticisine uygulanır."
+    },
+    {
+      "ref": "Madde 13(4)",
+      "suggestion": "applicable",
+      "note": "Yetkili kuruluşun ithal/ihraç tavsiye raporu; CAMO ARC yetkisiyle ilgili olduğundan uygulanır."
+    },
+    {
+      "ref": "Madde 13(5)",
+      "suggestion": "applicable",
+      "note": "İthal/devir/ihraç uçuşa elverişlilik işlemi; TC-KZU sahibi/işleticisine uygulanır."
+    },
+    {
+      "ref": "Madde 14",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt fıkralar ayrıca değerlendirildi. Bakım kuruluşu onayı; işletici arayüzü hükümleri uygulanır."
+    },
+    {
+      "ref": "Madde 14(1)",
+      "suggestion": "not_applicable",
+      "note": "Bakım kuruluşu onay/iç gerekliliği; Aeroglobe bakım kuruluşu değil, bakımı SHT-145/Part-145'ten alır."
+    },
+    {
+      "ref": "Madde 14(2)",
+      "suggestion": "not_applicable",
+      "note": "Bakım kuruluşu onay/iç gerekliliği; Aeroglobe bakım kuruluşu değil, bakımı SHT-145/Part-145'ten alır."
+    },
+    {
+      "ref": "Madde 14(3)",
+      "suggestion": "not_applicable",
+      "note": "Bakım kuruluşu onay/iç gerekliliği; Aeroglobe bakım kuruluşu değil, bakımı SHT-145/Part-145'ten alır."
+    },
+    {
+      "ref": "Madde 14(4)",
+      "suggestion": "not_applicable",
+      "note": "Bakım kuruluşu onay/iç gerekliliği; Aeroglobe bakım kuruluşu değil, bakımı SHT-145/Part-145'ten alır."
+    },
+    {
+      "ref": "Madde 14(5)",
+      "suggestion": "not_applicable",
+      "note": "Bakım kuruluşu onay/iç gerekliliği; Aeroglobe bakım kuruluşu değil, bakımı SHT-145/Part-145'ten alır."
+    },
+    {
+      "ref": "Madde 14(6)",
+      "suggestion": "not_applicable",
+      "note": "Bakım kuruluşu onay/iç gerekliliği; Aeroglobe bakım kuruluşu değil, bakımı SHT-145/Part-145'ten alır."
+    },
+    {
+      "ref": "Madde 14(7)",
+      "suggestion": "not_applicable",
+      "note": "Bakım kuruluşu onay/iç gerekliliği; Aeroglobe bakım kuruluşu değil, bakımı SHT-145/Part-145'ten alır."
+    },
+    {
+      "ref": "Madde 14(8)",
+      "suggestion": "not_applicable",
+      "note": "Bakım kuruluşu onay/iç gerekliliği; Aeroglobe bakım kuruluşu değil, bakımı SHT-145/Part-145'ten alır."
+    },
+    {
+      "ref": "Madde 14(9)",
+      "suggestion": "not_applicable",
+      "note": "Bakım kuruluşu onay/iç gerekliliği; Aeroglobe bakım kuruluşu değil, bakımı SHT-145/Part-145'ten alır."
+    },
+    {
+      "ref": "Madde 14(10)",
+      "suggestion": "not_applicable",
+      "note": "Bakım kuruluşu onay/iç gerekliliği; Aeroglobe bakım kuruluşu değil, bakımı SHT-145/Part-145'ten alır."
+    },
+    {
+      "ref": "Madde 14(11)",
+      "suggestion": "not_applicable",
+      "note": "Bakım kuruluşu onay/iç gerekliliği; Aeroglobe bakım kuruluşu değil, bakımı SHT-145/Part-145'ten alır."
+    },
+    {
+      "ref": "Madde 14(12)",
+      "suggestion": "not_applicable",
+      "note": "Bakım kuruluşu onay/iç gerekliliği; Aeroglobe bakım kuruluşu değil, bakımı SHT-145/Part-145'ten alır."
+    },
+    {
+      "ref": "Madde 14(13)",
+      "suggestion": "not_applicable",
+      "note": "Bakım kuruluşu onay/iç gerekliliği; Aeroglobe bakım kuruluşu değil, bakımı SHT-145/Part-145'ten alır."
+    },
+    {
+      "ref": "Madde 14(14)",
+      "suggestion": "applicable",
+      "note": "Kurtarılamaz komponentlerin tedarik zincirine girmemesi; CAMO komponent kabulünde uygulanır."
+    },
+    {
+      "ref": "Madde 14(15)",
+      "suggestion": "not_applicable",
+      "note": "Bakım kuruluşu onay/iç gerekliliği; Aeroglobe bakım kuruluşu değil, bakımı SHT-145/Part-145'ten alır."
+    },
+    {
+      "ref": "Madde 14(16)",
+      "suggestion": "not_applicable",
+      "note": "Bakım kuruluşu onay/iç gerekliliği; Aeroglobe bakım kuruluşu değil, bakımı SHT-145/Part-145'ten alır."
+    },
+    {
+      "ref": "Madde 14(17)",
+      "suggestion": "not_applicable",
+      "note": "Bakım kuruluşu onay/iç gerekliliği; Aeroglobe bakım kuruluşu değil, bakımı SHT-145/Part-145'ten alır."
+    },
+    {
+      "ref": "Madde 14(18)",
+      "suggestion": "applicable",
+      "note": "CRS'in talep edilen tüm bakım için düzenlenmesi; işletici/CAMO bakım arayüzüne uygulanır."
+    },
+    {
+      "ref": "Madde 14(19)",
+      "suggestion": "applicable",
+      "note": "Yeni arıza/eksik iş emirlerinin işletici/CAMO'ya bildirimi sözleşme arayüzüne uygulanır."
+    },
+    {
+      "ref": "Madde 14(20)",
+      "suggestion": "applicable",
+      "note": "Komponent bakımı sonrası CRS; CAMO Form 1/CRS doğrulamasında uygulanır."
+    },
+    {
+      "ref": "Madde 14(21)",
+      "suggestion": "applicable",
+      "note": "Tamamlanamayan bakımda kısıtlı CRS; işletici/CAMO kararını etkiler."
+    },
+    {
+      "ref": "Madde 14(22)",
+      "suggestion": "applicable",
+      "note": "Bakım kayıtlarının işletici/CAMO ile paylaşılması sözleşme arayüzüne uygulanır."
+    },
+    {
+      "ref": "Madde 14(23)",
+      "suggestion": "not_applicable",
+      "note": "Bakım kuruluşu onay/iç gerekliliği; Aeroglobe bakım kuruluşu değil, bakımı SHT-145/Part-145'ten alır."
+    },
+    {
+      "ref": "Madde 15",
+      "suggestion": "not_applicable",
+      "note": "Bakım kuruluşlarının SHY-22 çalışma ruhsatı muafiyeti; Aeroglobe bakım kuruluşu değil."
+    },
+    {
+      "ref": "Madde 16",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt fıkralar ayrıca değerlendirildi. Lisans doğrulamasıyla ilgili fıkralar uygulanır."
+    },
+    {
+      "ref": "Madde 16(1)",
+      "suggestion": "applicable",
+      "note": "Lisans kategorileri; sözleşmeli bakım personeli lisans doğrulamasında uygulanır."
+    },
+    {
+      "ref": "Madde 16(2)",
+      "suggestion": "applicable",
+      "note": "Lisans grupları; CL650 (Grup 1) için personel lisans doğrulamasında uygulanır."
+    },
+    {
+      "ref": "Madde 16(3)",
+      "suggestion": "not_applicable",
+      "note": "Lisans başvuru/eğitim/deneyim şartı bireye ve otoriteye ait; Aeroglobe lisans veren veya bakım kuruluşu değil."
+    },
+    {
+      "ref": "Madde 16(4)",
+      "suggestion": "not_applicable",
+      "note": "Lisans başvuru/eğitim/deneyim şartı bireye ve otoriteye ait; Aeroglobe lisans veren veya bakım kuruluşu değil."
+    },
+    {
+      "ref": "Madde 16(5)",
+      "suggestion": "not_applicable",
+      "note": "Lisans başvuru/eğitim/deneyim şartı bireye ve otoriteye ait; Aeroglobe lisans veren veya bakım kuruluşu değil."
+    },
+    {
+      "ref": "Madde 16(6)",
+      "suggestion": "applicable",
+      "note": "Lisans geçerlilik süresi; bakım personeli lisans doğrulamasında uygulanır."
+    },
+    {
+      "ref": "Madde 16(7)",
+      "suggestion": "not_applicable",
+      "note": "Lisans başvuru/eğitim/deneyim şartı bireye ve otoriteye ait; Aeroglobe lisans veren veya bakım kuruluşu değil."
+    },
+    {
+      "ref": "Madde 16(8)",
+      "suggestion": "applicable",
+      "note": "Geçersiz lisansla imtiyaz kullanılamaz; CRS doğrulamasında uygulanır."
+    },
+    {
+      "ref": "Madde 16(9)",
+      "suggestion": "not_applicable",
+      "note": "Lisans başvuru/eğitim/deneyim şartı bireye ve otoriteye ait; Aeroglobe lisans veren veya bakım kuruluşu değil."
+    },
+    {
+      "ref": "Madde 16(10)",
+      "suggestion": "not_applicable",
+      "note": "Lisans başvuru/eğitim/deneyim şartı bireye ve otoriteye ait; Aeroglobe lisans veren veya bakım kuruluşu değil."
+    },
+    {
+      "ref": "Madde 16(11)",
+      "suggestion": "not_applicable",
+      "note": "Lisans başvuru/eğitim/deneyim şartı bireye ve otoriteye ait; Aeroglobe lisans veren veya bakım kuruluşu değil."
+    },
+    {
+      "ref": "Madde 16(12)",
+      "suggestion": "not_applicable",
+      "note": "Lisans başvuru/eğitim/deneyim şartı bireye ve otoriteye ait; Aeroglobe lisans veren veya bakım kuruluşu değil."
+    },
+    {
+      "ref": "Madde 16(13)",
+      "suggestion": "not_applicable",
+      "note": "Lisans başvuru/eğitim/deneyim şartı bireye ve otoriteye ait; Aeroglobe lisans veren veya bakım kuruluşu değil."
+    },
+    {
+      "ref": "Madde 16(14)",
+      "suggestion": "applicable",
+      "note": "Tip yetkisi işlenmesi şartı; CL650 CRS düzenleyen personelin doğrulanmasında uygulanır."
+    },
+    {
+      "ref": "Madde 16(15)",
+      "suggestion": "not_applicable",
+      "note": "Lisans başvuru/eğitim/deneyim şartı bireye ve otoriteye ait; Aeroglobe lisans veren veya bakım kuruluşu değil."
+    },
+    {
+      "ref": "Madde 16(16)",
+      "suggestion": "not_applicable",
+      "note": "Lisans başvuru/eğitim/deneyim şartı bireye ve otoriteye ait; Aeroglobe lisans veren veya bakım kuruluşu değil."
+    },
+    {
+      "ref": "Madde 16(17)",
+      "suggestion": "applicable",
+      "note": "Lisans sınırlamaları; onaylayıcı personel doğrulamasında uygulanır."
+    },
+    {
+      "ref": "Madde 16(18)",
+      "suggestion": "applicable",
+      "note": "Lisansın 24 saatte ibrazı; CAMO doğrulama talebinde uygulanır."
+    },
+    {
+      "ref": "Madde 17",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt fıkralar ayrıca değerlendirildi. Lisans imtiyazları CRS doğrulamasında kullanılır."
+    },
+    {
+      "ref": "Madde 17(1)",
+      "suggestion": "applicable",
+      "note": "Lisans kategori imtiyazı; CL650 CRS'lerinin yetki doğrulamasında uygulanır."
+    },
+    {
+      "ref": "Madde 17(2)",
+      "suggestion": "applicable",
+      "note": "Lisans kategori imtiyazı; CL650 CRS'lerinin yetki doğrulamasında uygulanır."
+    },
+    {
+      "ref": "Madde 17(3)",
+      "suggestion": "applicable",
+      "note": "Lisans kategori imtiyazı; CL650 CRS'lerinin yetki doğrulamasında uygulanır."
+    },
+    {
+      "ref": "Madde 17(4)",
+      "suggestion": "applicable",
+      "note": "Lisans kategori imtiyazı; CL650 CRS'lerinin yetki doğrulamasında uygulanır."
+    },
+    {
+      "ref": "Madde 17(5)",
+      "suggestion": "applicable",
+      "note": "Lisans kategori imtiyazı; CL650 CRS'lerinin yetki doğrulamasında uygulanır."
+    },
+    {
+      "ref": "Madde 17(6)",
+      "suggestion": "applicable",
+      "note": "Lisans kategori imtiyazı; CL650 CRS'lerinin yetki doğrulamasında uygulanır."
+    },
+    {
+      "ref": "Madde 17(7)",
+      "suggestion": "not_applicable",
+      "note": "B2L kategorisi Grup 1 dışı hava araçları içindir; CL650 Grup 1."
+    },
+    {
+      "ref": "Madde 17(8)",
+      "suggestion": "not_applicable",
+      "note": "B3 kategorisi pistonlu basınçsız küçük uçaklar içindir; CL650 kapsam dışı."
+    },
+    {
+      "ref": "Madde 17(9)",
+      "suggestion": "not_applicable",
+      "note": "L kategorisi hafif hava araçları içindir; CL650 kapsam dışı."
+    },
+    {
+      "ref": "Madde 17(10)",
+      "suggestion": "applicable",
+      "note": "Lisans kategori imtiyazı; CL650 CRS'lerinin yetki doğrulamasında uygulanır."
+    },
+    {
+      "ref": "Madde 17(11)",
+      "suggestion": "applicable",
+      "note": "Lisans yetkilerinin yönetmeliğe uygun kullanımı; CRS doğrulamasında uygulanır."
+    },
+    {
+      "ref": "Madde 18",
+      "suggestion": "not_applicable",
+      "note": "Bakım eğitimi kuruluşu onayı; Aeroglobe bakım eğitim kuruluşu değil."
+    },
+    {
+      "ref": "Madde 18(1)",
+      "suggestion": "not_applicable",
+      "note": "Bakım eğitimi kuruluşu/dil hizmet sağlayıcı hükmü; Aeroglobe bu tür kuruluş değil."
+    },
+    {
+      "ref": "Madde 18(2)",
+      "suggestion": "not_applicable",
+      "note": "Bakım eğitimi kuruluşu/dil hizmet sağlayıcı hükmü; Aeroglobe bu tür kuruluş değil."
+    },
+    {
+      "ref": "Madde 18(3)",
+      "suggestion": "not_applicable",
+      "note": "Bakım eğitimi kuruluşu/dil hizmet sağlayıcı hükmü; Aeroglobe bu tür kuruluş değil."
+    },
+    {
+      "ref": "Madde 18(4)",
+      "suggestion": "not_applicable",
+      "note": "Bakım eğitimi kuruluşu/dil hizmet sağlayıcı hükmü; Aeroglobe bu tür kuruluş değil."
+    },
+    {
+      "ref": "Madde 18(5)",
+      "suggestion": "not_applicable",
+      "note": "Bakım eğitimi kuruluşu/dil hizmet sağlayıcı hükmü; Aeroglobe bu tür kuruluş değil."
+    },
+    {
+      "ref": "Madde 18(6)",
+      "suggestion": "not_applicable",
+      "note": "Bakım eğitimi kuruluşu/dil hizmet sağlayıcı hükmü; Aeroglobe bu tür kuruluş değil."
+    },
+    {
+      "ref": "Madde 18(7)",
+      "suggestion": "not_applicable",
+      "note": "Bakım eğitimi kuruluşu/dil hizmet sağlayıcı hükmü; Aeroglobe bu tür kuruluş değil."
+    },
+    {
+      "ref": "Madde 18(8)",
+      "suggestion": "not_applicable",
+      "note": "Bakım eğitimi kuruluşu/dil hizmet sağlayıcı hükmü; Aeroglobe bu tür kuruluş değil."
+    },
+    {
+      "ref": "Madde 18(9)",
+      "suggestion": "not_applicable",
+      "note": "Bakım eğitimi kuruluşu/dil hizmet sağlayıcı hükmü; Aeroglobe bu tür kuruluş değil."
+    },
+    {
+      "ref": "Madde 18(10)",
+      "suggestion": "not_applicable",
+      "note": "Bakım eğitimi kuruluşu/dil hizmet sağlayıcı hükmü; Aeroglobe bu tür kuruluş değil."
+    },
+    {
+      "ref": "Madde 18(11)",
+      "suggestion": "not_applicable",
+      "note": "Bakım eğitimi kuruluşu/dil hizmet sağlayıcı hükmü; Aeroglobe bu tür kuruluş değil."
+    },
+    {
+      "ref": "Madde 18(12)",
+      "suggestion": "not_applicable",
+      "note": "Bakım eğitimi kuruluşu/dil hizmet sağlayıcı hükmü; Aeroglobe bu tür kuruluş değil."
+    },
+    {
+      "ref": "Madde 18(13)",
+      "suggestion": "not_applicable",
+      "note": "Bakım eğitimi kuruluşu/dil hizmet sağlayıcı hükmü; Aeroglobe bu tür kuruluş değil."
+    },
+    {
+      "ref": "Madde 18(14)",
+      "suggestion": "not_applicable",
+      "note": "Bakım eğitimi kuruluşu/dil hizmet sağlayıcı hükmü; Aeroglobe bu tür kuruluş değil."
+    },
+    {
+      "ref": "Madde 18(15)",
+      "suggestion": "not_applicable",
+      "note": "Bakım eğitimi kuruluşu/dil hizmet sağlayıcı hükmü; Aeroglobe bu tür kuruluş değil."
+    },
+    {
+      "ref": "Madde 18(16)",
+      "suggestion": "not_applicable",
+      "note": "Bakım eğitimi kuruluşu/dil hizmet sağlayıcı hükmü; Aeroglobe bu tür kuruluş değil."
+    },
+    {
+      "ref": "Madde 19",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 20",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 21",
+      "suggestion": "applicable",
+      "note": "Türkiye'de yerleşik CAMO onayı ve yurt dışı kuruluş kabulü; Aeroglobe ve yabancı MRO'lara uygulanır."
+    },
+    {
+      "ref": "Madde 22",
+      "suggestion": "applicable",
+      "note": "Bulgulara düzeltici faaliyet planı ve kök neden analizi CAMO'ya uygulanır."
+    },
+    {
+      "ref": "Madde 23",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt fıkralar ayrıca değerlendirildi. İdari yaptırımlar kuruluş ve personele uygulanır."
+    },
+    {
+      "ref": "Madde 23(1)",
+      "suggestion": "applicable",
+      "note": "İdari yaptırım hükmü; CAMO ve yönetici personeline uygulanır."
+    },
+    {
+      "ref": "Madde 23(2)",
+      "suggestion": "applicable",
+      "note": "İdari yaptırım hükmü; CAMO ve yönetici personeline uygulanır."
+    },
+    {
+      "ref": "Madde 23(3)",
+      "suggestion": "applicable",
+      "note": "İdari yaptırım hükmü; CAMO ve yönetici personeline uygulanır."
+    },
+    {
+      "ref": "Madde 23(4)",
+      "suggestion": "applicable",
+      "note": "İdari yaptırım hükmü; CAMO ve yönetici personeline uygulanır."
+    },
+    {
+      "ref": "Madde 23(5)",
+      "suggestion": "applicable",
+      "note": "İdari yaptırım hükmü; CAMO ve yönetici personeline uygulanır."
+    },
+    {
+      "ref": "Madde 23(6)",
+      "suggestion": "applicable",
+      "note": "İdari yaptırım hükmü; CAMO ve yönetici personeline uygulanır."
+    },
+    {
+      "ref": "Madde 23(7)",
+      "suggestion": "applicable",
+      "note": "İdari yaptırım hükmü; CAMO ve yönetici personeline uygulanır."
+    },
+    {
+      "ref": "Madde 23(8)",
+      "suggestion": "applicable",
+      "note": "İdari yaptırım hükmü; CAMO ve yönetici personeline uygulanır."
+    },
+    {
+      "ref": "Madde 23(9)",
+      "suggestion": "applicable",
+      "note": "İdari yaptırım hükmü; CAMO ve yönetici personeline uygulanır."
+    },
+    {
+      "ref": "Madde 23(10)",
+      "suggestion": "not_applicable",
+      "note": "Onaylayıcı bakım personeline yönelik CRS tahrifatı yaptırımı; Aeroglobe bakım kuruluşu değil."
+    },
+    {
+      "ref": "Madde 23(11)",
+      "suggestion": "not_applicable",
+      "note": "Bakım lisansı sahibine yönelik yaptırım; Aeroglobe bakım kuruluşu değil."
+    },
+    {
+      "ref": "Madde 23(12)",
+      "suggestion": "applicable",
+      "note": "Başkası adına imza yasağı tüm personele uygulanır."
+    },
+    {
+      "ref": "Madde 23(13)",
+      "suggestion": "not_applicable",
+      "note": "Bakım lisansı yetki sınırlandırması; Aeroglobe lisans sahibi/bakım kuruluşu değil."
+    },
+    {
+      "ref": "Madde 23(14)",
+      "suggestion": "applicable",
+      "note": "İdari yaptırım hükmü; CAMO ve yönetici personeline uygulanır."
+    },
+    {
+      "ref": "Madde 24",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Geçici Madde 1",
+      "suggestion": "applicable",
+      "note": "Geçiş hükmü; sözleşmeli personel lisans geçerliliği doğrulamasında dikkate alınır."
+    },
+    {
+      "ref": "Madde 25",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 26",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    }
+  ]
+}

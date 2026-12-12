@@ -1,0 +1,69 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHY-CA",
+  "revision_label": "RG 05.11.2022 / 32004",
+  "content_sha256": "2ca62bbdd772cc4f8c6e4bf404ce55b058fbce44a5c15366e755123156b1a8c4",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "Madde 23(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 14(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 18(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 13(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 16(8)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 18(11)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 13(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 23(11)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 16(12)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 16(6)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 16(9)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 14(18)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 14(11)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 14(16)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 18(5)",
+      "result": "match"
+    }
+  ]
+}

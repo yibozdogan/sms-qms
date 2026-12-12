@@ -1,0 +1,290 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "SHT-17.3",
+    "title": "Havacılık İşletmeleri Güvenlik Yönetim Sistemi (SeMS) Talimatı",
+    "kind": "talimat",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "17.12.2014",
+    "published_on": "2014-12-17",
+    "effective_on": "2014-12-17",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.2_Talimatlar/10.2.9_Güvenlik/SHT-17.3 Güvenlik Yönetim Sistemi (SeMS)/SHT-17.3 (17.12.2014).pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Amaç",
+      "body": "MADDE 1 - (1) Bu Talimatın amacı, Türkiye’de faaliyet gösteren Sivil Havacılık\nİşletmelerinin, Milli Sivil Havacılık Güvenlik Programı (MSHGP) ve ekleri ile Sivil Havacılık\nGüvenliği Eğitim ve Sertifikasyon Talimatı’nda (SHT-17.2) belirtilen güvenlik uygulamalarını\nyerine getirmeleri için gerekli olan organizasyon ve personel yapılanması hakkında çalışma\nesaslarını belirlemek, uygulama prensiplerini ortaya koymak, uygulamalarda ki sorumluluğun\nsivil havacılık işletmeleri tarafından takip edilerek, hem işletme içi hem de yerel ve ulusal\notorite ile koordinasyonun sağlanması hususunda kriterleri belirlemektir."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Kapsam",
+      "body": "MADDE 2 - (1) Bu Talimat, sivil hava taşımacılığı ve sivil havacılık alanında faaliyet\ngösteren havacılık işletmeleri ile havaalanlarında faaliyet gösteren yetkilendirilmiş özel güvenlik\nkuruluşlarını kapsar."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Hukuki dayanak",
+      "body": "MADDE 3 - (1) Bu Talimat, aşağıda belirtilen mevzuata dayanılarak hazırlanmıştır:\na) 7/10/2004 tarihli ve 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun,\nb) 19/10/1983 tarihli ve 2920 sayılı Türk Sivil Havacılık Kanunu,\nc) 18/11/2005 tarihli ve 5431 sayılı Sivil Havacılık Genel Müdürlüğü Teşkilat ve\nGörevleri Hakkında Kanun,\nç) Şikago’da 7/12/1944 tarihinde akit ve imza edilmiş olan Uluslararası Sivil Havacılık\nAntlaşması ve Sivil Havacılık Geçici Sözleşmesi ve Bunların Eklerinin Onanmasına Dair 5/6/1945\ntarihli ve 4749 sayılı Kanun,\nd) Türkiye Büyük Millet Meclisi (TBMM)’nin kanunlarla uygun bulduğu sivil havacılıkla\nilgili uluslararası antlaşmalar ve sözleşmeler,\ne) SHY-22 Havaalanı Yer Hizmetleri Yönetmeliği,\nf) SHY-6A Ticari Hava Taşıma İşletmeleri Yönetmeliği,\ng) SHY-6B Genel Uçak İşletmeleri Yönetmeliği,\nğ) SHT 150.10A Havaalanları Yer Hizmet ve Türleri Talimatı,\n\nh) SHT-17.2 Havacılık Güvenliği Eğitim ve Sertifikasyon Talimatı\nı) Milli Sivil Havacılık Güvenlik Programı ve Ekleri,\ni) ECAC Doküman 30 Bölüm 2 Güvenlik Dokümanı,\nj) ICAO Doküman (8973) Havacılık Güvenliği El Kitabı,\nk) Uluslararası Hava Taşıyıcıları Birliği (IATA)’nın Güvenlik Yönetim Sistemi (SemS)\nKitabı."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Tanımlar ve kısaltmalar",
+      "body": "MADDE 4 - (1) Bu Talimatta yer alan tanımlar ve kısaltmalar:\na) ECAC: Avrupa Sivil Havacılık Konferansını,\nb) Güvenlik yönetimi: Sivil Havacılık İşletmelerinin genel yönetim faaliyetlerinin bir\nparçası olup, sivil havacılık faaliyetlerinin tümüyle güvenli bir şekilde gerçekleşmesine katkı\nsağlayan usul ve uygulamaların bütününü,\nc) GSYY: Güvenlikten Sorumlu Yetkili Yönetici, havacılık işletmeleri tarafından atanarak\nSHGM tarafından onaylanan ve güvenlik yapılanmasında havacılık güvenliğinden sorumlu\nyetkili yönetici personeli,\nç) Havacılık işletmeleri: Sivil havacılık alanında faaliyet gösteren ticari hava taşımacılığı,\ngenel havacılık, amatör havacılık, sportif havacılık, havaalanı, terminal, ikram, yer hizmeti,\nkargo acentaları, antrepo, onaylı bakım ve özel güvenlik hizmeti kuruluşlarını veya işletmeleri,\nd) ICAO: Uluslararası Sivil Havacılık Teşkilatını,\ne) IATA: Uluslararası Hava Taşıyıcılar Birliğini,\nf) IOSA: IATA Operasyonel Emniyet Denetimini,\ng) MSHGP: Ülkemizde sivil havacılık güvenliğini sağlamaya yönelik alınacak tedbirlerin\nstandartlarını belirleyen, İçişleri Bakanlığı ve Ulaştırma, Denizcilik ve Haberleşme Bakanlığı’nın\nortaklaşa yayınladığı Milli Sivil Havacılık Güvenlik Programını,\nğ) Milli Sivil Havacılık Güvenlik Kalite Kontrol Programı (MSHGKKP): MSHGP’nin\netkinliğini ve verimliliğini izlemek üzere oluşturulmuş olan Milli Sivil Havacılık Güvenlik\nKalite Kontrol Programını,\nh) Onaylama: Havacılık işletmesi tarafından atanan ve bu Talimatta belirlenen prosedürlere\ngöre yapılan değerlendirme sonucunda kişinin bu görevi yerine getirebileceği yeterlikte\nolduğunun SHGM tarafından onaylanmasını,\nı) Özel güvenlik personeli: 07/10/2004 tarihli ve 5188 sayılı Özel Güvenlik Hizmetlerine\nDair Kanuna göre yetkilendirilen ve aşağıda belirtilen güvenlik hizmetlerinin uygulanmasından\ndoğrudan görevli ve sorumlu olan personeli,\n\n1) Kişilerin, uçak altı veya kabin bagajları ile kişiler tarafından taşınan eşyaların,\nkargonun, postanın, şirket postası ve şirket malzemelerinin polis gözetiminde elle veya güvenlik\nteçhizatı ile veya patlayıcı tespit köpeği ile aranması, taranması ve kişilerle mülakat yapılması,\nyolcuların doküman kontrolünün yapılması,\n2) Hava aracının aranması, kontrolü ve korunması,\n3) Havaalanlarında bulunan güvenlik tahditli alanlara giriş kontrolü,\n4) Devriye, eskortluk, nöbet hizmetleri,\n5) Araç araması,\n6) Yolculara ait silahların terminal ile uçak arasında nakli.\ni) Özgeçmiş araştırması: Şahsın güvenlik kontrolleri yapmaya uygunluğunun ve/veya\ngüvenlik tahditli alanlara eşliksiz girmeye uygunluğunun araştırıldığı değerlendirmeyi de\nkapsayan, bir şahsın adli sicil kayıtları da dahil kimliğinin ve geçmiş hayatının kontrolünü,\nj) Sorumlu Yönetici: Ticari hava taşımacılık işletmeleri için nitelikleri Ticari Hava\nTaşıma İşletmeleri Yönetmeliği (SHY-6A)’nın 21 inci maddesinde organizasyondaki yeri\nbelirtilen, aynı Yönetmeliğin 20 nci maddesi ve Avrupa Birliği-EU-JAR OPS 1.175(i) maddesi\nile tanımlanan yönetici personeli,\nk) SeMS: Güvenlik Yönetim Sistemini,\nl) SHGM: Sivil Havacılık Genel Müdürlüğünü,\nm) Yerel Güvenlik Otoritesi: Havaalanı Mülki İdare Amirliğini,\nn) Yetkili Otorite: Milli Sivil Havacılık Güvenlik Programının idamesi, uygulanması ve\ngeliştirilmesi, bu konu ile ilgili yeni politikaların belirlenmesi ve tedbirlerin alınması, ICAO ve\nECAC standartları ile tavsiye edilen uygulamalarının yerine getirilmesi ile kurumlar arasında\nkoordinasyonun sağlanmasından sorumlu ve yetkili olan Sivil Havacılık Genel Müdürlüğünü,\nifade eder."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "Havacılık güvenliği yönetimi ve organizasyonu",
+      "body": "MADDE 5 - (1) Havacılık işletmelerinin; havacılık güvenliğini, işletme politikasının\nönemli bir unsuru olarak görmeleri ve uygulamaları, havacılık güvenliğinin sürekliliğini\nsağlamak için gerekli güvenlik tedbirlerini zamanında almaları gerekir.\n(2) Havacılık işletmesinin etkin bir güvenlik yönetim sistemi ve politikası olmalı ve\naşağıdaki unsurları içermelidir:\na) İşletmenin kurumsal değerleri,\n\nb) Organizasyon yapısı,\nc) Üst yönetimin havacılık güvenliği ve emniyetine verdiği önem,\nç) Tüm işletmede güvenlik anlayışının yerleştirilmesi ve geliştirilmesi,\nd) Güvenlik organizasyonunun oluşumu ve güvenlikten sorumlu yetkili yöneticinin seçimi,\ne) GSYY ile diğer güvenlik personelinin görev tanımları,\nf) GSYY ve güvenlik personeli ile diğer personelin havacılık güvenliği eğitimi,\ng) Güvenlik ihlallerinin araştırılması ve rapor edilmesi,\nğ) Risk analizi ve tehdit değerlendirilmesi,\nh) Kriz yönetimi ve acil durumlara müdahale usulleri,\nı) Kalite kontrol sistemi dâhilinde düzenli ve etkili denetim,\ni) Tatbikat,\nj) Terminoloji, dokümantasyon, kayıt,\nk) Havacılık otoritesi ve havaalanı otoritesi ile iletişim,\nl) İşletme içi iletişim ve sorumluluk paylaşımı,\nm) Ulusal ve uluslararası kural ve uygulamaları takip,\nn) Havaalanı/heliport güvenlik işleyişi,\no) Prosedür,\np) Havacılık güvenliği konusunda koordinasyon."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "Sorumluluk",
+      "body": "MADDE 6 - (1) Havacılık işletmesinin faaliyetlerinin, havacılık güvenliği kurallarına\nuygun olarak yürütülmesi ve geliştirilmesinde, işletme yönetimi birinci derecede sorumludur."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "Güvenlik politikası",
+      "body": "MADDE 7 - (1) Güvenlik politikası, işletme yönetiminin genel vizyon/misyon ve\nhedeflerinde yer almalıdır. Bu amacın gerçekleştirilmesinde önemli rol oynayan işletme içi\ndenetimlerden ve değerlendirmelerden; işletme yönetimi, güvenlik yönetimi, emniyet yönetimi\nve kalite yönetimi birlikte sorumludur."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "Standartlar",
+      "body": "MADDE 8 - (1) İşletmenin güvenlik politikası, yürürlükteki MSHGP ve yetkili otoritenin\n\nyayınladığı mevzuat ile uluslararası sivil havacılık güvenliği standartları ICAO Ek-17 Güvenlik,\nECAC Doc 30 Bölüm 2 Güvenlik, IATA SeMS ve IOSA gerekliliklerini karşılamalı ve\nsürekliliği sağlayacak unsurları içermelidir."
+    },
+    {
+      "ref": "Madde 9",
+      "heading": "Genel müdür veya eşdeğeri",
+      "body": "MADDE 9 - (1) Genel Müdür, sorumlu müdür veya en üst yetkili amir, yetkili otorite\ntarafından tanımlanan standartlar ve MSHGP’nda belirlenen standartlara uygun olarak bütün\nfaaliyetlerin uygulanmasını güvence altına almaktan sorumlu olup bunlar için gereken desteği\nsağlar."
+    },
+    {
+      "ref": "Madde 10",
+      "heading": "Havacılık işletmeleri",
+      "body": "MADDE 10 - (1) Havacılık işletmeleri; güvenlik birimi ve personelinin eğitimine ilave\nolarak, diğer birimleri ve personelini havacılık güvenliği konusunda bilinçlendirir, uygulamalar\ngeliştirir ve toptan güvenlik anlayışının yerleştirilmesi için çalışır."
+    },
+    {
+      "ref": "Madde 11",
+      "heading": "Güvenlikten sorumlu yetkili yönetici",
+      "body": "MADDE 11 - (1) Sivil havacılık işletmeleri ve hava alanlarında özel güvenlik hizmeti\nveren kuruluşlar, genel müdüre bağlı bir GSYY atayarak, bu yönetici liderliğinde bir güvenlik\nyapılanması oluşturur. GSYY işletmenin organizasyon yapısında ve el kitaplarında yer alır."
+    },
+    {
+      "ref": "Madde 12",
+      "heading": "GSYY bulundurma zorunluluğu",
+      "body": "MADDE 12 - (1) Yetkilendirilmiş veya ruhsatlandırılmış havacılık işletmelerinin,\nfaaliyette bulundukları sürece güvenlikten sorumlu yetkili yönetici bulundurmaları gerekir. Bu\nyönetici, yapacağı uygulamalardan işletme yönetimine ve yetkili otoriteye karşı sorumludur."
+    },
+    {
+      "ref": "Madde 13",
+      "heading": "Uygunluk ve onaylama",
+      "body": "MADDE 13 - (1) GSYY’nin uygunluğu, Yetkili Otorite tarafından aşağıdaki belge ve\nbilgiler değerlendirilerek belirlenir, uygun olanlara “Yönetici Personel Onay Belgesi”\ndüzenlenir.\n(2) GSYY onaylanmasında aranacak şartlar ve istenen belgeler şunlardır:\na) Yönetici Personel Onay Formu (Formun güncel haline Genel Müdürlük internet\nsitesinden ulaşılabilir),\nb) Bu Talimatın Ek-1’inde yer alan “Havacılık Güvenliği Eğitim ve Sertifikasyon Talimatı\n(SHT 17.2)’ye uygun eğitimleri aldığını gösterir belgeler,\n\nc) GSYY’nin iş sözleşmesi ve SGK sigortalı hizmet listesi (Ancak GSYY şirket ortağı ve\nherhangi bir SGK kurumuna bağlı değil ise bu belgeler aranmaz),\nç) Sivil havacılık alanında, havacılık güvenliğini içerecek 1 yıllık tecrübe sahibi olduğunu\ngösterir belge,\nd) İletişim bilgilerini de içerecek şekilde hazırlanmış özgeçmiş,\ne) Nüfus cüzdanı örneği,\nf) SHT-17.1 Tüm Havaalanları Giriş Kartı Talimatının 14 üncü maddesindeki şartları\ntaşıdığına ilişkin özgeçmiş araştırması veya geçerli bir havaalanı giriş kartı varsa bu kartın bir\nörneği,\ng) SHGM hizmet tarifesine göre uygun kodla yatırılmış ücret dekontu,\nğ) SHGM tarafından belirlenebilecek diğer bilgi, belge, mülakat ve sınav sonuçları."
+    },
+    {
+      "ref": "Madde 14",
+      "heading": "GSYY’nin değiştirilmesi",
+      "body": "MADDE 14 - (1) Yetkili otorite tarafından yapılan inceleme ve denetlemelerde, güvenlik\nyönetiminde gerekli faydayı belirli bir süreçte sağlayamayan veya uygulamalarda olumsuzluk ya\nda havacılık güvenliğini direkt etkileyen bir kusur tespit edildiğinde, işletmelerin güvenlikten\nsorumlu yetkili yöneticisinin değiştirilmesi ve/veya güvenlik yapılanmasının gözden geçirilmesi,\nyetkili otorite tarafından istenebilir. Güvenlikten sorumlu yetkili yöneticilerin değiştirilmesi\ndurumunda Yönetici Personel Onay Formu 30 gün içinde doldurularak SHGM’den onay talep\nedilir."
+    },
+    {
+      "ref": "Madde 15",
+      "heading": "GSYY’nin yetki ve sorumlulukları",
+      "body": "MADDE 15 - (1) SHGM tarafından onaylanan GSYY, sivil havacılık güvenliği konusunda\nmevzuatta yazılı kuralların işletmede uygulanmasından/uygulattırılmasından yetkili ve\nsorumludur. Ayrıca GSYY aşağıda belirtilen görev ve sorumlulukların yerine getirilmesinden\nyetkili ve sorumludur:\na) Havacılık güvenliği ve işletmenin görev alanındaki ulusal/uluslararası güvenlik\nmevzuatını takip ederek, yeni kuralları ve tavsiyeleri yürürlüğe koymak,\nb) Yürürlükteki kural ve uygulamaların gerçekleştirildiğinden emin olmak için\nprosedürlerin yeterliliğini ve bu prosedürlere uyumu takip etmek,\nc) Güvenlik konusunda, işletmeye ait merkez ve temsilciliklerde sorumlu olmak,\nç) MSHGP’ye uygun olarak işletmenin eğitim ve güvenlik planını hazırlamak, yazılı olarak\nhazırlanan güvenlik planını ilgili yetkili otoriteye onaylatmak,\n\nd) Hava alanı bazında güvenlik planının hazırlanarak hava alanı otoritesine onaylatılmasını\nsağlamak,\ne) İşletme içi hizmetlerin ve işletme için alınan hizmetlerin güvenlik denetimlerinin\nyapılmasını ve düzeltici faaliyetlerin yerine getirilmesini sağlamak,\nf) Raporlama ve kayıt sistemini oluşturmak,\ng) Kalite sistemi dahilinde yapılan iç denetlemelerin koordinasyonunu sağlamak,\nğ) Güvenlik için gerekli kaynakları araştırarak yönetime sunmak,\nh) Yetkili ve yerel otorite ile iletişim noktası olup koordinasyonu sağlamak,\nı) Gerek güvenlik personelinin gerekse diğer personelin güvenlik anlayışını artıracak\neğitim/seminer programları düzenlemek,\ni) Eğitim birimi ile koordineli çalışarak, işletmenin faaliyet alanlarındaki havacılık\ngüvenliği sorumluluğu ve uygulamaları konusunun eğitim programlarında yer almasını\nsağlamak,\nj) Risk ve tehdit analizi yaparak alınacak ilave önlemleri belirlemek, planlamak ve\nuygulamak,\nk) Güvenlik ile ilgili diğer faaliyetlerin kayıtlarının tutulmasını sağlamak,\nl) Sivil savunma veya savaş ve seferberlikle ilgili mevzuatın görev yaptığı işletmeyi de\nkapsaması durumunda, öngörülen faaliyetleri planlamak ve yürütmek."
+    },
+    {
+      "ref": "Madde 16",
+      "heading": "İşletme güvenlik yapısı",
+      "body": "MADDE 16 - (1) Sivil havacılık işletmeleri tarafından etkin bir güvenlik teşkilatı, GSYY\nliderliğinde uygun nitelikte, yeterli sayıda personel ve teçhizat ile tesis edilir. Bu güvenlik\nteşkilatı, işletme faaliyetlerinin uluslararası ve ulusal sivil havacılık güvenliği mevzuatı\nusullerine uygun biçimde yürütülmesini sağlamakla görevlidir."
+    },
+    {
+      "ref": "Madde 17",
+      "heading": "Güvenlik hizmeti satın alınması",
+      "body": "Güvenlik hizmeti satın alınması"
+    },
+    {
+      "ref": "Madde 17(1)",
+      "parent_ref": "Madde 17",
+      "body": "(1) İşletmeler, yetkili otoritenin onayladığı kuruluşlardan aşağıda belirtilen\ngüvenlik hizmetini/hizmetlerini alabilir.\na) Yolcu ile kabin ve uçakaltı bagaj taraması,\nb) Kargo taraması,\nc) Patlayıcı Tespit Sistemi (EDS),\nç) Uçak gözetim denetimi,\nd) Çevre güvenliği/bina güvenliği,\n\ne) Yolcu mülakatı/doküman kontrolü,\nf) Refakat/koruma,\ng) Köpek kullanımı,\nğ) Terminal ile uçak arasında silah ve mermi/fişek taşınması."
+    },
+    {
+      "ref": "Madde 17(2)",
+      "parent_ref": "Madde 17",
+      "body": "(2) Havacılık işletmesinin 7/10/2004 tarih ve 5188 sayılı Kanuna göre güvenlik hizmeti\nsatın alması durumunda işletme, müstakil bir GSYY görevlendirir. Alt yüklenici tarafından\nsağlanan hizmetlerde sorumluluk her zaman işletmede olup GSYY, alınan güvenlik hizmetinin\nuygunluğundan ve koordinasyonunu sağlamaktan sorumludur. Ayrıca, işletme ile alt yüklenici\narasında, güvenlik ile ilgili hizmetleri ve uygulamaları açıkça ifade eden yazılı bir sözleşme\nbulunmalıdır."
+    },
+    {
+      "ref": "Madde 17(3)",
+      "parent_ref": "Madde 17",
+      "body": "(3) Havacılık işletmesi, güvenlik hizmetlerinin bir kısmını veya tamamını 7/10/2004 tarih\nve 5188 sayılı Kanuna göre hizmet veren bir özel güvenlik kuruluşundan alıyorsa, idari, eğitim,\ndenetim ve program ile harekat görevleri bu özel güvenlik hizmeti veren kuruluş tarafından\nyapılabilir. Ancak sorumluluk işletmeninin görevlendirdiği GSYY’ye aittir."
+    },
+    {
+      "ref": "Madde 17(4)",
+      "parent_ref": "Madde 17",
+      "body": "(4) Havacılık işletmesi ile hizmet aldığı özel güvenlik işletmesi aynı kuruluş bünyesinde\nise havacılık işletmesi GSYY olarak, gerek kendi işletmesinden gerekse özel güvenlik\nişletmesinden bir yetkiliyi atayabilir. Ayrıca, aynı işletme bünyesinde bulunan havacılık\nişletmelerinde ana işletmede GSYY bulunması, tüm işletme sorumluluğunun kendisinde olması\nkaydıyla yeterlidir."
+    },
+    {
+      "ref": "Madde 18",
+      "heading": "Güvenlik personeli seçimi",
+      "body": "MADDE 18 - (1) Havacılık işletmesi, kendi güvenlik yapısını kuracaksa veya hizmet satın\nalacaksa, güvenlik personeli seçiminde, işletmenin belirlediği kriterlerin yanında, görevle ilgili\nulusal ve uluslararası standartları göz önünde bulundurarak, yeterlilik testleri ve mülakat gibi\nyöntemlerle personel seçiminin yapılmasını/yaptırılmasını sağlar."
+    },
+    {
+      "ref": "Madde 19",
+      "heading": "Temsilciliği bulunan işletmeler",
+      "body": "MADDE 19 - (1) Temsilciliği, istasyonu veya şubesi bulunan işletmeler, temsilciliklerde\nmerkezdeki GSYY ile yakın koordinasyon içinde bulunan, havacılık güvenliğinden sorumlu\nmüstakil bir yönetici personel görevlendirebilecekleri gibi, SHT-17.2’ye göre en az sivil\nhavacılık güvenliği bilinci eğitimi (Modül 1) ve temel sivil havacılık güvenliği eğitimi (Modül\n2)’yi içeren bir kurs ve opsiyonel olarak işletmenin faaliyet alanıyla ilgili güvenlik eğitimi almış\nen az 1 yıl havacılık sektöründe tecrübesi bulunan personelden birini güvenlikten sorumlu\nyönetici olarak temsilciliklerde görevlendirir."
+    },
+    {
+      "ref": "Madde 20",
+      "heading": "Güvenlik yapılanmasında birimler",
+      "body": "MADDE 20 - (1) İşletmelerin güvenlik yönetimlerinde aşağıdaki görevleri yapacak birim\nveya birimler bulunur. Birimler görevleri aksatmayacak şekilde birleştirilebilir veya bu görevler,\ngörevleri arasında yer alması şartıyla farklı birimlerin sorumluluğuna verilebilir. Bu yapı\norganizasyon şemasında yer alır.\na) Güvenlikten sorumlu yetkili yöneticilik görevi: İşletmenin havacılık güvenliği ile ilgili\nsorumluluğa sahip yöneticisidir.\nb) İdari görevler: Güvenlik yönetimi ile ilgili yapılacak tüm genel yazışmalar ve kayıtların\ntutulması ile idari işlerin yürütülmesidir.\nc) Eğitim görevleri: Temel olarak güvenlik görevlilerinin SHT-17.2 çerçevesinde eğitim\nalınmasının sağlanması ve işletme çalışanlarının güvenlik anlayışının geliştirilmesine yönelik\nprogramlar hazırlanıp uygulanması ile eğitim tarihi, süresi, katılanlar, kayıtlar ve ilgili diğer\nfaaliyetlerin planlanıp yürütülmesidir.\nç) Plan, program ve denetleme görevleri: İşletmenin güvenlik planı ile MSHGP’de\nöngörülen diğer planların hazırlanması ve bu planların güncel tutulmasıdır. Bulunulan bölgede\nveya meydanda işletmenin faaliyetlerine yönelik risk ve tehdit değerlendirmesinin yapılması,\nplanların bu bulgulara göre revize edilmesi ayrıca uygulamaların periyodik olarak denetlenerek\neksikliklerin tespit edip bu eksikliklerin giderilmesi için yeni önlem ve uygulamaların\ngeliştirilmesidir.\nd) Harekât görevleri: Güvenlik faaliyetlerini yeterli sayıda güvenlik personeli istihdam\nedilerek veya hizmet alımı yöntemiyle yürütülmesidir."
+    },
+    {
+      "ref": "Madde 21",
+      "heading": "Havayolu işletmeleri ve genel havacılık işletmeleri",
+      "body": "MADDE 21 - (1) Tarifeli seferle yolcu taşıyan havayolu işletmeleri, yük/kargo taşımacılığı\nyapan havayolu işletmeleri ve tarifesiz seferle yolcu taşıyan havayolu işletmeleri GSYY\nidaresinde bir güvenlik yönetimi kurar. Ayrıca, ihtiyaç duyulması halinde güvenlikten sorumlu\nyetkili yöneticiye bir yardımcı görevlendirilir. Yardımcı tam zamanlı veya yarı zamanlı olabilir.\nGüvenlik yönetimi, bu Talimatın 20 nci maddesinde belirtilen görevleri yerine getirecek\nyapılanmayı kurar. Bu işletmelerde GSYY sorumlu yönetici olarak görev yapar. Bu konuda\ndenetlemeler, operasyon denetimi ve/veya havacılık güvenliği denetimleri çerçevesinde\ngerçekleştirilebilir.\n(2) Hava taksi, genel havacılık, amatör havacılık ve sportif havacılık işletmeleri, müstakil\nveya mevcut idari personelden birini GSYY olarak görevlendiriebilir. GSYY, yeterli sayıda\npersonel ile bu Talimatın 20 nci maddesinde belirtilen görevleri yürütür.\n(3) GSYY’ye yardımcı atanması halinde isteğe bağlı olarak yetkili otoriteye onaylatılır. Bu\ndurumda bu Talimatın 13 üncü maddesinde belirtilen şartlar sağlanmalıdır."
+    },
+    {
+      "ref": "Madde 22",
+      "heading": "Havaalanı ve terminal işletmeleri",
+      "body": "MADDE 22 - (1) Havaalanı işletmeleri, işletme merkezinde GSYY idaresinde bir güvenlik\nyönetimi kurar. Gerek duyulması halinde, GSYY’ye bir yardımcı görevlendirilir. Güvenlik\nyönetimi bu Talimatın 20 nci maddesinde belirtilen görevleri yerine getirir. İşleticiye ait birden\nfazla havaalanı varsa, her havaalanında bir güvenlik yöneticisi görevlendirilir. Bu güvenlik\nyöneticisi, bu Talimatın 20 nci maddesinde belirtilen görevleri yeterli sayıda personel ile yürütür.\n(2) Terminal işleticileri GSYY idaresinde bir güvenlik yönetimi kurar. GSYY, bu\nTalimatın 20 nci maddesinde belirtilen görevleri yeterli sayıda personel ile yürütür."
+    },
+    {
+      "ref": "Madde 23",
+      "heading": "Yer hizmetleri ve ikram kuruluşları",
+      "body": "MADDE 23 - (1) Yer hizmetleri ve ikram kuruluşları, kuruluşların merkezinde GSYY\nidaresinde bir güvenlik yönetimi kurar. Gerek duyulması halinde, güvenlikten sorumlu yetkili\nyöneticiye bir yardımcı görevlendirilir. Güvenlik yönetimi, bu Talimatın 20 nci maddesinde\nbelirtilen görevleri yeterli sayıda personel ile yürütür."
+    },
+    {
+      "ref": "Madde 24",
+      "heading": "Yetkili kargo acenteleri ve antrepolar",
+      "body": "MADDE 24 - (1) Merkez ve en az 3 şubesi olan yetkili kargo acentaları, GSYY idaresinde\nkuruluş merkezinde bir güvenlik yönetimi kurar. Gerekirse güvenlikten sorumlu yetkili\nyöneticiye bir yardımcı görevlendirilir. GSYY bu Talimatın 20 nci maddesinde belirtilen\ngörevleri yeterli sayıda personel ile yürütür.\n(2) Merkez ve en fazla 2 şubesi olan yetkili kargo acenteleri, müstakil olarak veya mevcut\nidari personelden birini GSYY olarak görevlendirir. GSYY, bu Talimatın 20 nci maddesinde\nbelirtilen birimlerin görevini yeterli sayıda personel ile yürütür.\n(3) Havayoluyla taşınacak kargo/kurye/posta/paket/hızlı gönderi gibi materyallerin\ndepolama, geçiş ve elleçleme gibi işlemlerinin yapıldığı işletmelerden, merkez ve birden fazla\nşube/temsilciliği olanlar, GSYY idaresinde işletme merkezinde bir güvenlik yönetimi kurar ve\nşubelerde/temsilciliklerde güvenlikten sorumlu bir yönetici görevlendirir. Sadece bir merkezi\nbulunan ve başka bir şubesi/temsilciliği bulunmayan işletmeler de GSYY atar ve bu Talimatın 20\nnci maddesinde belirtilen birimlerin görevini yeterli sayıda personel ile yürütür."
+    },
+    {
+      "ref": "Madde 25",
+      "heading": "Onaylı bakım kuruluşları",
+      "body": "MADDE 25 - (1) Onaylı teknik bakım kuruluşları ile hangar işletmeleri, müstakil olarak\nveya mevcut idari personelden birini GSYY olarak görevlendirebilir. GSYY, bu Talimatın 20 nci\nmaddesinde belirtilen birimlerin görevlerini yeterli sayıda personel ile yürütür."
+    },
+    {
+      "ref": "Madde 26",
+      "heading": "Yetkili havaalanı tedarikçileri",
+      "body": "MADDE 26 - (1) Yetkili havaalanı tedarikçileri sadece bir havaalanında faaliyet gösteriyor\nise bir GSYY görevlendirilir. GSYY, müstakil veya mevcut personelden biri olabilir ve bu\nTalimatın 20 nci maddesinde belirtilen görevleri yürütür.\n(2) Faaliyette bulunulan birden fazla havaalanı olması durumunda ise merkezde müstakil\nbir GSYY bulundurulur. Diğer havaalanlarında ise bir personel GSYY ile iletişimde olmak ve\nhavacılık güvenliği konularını takip etmek üzere görevlendirilir."
+    },
+    {
+      "ref": "Madde 27",
+      "heading": "Hava trafik yönetimi (ATM) kuruluşları",
+      "body": "MADDE 27 - (1) Hava trafik yönetimi kuruluşları/işletmeleri, müstakil olarak veya\nmevcut idari personelden birini GSYY olarak görevlendirebilir. GSYY, bu Talimatın 20 nci\nmaddesinde belirtilen birimlerin görevini yeterli sayıda personel ile yürütür.\n(2) Faaliyette bulunulan birden fazla havaalanı olması durumunda merkezde müstakil bir\nGSYY bulundurulur. Diğer havaalanlarında ise bir personel GSYY ile iletişimde olmak ve\nhavacılık güvenliği konularını takip etmek üzere görevlendirilir.\n(3) Hava trafik yönetimi kuruluşları/işletmelerinde görevlendirilen GSYY ilave olarak\nMSHGP ve ECAC Doc30 Bölüm II Güvenlikte yer alan siber tehditler konusunu da takip\netmekten ve koordinasyonunu sağlamaktan sorumludur."
+    },
+    {
+      "ref": "Madde 28",
+      "heading": "Özel güvenlik hizmeti veren işletmeler",
+      "body": "MADDE 28 - (1) Havacılık faaliyetlerinde bulunan işletmelere, havacılık güvenliği\nalanında MSHGP standartlarının sağlanması konusunda hizmet veren özel güvenlik işletmeleri,\nmerkezde bir GSYY atar. GSYY, bu Talimatın 20 nci maddesinde belirtilen görevleri, havacılık\nişletmesinin koordinesinde ve sorumluluğunda yeterli sayıda personel ile yürütür.\n(2) 7/10/2004 tarih ve 5188 sayılı Kanun çerçevesinde kendi bünyesinde özel güvenlik\nteşkilatına sahip olan ve havacılık güvenliği alanında faaliyet gösteren işletmeler de bu Talimatta\nyer alan yapılanmayı kurmak ve belirtilen gereklilikleri yerine getirmekle sorumludurlar. Ancak,\ntüm işletme faaliyetlerinin güvenliğinden sorumlu bir başka yapı varsa güvenlik organizasyonu\nkurmasına gerek yoktur."
+    },
+    {
+      "ref": "Madde 29",
+      "heading": "Güvenlik planının hazırlanması ve onayı",
+      "body": "MADDE 29 - (1) Her havacılık işletmesi, işletme güvenlik planını/programını/el kitabını\nhazırlayarak yetkili otoriteye onaylatır; ayrıca faaliyette bulunulan her havaalanı için ayrı bir\ngüvenlik planı hazırlayarak havaalanı otoritesine onaylatır.\n(2) İşletme güvenlik planı/programı/el kitabı aşağıda belirtilen gereklilikleri içermelidir:\n\na) Yıllık denetleme planı,\nb) Denetim prosedürleri,\nc) Raporlama prosedürleri,\nç) Takip ve düzeltici faaliyet prosedürleri,\nd) Kayıt sistemi,\ne) Eğitim planı,\nf) Dokümantasyon,\ng) Organizasyon ve iletişim,\nğ) İşletme faaliyetleri,\nh) Acil durum yönetimi,\nı) MSHGP ve uluslararası standartları içeren uygulamalar."
+    },
+    {
+      "ref": "Madde 30",
+      "heading": "İşletme içi güvenlik denetimi ve denetçiler",
+      "body": "İşletme içi güvenlik denetimi ve denetçiler"
+    },
+    {
+      "ref": "Madde 30(1)",
+      "parent_ref": "Madde 30",
+      "body": "(1) Güvenlik denetimi, prosedürlerin ve kuralların, uygulamada istenen\nstandarda ulaşıp ulaşmadığının doğrulanması için belirli bir olay veya faaliyet veya doküman\nincelenerek denetçiler tarafından gerçekleştirilir. Bir denetim, yayınlanmış prosedürlerde\nbelirtilen yöntemle uygulamadaki yöntemin sistematik ve bağımsız olarak karşılaştırılmasıdır."
+    },
+    {
+      "ref": "Madde 30(2)",
+      "parent_ref": "Madde 30",
+      "body": "(2) İşletme içi denetimler GSYY koordinatörlüğünde gerçekleştirilir ve aşağıda belirtilen\nsüreçleri kapsar:\na) Denetimin içeriğinin duyurulması;\nb) Planlama ve hazırlık,\nc) Kanıtların toplanması ve kaydedilmesi,\nç) Kanıtların analizi ve raporlanması."
+    },
+    {
+      "ref": "Madde 30(3)",
+      "parent_ref": "Madde 30",
+      "body": "(3) Etkili bir denetimde aşağıdaki teknikler uygulanmalıdır:\na) Uygulamaların yerinde gözlemi,\nb) Mülakat,\nc) Doküman ve kayıt incelemesi."
+    },
+    {
+      "ref": "Madde 30(4)",
+      "parent_ref": "Madde 30",
+      "body": "(4) İşletme içi güvenlik denetçileri denetim konusunda eğitimi olan aşağıdaki personel\narasından seçilir:\na) Güvenlik yöneticisi,\nb) Güvenlik personeli,\n\nc) Konusunda uzman personel,\nç) Havacılık güvenliği bilgisine sahip kalite sistemi personeli."
+    },
+    {
+      "ref": "Madde 30(5)",
+      "parent_ref": "Madde 30",
+      "body": "(5) Denetimin unsurları aşağıda belirtilenleri içermelidir:\na) Güvenlik denetim ve incelemelerinin düzenlenmesi ve bilgilendirme yapılması,\nb) Raporda yer alan bulgulara çözüm tavsiye edilmesi,\nc) Eylem planı hazırlanarak, belirlenmiş zaman hedeflerine göre çözüm uygulamalarının\ntakip edilmesi ve yönetime rapor edilmesi,\nç) Güvenlikte sürekliliğin sağlanması."
+    },
+    {
+      "ref": "Madde 30(6)",
+      "parent_ref": "Madde 30",
+      "body": "(6) Denetim planlaması: İşletme yıllık bir denetim programı yapmalıdır. İyi planlanmış bir\ndenetim programı tüm alanların periyodik olarak gözden geçirilmesini kapsamalıdır. Program\nesnek olmalı ve plansız denetimlerin yapılabilmesine izin vermelidir. Ayrıca işletme, denetim\nprogramını belirlerken, yönetim, organizasyon, operasyon ya da teknolojik değişiklikleri ve\nmevzuatta olan değişiklikleri de göz önüne almalıdır. Bir sonraki yılın denetim planı en geç\niçinde bulunulan yılın 31 Aralık tarihine kadar yapılmalı ve yönetim tarafından onaylanmalıdır."
+    },
+    {
+      "ref": "Madde 30(7)",
+      "parent_ref": "Madde 30",
+      "body": "(7) Düzeltici faaliyet: Güvenlik sisteminde, denetimin amacı, öncelikli olarak güvenlik\nsisteminin etkinliğini araştırmak ve sorgulamaktır, bunun yanında, tanımlanan politika,\noperasyon ve eğitim sistemin sürekliliğini sağlayarak uyum içinde olmalarını sağlamaktır. Bu\nnedenle denetim faaliyetlerinin sonucu olarak tespit edilen uygunsuzluklar, GSYY tarafından\nbağlı bulunduğu yöneticiye iletilmelidir. Uygunsuzlukların nedenleri belirlenmeli, gerekli\naraştırmalar yapılmalı ve uygun düzeltici faaliyetler planlanmalıdır."
+    },
+    {
+      "ref": "Madde 30(8)",
+      "parent_ref": "Madde 30",
+      "body": "(8) Kayıtlar: Güvenlik programının sonuçlarını belgeleyen kayıtlar, doğru ve eksiksiz bilgi\nve belge olarak işletme tarafından ve kolayca erişilebilir bir şekilde saklanmalıdır. Aşağıdaki\nkayıtlar gerçekleştikleri tarihten itibaren 3 yıllık bir zaman dilimi süresince muhafaza\nedilmelidir. Aşağıdaki kayıtlar gerektiğinde yetkili otorite denetçileri tarafından da incelenebilir:\na) Denetim programları/raporları,\nb) Bulgulara yapılan işlemler/eylem planları,\nc) Düzeltici faaliyet raporları/takip denetimleri."
+    },
+    {
+      "ref": "Madde 30(9)",
+      "parent_ref": "Madde 30",
+      "body": "(9) Bulgunun giderilmesi için düzeltici faaliyetler kapsamında hedef tarihleri de içeren bir\neylem planı hazırlanır."
+    },
+    {
+      "ref": "Madde 30(10)",
+      "parent_ref": "Madde 30",
+      "body": "(10) Eylem planına uyulduğunu, düzeltici faaliyetlerin uygulandığını ve bunların etkili\nolduğunu görmek için takip denetimleri yapılır."
+    },
+    {
+      "ref": "Madde 30(11)",
+      "parent_ref": "Madde 30",
+      "body": "(11) İç denetimde hazırlanan tüm raporların genel bir özeti hazırlanarak yıllık olarak\nSHGM’ye gönderilir."
+    },
+    {
+      "ref": "Madde 31",
+      "heading": "İletişim",
+      "body": "MADDE 31 - (1) Sivil havacılık işletmeleri tarafından güvenlik yapılanmasının kadrosu,\nbirim veya bölüm başkanlarının tüm iletişim bilgileri yetkili otoriteye bildirilir. Bu bilgilerde\ndeğişiklik olması durumunda değişiklik tarihinden itibaren 15 gün içerisinde güncelleme yapılır."
+    },
+    {
+      "ref": "Madde 32",
+      "heading": "Küçük işletmeler",
+      "body": "MADDE 32 - (1) Havacılık güvenliği sisteminin kurulması ve dokümante edilmesi ile\ngüvenlik yöneticisi görevlendirilmesi gerekliliği tüm işletmeler için geçerlidir. Bu Talimatta yer\nalmayan işletmeler; uluslararası ve ulusal mevzuatta yer alan tüm gereklilikleri ve ayrıca\nhavaalanı otoritesinin belirlediği sorumlulukları yerine getirmek üzere bir güvenlik sistemi\ngeliştirir ve GSYY görevlendirir. Bu yapılanmanın yeterliliği konusundaki değerlendirmeyi\nyetkili otorite yapar."
+    },
+    {
+      "ref": "Madde 33",
+      "heading": "GSYY’nin birden fazla işletmede görev yapması",
+      "body": "MADDE 33 - (1) Onaylanmış GSYY, bu Talimatta yer alan istisnalar dışında birden fazla\nişletmede aynı veya farklı görevlerde bulunamaz."
+    },
+    {
+      "ref": "Madde 34",
+      "heading": "Sorumluluk",
+      "body": "MADDE 34 - (1) Güvenlik hizmetinin kendi bünyesinde ilgili yasalara uygun bir şekilde\noluşturulmuş personelle sağlanması veya mevzuata uygun olarak ruhsatlandırılmış güvenlik\nhizmeti veren şirketlerinden temin edilmesi durumunda; bu Talimatta belirtilen sorumlulukların\nyerine getirilmesinden işletmeci kuruluş sorumludur."
+    },
+    {
+      "ref": "Madde 35",
+      "heading": "İdari ve cezai yaptırımlar",
+      "body": "MADDE 35 - (1) Bu Talimatta belirtilen kurallara uyulmaması halinde;\na) SHGM tarafından yapılan denetlemeler sonucunda uygunsuzluk tespit edilmesi\ndurumunda, bu eksikliklerin giderilmesine yönelik havacılık işletmesi tarafından 15 gün\niçerisinde bir eylem planı hazırlanarak SHGM’ye onaylatılmak üzere gönderilir. Eylem planına\nuygunluk SHGM tarafından denetlenir. Uygunsuzluğun devamı halinde 2920 sayılı Türk Sivil\nHavacılık Kanununun 143 üncü maddesi ve SHY-İPC Yönetmeliği uyarınca cezai işlem\nuygulanır.\nb) Güvenliği ciddi bir şekilde etkileyen uygunsuzluk tespit edildiğinde veya verilen süre\nsonunda uygunsuzluğun devamı halinde hiçbir bildirimde bulunulmadan işleticinin operasyonu\n\nveya uçuşu veya faaliyeti durdurulur.\nc) İşletmelerin yönetiminden sorumlu genel müdür ve/veya GSYY, SHGM tarafından\nkusurlu görülürse yazılı olarak ihtar edilir. Kusurun devamı ve/veya Talimat hükümlerine aykırı\nhususların tekrarı halinde ilgili yöneticilerin yetkileri, tespit edilen kusur derecesine göre belli bir\nsüreliğine askıya alınabilir veya tamamen iptal edilir."
+    },
+    {
+      "ref": "Geçici Madde 1",
+      "heading": "Geçici hükümler",
+      "body": "GEÇİCİ MADDE 1 - (1) 28/12/2010 tarihli SHT-17.3 Talimatında olmayan ancak bu\nTalimatta yer alan onaylı bakım kuruluşları, yetkili havaalanı tedarikçileri, hava trafik yönetim\nkuruluşları ve özel güvenlik hizmeti veren kuruluşlar, bu Talimatın gerekliliklerini yürürlük\ntarihinden itibaren 6 ay içerisinde tamamlar."
+    },
+    {
+      "ref": "Madde 36",
+      "heading": "Yürürlükten kaldırılan mevzuat",
+      "body": "MADDE 36 - (1) Bu Talimatın yürürlüğe girmesi ile birlikte, 28/12/2010 tarihli Havacılık\nİşletmeleri Güvenlik Yönetimi ve Organizasyonu Talimatı yürürlükten kalkar."
+    },
+    {
+      "ref": "Madde 37",
+      "heading": "Yürürlük",
+      "body": "MADDE 37 - (1) Bu Talimat yayımlandığı tarihte yürürlüğe girer."
+    },
+    {
+      "ref": "Madde 38",
+      "heading": "Yürütme",
+      "body": "MADDE 38 - (1) Bu Talimat hükümlerini Sivil Havacılık Genel Müdürü yürütür."
+    }
+  ]
+}

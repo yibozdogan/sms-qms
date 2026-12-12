@@ -38,7 +38,12 @@ Ara temiz metinler (`<kod>.txt`) ham klasörün bir üstüne yazılır.
 | SHT-UYUMLULUK İZLEME | Rev.00 | 48 | 48 | 0 | 5 | 5 |
 | SHY-6A | Konsolide 26.07.2024 | 104 | 104 | 0 | 11 | 11 |
 | SHT-OPS | Değ. 22.09.2026 | 1158 | 1158 | 0 | 116 | 116 |
-| **Toplam** | | **1375** | **1375** | **0** | **140** | **140** |
+| SHT-FTL/HG | Rev.00 (13.04.2018) | 55 | 55 | 0 | 6 | 6 |
+| SHY-CA | RG 05.11.2022 / 32004 | 143 | 143 | 0 | 15 | 15 |
+| SHT-CAM | Rev.09 (11.09.2026) | 236 | 236 | 0 | 24 | 24 |
+| SHY-GÜVENLİK | RG 22.05.2026 | 132 | 132 | 0 | 14 | 14 |
+| SHT-17.3 | 17.12.2014 | 54 | 54 | 0 | 6 | 6 |
+| **Toplam** | | **1995** | **1995** | **0** | **205** | **205** |
 
 İlk turda ajanlar iki gerçek ayrıştırma hatası buldu; ikisi de düzeltilip yeni bir ajanla yeniden doğrulandı:
 - SHY-6A: `EK MADDE 1` ve `GEÇİCİ MADDE 1–4` tanınmamış, Madde 50'nin içine karışmıştı (8 uyumsuz, 5 eksik madde).
@@ -61,3 +66,26 @@ Ara temiz metinler (`<kod>.txt`) ham klasörün bir üstüne yazılır.
 - Kaynak tuhaflığı: ORO.FC.415 gövdesi kaynakta ORO.FC.400 paragrafının tekrarıdır; JSON kaynağı aynen izler.
 - Doğrulama 5 parçalı yapıldı (her parça ayrı bağımsız ajan) ve sonuçlar tek kontrol dosyasında birleştirildi. Üç turda ajanların bulduğu hatalar düzeltildi: sütun sırası (`-layout` ile çözüldü), satıra yapışan filigran, iki satıra taşan başlıklar, gövdeye karışan bölüm başlıkları, sırası bozuk tanımlar (45, 43, 44), tireli kural kodları (SPA.SET-IMC, SPA.PINS-VFR). Son turda 1158/1158 uyumlu.
 - İkinci ajan örneklem kontrolünde, 6 maddenin sonuna bir sonraki "ALT KISIM …" başlığının karıştığını buldu (CAT.POL.A.105, A.255(b), A.355(b), H.110(c), H.225(d), H.325(e)). Ayrıştırıcı düzeltildi, bu maddeler yeniden doğrulandı.
+
+### SHT-CAM
+
+- Kaynak `SHT-CAM Rev.09.pdf` (325 sayfa), `pdftotext -layout` + `regulations/tools/parse_cam.py` / `build_cam.py` (`MEVZUAT_RAW`, `MEVZUAT_OUT`). Çıktı `shgm/sht-cam/rev-09-11-09-2026.json`, 237 madde.
+- Ek numaraları talimatın "Ekler:" listesine göredir: EK-1 Part-M, EK-2 Part-ML, EK-3 Part-MD, EK-4 Part-CAMO, EK-5 Part-CAO, EK-6 Part-ML.UAS / Part-CAO.UAS / Part-AR.UAS.
+- Kapsam (işletmenin kararı): Madde 1–29 ve Geçici Madde 1–2; EK-1 Part-M BÖLÜM A (M.A.201–M.A.905, 24 kural; Part-M'de ALTBÖLÜM A / M.A.1xx yoktur); Part-M ilave gereklilikleri EK-1.1, 1.2, 1.4, 1.5 (kaynakta EK-1.3 yoktur; EK-1.6 boş form şablonu olduğu için aktarılmadı); EK-4 Part-CAMO BÖLÜM A (CAMO.A.105–CAMO.A.325, 21 kural). Aktarılmayanlar: tüm BÖLÜM B'ler (M.B., CAMO.B.), EK-2 Part-ML ve ekleri (EK-2.1–2.5, AMP eki dahil), EK-3 Part-MD, EK-5 Part-CAO, EK-6 İHA kısımları, AMC/GM blokları (AMC1 M.A.501 (a.1), AMC1 CAMO.A.150, AMC6 CAMO.A.305), içindekiler tabloları. Kural kodları içindekiler tablosuyla birebir karşılaştırıldı (45/45).
+- Bölme: Kurallarda bentler "M.A.302 (a) Bakımların organizasyonu" biçiminde alt başlıklıdır. 1.500 karakteri aşan kurallar bu alt başlıklardan bölünür (`M.A.302(a)`; `(ea)`, `(eb)`, `(ba)` gibi bentler de); alt başlığı olmayan uzun kurallar (M.A.301, M.A.304) `a)`, `b)` bentlerinden bölünür. Alt madde gövdesi alt başlık satırıyla başlar. Maddeler `split_fikra` ile fıkralara bölünür (Madde 5 tanımlar dahil: yalnızca fıkra düzeyinde). EK-1.x ekleri bölünmeden tek madde olarak alınır (numaralı paragrafları iç içe ve tekrar eden numaralarla gelir, güvenilir bölünemez).
+- Sayfa üst bilgisi sağ sütundadır ("EK-1 (Part-M) / Bölüm A- Teknik / Gereklilikler" vb.); başlık satırından sonraki ≥70 boşluk girintili satırlar atılır. Alt bilgi yalnızca "SHT-CAM Rev.09"; sayfa numarası yoktur. AMC/GM blokları bir sonraki kural ya da alt başlığa kadar atılır.
+- Kaynak tuhaflıkları: Madde 24 başlığı iki satıra taşar (birleştirildi). PDF'te revizyon tarihi künyesi yoktur (alt bilgide yalnızca "Rev.09"); 11.09.2026 tarihi işletmenin verdiği değerdir, PDF oluşturma tarihi 14.09.2026.
+
+### SHT-FTL/HG ve SHY-CA
+
+- Her ikisi de `build.py` ile `parse.py` kurallarıyla ayrıştırıldı (MADDE N, fıkralara bölme).
+- SHT-FTL/HG: Madde 11'in başlığı kaynakta iki satıra taşar; ilk satır Madde 10'un gövdesinden alınıp başlığa eklenir (`fix_two_line_heading`). Tablo 1 ve 2 pdftotext hücre sırasıyla gelir.
+- SHY-CA: Resmî Gazete metni; tek başına duran sayfa numaraları atıldı. Yürürlük tarihi yayımdan 3 ay sonradır (05.02.2023).
+- İnsan incelemesi sütunu ikinci ajan kontrolünü gösterir (örneklemi insan yerine ikinci ajan kontrol eder).
+
+### SHY-GÜVENLİK ve SHT-17.3
+
+- `build.py` ile ayrıştırıldı. Kaynak PDF'lerde sayfa künyesi yok.
+- SHY-GÜVENLİK: yayım ve yürürlük 22.05.2026 (mevzuat.gov.tr; PDF'te tarih yok). Madde 52'nin başlığı iki satırdır. İlk ajan, fıkralara bölünen bu maddenin üst kaydında başlığın yalnız ikinci satırının kaldığını buldu. `fix_two_line_heading` üst kaydın gövdesini de düzeltecek şekilde güncellendi; Madde 51–52 yeni bir ajanla yeniden kontrol edildi (10/10 uyumlu).
+- SHT-17.3: SHGM mevzuat dizinindeki bağlantı hâlâ 17.12.2014 metnine gidiyor (dizindeki son değişiklik tarihi 15.05.2026, metni yayımlanmamış). İşletme kararıyla bu metin esas alındı (12.12.2026).
+- MSHGP gizli olduğu için kütüphanede yok.

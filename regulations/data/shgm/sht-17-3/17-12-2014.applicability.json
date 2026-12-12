@@ -1,0 +1,280 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-17.3",
+  "revision_label": "17.12.2014",
+  "content_sha256": "b1f5adec058fadbfddc8c8690bf1351a0bbb81031b47c1735b103b3526798a9e",
+  "profile_version": "2.1",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Kapsam: hava taksi dahil havacılık işletmelerini kapsar; uygulanır."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanımlar (GSYY, havacılık işletmeleri vb.); kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "Aeroglobe güvenlik yönetim sistemi/politikası kurar ve GSYY seçer; uygulanır."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "applicable",
+      "note": "Güvenlik kurallarına uyumda işletme yönetimi birinci derecede sorumlu; uygulanır."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "applicable",
+      "note": "Güvenlik politikası işletme vizyon/hedeflerinde yer alır; uygulanır."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "Güvenlik politikası MSHGP ve ICAO Ek-17/ECAC Doc 30'a uygun olmalı (MSHGP sistemde yok)."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "applicable",
+      "note": "Sorumlu müdür güvenlik faaliyetlerinin MSHGP'ye uygunluğunu güvence altına alır."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "applicable",
+      "note": "Havacılık işletmesi personelinin güvenlik bilinçlendirmesi; Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "applicable",
+      "note": "Genel müdüre bağlı GSYY atanır, el kitaplarında yer alır; uygulanır."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "Ruhsatlı işletme GSYY bulundurmak zorunda; AOC başvurusundaki Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "Madde 13",
+      "suggestion": "applicable",
+      "note": "GSYY'nin SHGM onayı ve aranan şartlar; Aeroglobe GSYY ataması için uygulanır."
+    },
+    {
+      "ref": "Madde 14",
+      "suggestion": "applicable",
+      "note": "GSYY değişikliğinde 30 gün içinde SHGM onayı; uygulanır."
+    },
+    {
+      "ref": "Madde 15",
+      "suggestion": "applicable",
+      "note": "Onaylı GSYY'nin görev ve sorumlulukları; Aeroglobe GSYY'sine uygulanır."
+    },
+    {
+      "ref": "Madde 16",
+      "suggestion": "applicable",
+      "note": "GSYY liderliğinde yeterli güvenlik teşkilatı tesis edilir; uygulanır."
+    },
+    {
+      "ref": "Madde 17",
+      "suggestion": "applicable",
+      "note": "Güvenlik hizmeti satın alınması başlığı; dışarıdan hizmet alımında uygulanır."
+    },
+    {
+      "ref": "Madde 17(1)",
+      "suggestion": "applicable",
+      "note": "İşletme tarama, uçak gözetimi vb. güvenlik hizmetlerini onaylı kuruluştan alabilir; uygulanır."
+    },
+    {
+      "ref": "Madde 17(2)",
+      "suggestion": "applicable",
+      "note": "Hizmet alımında sorumluluk işletmede, GSYY koordine eder, yazılı sözleşme gerekir."
+    },
+    {
+      "ref": "Madde 17(3)",
+      "suggestion": "applicable",
+      "note": "Özel güvenlik kuruluşundan hizmet alınsa da sorumluluk işletmenin GSYY'sinde; uygulanır."
+    },
+    {
+      "ref": "Madde 17(4)",
+      "suggestion": "applicable",
+      "note": "Aynı bünyedeki işletmelerde GSYY ataması; teyit gerekli: grup/bünye içi güvenlik şirketi var mı."
+    },
+    {
+      "ref": "Madde 18",
+      "suggestion": "applicable",
+      "note": "Güvenlik yapısı kurulurken/hizmet alınırken personel seçim kriterleri; uygulanır."
+    },
+    {
+      "ref": "Madde 19",
+      "suggestion": "applicable",
+      "note": "Temsilcilik/istasyon güvenlik sorumlusu; teyit gerekli: yurt içi/dışı istasyon açılacak mı."
+    },
+    {
+      "ref": "Madde 20",
+      "suggestion": "applicable",
+      "note": "Güvenlik yapılanmasındaki birim görevleri organizasyon şemasında yer alır; uygulanır."
+    },
+    {
+      "ref": "Madde 21",
+      "suggestion": "applicable",
+      "note": "21(2) hava taksi işletmelerine GSYY görevlendirmesini açıkça düzenler; uygulanır."
+    },
+    {
+      "ref": "Madde 22",
+      "suggestion": "not_applicable",
+      "note": "Havaalanı ve terminal işletmelerinin güvenlik yapısı; başka kuruluş türü."
+    },
+    {
+      "ref": "Madde 23",
+      "suggestion": "not_applicable",
+      "note": "Yer hizmetleri ve ikram kuruluşlarının güvenlik yapısı; başka kuruluş türü."
+    },
+    {
+      "ref": "Madde 24",
+      "suggestion": "not_applicable",
+      "note": "Yetkili kargo acenteleri ve antrepoların güvenlik yapısı; başka kuruluş türü."
+    },
+    {
+      "ref": "Madde 25",
+      "suggestion": "not_applicable",
+      "note": "Onaylı bakım kuruluşları/hangar işletmeleri; Aeroglobe bakımı sözleşmeli, bakım kuruluşu değil."
+    },
+    {
+      "ref": "Madde 26",
+      "suggestion": "not_applicable",
+      "note": "Yetkili havaalanı tedarikçilerinin güvenlik yapısı; başka kuruluş türü."
+    },
+    {
+      "ref": "Madde 27",
+      "suggestion": "not_applicable",
+      "note": "Hava trafik yönetimi kuruluşlarının güvenlik yapısı; başka kuruluş türü."
+    },
+    {
+      "ref": "Madde 28",
+      "suggestion": "not_applicable",
+      "note": "Özel güvenlik hizmeti veren işletmelerin güvenlik yapısı; başka kuruluş türü."
+    },
+    {
+      "ref": "Madde 29",
+      "suggestion": "applicable",
+      "note": "İşletme güvenlik programı (OSP) hazırlanıp otoriteye onaylatılır; uygulanır."
+    },
+    {
+      "ref": "Madde 30",
+      "suggestion": "applicable",
+      "note": "İşletme içi güvenlik denetimi ve denetçiler başlığı; uygulanır."
+    },
+    {
+      "ref": "Madde 30(1)",
+      "suggestion": "applicable",
+      "note": "Güvenlik denetiminin tanımı ve yöntemi; işletme iç denetimine uygulanır."
+    },
+    {
+      "ref": "Madde 30(2)",
+      "suggestion": "applicable",
+      "note": "İç denetimler GSYY koordinatörlüğünde belirtilen süreçlerle yapılır; uygulanır."
+    },
+    {
+      "ref": "Madde 30(3)",
+      "suggestion": "applicable",
+      "note": "Denetimde gözlem, mülakat, doküman incelemesi teknikleri uygulanır; uygulanır."
+    },
+    {
+      "ref": "Madde 30(4)",
+      "suggestion": "applicable",
+      "note": "İç güvenlik denetçilerinin seçimi; uygulanır."
+    },
+    {
+      "ref": "Madde 30(5)",
+      "suggestion": "applicable",
+      "note": "Denetim unsurları (bulgu, eylem planı, takip); uygulanır."
+    },
+    {
+      "ref": "Madde 30(6)",
+      "suggestion": "applicable",
+      "note": "Yıllık güvenlik denetim programı hazırlanır; uygulanır."
+    },
+    {
+      "ref": "Madde 30(7)",
+      "suggestion": "applicable",
+      "note": "Uygunsuzluklar GSYY'ce yönetime iletilir, düzeltici faaliyet yapılır; uygulanır."
+    },
+    {
+      "ref": "Madde 30(8)",
+      "suggestion": "applicable",
+      "note": "Denetim ve düzeltici faaliyet kayıtları 3 yıl saklanır; uygulanır."
+    },
+    {
+      "ref": "Madde 30(9)",
+      "suggestion": "applicable",
+      "note": "Bulgular için hedef tarihli eylem planı hazırlanır; uygulanır."
+    },
+    {
+      "ref": "Madde 30(10)",
+      "suggestion": "applicable",
+      "note": "Düzeltici faaliyet etkinliği takip denetimiyle doğrulanır; uygulanır."
+    },
+    {
+      "ref": "Madde 30(11)",
+      "suggestion": "applicable",
+      "note": "İç denetim raporlarının yıllık özeti SHGM'ye gönderilir; uygulanır."
+    },
+    {
+      "ref": "Madde 31",
+      "suggestion": "applicable",
+      "note": "Güvenlik yapılanması iletişim bilgileri otoriteye bildirilir, 15 günde güncellenir."
+    },
+    {
+      "ref": "Madde 32",
+      "suggestion": "applicable",
+      "note": "Güvenlik sistemi ve GSYY gerekliliği tüm işletmeler, küçük işletmeler dahil; uygulanır."
+    },
+    {
+      "ref": "Madde 33",
+      "suggestion": "applicable",
+      "note": "Onaylı GSYY birden fazla işletmede görev yapamaz; Aeroglobe GSYY atamasına uygulanır."
+    },
+    {
+      "ref": "Madde 34",
+      "suggestion": "applicable",
+      "note": "Hizmet dışarıdan alınsa da Talimat sorumlulukları işletmecide; uygulanır."
+    },
+    {
+      "ref": "Madde 35",
+      "suggestion": "applicable",
+      "note": "Uygunsuzlukta 15 gün içinde eylem planı ve yaptırımlar; işletmeye uygulanır."
+    },
+    {
+      "ref": "Geçici Madde 1",
+      "suggestion": "not_applicable",
+      "note": "2010 talimatından geçiş hükmü; Aeroglobe yeni işletme, geçiş süreci yok."
+    },
+    {
+      "ref": "Madde 36",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 37",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 38",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    }
+  ]
+}

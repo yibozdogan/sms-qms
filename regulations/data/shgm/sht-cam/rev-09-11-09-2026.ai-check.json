@@ -1,0 +1,954 @@
+{
+ "authority_code": "SHGM",
+ "regulation_code": "SHT-CAM",
+ "revision_label": "Rev.09 (11.09.2026)",
+ "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı",
+ "content_sha256": "17bcc341953fcc7e3a106bb2b7e54fba47825ff2058336b6e88dc0c1e504c1df",
+ "missing_refs": [],
+ "results": [
+  {
+   "ref": "Madde 1",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 2",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 3",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 4",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 5",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 5(1)",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 5(2)",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 5(3)",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 6",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 7",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 8",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 9",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 10",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 11",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 12",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 13",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 14",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 15",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 16",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 17",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 18",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 19",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 20",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 21",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 22",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 23",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 24",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 25",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 26",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 27",
+   "result": "match"
+  },
+  {
+   "ref": "Geçici Madde 1",
+   "result": "match"
+  },
+  {
+   "ref": "Geçici Madde 2",
+   "result": "match"
+  },
+  {
+   "ref": "Geçici Madde 2(1)",
+   "result": "match"
+  },
+  {
+   "ref": "Geçici Madde 2(2)",
+   "result": "match"
+  },
+  {
+   "ref": "Geçici Madde 2(3)",
+   "result": "match"
+  },
+  {
+   "ref": "Geçici Madde 2(4)",
+   "result": "match"
+  },
+  {
+   "ref": "Geçici Madde 2(5)",
+   "result": "match"
+  },
+  {
+   "ref": "Geçici Madde 2(6)",
+   "result": "match"
+  },
+  {
+   "ref": "Geçici Madde 2(7)",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 28",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 29",
+   "result": "match"
+  },
+  {
+   "ref": "Ek-1",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.201",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.201(a)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.201(b)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.201(c)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.201(d)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.201(e)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.201(ea)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.201(eb)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.201(f)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.201(g)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.201(h)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.201(i)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.201(j)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.201(k)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.202",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.202(a)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.202(b)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.202(c)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.202(d)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.202(e)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.301",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.301(a)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.301(b)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.301(c)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.301(d)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.301(e)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.301(f)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.301(g)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.301(h)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.301(i)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.302",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.302(a)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.302(b)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.302(c)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.302(d)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.302(e)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.302(f)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.302(g)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.302(h)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.303",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.304",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.304(a)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.304(b)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.304(c)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.304(d)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.304(e)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.304(f)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.304(g)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.304(h)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.304(i)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.304(j)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.304(k)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.305",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.305(a)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.305(b)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.305(c)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.305(d)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.305(e)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.305(f)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.305(g)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.306",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.307",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.401",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.401(a)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.401(b)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.401(c)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.402",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.403",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.501",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.501(a)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.501(b)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.502",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.502(a)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.502(b)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.502(c)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.502(d)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.502(e)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.503",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.504",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.801",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.801(a)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.801(b)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.801(c)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.801(d)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.801(e)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.801(f)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.801(g)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.802",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.803",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.803(a)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.803(b)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.803(c)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.803(d)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.901",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.901(a)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.901(b)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.901(c)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.901(d)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.901(e)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.901(f)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.901(g)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.901(h)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.901(i)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.901(j)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.901(k)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.901(l)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.901(m)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.901(n)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.901(o)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.901(p)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.901(q)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.901(r)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.901(s)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.902",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.902(a)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.902(b)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.902(c)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.903",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.903(a)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.903(b)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.903(c)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.904",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.904(a)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.904(b)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.904(c)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.904(d)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.904(e)",
+   "result": "match"
+  },
+  {
+   "ref": "M.A.905",
+   "result": "match"
+  },
+  {
+   "ref": "Ek-1.1",
+   "result": "match"
+  },
+  {
+   "ref": "Ek-1.2",
+   "result": "match"
+  },
+  {
+   "ref": "Ek-1.4",
+   "result": "match"
+  },
+  {
+   "ref": "Ek-1.5",
+   "result": "match"
+  },
+  {
+   "ref": "Ek-4",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.105",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.115",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.120",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.125",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.125(a)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.125(b)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.125(c)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.125(d)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.125(e)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.125(f)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.130",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.130(a)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.130(b)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.130(c)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.135",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.140",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.150",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.155",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.160",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.200",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.200(a)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.200(b)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.200(c)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.200(d)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.200(e)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.202",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.205",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.215",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.220",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.220(a)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.220(b)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.220(c)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.220(d)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.220(e)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.220(f)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.300",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.300(a)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.300(b)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.300(c)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.305",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.305(a)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.305(b)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.305(ba)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.305(c)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.305(d)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.305(e)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.305(f)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.305(g)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.310",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.310(a)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.310(b)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.310(c)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.310(d)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.315",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.315(a)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.315(b)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.315(c)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.315(d)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.315(e)",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.320",
+   "result": "match"
+  },
+  {
+   "ref": "CAMO.A.325",
+   "result": "match"
+  }
+ ]
+}

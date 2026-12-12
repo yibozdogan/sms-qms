@@ -1,0 +1,680 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "SHY-GÜVENLİK",
+    "title": "Sivil Havacılık Güvenliği Yönetmeliği",
+    "kind": "yonetmelik",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "RG 22.05.2026",
+    "published_on": "2026-05-22",
+    "effective_on": "2026-05-22",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.1_Yönetmelikler/10.1.7_Güvenlik/SHY-GÜVENLİK Sivil Havacılık Güvenliği/SHY-GÜVENLİK.pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Amaç",
+      "body": "MADDE 1- (1) Bu Yönetmeliğin amacı, sivil havacılık alanında kamu düzeni ve güvenliğini\nbozan, yerde veya havada meydana gelebilecek her türlü yasadışı eylemlere karşı şahısların,\nyolcuların, mürettebatın, yer personelinin, havaalanı bina ve tesislerinin, hava araçlarının\nkorunmasına ilişkin ilgili kurum, kuruluş ve kişilerin havacılık güvenliği ile ilgili görev, yetki ve\nsorumluluklarını düzenlemek ve uygulama esaslarını belirlemektir."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Kapsam",
+      "body": "MADDE 2- (1) Bu Yönetmelik, sivil havacılık hizmetlerini yürütmek ve güvenliğini\nsağlamaktan sorumlu tüm kurum ve kuruluşları, gerçek veya tüzel kişileri, yerli/yabancı\nişletmeleri ve sivil havacılığa açık havaalanları ile tesisleri kapsar."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Dayanak",
+      "body": "MADDE 3- (1) Bu Yönetmelik, 14/10/1983 tarihli ve 2920 sayılı Türk Sivil Havacılık\nKanununun 40 ıncı maddesi, 4/4/2013 tarihli ve 6458 sayılı Yabancılar ve Uluslararası Koruma\nKanunu, 5/6/1945 tarihli ve 4749 sayılı Şikago'da 7 Aralık 1944 tarihinde Akit ve İmza Edilmiş Olan\nMilletlerarası Sivil Havacılık Anlaşması ile Sivil Havacılık Geçici Sözleşmesi ve Bunların Eklerinin\nOnanması Hakkında Kanun ile yürürlüğe girmiş olan Şikago Sözleşmesinin 17 numaralı Eki, 1 sayılı\nCumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin 254 üncü, 441 inci ve 474\nüncü maddeleri ile 4 sayılı Bakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar ile Diğer Kurum ve\nKuruluşların Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin 159 uncu, 161 inci, 437 nci ve\n441 inci maddelerine dayanılarak hazırlanmıştır."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Tanımlar ve kısaltmalar",
+      "body": "Tanımlar ve kısaltmalar"
+    },
+    {
+      "ref": "Madde 4(1)",
+      "parent_ref": "Madde 4",
+      "body": "(1) Bu Yönetmelikte geçen;\na) Acil durum: Havaalanında, normal hizmet akışı dışında personel, araç, gereç, malzeme\nkullanımı ve takviyesi ile ilgili kurum ve kuruluşlarla iş birliği ve koordinasyonu gerektiren;\ngüvenlik, kaza veya kurtarma ile ilgili her türlü durumu,\nb) Alternatif güvenlik tedbirleri: Ticari yolcu taşımacılığı faaliyetleri dışındaki belirli sivil\nhavacılık faaliyetlerinin kolaylaştırılması için bu Yönetmelik uyarınca belirlenen temel\nstandartların tamamı veya bir kısmından farklı olarak belirlenen tedbirleri,\nc) Ayrılmış alan: Havaalanlarında güvenlik tahditli alanlardan giriş kontrol önlemleri ile\nayrılmış, sınırları açıkça belirlenmiş ve yalnızca belirli türde havacılık faaliyetleri için alternatif\ngüvenlik tedbirlerin uygulandığı demarke alanları,\nç) A grubu yetkili acente: Kargo ve postanın güvenlik kontrollerini yerine getiren,\ntaramasını gerçekleştiren ve/veya güvenli tedarik zincirinde yer alan entegre depolama ve nakil\nhizmetlerinden sorumlu lojistik sağlayıcıları, havayolu işletmelerini, taşıma işleri organizatörlerini\nve yer hizmetleri kuruluşlarını,\nd) Bilinen gönderici: Kendi hesabına kargo veya postayı üreten, meydana getiren\nve prosedürleri herhangi bir hava aracında taşıma yapmayı sağlayacak şekilde genel güvenlik\nkurallarını ve standartlarını karşılayan ve Genel Müdürlük tarafından yetkilendirilen göndericiyi,\ne) Boşluk: Kişinin eğitim ve istihdamda olmadığı yirmi sekiz günden fazla süreyi,\nf) Doğasına uygun yöntemlerle tarama: Yasaklı maddelerin tespit edilmesi için bagaj, kargo\nve posta, havayolu posta ve malzemesi veya tedariklerin boyutu, şekli, içeriği veya diğer\nözelliklerinin dikkate alınarak en uygun yöntemle yasaklı maddeleri tanımlama ve/veya tespit\netme amaçlı teknik ve diğer usullerin kullanımını,\ng) EADUK: Eğitim, Araştırma ve Denetleme Uzmanları Kurulunu,\nğ) ECAC: Avrupa Sivil Havacılık Konferansını,\n\nh) ECAC Doc. 30 Kısım II: Avrupa Sivil Havacılık Konferansı Havacılık Güvenliği Alanında\nPolitika Beyanını,\nı) Eş güvenlik tedbirleri: Bu Yönetmelik uyarınca belirlenmiş güvenlik tedbirleri ile aynı veya\nbenzer seviyede tespit veya önleme kapasitesine sahip tedbirleri,\ni) Eşliksiz bagaj: Havayolu işletmesi tarafından uçak altında taşınmak üzere kabul edilen ve\nçekin (check-in) işlemini yapan yolcusunun hava aracında olmadığı bagajı,\nj) GEADB: Güvenlik, Eğitim, Araştırma ve Denetleme Birimini,\nk) Genel Müdürlük: Sivil Havacılık Genel Müdürlüğünü,\nl) Gümrüklü saha: Gümrük idaresinin denetim, kontrol, yetki ve sorumluluğunda bulunan\ndış hatlar gelen ve giden yolcu salonları, havaalanlarının, iç hatlar hariç,\ngüvenlik tahditli alanlarının kritik bölümleri, hava tarafı ve ayrılmış alanlar ile bu alanlarda\nbulunan güvenlik tahditli alanları,\nm) Güvenlik kontrolü: Yasaklı maddelerin girişini önleyebilecek usullerin uygulanmasını,\nn) Güvenlik kültürü: Bir organizasyonun günlük işleyişinde var olan ve organizasyon içindeki\ntüm birimlerin ve personelin eylem ve davranışları tarafından yansıtılan güvenlikle ilgili normlar,\ndeğerler, tutumlar ve varsayımlar setini,\no) Güvenlik soruşturması ve arşiv araştırması: 2920 sayılı Kanunun 40 ıncı maddesi\nuyarınca yapılan güvenlik soruşturması ve arşiv araştırmasını,\nö) Güvenlik tahditli alan: Bir havaalanının hava tarafının, erişim kontrolüne ek olarak diğer\ngüvenlik kontrollerinin uygulandığı, öncelikli risk alanları olarak tanımlanan alanlarını,\np) Güvenlik tahditli alanların kritik bölümleri: Altmış kişiden fazla havaalanı giriş kartı sahibi\npersonelin giriş yetkisine sahip olduğu havaalanlarının, taranmış giden yolcuların giriş yapabildiği\nve taranmış giden uçak altı bagajların geçtiği veya bulunduğu bölümlerini,\nr) Havaalanı: Karada ve su üzerinde hava araçlarının kalkması ve inmesi için özel olarak\nhazırlanmış, hava araçlarının bakım ve diğer ihtiyaçlarının karşılanmasına, yolcu ve yük alınmasına\nve verilmesine elverişli tesisleri bulunan yerleri,\ns) Havaalanı güvenlik komisyonu: 25/7/1997 tarihli ve 97/9707 sayılı Bakanlar Kurulu\nkararıyla yürürlüğe konulan Sivil Hava Meydanları, Limanlar ve Sınır Kapılarında Güvenliğin\nSağlanması, Görev ve Hizmetlerin Yürütülmesi Hakkında Yönetmeliğin 19 uncu maddesi uyarınca\noluşturulan Güvenlik Komisyonunu,\nş) Havaalanı mülki idare amiri: İlgili mevzuat uyarınca havaalanında görevlendirilen mülki\nidare amirliği hizmetleri sınıfından kamu görevlisini,\nt) Havaalanı işletmecisi: Havaalanı işletmecisi olan Devlet Hava Meydanları İşletmesi Genel\nMüdürlüğü ve özel havaalanı işletmeciliği yapan kuruluşları,\nu) Hava aracı güvenlik araması: Hava aracının, yolcular ve yolcular dışındaki kişilerin\nerişebilecekleri kabin ve uçağın dış bölümlerinin yasaklı maddeler ve diğer tehlikeli maddelere\nkarşı aranmasını,\nü) Hava tarafı: Havaalanında pistleri, taksi yolları, apron ve bunlara bitişik sahaları, hava\naraçlarının kalkmasını, inmesini ve yer manevralarını yapmasını, hava araçlarının yakıt, bakım ve\ndiğer ihtiyaçlarının karşılanmasını ve yük ile yolcu indirilip bindirilmesini temin edici tesisleri ve\nbelirli durumlarda doğrudan uçuş faaliyeti amacıyla kullanılan bina ve yapıları veya bunların bazı\nkısımlarını ve bu bölümlerin hepsine girişin kontrollü olduğu yerleri,\nv) Havacılık güvenliği: Sivil havacılığın yasadışı eylemlere karşı korunması amacıyla alınan\nönlemler ve kullanılan insan ve malzeme kaynaklarının bir kombinasyonunu,\ny) Havayolu işletmesi: Koltuk kapasitesi yirmi ve üzeri olan uçaklarla yolcu taşımacılığı ile\nsadece yük taşımacılığı yapan ticari hava taşıma işletmelerini,\nz) ICAO: Uluslararası Sivil Havacılık Teşkilatını,\naa) İlave güvenlik tedbirleri: Bu Yönetmelik uyarınca belirlenmiş güvenlik tedbirlerinin\nuygulanmasından sonra ek olarak belirli bir tehdide karşı uygulanan tarama, arama ve diğer\ngüvenlik kontrollerini,\n\nbb) İşletme: Sivil havacılık alanında faaliyet gösteren ticari hava taşımacılığı, genel havacılık,\namatör havacılık, sportif havacılık, havaalanı, terminal, tedarik, yer hizmeti, kargo acenteleri,\nantrepo, onaylı bakım ve özel güvenlik hizmeti kuruluşlarını veya işletmelerini,\ncc) Kara tarafı: Bir havaalanında doğrudan uçuş faaliyetlerine dâhil olmayan terminal\nbinalarını, diğer tüm yapıları, kullanımlı veya boş sahaları içine alan ve avan projede ya\nda master planda gösterilen; hava araçlarının yakıt, bakım ve diğer ihtiyaçlarının karşılanmasını,\nyolcuların ve hizmet alan veya hizmet üreten diğer kullanıcıların sağlık, eğitim, ibadet, alışveriş,\nofis, depo, konaklama, ulaşım, iletişim ve buna benzer tüm ihtiyaçlarını karşılayıcı alanları da\niçerebilecek olan alanlar ve bölgeler ile Ulaştırma ve Altyapı Bakanlığınca uygun görülecek olan\nyüksek katma değerli diğer tesisleri de içerebilen alanlar ve bölgeleri kapsayan, ana giriş\nyolu/yolları kontrol noktasından başlayarak hava tarafı dışında kalan havaalanı bölümünü,\nçç) Kontrol noktası: Kişilerin, bagajların, eşyaların, kargo ve postaların, tedariklerin ve\naraçların güvenlik kontrolünün birlikte veya ayrı ayrı yapıldığı yeri,\ndd) Kontrol noktası amiri: Kontrol noktasında görevlendirilmiş, sivil havacılık güvenliği\nalanında eğitim almış genel kolluk personelini,\nee) MANPADS: Taşınabilir hava savunma sistemlerini,\nff) Merkez Güvenlik Kurulu: Sivil Hava Meydanları, Limanlar ve Sınır Kapılarında Güvenliğin\nSağlanması, Görev ve Hizmetlerin Yürütülmesi Hakkında Yönetmeliğin 18 inci maddesi uyarınca\noluşturulan kurulu,\ngg) MSHGP: Milli Sivil Havacılık Güvenlik Programını,\nğğ) MSHGKKP: Milli Sivil Havacılık Güvenliği Kalite Kontrol Programını,\nhh) Öngörülemeyen şekil: Güvenlik tedbirlerinin, caydırıcı etkisini ve etkinliğini artırmak\namacıyla MSHGP ile tanımlanmış amaçlar doğrultusunda, düzensiz aralıklarla, farklı yerlerde\nve/veya değişen araçlarla uygulanmasını,\nıı) Potansiyel tehlike arz eden yolcular: Kabul edilemeyen yolcular ile sınır dışı edilen veya\nhukuki gözetim altında bulunan tutuklu, hükümlü veya gözaltında bulunan yolcuları,\nii) Tarama: Yasadışı eylemlere müdahalede kullanılabilecek silah, patlayıcı veya diğer\ntehlikeli donanımlar gibi yasaklı maddeleri tanımlama ve/veya tespit etme amaçlı teknik ve diğer\nusullerin uygulanmasını,\njj) Tarayıcı personel: Güvenlik kontrol noktalarında tarayıcı olarak güvenlik hizmeti veren\npersoneli,\nkk) Test faaliyeti: Havacılık güvenliği tedbirlerinin yeterliliğinin yasadışı bir eylem\ngerçekleştirme girişimini gizli veya açık bir şekilde taklit edilerek kontrol edilmesini,\nll) Transfer yolcu: İki farklı uçuş arasında doğrudan bağlantılı olarak seyahat eden yolcuları,\nmm) Transfer uçak altı bagaj: İki farklı uçuş arasında doğrudan bağlantılı olarak taşınan\nuçak altı bagajını,\nnn) Transit yolcu: Bir havaalanından geldikleri aynı uçuş ile ayrılan yolcuları,\noo) Transit uçak altı bagaj: Bir havaalanından geldikleri aynı uçuş ile ayrılan uçak altı\nbagajını,\nöö) Uçuş tedarikleri: Kabin bagajı, yolcular dışındaki kişiler tarafından taşınan nesneler ile\nhavayolu posta ve malzemeleri haricinde yolcu veya mürettebat tarafından uçuş sırasında\nkullanım, tüketim veya satış için hava aracına alınan tüm malzemeleri,\npp) Uçuş tedariklerinin yetkili tedarikçisi: Genel Müdürlük tarafından,\nuyguladığı prosedürler ile genel güvenlik kurallarını ve standartlarını karşılayan, hava aracına\nuçuş tedariklerinin teslimatını gerçekleştirecek kadar yeterli ve uygun bir tedarikçi olarak,\nsertifikalandırılan işletmeleri,\nrr) Ulusal havacılık güvenliği denetim görevlisi: Genel Müdürlük tarafından\nsertifikalandırılmış, havacılık güvenliği tedbirlerinin ulusal ve uluslararası mevzuata\nuyumluluğunun gerçekleştirilmesi için Genel Müdürlük adına, denetleme, test ve araştırma\nfaaliyetlerinde görev yapan yetkili personeli,\nss) Yasadışı eylem: Sivil havacılığın emniyetini tehlikeye düşürmek amacıyla hava aracının\nyasadışı olarak ele geçirilmesini, hizmetteki hava aracına zarar verilmesini, havaalanı veya hava\n\naracı içinde rehine alma durumunu, hava aracına, havaalanına veya havaalanı tesislerine zorla\nizinsiz girilmesini, hava aracına veya havaalanına kötü amaçla silah, tehlikeli cihaz veya madde\nsokulmasını, hava aracının insanları öldürmek, yaralamak, çevre ve binalara zarar vermek\namacıyla silah olarak kullanılmasını, havaalanında veya sivil havacılık tesislerinde uçuşta veya\nyerde olan hava aracı, yolcular, mürettebat/ekip, yer personeli veya şahısların emniyetini\ntehlikeye atmayı ve benzeri nitelikteki eylemleri,\nşş) Yetkili acente: Havayolu taşımacılığı ile iştigal eden bir kuruluş ile iş ilişkisi kuran ve\nkargo veya posta güvenliği ile ilgili Genel Müdürlük tarafından kabul edilen veya istenen güvenlik\nkontrollerini sağlayan bir havayolu işletmesi, yer hizmetleri kuruluşu, taşıma işleri organizatörleri\nveya entegre depolama ve nakil hizmetlerinden sorumlu lojistik sağlayıcısını,\ntt) Yetkisiz erişim: Havacılık güvenliği tedbirlerinin yerine getirilmesi veya sivil havacılık\nfaaliyetleri kapsamında görevli olmayanlar ile görev veya iş tanımının dışındaki alanlara, uçak altı\nbagajına, kargo ve postaya, uçuş tedariklerine veya havaalanı tedariklerine erişim sağlanmasını,\nuu) Yolcular dışındaki kişiler: Yolcu olmayan personel, görevli, denetim görevlisi, stajyer,\ngeçici görevli ve giriş yetkilendirmesi sahibi diğer kişileri,\nüü) Yüksek riskli kargo ve posta: Hakkında sivil havacılığa karşı tehdit oluşturabileceğine\nilişkin belirli bir istihbarat olan veya temel güvenlik önlemlerinin uçakları tehlikeye sokabilecek\nyasaklanmış maddeleri bulmaya elverişli olmayan veya bilinmeyen bir kaynaktan gelen veya\nmüdahale belirtileri gösteren ve şüphe uyandıran anormallikleri bulunan kargoyu/postayı,\nifade eder."
+    },
+    {
+      "ref": "Madde 4(2)",
+      "parent_ref": "Madde 4",
+      "body": "(2) Bu Yönetmelikte belirtilmeyen tanımlar ve kısaltmalar için 2920 sayılı Kanun, 4 sayılı\nCumhurbaşkanlığı Kararnamesi ve diğer sivil havacılık mevzuatı ile ülkemizin üyesi olduğu\nuluslararası sivil havacılık kuruluşları tarafından yayımlanan dokümanlarda belirtilen tanım ve\nkısaltmalar geçerlidir."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "Milli Sivil Havacılık Güvenlik Programı",
+      "body": "Milli Sivil Havacılık Güvenlik Programı"
+    },
+    {
+      "ref": "Madde 5(1)",
+      "parent_ref": "Madde 5",
+      "body": "(1) Sivil havacılık alanında faaliyet gösteren tüm kurum ve kuruluşlar, şahıslar\nve yolcuların uyması gereken güvenlik tedbirleri ile yasaklanan hususlara dair bu Yönetmelik\nuyarınca belirlenen güvenlik tedbirlerinin usul ve esasları MSHGP’de belirlenir. Genel Müdürlük\ntarafından hazırlanan MSHGP taslağı, Merkez Güvenlik Kurulunun uygun görüşü üzerine İçişleri\nBakanlığı ve Ulaştırma ve Altyapı Bakanlığı Bakan Yardımcılarının imzası ile yürürlüğe girer."
+    },
+    {
+      "ref": "Madde 5(2)",
+      "parent_ref": "Madde 5",
+      "body": "(2) Genel Müdürlük, MSHGP’de uluslararası mevzuat ve uygulamalarda meydana gelen\ndeğişikliklerin yapılabilmesi amacı ile gerekli görülen değişiklikler ve acil uygulanması gereken\nhavacılık güvenliği ile ilgili kararları toplantı gerçekleştirilmeksizin Merkez Güvenlik Kurulu\nüyelerinin görüşüne sunulabilir."
+    },
+    {
+      "ref": "Madde 5(3)",
+      "parent_ref": "Madde 5",
+      "body": "(3) Şikago Sözleşmesinin 9 ve 17 numaralı Ekleri ve ECAC Doc. 30 Kısım II’de değişiklik\nolması durumunda, MSHGP’de belirlenen sivil havacılık güvenliği uygulamalarının yeniden\ndeğerlendirilerek güncellenmesi sağlanır."
+    },
+    {
+      "ref": "Madde 5(4)",
+      "parent_ref": "Madde 5",
+      "body": "(4) Bu Yönetmelik ve MSHGP’de belirlenen standartlara ilave tedbirler, uçuş\ngerçekleştirilen ülke sivil havacılık otoritelerinin talep etmesi veya güvenlik risk değerlendirmeleri\nsonucu mevcut tedbirlerin yeterli görülmemesi halinde uygulanabilir. İlave güvenlik tedbirleri,\ntalep eden kurum veya kuruluş ile bu tedbirlerden etkilenecek kurum veya kuruluşların görüşleri\nalınarak havaalanı bazındaki taleplerde mülki idare amirliği ve uluslararası taleplerde Genel\nMüdürlük tarafından yapılacak bir risk değerlendirmesi sonucunda, tehditle ilgili, objektif,\ntarafsız, risk ile orantılı olarak geçici ve makul bir süre için uygulanır. Bu sürenin sonunda ilave\ngüvenlik tedbirlerinin uygulanması yeniden değerlendirilir."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "Sivil Havacılık Genel Müdürlüğü",
+      "body": "Sivil Havacılık Genel Müdürlüğü"
+    },
+    {
+      "ref": "Madde 6(1)",
+      "parent_ref": "Madde 6",
+      "body": "(1) Bu Yönetmelik çerçevesinde MSHGP'nin hazırlanması, yürütülmesi ve\ngeliştirilmesi,\nbu\nYönetmelikte\nbelirlenen\ngörev\nve\nhizmetlerin\nkoordinasyonu, Şikago Sözleşmesinin 9 numaralı Eki güvenlik ile ilgili standartları ve 17 numaralı\n\nEki, ECAC gereklilikleri ve uluslararası uygulamalar ve önlemlerin uygulanması, sürdürülmesi ve\nizlenmesi ile görev ve sorumlulukların dağıtımı bakımından yetkili otorite Genel Müdürlüktür."
+    },
+    {
+      "ref": "Madde 6(2)",
+      "parent_ref": "Madde 6",
+      "body": "(2) Genel Müdürlüğün görev, yetki ve sorumlulukları şunlardır:\na) Şikago Sözleşmesinin 9 numaralı Ekinin güvenlik ile ilgili standartları, 17 numaralı Eki ve\nECAC Doc. 30 Kısım II’deki değişiklikleri takip etmek ve ulusal mevzuatta gerekli güncellemeleri\nyapmak.\nb) MSHGP ile eklerini takip etmek, ulusal ve uluslararası gerekliliklere göre güncellemek.\nc) MSHGP ve havacılık güvenliği uygulamalarına yönelik rehber doküman oluşturmak.\nç) Ülke genelinde standartların sağlanması için havaalanı güvenlik programının genel\nesaslarını belirlemek ve havaalanları tarafından güvenlik programı hazırlanmasını sağlamak.\nd) MSHGP ilgili bölümlerinde yer alan güvenlik uygulamalarının yerine getirilmesi amacıyla\nişletmelerin güvenlik planlarının genel esaslarını belirlemek ve uygun görülen güvenlik planlarını\nonaylamak.\ne) Merkez Güvenlik Kurulunda yer alan diğer kurum ve kuruluşlarla birlikte sivil havacılık\ngüvenliğine yönelik görev ve hizmetleri koordinasyon içinde yürütmek.\nf) MSHGP, Merkez Güvenlik Kurulu tarafından alınan kararlar ve ilgili mevzuat ile verilmiş\ndiğer görevleri yerine getirmek."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "İçişleri Bakanlığı",
+      "body": "MADDE 7- (1) İçişleri Bakanlığının görev, yetki ve sorumlulukları şunlardır:\na) Havacılık güvenliğine yönelik ulusal ve uluslararası risk ve tehditleri takip ederek gerekli\ntedbirleri alarak, ilgili birimlerince Genel Müdürlüğe bildirilmesini sağlamak.\nb) Türkiye’ye giriş yapmak üzere havaalanında sınır kapısına müracaat eden ancak\nTürkiye’ye girişi 6458 sayılı Kanunun 7 nci maddesi kapsamında uygun görülmeyen yabancı\nyolcuları, kabul edilemeyen yolcu kapsamına almak.\nc) Potansiyel tehlike arz eden yolculara ilişkin ilgili mevzuat kapsamındaki işlemlerin\nyapılmasını sağlamak.\nç) Kullandığı sistemler üzerinden yabancı yolcuların ülkemize varışları öncesi risk\ndeğerlendirmelerini yapmak ve gerekli hallerde ülkemize girişlerini engelleyici tedbirler almak.\nd) Sınır dışı edilmek üzere havaalanına getirilen yabancıların sivil havacılık güvenliği\nçerçevesinde ülkemizden çıkış işlemlerini gerçekleştirmek.\ne) Havaalanlarında gerekli eğitimleri almış yeterli sayıda personel bulundurulmasını\nsağlamak ve planlamasını yapmak.\nf) Havaalanlarındaki yasadışı eylemlere müdahale edecek eğitimli ve yeterli sayıda\npersoneli sağlamak.\ng) MSHGP, Merkez Güvenlik Kurulu tarafından alınan kararlar ve ilgili mevzuat ile verilmiş\ndiğer görevleri yerine getirmek."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "Ticaret Bakanlığı",
+      "body": "MADDE 8- (1) Ticaret Bakanlığının görev, yetki ve sorumlulukları şunlardır:\na) Havaalanı sorumluluk dağılımı protokolü çerçevesinde havaalanı gümrüklü sahalarının\ngüvenliğini sağlamak, giriş kontrol tedbirlerini uygulamak, yetkisiz kişi ve araç geçişini\nengellemek, eşyanın takip, kontrol ve muhafazasını sağlamak.\nb) Kargo ve posta ile uçak altı bagajların havacılık güvenliği kapsamında yasaklı maddelerin\ntespiti amacıyla elle aranması, patlayıcı iz tespit cihazı ile taranması dâhil olmak üzere açılması\ngereken durumlarda bunlara refakat etmek.\nc) MSHGP, Merkez Güvenlik Kurulu tarafından alınan kararlar ve ilgili mevzuat ile verilmiş\ndiğer görevleri yerine getirmek."
+    },
+    {
+      "ref": "Madde 9",
+      "heading": "Devlet Hava Meydanları İşletmesi Genel Müdürlüğü",
+      "body": "MADDE 9- (1) Devlet Hava Meydanları İşletmesi Genel Müdürlüğünün görev, yetki ve\nsorumlulukları şunlardır:\na) Havaalanlarının işletilmesi ile Türk Hava Sahasındaki hava trafiğinin düzenlenmesi ve\nkontrolünü sağlamak.\n\nb) Yükümlülüğünde olan ve ilgili mevzuat ile verilmiş güvenlik kontrolü ve taraması\ntedbirlerinin yerine getirilmesini sağlamak.\nc) MSHGP, Merkez Güvenlik Kurulu tarafından alınan kararlar ve ilgili mevzuat ile verilmiş\ndiğer görevleri yerine getirmek."
+    },
+    {
+      "ref": "Madde 10",
+      "heading": "Diğer kurum ve kuruluşlar",
+      "body": "MADDE 10- (1) Havaalanı işletmeleri, terminal işletmeleri, havayolu işletmeleri, özel\ngüvenlik işletmeleri ve diğer kurum ve kuruluşlar işletme sözleşmeleri ve havaalanı güvenliği\nsorumluluk dağılım protokolü çerçevesinde sorumluluklarını yerine getirir.\n(2) Diğer kurum ve kuruluşlar; MSHGP, Merkez Güvenlik Kurulu tarafından alınan kararlar\nve ilgili mevzuat ile verilmiş diğer görevleri yerine getirir."
+    },
+    {
+      "ref": "Madde 11",
+      "heading": "Merkez Güvenlik Kurulu",
+      "body": "MADDE 11- (1) Sivil havacılık güvenliği ile ilgili ulusal politikaların belirlenmesi, kurumlar\narasında koordinasyonun sağlanması, ülke genelindeki sivil havaalanlarındaki güvenlik\npolitikalarının ve alınması gereken tedbirlerin belirlenmesi ile ulusal ve uluslararası güvenlik\npolitika ve programlarının görüşülmesi, oluşturulması ve havaalanı mülki idare amirliklerince\nintikal ettirilen sorunların değerlendirilerek çözüme kavuşturulmasından Merkez Güvenlik Kurulu\nsorumludur.\n(2) Merkez Güvenlik Kurulu; Sivil Hava Meydanları, Limanlar ve Sınır Kapılarında Güvenliğin\nSağlanması, Görev ve Hizmetlerin Yürütülmesi Hakkında Yönetmelik, MSHGP ve ilgili mevzuat ile\nverilmiş diğer görevleri yerine getirir."
+    },
+    {
+      "ref": "Madde 12",
+      "heading": "Eğitim, Araştırma ve Denetleme Uzmanları Kurulu",
+      "body": "MADDE 12- (1) Genel Müdürlük koordinasyonunda, sivil havacılık güvenliği sorunlarıyla\nilgili olarak çözüm yolları geliştirmek, araştırmalarda bulunmak, uzmanlık alanlarını içeren\nkonularda Genel Müdürlüğe yardımcı olmak ve kurumlar arası koordinasyonun sağlanması\namacıyla uzman düzeyinde personelden oluşan EADUK kurulur.\n(2) EADUK sekretarya hizmetleri Genel Müdürlük tarafından yürütülür.\n(3) EADUK üyeleri, görev, yetki ve sorumlulukları ile çalışma usul ve esasları MSHGP ile\nbelirlenir.\n(4) EADUK; Merkez Güvenlik Kurulu, MSHGP ve ilgili mevzuat ile verilmiş diğer görevleri\nyerine getirir."
+    },
+    {
+      "ref": "Madde 13",
+      "heading": "Havaalanı mülki idare amiri",
+      "body": "MADDE 13- (1) Havaalanlarında ulusal ve uluslararası mevzuata göre kamu düzeni ve\ngüvenliğinin sağlanması, havacılık güvenliğine yönelik kurum ve kuruluşlar arasındaki iş birliği ve\nkoordinasyonun tesis edilmesi, kurum ve kuruluşların havacılık güvenliğine yönelik çalışmalarının\ndenetlenmesi, denetim sonuçlarının takibi ve icrası ile havaalanı güvenlik programının\noluşturulması ve icrası havaalanı mülki idare amiri tarafından yerine getirilir.\n(2) Havaalanı mülki idare amiri havacılık güvenliği tedbirlerinin görev alanında bulunan tüm\nalan, bina ve tesislerde ilgili mevzuat ile belirlenen standartlara uygun bir şekilde yerine\ngetirilmesinin sağlanmasından ve havacılık güvenliği tedbirlerinin yerine getirilmesinde ve\nsorumlu kurum, kuruluş ve işletmelerin koordinasyonunda görevli, yetkili ve sorumludur.\n(3) Havaalanı mülki idare amiri; Merkez Güvenlik Kurulu, MSHGP ve ilgili mevzuat ile\nverilmiş diğer görevleri yerine getirir."
+    },
+    {
+      "ref": "Madde 14",
+      "heading": "Havaalanı güvenlik komisyonu",
+      "body": "MADDE 14- (1) Havaalanlarında ilgili mevzuatın ve havaalanı güvenlik programının\nuygulanması, havaalanında bulunan işletmeler ile diğer paydaşlar arasındaki koordinasyonun\nsağlanması amacıyla havaalanı mülki idare amirinin başkanlığında oluşturulan havaalanı güvenlik\nkomisyonunun kararları ulusal ve uluslararası mevzuata uygunluk değerlendirmesi yapılmak\nüzere Genel Müdürlüğe sunulur.\n(2) Havaalanı güvenlik komisyonunun sekretarya görevi il göç idaresi müdürlüğü tarafından\nyürütülür.\n\n(3) Havaalanı güvenlik komisyonunun üyeleri, görev, yetki ve sorumlulukları ile çalışma usul\nve esasları Sivil Hava Meydanları, Limanlar ve Sınır Kapılarında Güvenliğin Sağlanması, Görev ve\nHizmetlerin Yürütülmesi Hakkında Yönetmelik hükümlerine göre MSHGP ile belirlenir.\n(4) Havaalanı güvenlik komisyonu üyeleri görevleri ile ilgili olarak yaptıkları işlerden\nhavaalanı mülki idare amirine karşı sorumludur."
+    },
+    {
+      "ref": "Madde 15",
+      "heading": "Havaalanı güvenlik, eğitim, araştırma ve denetleme birimi",
+      "body": "MADDE 15- (1) Havaalanlarında, alınan güvenlik önlemlerini test etmek, denetlemek,\naraştırmak ve geliştirmek için raporlar hazırlamak üzere havaalanı güvenlik, eğitim, araştırma ve\ndenetleme birimi oluşturulur.\n(2) GEADB personeli, görev, yetki ve sorumlulukları ile çalışma usul ve esasları Sivil Hava\nMeydanları, Limanlar ve Sınır Kapılarında Güvenliğin Sağlanması, Görev ve Hizmetlerin\nYürütülmesi Hakkında Yönetmelik hükümlerine göre MSHGP ile belirlenir.\n(3) GEADB iş ve işlemleri il göç idaresi müdürlüğü tarafından yürütülür.\n(4) GEADB personeli görevleri ile ilgili olarak yaptıkları işlerden havaalanı mülki idare\namirine karşı sorumludur."
+    },
+    {
+      "ref": "Madde 16",
+      "heading": "Kontrol noktası amiri",
+      "body": "MADDE 16- (1) Kontrol noktası amiri;\na) Güvenlik tahditli alanlara, yetkisiz kişiler ile sivil havacılık güvenliğini tehdit eden her\ntürlü tehlikeli ve yasaklı maddelerin girişinin engellenmesini sağlamakla,\nb) Kontrol noktasında 10/6/2004 tarihli ve 5188 sayılı Özel Güvenlik Hizmetlerine Dair\nKanun kapsamında istihdam edilen personelin, yalnızca sivil havacılık güvenliği alanında yapmış\nolduğu görevlerini ilgili mevzuat çerçevesinde denetlemek ve gözetlemekle,\nc) Denetim ve gözetim sonucunda tespit edilen ilgili mevzuata aykırı hususların\nraporlamasını ve gereği için ilgili birimlere bildirmesini sağlamakla,\ngörevlidir."
+    },
+    {
+      "ref": "Madde 17",
+      "heading": "Genel sorumluluk ve yasaklı maddeler",
+      "body": "MADDE 17- (1) Bu Yönetmelik ve ilgili diğer mevzuat ile belirlenen havacılık güvenliği\ntedbirlerinin uygulanmasından, tedbirin uygulandığı havaalanı, tesis, terminal, antrepo, hava\naracı, güvenlik kontrol noktası veya tarama sisteminin işletilmesinden sorumlu kurum, kuruluşlar\nile yerli veya yabancı işletmeler bu Yönetmelikte belirtilen kurum, kuruluş ve işletmeler ile\nmüşterek olarak sorumludur.\n(2) Taşınması, bulundurulması veya kullanılması yasaklı olan maddeler MSHGP ile\nbelirlenir."
+    },
+    {
+      "ref": "Madde 18",
+      "heading": "Havacılık güvenliği maliyetlerinin karşılanması",
+      "body": "MADDE 18- (1) Bu Yönetmelik ve ilgili diğer mevzuat ile belirlenen havacılık güvenliği\nuygulamalarının maliyetlerinin karşılanması, havacılık güvenliği kapsamında kullanılan güvenlik\ncihazlarının ve malzemelerinin temin ve idamesi ile gerekli ilave güvenlik yatırımlarının yapılması\nsorumluluğu Genel Müdürlük tarafından ruhsat, sertifika ya da yetki verilen işletmelere aittir.\n(2) Bu Yönetmelik, ilgili mevzuat ile belirlenen veya üyesi olunan uluslararası kuruluşların\ngerekli kıldığı standartların dışında işletmeler tarafından belirli bir uçuş veya uçuşlar için havacılık\ngüvenliği konusunda ilave güvenlik tedbirlerinin alınmasının istenmesi durumunda, maliyetler\ntalep eden işletme tarafından karşılanır."
+    },
+    {
+      "ref": "Madde 19",
+      "heading": "Havaalanı planlama gereklilikleri",
+      "body": "MADDE 19- (1) Yeni havaalanı tesisleri tasarlanırken veya inşa edilirken veya mevcut\nhavaalanı tesislerinde değişiklikler yapılırken, bu Yönetmelikte belirtilen gereklilikler ve MSHGP\nile belirlenen yapısal güvenlik unsurları esas alınır. Genel Müdürlük; güvenlik ve emniyet unsurları\nile uluslararası uçuşlara açık havaalanlarına yönelik unsurların; tasarım, inşaat ve tadilatlarda göz\nönünde bulundurulmasını sağlar.\n(2) Havaalanlarında aşağıdaki alanlar oluşturulur:\n\na) Kara tarafı,\nb) Hava tarafı,\nc) Güvenlik tahditli alan,\nç) Güvenlik tahditli alanların kritik bölümleri.\n(3) Havaalanı mülki idare amiri tarafından ikinci fıkrada belirtilen alanların açık ve kesin\nolarak belirlenmesi ile güvenlik tahditli alanların belirlenmesinde risk değerlendirmesi yapılması\nsağlanır.\n(4) İkinci fıkrada belirtilen alanlarda ve sınırlarda uygulanacak güvenlik tedbirleri MSHGP\nile belirlenir."
+    },
+    {
+      "ref": "Madde 20",
+      "heading": "Giriş kontrol",
+      "body": "Giriş kontrol"
+    },
+    {
+      "ref": "Madde 20(1)",
+      "parent_ref": "Madde 20",
+      "body": "(1) Havaalanlarında, hava tarafı, güvenlik tahditli alanlar ve güvenlik tahditli\nalanların kritik bölümlerine giriş kısıtlı tutulur. Kişilere ve araçlara sadece gerekli güvenlik\nkoşullarını sağlamaları durumunda hava tarafı ve güvenlik tahditli alanlara giriş izni verilir.\nHavaalanlarında hava tarafı ve güvenlik tahditli alanlara yetkisiz erişimi önlemek amacıyla kişiler\nve araçlar için havaalanı işletmesi tarafından giriş kontrol sistemleri oluşturulur. Havaalanı\nişletmesi tarafından kişilerin ve araçların hava tarafı ve güvenlik tahditli alanlara girişine yalnızca\nhavacılık ve bağlı faaliyetler kapsamında geçerli bir nedene ve uygun yetkilendirmeye sahip\nolmaları halinde izin verilir."
+    },
+    {
+      "ref": "Madde 20(2)",
+      "parent_ref": "Madde 20",
+      "body": "(2) Havaalanı giriş kartı ve araç giriş yetkileri her havaalanında havaalanı giriş kartları\nyönergesinde düzenlenir."
+    },
+    {
+      "ref": "Madde 20(3)",
+      "parent_ref": "Madde 20",
+      "body": "(3) Kişilerin ve araçların hava tarafı ve güvenlik tahditli alanlara girişine izin verilmeden\nönce kişiler veya araçların yetkilendirmelerinin geçerliliği giriş kontrol noktalarında kontrol edilir."
+    },
+    {
+      "ref": "Madde 20(4)",
+      "parent_ref": "Madde 20",
+      "body": "(4) Yolcular dışındaki kişilere ve araçlara, güvenlik tahditli alanlara refakat olmadan giriş\nizni sadece kişinin veya aracın havacılık faaliyetlerinin bu alanlarda yürütülmesinde görevi olması\nve kişilerin güvenlik soruşturması ve arşiv araştırmasının olumlu sonuçlanmış olması halinde\nverilir."
+    },
+    {
+      "ref": "Madde 20(5)",
+      "parent_ref": "Madde 20",
+      "body": "(5) Güvenlik tahditli alanlara erişim sağlayan yolcu dışındaki kişilerin bağlı oldukları kurum\nveya kuruluşlar tarafından istihdam ve eğitim kayıtları ile varsa boşluklar kontrol edilir. Boşluklara\ndair açıklama kayıt altına alınarak giriş yetkisi talebi ile birlikte havaalanı mülki idare amirliğine\nsunulur."
+    },
+    {
+      "ref": "Madde 20(6)",
+      "parent_ref": "Madde 20",
+      "body": "(6) Güvenlik soruşturması ve arşiv araştırması sonucu olumsuz olan bir kişiye giriş izni\nverilmez, verildiyse hemen geri alınır ve iptal edilir."
+    },
+    {
+      "ref": "Madde 20(7)",
+      "parent_ref": "Madde 20",
+      "body": "(7) Havaalanı işletmesi tarafından, yetkisiz erişimin önlenmesi amacıyla\ngüvenlik tahditli alanlarda hava aracından ve hava aracına doğru hareket eden kişilerin ve\naraçların hareketlerinin gözetim ve denetim altında tutulması sağlanır."
+    },
+    {
+      "ref": "Madde 20(8)",
+      "parent_ref": "Madde 20",
+      "body": "(8) Havaalanı mülki idare amirliği tarafından, havaalanının güvenlik tahditli bölümleri\nharicindeki alanlardaki ve tesislerdeki kişiler ve araçlar için gerektiğinde güvenliğin sağlanması\namacıyla giriş yetkilendirilmesi yapılır."
+    },
+    {
+      "ref": "Madde 20(9)",
+      "parent_ref": "Madde 20",
+      "body": "(9) Giriş yetkilendirmesi uygulamasına ilişkin hususlar havaalanı giriş kartları yönergesinde\nbelirlenir."
+    },
+    {
+      "ref": "Madde 21",
+      "heading": "Kara tarafı güvenliği",
+      "body": "MADDE 21- (1) Havaalanlarında risk ve tehdit değerlendirmesine uygun olarak muhtemel\nyasadışı eylem tehditlerinin bertaraf edilmesi ve önlenmesi amacıyla kara tarafı alanları için\ngüvenlik tedbirleri alınır.\n(2) Kara tarafı güvenliği tedbirleri MSHGP ile belirlenen çerçevede havaalanı mülki idare\namiri tarafından belirlenir.\n(3) Kara tarafı güvenliği tedbirlerinin uygulanması için kurum ve kuruluşlar arasındaki\nkoordinasyon ulusal düzeyde Merkez Güvenlik Kurulu, havaalanı düzeyinde ise havaalanı güvenlik\nkomisyonu aracılığı ile sağlanır."
+    },
+    {
+      "ref": "Madde 22",
+      "heading": "Yolcu dışındaki kişiler ve taşıdıkları eşyaların taranması",
+      "body": "MADDE 22- (1) Havaalanı işletmesi tarafından, havacılık güvenliğinin ihlal edilmemesiyle\nsınırlı olmak üzere, teknik cihazlar ile yapılan kontrol ve aramada patlayıcıların ve patlayıcı\n\ncihazların varlığının tespit edilemeyeceği durumlarda, ilk teknik cihaza ilave olarak diğer teknik\ncihazlar ve el ile arama yöntemi dâhil patlayıcıların ve patlayıcı cihazların varlığını tespit\nedebilecek yöntemler, düzensiz aralıklarla ve öngörülemeyen şekilde uygulanır.\n(2) Patlayıcıların ve patlayıcı cihazların tespitine imkân veren teknik cihazlar ve el ile arama\ndâhil diğer yöntemlerin, düzensiz aralıklarla ve öngörülemeyen şekilde uygulanması için\nkullanılabilecek usuller MSHGP ile belirlenir.\n(3) Havaalanlarında risk değerlendirmesi sonucuna göre belirlenen yolcu dışındaki kişiler\niçin havaalanı mülki idare amiri tarafından teklif edilen taramadan muafiyetler veya özel tarama\nusulleri belirlenip belirlenmeyeceğine ilişkin karar Genel Müdürlüğün uygun görüşü üzerine il\nvalisi tarafından verilir."
+    },
+    {
+      "ref": "Madde 23",
+      "heading": "Araçların aranması",
+      "body": "MADDE 23- (1) Havaalanı işletmesi tarafından güvenlik tahditli alanlara giren araçlar,\niçindeki kişiler, eşyaları ile birlikte taramaya ve uygun güvenlik kontrollerine tabi tutulurlar.\n(2) Havaalanlarında güvenlik tahditli alanlara giren araçlar için risk değerlendirmesi\nsonucuna göre havaalanı mülki idare amiri tarafından teklif edilen arama, tarama ve güvenlik\nkontrollerinden muafiyetler veya özel arama usulleri belirlenip belirlenmeyeceğine ilişkin karar\nGenel Müdürlüğün uygun görüşü üzerine il valisi tarafından verilir."
+    },
+    {
+      "ref": "Madde 24",
+      "heading": "Gözetim, devriye ve diğer fiziksel kontroller",
+      "body": "MADDE 24- (1) Havaalanı sınırlarında gözetim, devriye ve diğer fiziksel kontroller\nuygulanır.\n(2) Gözetim, devriye ve diğer fiziksel kontrollerin amaçları şunlardır:\na) Havaalanlarında ve kamu erişiminin bulunduğu bitişik alanlarda, kişilerin yasadışı bir\neylemi gerçekleştirebileceğine dair şüpheli davranışları analiz etmek.\nb) Bir yasadışı eylemi gerçekleştirmek için kullanılabilecek güvenlik zafiyetlerini tespit\netmek.\nc) Kişilerin bu gibi eylemleri gerçekleştirmesini engellemek.\nç) Mümkün olması halinde kişileri teşebbüsten alıkoymak.\n(3) Havaalanı mülki idare amiri, gözetim, devriye ve diğer fiziksel kontrollerin\nuygulanmasından sorumludur. Havaalanı mülki idare amiri tarafından havaalanında faaliyet\nyürüten kurum, kuruluşlar veya işletmelerin sorumluluk sahalarının sınırları belirlenir."
+    },
+    {
+      "ref": "Madde 25",
+      "heading": "Havaalanında özel ayrılmış alanlar",
+      "body": "MADDE 25- (1) Havaalanı mülki idare amirliği tarafından havaalanlarında alternatif\ntedbirleri uygulayabilmek üzere diğer alanlardan ayrılmış demarke alanlar oluşturulup\noluşturulmayacağına karar verilir. Bu alanlar güvenlik tedbirlerinin tümüyle geçerli olduğu\ngüvenlik tahditli alanlardan net bir şekilde ayrılır ve bir hava aracına, yolcularına, bagajlarına,\nkargo ve postalarına uygulanan mevcut güvenlik standartlarının korumasını sağlamak amacıyla\nbu alanlara geçişler önlenir. Havaalanlarında alternatif tedbirlerin belirlenen standartlara uygun\nbir şekilde uygulanmasının sağlanmasından havaalanı işletmesi sorumludur.\n(2) Havaalanlarında alternatif tedbirleri uygulayabilmek üzere diğer alanlardan\nayrılmış demarke alanların oluşturulabilmesine dair usuller MSHGP ile belirlenir."
+    },
+    {
+      "ref": "Madde 26",
+      "heading": "Hava aracı güvenlik kontrolü ve araması",
+      "body": "MADDE 26- (1) Hava aracı, her kalkış öncesinde herhangi bir yasaklı maddenin\nbulunmadığından emin olmak amacıyla, hava aracı güvenlik kontrolüne veya hava aracı güvenlik\naramasına tabi tutulur. Hava aracı güvenlik kontrolü veya hava aracı güvenlik aramasının\nstandartlara uygun bir şekilde yapılmasının sağlanmasından havayolu işletmesi sorumludur.\n(2) Hava aracı güvenlik kontrolü veya hava aracı güvenlik araması yapılmasına dair usuller\nMSHGP ile belirlenir."
+    },
+    {
+      "ref": "Madde 27",
+      "heading": "Hava aracının korunması",
+      "body": "MADDE 27- (1) Her hava aracı yasadışı eylem ve yetkisiz erişime karşı korunur. Hava\naracının standartlara uygun bir şekilde korunmasının sağlanmasından havayolu işletmesi\nsorumludur.\n\n(2) Hava aracının yasadışı eylemlere ve yetkisiz erişime karşı korunması için park ettiği veya\nbulunduğu alanın güvenlik durumuna uygun tedbirler ilgili güvenlik birimince alınır.\n(3) Havayolu işletmeleri uçuş esnasında yetkisiz kişilerin kokpite girmesini önlemek\namacıyla uygun tedbirleri alırlar."
+    },
+    {
+      "ref": "Madde 28",
+      "heading": "Taşınabilir hava savunma sistemleri",
+      "body": "MADDE 28- (1) Havaalanı mülki idare amirliği tarafından havaalanlarında veya yakın\nçevresinde hava araçlarına veya havaalanı tesislerine karşı MANPADS ve benzer diğer silahlarla\ngerçekleştirilebilecek muhtemel saldırıların önlenmesi için uygun tedbirler alınması sağlanır.\n(2) Genel Müdürlük ve havaalanı mülki idare amiri, uygun tedbirleri risk ve tehdit\ndeğerlendirmesi sonucuna göre belirler. Bu tedbirlerin uygulanmasından sorumlu kurum ve/veya\nkuruluşlar Genel Müdürlük, havaalanı işletmecisi ve havaalanı mülki idare amiri tarafından risk ve\ntehdit değerlendirmesi sonucuna göre belirlenir."
+    },
+    {
+      "ref": "Madde 29",
+      "heading": "Yolcular ve kabin bagajları ile beraberlerindeki eşyaların taranması",
+      "body": "Yolcular ve kabin bagajları ile beraberlerindeki eşyaların taranması"
+    },
+    {
+      "ref": "Madde 29(1)",
+      "parent_ref": "Madde 29",
+      "body": "(1) Yolcular ve kabin bagajları ile beraberlerindeki eşyaların standartlara uygun\nbir şekilde taranmasının sağlanmasından havaalanı işletmesi sorumludur."
+    },
+    {
+      "ref": "Madde 29(2)",
+      "parent_ref": "Madde 29",
+      "body": "(2) Tüm giden, transfer ve transit yolcular ve bunların kabin bagajları ile beraberlerindeki\neşyaları, yasaklı maddelerin güvenlik tahditli alanlara ve hava aracına sokulmasını önlemek\namacıyla teknik cihazlar ve gerektiğinde el ile kontrol edilir ve aranır."
+    },
+    {
+      "ref": "Madde 29(3)",
+      "parent_ref": "Madde 29",
+      "body": "(3) Havacılık güvenliğinin ihlal edilmemesiyle sınırlı olmak üzere, teknik cihazlar ile yapılan\nkontrol ve aramada patlayıcıların ve patlayıcı cihazların varlığının tespit edilemeyeceği\ndurumlarda, ilk teknik cihaza ilave olarak diğer teknik cihazlar ve el ile arama yöntemi dâhil\npatlayıcıların ve patlayıcı cihazların varlığını tespit edebilecek yöntemler, düzensiz aralıklarla ve\nöngörülemeyen şekilde uygulanır."
+    },
+    {
+      "ref": "Madde 29(4)",
+      "parent_ref": "Madde 29",
+      "body": "(4) Patlayıcıların ve patlayıcı cihazların tespitine imkân veren teknik cihazlar ve el ile arama\ndâhil diğer yöntemlerin, düzensiz aralıklarla ve öngörülemeyen şekilde uygulanması için\nkullanılabilecek usuller MSHGP ile belirlenir."
+    },
+    {
+      "ref": "Madde 29(5)",
+      "parent_ref": "Madde 29",
+      "body": "(5) Tarayıcı personel, kabin bagajı ve beraberindeki eşyaların yasaklı madde içerip\niçermediğini tespit edemediği durumlarda, söz konusu bagajın güvenlik tahditli alanlara girişini\nreddeder veya aynı ya da farklı bir teknik cihazla ya da elle arama dahil farklı bir yöntemle yeniden\ntaranmasını sağlar."
+    },
+    {
+      "ref": "Madde 29(6)",
+      "parent_ref": "Madde 29",
+      "body": "(6) Transfer yolcular ile bunların kabin bagajları ve beraberindeki eşyaların, bu Yönetmelik\nve MSHGP uyarınca belirlenen standartlara göre güvenlik tedbirlerinin eş değer olarak tanındığı\nbir ülke veya havaalanından gelmeleri halinde, söz konusu yolcu ve eşyaların taranmadan muaf\ntutulup tutulmayacağına Genel Müdürlük tarafından yapılacak risk değerlendirmesi sonucunda\nkarar verilir."
+    },
+    {
+      "ref": "Madde 29(7)",
+      "parent_ref": "Madde 29",
+      "body": "(7) Transit yolcular ve bunların kabin bagajları ile beraberlerindeki eşyaların taramadan\nmuaf tutulup tutulmayacağına Genel Müdürlük tarafından yapılacak risk değerlendirmesi\nsonucuna göre karar verilir."
+    },
+    {
+      "ref": "Madde 29(8)",
+      "parent_ref": "Madde 29",
+      "body": "(8) Genel Müdürlük risk değerlendirmesi sonucuna göre, transit yolcular ve bunların kabin\nbagajları ile beraberlerindeki eşyaları için uygulanacak güvenlik kontrollerine dair esasları belirler."
+    },
+    {
+      "ref": "Madde 30",
+      "heading": "Yolcular ve kabin bagajları ile beraberlerindeki eşyaların korunması",
+      "body": "MADDE 30- (1) Yolcular ve kabin bagajları ile beraberlerindeki eşyalar tarandıkları\nnoktadan itibaren, taşındıkları hava aracına binişlerine kadar yasadışı eylemlere ve yetkisiz\nmüdahaleye karşı korunmasının sağlanmasından havaalanı işletmesi sorumludur.\n(2) Gelen yolcuların, taranmış giden yolcular ile karışmalarına, MSHGP uyarınca belirlenen\nstandartlara uygun bir şekilde taranmadıkları sürece izin verilmez.\n(3) Taranmış giden yolcular ile taranmamış kişilerin karışmasının tespit edilmesi veya\nbundan şüphelenilmesi durumunda, karışmanın olduğu alan yasaklı maddelerin tespiti amacıyla\naranır, ilgili yolcular, kabin bagajları ve beraberlerindeki eşyalar yeniden taranır.\n(4) Transit yolcu operasyonu gerçekleşen havaalanlarında, transit yolcuların, kabin\nbagajlarının ve eşyalarının yetkisiz müdahalelerden korunması ile transit havaalanının güvenlik\n\nbütünlüğünün korunması amacıyla transit operasyonlar için tedbirlerin alınması havaalanı\nişletmesi tarafından sağlanır."
+    },
+    {
+      "ref": "Madde 31",
+      "heading": "Potansiyel tehlike arz eden yolcular",
+      "body": "MADDE 31- (1) Havaalanı işletmesi; adli veya idari süreçlere tabi olan ve bu sebeplerden\ndolayı havayolu ile seyahat zorunluluğu olan potansiyel tehlike arz eden yolcuların uygun güvenlik\nkontrollerine tabi tutulmasının sağlanmasından sorumludur.\n(2) Havayolu işletmesi, potansiyel tehlike arz eden yolcular hakkında uygun güvenlik\nönlemlerinin yerine getirilebilmesi amacıyla potansiyel tehlike arz eden yolcu tarafından bizzat\nveya yolcuların nakil edilmesinden sorumlu kurum veya kuruluş tarafından havaalanı mülki idare\namirliği aracılığıyla yazılı olarak bilgilendirilir. İlgili havayolu işletmesi kaptan pilotunu konu\nhakkında bilgilendirmekten sorumludur.\n(3) Havaalanlarında hizmet veren havayolu işletmecilerinin güvenlik program veya\nplanlarında, potansiyel tehlike arz eden yolcuların taşınması durumunda, hava aracının emniyeti\nve güvenliğinin sağlanması için alınacak tedbirler ve uygulama usulleri belirlenir.\n(4) Potansiyel tehlike arz eden yolcular için gönderen kurum/kuruluş tarafından yapılacak\nrisk değerlendirmesi sonucuna uygun ilave güvenlik tedbirleri havaalanı işletmesi tarafından\nuygulanır."
+    },
+    {
+      "ref": "Madde 32",
+      "heading": "Uçak altı bagajının taranması",
+      "body": "Uçak altı bagajının taranması"
+    },
+    {
+      "ref": "Madde 32(1)",
+      "parent_ref": "Madde 32",
+      "body": "(1) Havaalanı işletmesi tüm uçak altı bagajların Genel Müdürlük tarafından\nbelirlenen standartlarda taranmasından sorumludur."
+    },
+    {
+      "ref": "Madde 32(2)",
+      "parent_ref": "Madde 32",
+      "body": "(2) Tüm uçak altı bagajlar bir hava aracına yüklenmeden önce yasaklı maddelerin\ngüvenlik tahditli alanlara ve hava aracına girişini önlemek amacıyla havacılık güvenliğinin ihlal\nedilmemesiyle sınırlı olmak üzere, teknik cihazlar ile yapılan kontrol ve aramada patlayıcıların ve\npatlayıcı cihazların varlığının tespit edilemeyeceği durumlarda, ilk teknik cihaza ilave olarak diğer\nteknik cihazlar ve el ile arama yöntemi dâhil patlayıcıların ve patlayıcı cihazların varlığını tespit\nedebilecek yöntemler, düzensiz aralıklarla ve öngörülemeyen şekilde uygulanır."
+    },
+    {
+      "ref": "Madde 32(3)",
+      "parent_ref": "Madde 32",
+      "body": "(3) Transfer uçak altı bagajların, bu Yönetmelik ve MSHGP uyarınca belirlenen standartlara\ngöre Merkez Güvenlik Kurulu tarafından güvenlik tedbirlerinin eşdeğer olarak tanındığı bir\nülkeden veya havaalanından gelmeleri durumunda, bunların taramadan muaf tutulup\ntutulamayacağına yapılacak risk değerlendirmesi sonucuna göre Genel Müdürlük tarafından\nkarar verilebilir."
+    },
+    {
+      "ref": "Madde 32(4)",
+      "parent_ref": "Madde 32",
+      "body": "(4) Transit uçak altı bagajlar taşındıkları hava aracından ayrılmamaları durumunda, yalnızca\nyetkisiz müdahaleye karşı korunmadıkları veya yasadışı eylem gerçekleştirmek üzere\nkullanılacaklarına dair güçlü bir şüphe olması halinde taranırlar."
+    },
+    {
+      "ref": "Madde 32(5)",
+      "parent_ref": "Madde 32",
+      "body": "(5) Tarayıcı personel, uçak altı bagajda yasaklı bir madde bulunup bulunmadığını tespit\nedemediği durumlarda, söz konusu bagajın güvenlik tahditli alanlara girişine izin vermez veya\nbagajın aynı ya da farklı bir teknik cihazla ya da elle arama dahil olmak üzere farklı bir yöntemle\nyeniden kontrol edilmesini sağlar."
+    },
+    {
+      "ref": "Madde 33",
+      "heading": "Uçak altı bagajının korunması",
+      "body": "MADDE 33- (1) Hava aracında taşınacak olan tüm uçak altı bagajlar, tarandığı veya\nhavayolu işletmesi tarafından kabul edildiği noktadan sonra taşınacağı hava aracının ayrılışına\nkadar yetkisiz müdahaleye karşı korunur.\n(2) Yetkisiz müdahaleye karşı korunmamış olan uçak altı bagajın havaalanı veya terminal\nişletmesi tarafından yeniden taranması sağlanır.\n(3) Uçak altı bagajının, belirlenen standartlara uygun şekilde korunmasının sağlanmasından\nhavayolu işletmesi sorumludur."
+    },
+    {
+      "ref": "Madde 34",
+      "heading": "Kişi bagaj eşleşmesi",
+      "body": "MADDE 34- (1) Bir havayolu işletmesi uçak altı bagajlardan, yalnızca ilgili uçuşta taşınmak\nüzere kabul edilmiş, eşlikli ve eşliksiz olarak ayrı ayrı tanımlanmış ve uygun standartlarda\ntaranmış olanlarını taşıyabilir. Tüm uçak altı bagajların bu gereklilikleri karşıladığı ve o uçuşta\ntaşınmaya onaylı olduğu kayıt altına alınır. Kişi bagaj eşleşmesinin standartlara uygun şekilde\ngerçekleştirilmesinin sağlanmasından havayolu işletmesi sorumludur."
+    },
+    {
+      "ref": "Madde 35",
+      "heading": "Eşliksiz bagaj",
+      "body": "MADDE 35- (1) Eşliksiz bagajlar taramaya tabi tutulmak şartıyla taşınabilir. Eşliksiz bagajın\nbelirlenen standartlara uygun şekilde taranmasının sağlanmasından havayolu işletmesi\nsorumludur.\n(2) Bir uçak altı bagajı, yolcunun kontrolünün dışında faktörler nedeniyle eşliksiz bagaj\nhaline gelmişse, risk değerlendirmesi sonucuna göre yeniden taramadan muaf tutulabilir. Uçak\naltı bagajının yolcunun kontrolünün dışında faktörler nedeniyle eşliksiz hale geldiğine karar\nverilmesinden ve risk değerlendirmesinin yapılmasından havayolu işletmesi sorumludur."
+    },
+    {
+      "ref": "Madde 36",
+      "heading": "Kargo ve posta için genel hükümler",
+      "body": "MADDE 36- (1) Tüm kargo ve postalar bir hava aracına yüklenmeden önce, güvenlik\nkontrollerine tabi tutulurlar. Transfer kargo ve postanın, daha önce uygun güvenlik kontrollerine\ntabi tutulduğu doğrulanırsa taramadan muaf tutulup tutulmayacağına A grubu yetkili acente\ntarafından karar verilir. Kargo ve posta için uygun güvenlik kontrollerinin daha önce\nuygulandığına dair doğrulama usulleri MSHGP ile belirlenir.\n(2) Transit kargo ve posta, hava aracından indirilmemesi durumunda taramadan muaf\ntutulabilir.\n(3) Genel Müdürlük tarafından taşınmasına istisnai olarak izin verilmediği müddetçe bir\naraya getirilmiş patlayıcı ve yangın çıkaran düzeneklerin kargo ve posta gönderilerinde taşınması\nyasaktır.\n(4) Kargo ve postaların belirlenen standartlara uygun bir şekilde güvenlik kontrollerine tabi\ntutulmasının sağlanmasından havayolu işletmesi ve yetkili acente sorumludur."
+    },
+    {
+      "ref": "Madde 37",
+      "heading": "Güvenli tedarik zinciri",
+      "body": "MADDE 37- (1) Bir havayolu işletmesi tarafından taşınacak kargo ve postaların uygun\ngüvenlik kontrollerine ve taramaya tabi tutulmasını sağlamak amacıyla Genel Müdürlük\ntarafından yetkili acente ve bilinen göndericileri içeren bir güvenlik tedarik zinciri sistemi\noluşturulur.\n(2) Yetkili acenteler güvenlik kontrollerinin uygulanmasından sonra havayolu ile taşınmak\nüzere kayıt ve kabul edilmiş olan gönderiyi sevk ederken elektronik veya yazılı şekilde gönderiye\neşlik edecek bir gönderi güvenlik beyanında bulunurlar."
+    },
+    {
+      "ref": "Madde 38",
+      "heading": "Kargo ve postanın taranması",
+      "body": "MADDE 38- (1) Kargo ve postalar, gizlenmiş olan herhangi bir yasaklı maddenin tespit\nedilebilmesini sağlayabilecek yeterlilikte ve gönderinin doğasına uygun yöntemlerle taranırlar.\nKargo ve postaların belirlenen standartlara uygun bir şekilde taranmasından havayolu işletmesi\nile A grubu yetkili acente sorumludur.\n(2) A grubu yetkili acenteler gizlenmiş olan herhangi bir yasaklı maddenin bulunmadığından\nemin olamadığı durumlarda, kargo ve postanın açılmasını ve el ile arama dâhil olmak üzere\nyeniden taranmasını sağlar. Yasaklı madde içermediğinden emin olunmayan gönderiler A grubu\nyetkili acente tarafından kabul edilemez.\n(3) Genel Müdürlük, kargo ve postalar için gerektiğinde geçerli nedenlere ve risk\ndeğerlendirmesine dayalı olarak özel tarama usulleri veya taramadan muafiyetler oluşturulup\noluşturulmayacağına karar verir."
+    },
+    {
+      "ref": "Madde 39",
+      "heading": "Kargo ve postanın korunması",
+      "body": "MADDE 39- (1) Hava aracında taşınacak olan kargo ve posta, gerekli güvenlik kontrollerinin\nsağlanmasının ve uygun olduğunda taramanın ardından, taşınacağı hava aracının ayrılışına kadar\nyetkisiz müdahaleye karşı korunur. Hava aracında taşınacak kargo ve postanın bu belirlenen\nstandartlara uygun bir şekilde korunmasından yetkili acente, bilinen gönderici ve havayolu\nişletmesi sorumludur."
+    },
+    {
+      "ref": "Madde 40",
+      "heading": "Yüksek riskli kargo ve posta",
+      "body": "MADDE 40- (1) Yüksek riskli kargo ve postaya ilave güvenlik kontrolleri ve tarama\nuygulanır. Bu kontrollerin ve taramanın belirlenen standartlara uygun şekilde\ngerçekleştirilmesinden havayolu işletmesi ile A grubu yetkili acente sorumludur."
+    },
+    {
+      "ref": "Madde 41",
+      "heading": "Havayolu postası ve malzemeleri için genel hükümler",
+      "body": "MADDE 41- (1) Bir havayolu işletmesi, yasaklı maddelerin hava aracına girmesini önlemek\namacıyla hava aracında taşınacak olan havayolu postası veya malzemelerinin, uygun güvenlik\nkontrollerine tabi tutulmasını sağlar ve hava aracına yüklenene kadar korur.\n(2) Genel Müdürlük, gerektiğinde geçerli sebeplere ve risk değerlendirmesine dayalı olarak\nhavayolu posta ve malzemelerinin taramadan muaf tutulup tutulmayacaklarına karar verir."
+    },
+    {
+      "ref": "Madde 42",
+      "heading": "Yolcu ve bagaj işlemlerinde kullanılan havayolu postası ve malzemeleri",
+      "body": "MADDE 42- (1) Yolcu ve bagaj işlemlerinde kullanılan ve havacılık güvenliğini tehlikeye\nsokabilecek havayolu posta ve malzemeleri güvenlik tahditli alanlara ve hava aracına yetkisiz\nerişimin önlenmesi amacıyla korunur veya gözetim altında tutulur. Yolcu ve bagaj işlemlerinde\nkullanılan havayolu postası ve malzemelerinin korunmasının sağlanmasından havayolu işletmesi\nsorumludur."
+    },
+    {
+      "ref": "Madde 43",
+      "heading": "Uçuş tedarikleri için genel hükümler",
+      "body": "Uçuş tedarikleri için genel hükümler"
+    },
+    {
+      "ref": "Madde 43(1)",
+      "parent_ref": "Madde 43",
+      "body": "(1) Yasaklı maddelerin hava aracına ve güvenlik tahditli alanlara girmesini\nönlemek amacıyla uçuş tedarikleri uygun güvenlik kontrollerine tabi tutulur ve hava aracına\nyüklenene kadar korunur. Uçuş tedariklerinin belirlenen standartlara uygun bir şekilde güvenlik\nkontrollerine tabi tutulması ve hava aracına yüklenene kadar korunmasından uçuş tedariklerinin\nyetkili tedarikçisi ve havayolu işletmesi yetkili ve sorumludur."
+    },
+    {
+      "ref": "Madde 43(2)",
+      "parent_ref": "Madde 43",
+      "body": "(2) Güvenlik kontrollerini sağlayan ve doğrudan hava aracına uçuş tedarikleri teslim eden\ntedarikçiler, gerekli şartları yerine getirmeleri halinde uçuş tedariklerinin yetkili tedarikçisi olarak\nGenel Müdürlük tarafından onaylanır."
+    },
+    {
+      "ref": "Madde 43(3)",
+      "parent_ref": "Madde 43",
+      "body": "(3) Bir havayolu işletmesi, kendi hava araçlarına yüklenecek uçuş tedarikleri için uygun\ngüvenlik kontrollerini uyguladığı takdirde yetkili tedarikçi onayından muaf sayılır."
+    },
+    {
+      "ref": "Madde 43(4)",
+      "parent_ref": "Madde 43",
+      "body": "(4) Uçuş tedariklerini sağlayan tedarikçiler, havayolu işletmesi veya yetkili uçuş tedarikçisi\ntarafından, havacılık güvenliği standartlarını karşıladıkları teyit edildikten sonra uçuş\ntedariklerinin bilinen tedarikçisi olarak atanabilir."
+    },
+    {
+      "ref": "Madde 43(5)",
+      "parent_ref": "Madde 43",
+      "body": "(5) Uçuş tedariklerinin bilinen tedarikçisi tarafından temin edilmeyen uçuş tedariklerinin\nherhangi bir yasaklı maddenin tespit edilebilmesini sağlayabilecek yeterlilikte ve doğasına uygun\nyöntem veya yöntemler ile Genel Müdürlük tarafından yetkilendirilmiş tedarikçiler tarafından\ntaranması sağlanır."
+    },
+    {
+      "ref": "Madde 43(6)",
+      "parent_ref": "Madde 43",
+      "body": "(6) Bir havayolu işletmesi yalnızca Genel Müdürlük tarafından yetkilendirilmiş\ntedarikçilerden uçuş tedarikleri kabul edebilir."
+    },
+    {
+      "ref": "Madde 44",
+      "heading": "Havaalanı tedarikleri için genel hükümler",
+      "body": "MADDE 44- (1) Havaalanı tedariklerinin belirlenen standartlara uygun bir şekilde güvenlik\nkontrollerine tabi tutulmasının sağlanmasından havaalanı işletmesi yetkili ve sorumludur. Yasaklı\nmaddelerin güvenlik tahditli alanlara girmesini önlemek amacıyla havaalanı tedarikleri uygun\ngüvenlik kontrollerine tabi tutulur.\n(2) Havaalanı tedariklerinin bilinen tedarikçisi tarafından temin edilmeyen havaalanı\ntedariklerinin gizlenmiş olan herhangi bir yasaklı maddenin tespit edilebilmesini sağlayabilecek\nyeterlilikte ve tedariklerin doğasına uygun yöntemler ile taranması sağlanır. Havaalanı\ntedariklerinin belirlenen standartlara uygun bir şekilde taranmasının sağlanmasından havaalanı\nişletmesi sorumludur.\n(3) Havaalanı tedarikleri sağlayan tedarikçiler, yalnızca havaalanı mülki idare amiri\ntarafından MSHGP’de belirlenen\nhavacılık\ngüvenliği\nstandartlarını\nkarşıladıklarının\nonaylanmasının ardından havaalanı tedariklerinin bilinen tedarikçisi olarak atanabilirler."
+    },
+    {
+      "ref": "Madde 45",
+      "heading": "Uçuş güvenlik tedbirleri",
+      "body": "MADDE 45- (1) Uçuş esnasında yasadışı eylemlerin önlenmesi için güvenlik tedbirleri alınır.\nBu bölümde belirtilen tedbirlerin belirlenen standartlara uygun bir şekilde alınmasının\nsağlanmasından havayolu işletmesi ve hava aracında uçuş güvenlik görevlisi görevlendirilmesi\ndurumunda ise ilgili mevzuatta yer alan sorumluluk alanları göz önünde bulundurularak havayolu\nişletmesi ile birlikte ilgili genel kolluk birimi sorumludur."
+    },
+    {
+      "ref": "Madde 46",
+      "heading": "Silahların taşınması",
+      "body": "MADDE 46- (1) Her türlü silah, mühimmat, harp malzemesi, askeri malzeme ve savunma\nsistemlerinin sivil hava araçlarında taşınması yasaktır.\n(2) Birinci fıkrada belirtilen yasaklara istisna getirmek üzere, özel veya genel nitelikte izin\nvermeye, 2920 sayılı Kanunun 93 üncü maddesi uyarınca Ulaştırma ve Altyapı Bakanlığı yetkilidir.\n(3) Yolculara ait ruhsatlı silahların hava aracında taşınmasına dair\nkurallar MSHGP’de belirlenir."
+    },
+    {
+      "ref": "Madde 47",
+      "heading": "Eğitim, sertifikasyon ve güvenlik kültürü",
+      "body": "Eğitim, sertifikasyon ve güvenlik kültürü"
+    },
+    {
+      "ref": "Madde 47(1)",
+      "parent_ref": "Madde 47",
+      "body": "(1) Havacılık güvenliği tedbirlerini uygulamaktan sorumlu veya ilgili kurum,\nkuruluşların ve işletmelerin tüm personeli için havacılık güvenliği tedbirlerinin etkinliğinin\narttırılması amacıyla eğitim ve sertifikasyon gereklilikleri Genel Müdürlük tarafından belirlenir.\nKurum, kuruluşlar, işletmeler ile yerli ve yabancı havayolu işletmeleri bu maddede yer alan eğitim\nve sertifikasyon gerekliliklerini yerine getirmekten ve başlangıç ve tazeleme eğitimlerini uygun\nhedef gruplarına göre düzenlemekten, eğitim kayıtlarını tutmaktan ve talep edildiğinde denetim\ngörevlilerine sunmaktan sorumludur."
+    },
+    {
+      "ref": "Madde 47(2)",
+      "parent_ref": "Madde 47",
+      "body": "(2) Sivil havacılık güvenliği eğitimleri, Genel Müdürlük tarafından onaylanan eğitim\niçerikleri ve ihtiyaç olması halinde Genel Müdürlük tarafından sertifikalandırılmış sivil havacılık\ngüvenliği eğitmenleri tarafından düzenlenebilir."
+    },
+    {
+      "ref": "Madde 47(3)",
+      "parent_ref": "Madde 47",
+      "body": "(3) Sivil havacılık alanında faaliyet gösteren tüm işletmelerde MSHGP ile belirlenmiş\ngüvenlik kontrollerinin yerine getirilmesinden sorumlu, güvenlik tahditli alanlara refakat\nolmadan erişim izni olan ve/veya hizmete özel veya daha ileri bir gizlilik seviyesine sahip bilgilere\nerişebilen görevli tüm kişilerin, Genel Müdürlük tarafından belirlenen çerçevede bu görevleri\nüstlenmeleri, alanlara erişmeleri veya bilgilere ulaşmaları öncesinde bağlı bulundukları ildeki\nhavaalanı mülki idare amirliğine sundukları giriş kartı talebinin olumlu değerlendirilmesi gerekir."
+    },
+    {
+      "ref": "Madde 47(4)",
+      "parent_ref": "Madde 47",
+      "body": "(4) Güvenlik soruşturması ve arşiv araştırması sonucunda uygun bulunmayan kişilerin\ngüvenlik kontrollerini uygulama yetkisi, güvenlik tahditli alanlara refakat olmadan erişim ve\nhassas havacılık güvenlik bilgilerine erişimi hemen sonlandırılır."
+    },
+    {
+      "ref": "Madde 47(5)",
+      "parent_ref": "Madde 47",
+      "body": "(5) Tarayıcı personel, tarama görevinin etkin ve sürekli şekilde yerine getirilmesinin\nsağlanması için Genel Müdürlük tarafından belirlenen gereklilikler doğrultusunda\nsertifikalandırılır."
+    },
+    {
+      "ref": "Madde 47(6)",
+      "parent_ref": "Madde 47",
+      "body": "(6) MSHGP ile belirlenmiş güvenlik tedbirlerinin uygulanmasından sorumlu ve hava tarafına\nrefakat olmadan erişim sağlamaya yetkili tüm personel, güvenlik bilinci başlangıç ve tazeleme\neğitimi alır."
+    },
+    {
+      "ref": "Madde 48",
+      "heading": "Güvenlik sistem ve cihazları",
+      "body": "Güvenlik sistem ve cihazları"
+    },
+    {
+      "ref": "Madde 48(1)",
+      "parent_ref": "Madde 48",
+      "body": "(1) Tüm kurum, kuruluş, işletmeler ile yerli ve yabancı havayolu işletmeleri\nhavacılık güvenliği uygulamalarını yerine getirirken yalnızca ulusal ve uluslararası mevzuat\nçerçevesinde belirlenen standartları karşılayan güvenlik sistem ve cihazlarını kullanabilir."
+    },
+    {
+      "ref": "Madde 48(2)",
+      "parent_ref": "Madde 48",
+      "body": "(2) Havacılık güvenliği önlemlerinin etkin ve verimli şekilde yerine getirilebilmesinin\nsağlanması amacıyla bu Yönetmelikle sorumlu olduğu belirtilen kurum, kuruluş veya işletmeler;\nsivil havacılık güvenliği sistem ve cihazları ile sarf malzemelerinin ilgili mevzuatta belirtilen ve risk\ndeğerlendirmesi sonucuna göre belirlenen asgari sayıda temin edilmesinden, tesis edilmesinden\nve bakımından sorumludur."
+    },
+    {
+      "ref": "Madde 48(3)",
+      "parent_ref": "Madde 48",
+      "body": "(3) Bu Yönetmelik ile belirlenen havacılık güvenliği tedbirlerini güvenlik sistem ve cihazları\nile yerine getiren kurum ve kuruluşlar ile işletmeler, bu cihaz ve sistemlerin belirlenen\nstandartlarda kullanılmasından temin ve tesis edenle müşterek olarak sorumludur."
+    },
+    {
+      "ref": "Madde 48(4)",
+      "parent_ref": "Madde 48",
+      "body": "(4) Sivil havacılık güvenliği alanında, yalnızca onay ile kullanılabilecek olan sistem ve\ncihazlar Genel Müdürlük tarafından belirlenir ve sertifikasyona tabi tutulur."
+    },
+    {
+      "ref": "Madde 48(5)",
+      "parent_ref": "Madde 48",
+      "body": "(5) Güvenlik sistem ve cihazları üretici tarafından belirlenmiş ve Genel Müdürlük tarafından\nonaylanmış olan işletim talimatına uygun şekilde kullanılır."
+    },
+    {
+      "ref": "Madde 48(6)",
+      "parent_ref": "Madde 48",
+      "body": "(6) Havacılık güvenliği alanında kullanılan güvenlik sistem ve cihazları düzenli aralıklar ile\nkalite kontrol ve çalışma testlerine tabi tutulur. Kalite kontrol ve çalışma testlerinin belirlenen\nstandartlara uygun bir şekilde gerçekleştirilmesinden güvenlik sistem ve cihazının işletilmesinden\nsorumlu kurum, kuruluş, işletmeler ve yerli ve yabancı havayolu işletmeleri sorumludur."
+    },
+    {
+      "ref": "Madde 48(7)",
+      "parent_ref": "Madde 48",
+      "body": "(7) Güvenlik kontrol noktalarında güvenlik sistem ve cihazları tarafından oluşturulan veya\nkaydedilen, kişinin açık kimlik ve kişisel bilgilerine ulaşılmasına imkân sağlamayan görüntü,\nistatistik veya havacılık güvenliği ile ilgili diğer kayıtların araştırma, geliştirme ve yenilik amacıyla\nkullanılmasına izin vermeye ilgili mevzuatına göre Genel Müdürlük yetkilidir."
+    },
+    {
+      "ref": "Madde 49",
+      "heading": "Hava trafik yönetimi güvenliği",
+      "body": "MADDE 49- (1) Hava seyrüsefer hizmetleri sağlayıcıları bir güvenlik yönetim sistemi\noluşturup, hizmet verilen her bir havaalanı için bir hava trafik yönetimi güvenlik planı hazırlar,\nonay için Genel Müdürlüğe sunar.\n(2) Bu Yönetmelik uyarınca, hava seyrüsefer hizmetleri sağlayıcıları, yasadışı eylemler dâhil\nolmak üzere hava seyrüsefer hizmetlerinin sürekliliğini aksatan müdahalelerden koruyan politika\nve süreçler oluşturmaktan ve uygulamaktan sorumludur."
+    },
+    {
+      "ref": "Madde 50",
+      "heading": "Siber güvenlik",
+      "body": "MADDE 50- (1) Genel Müdürlük, ilgili mevzuat çerçevesinde tüm kurum, kuruluşlar ve\nişletmelere yönelik sivil havacılığa karşı siber tehdit yönetimi konusunda düzenlemeler yapma ve\nstandartları belirleme hususunda görevli, yetkili ve sorumludur.\n(2) Bu Yönetmelik uyarınca tüm işletmeler Genel Müdürlüğün belirlediği düzenlemeler ve\nstandartlar kapsamında kritik bilgi ve operasyonel sistemlerinin gizlilik, bütünlük ve\nerişilebilirliğini korumak için tedbirler alır."
+    },
+    {
+      "ref": "Madde 51",
+      "heading": "Milli Sivil Havacılık Güvenliği Kalite Kontrol Programı",
+      "body": "Milli Sivil Havacılık Güvenliği Kalite Kontrol Programı"
+    },
+    {
+      "ref": "Madde 51(1)",
+      "parent_ref": "Madde 51",
+      "body": "(1) Bu Yönetmelik, MSHGP ve ilgili diğer mevzuat ile belirlenen güvenlik\ntedbirlerine uyumun düzenli olarak değerlendirilmesi ve belirlenen tedbirlerin etkinliğinin\ndoğrulanması amacıyla Genel Müdürlük tarafından MSHGKKP oluşturulur ve yürütülür."
+    },
+    {
+      "ref": "Madde 51(2)",
+      "parent_ref": "Madde 51",
+      "body": "(2) Tüm havaalanları, yerli ve yabancı işletmeler ile havacılık güvenliğine dair sorumluluğu\nbulunan diğer tüm kurum ve kuruluşların, bu Yönetmelik, MSHGP ve ilgili diğer mevzuat ile\nbelirlenen güvenlik tedbirlerine uyumluluğunun belirlenmesi ve tespit edilen eksikliklerin hızlıca\ngiderilmesini sağlamak için risk değerlendirmesi ile belirlenen düzenli aralıklarla kapsamlı\ndenetim, denetim ve testleri içeren gözetim faaliyetleri Genel Müdürlük tarafından\ngerçekleştirilir."
+    },
+    {
+      "ref": "Madde 51(3)",
+      "parent_ref": "Madde 51",
+      "body": "(3) MSHGKKP aşağıdaki hususları kapsar:\na) MSHGP kapsamında uygulanan tedbirleri uygulayanlarla gözetim yapanların\nbağımsızlığını.\nb) Gözetim faaliyetlerini yerine getiren personelin eğitim ve sertifikasyonunu.\nc) Gözetim faaliyetlerini yerine getiren personelin görevini yerine getirirken ihtiyaç\nduyduğu tüm bilgileri edinmesi ve düzeltici faaliyetleri yaptırabilmesine dair yetkilendirmeyi.\nç) Yolcular, mürettebat ve yer hizmetleri personeli gibi kaynaklardan sağlanan güvenlik\nbilgilerinin analiz edilmesinde kullanılacak gizli raporlama sistemini.\nd) MSHGP’nin etkin şekilde geliştirilmesi ve uygulanmasına katkı sağlamak amacıyla,\nuyumsuzlukların nedenleri ve örüntülerinin belirlenmesi, uygulanan ve/veya sürdürülen düzeltici\nfaaliyetlerin doğrulanması da dahil olmak üzere, MSHGKKP’nin sonuçlarının kaydedilmesi ve\nanaliz edilmesi süreçlerini."
+    },
+    {
+      "ref": "Madde 51(4)",
+      "parent_ref": "Madde 51",
+      "body": "(4) Bu Yönetmelik, MSHGP ve ilgili diğer mevzuat ile belirlenen tedbirlerin\nuygulanmasından sorumlu kurum veya kuruluşlar, bu görevlerinin tamamını veya bir kısmını\ndışarıdan alt yüklenici ve/veya hizmet alımı yolu ile yerine getirmeleri durumunda, uygulanan\ntedbirlerin tabi olunan mevzuata uygunluğunu düzenli aralıklar ile denetler."
+    },
+    {
+      "ref": "Madde 52",
+      "heading": "Ulusal havacılık güvenliği denetim görevlisi çalışma, usul ve esasları ile görev, yetki ve sorumlulukları",
+      "body": "Ulusal havacılık güvenliği denetim görevlisi çalışma, usul ve esasları ile görev, yetki ve sorumlulukları"
+    },
+    {
+      "ref": "Madde 52(1)",
+      "parent_ref": "Madde 52",
+      "body": "(1) İlgili ulusal ve uluslararası mevzuat ile belirlenen güvenlik tedbirlerine\nuyumun değerlendirilmesi ve belirlenen tedbirlerin etkinliğinin ölçülmesi kapsamındaki\n\nfaaliyetler MSHGKKP uyarınca eğitilmiş ve yetkilendirilmiş ulusal havacılık güvenliği denetim\ngörevlileri tarafından gerçekleştirilir."
+    },
+    {
+      "ref": "Madde 52(2)",
+      "parent_ref": "Madde 52",
+      "body": "(2) Ulusal havacılık güvenliği denetim görevlilerinin; denetim, kapsamlı denetim ve test\nfaaliyeti gerçekleştirirken sorumlulukları şunlardır:\na) Bağlı bulundukları kurum veya kuruluşlardan bağımsız, etki altında kalmadan ve yalnızca\nGenel Müdürlük adına havacılık güvenliğinin sağlanması amacıyla hareket etmek.\nb) Edindikleri gizli bilgi ve belgeleri ve raporları Genel Müdürlük haricinde hiçbir kurum,\nkuruluş ve kişi ile paylaşamamak, yetkisiz kişilere açıklamamak.\nc) Görevleri esnasında kamu etik kurallarına uygun davranmak.\nç) Raporları MSHGKKP’de belirlenen usulde ve süresi içerisinde Genel Müdürlüğe sunmak."
+    },
+    {
+      "ref": "Madde 52(3)",
+      "parent_ref": "Madde 52",
+      "body": "(3) Ulusal havacılık güvenliği denetim görevlilerinin; denetim, kapsamlı denetim ve test\nfaaliyeti gerçekleştirirken yetkileri şunlardır:\na) Sivil havacılığa hizmet veren her havaalanı ve tesisin, görevleri ile ilgili herhangi bir\nbölümüne veya yerli ya da yabancı tescilli tüm hava araçlarına girmek, MSHGKKP faaliyetlerinin\nyürütülmesi için gerekli her türlü, bilgi, belge ve kayda erişmek, görevli kişiler ile görüşmek.\nb) Güvenlik sistem ve cihazlarını denetleme ve performans gereklerine uygun olarak test\netmek ve rapora yansıtmak üzere örneğini almak.\nc) Tespit edilen eksiklik veya bulguların giderilmesi amacıyla yapılması gerekenleri\nraporlamak.\nç) Tespit edilen eksiklik veya bulguların can ve mal güvenliğini doğrudan tehlikeye\ndüşürdüğü durumlarda havaalanı mülki idare amiri ve Genel Müdürlük ile koordine sağlanarak\neksik veya mevzuat ile uyumsuz olduğu tespit edilen uygulamanın düzeltilmesini sağlamak,\ngerekirse düzeltme sağlanıncaya kadar operasyonu durdurmak.\nd) Görevlerini gerçekleştirirken ihtiyaç duyduğu eşya, malzeme ve Genel Müdürlük\ntarafından onaylanmış yasaklı maddeler ve taklitlerini taşımak."
+    },
+    {
+      "ref": "Madde 52(4)",
+      "parent_ref": "Madde 52",
+      "body": "(4) Bu madde kapsamındaki raporlar Genel Müdürlük tarafından İçişleri Bakanlığının ilgili\nbirimlerine gönderilir."
+    },
+    {
+      "ref": "Madde 53",
+      "heading": "Hava aracına yönelik tehditlerin önlenmesi",
+      "body": "Hava aracına yönelik tehditlerin önlenmesi"
+    },
+    {
+      "ref": "Madde 53(1)",
+      "parent_ref": "Madde 53",
+      "body": "(1) Bir hava aracının yasadışı eylemlere maruz kalabileceğine dair güvenilir bir\nbilgi edinilmesi durumunda, hava aracının halen yerde olduğu anda yasadışı müdahale\neylemlerine karşı korunması, hava aracı havalanmışsa muhtemel iniş havaalanları, ilgili ülkelerin\nhava seyrüsefer hizmet sağlayıcıları ve ilgili ülkeler, mümkün olan en kısa sürede Genel Müdürlük\naracılığı ile bilgilendirilir."
+    },
+    {
+      "ref": "Madde 53(2)",
+      "parent_ref": "Madde 53",
+      "body": "(2) Bir hava aracının yasadışı eylemlere maruz kalabileceğine dair güvenilir bir bilgi\nolduğunda yasaklı maddeler veya bileşenlerinin tespiti amacıyla hava aracı aramaya tabi tutulur.\nBu arama öncesinde ilgili havayolu işletmecisi havaalanı mülki idare amiri tarafından\nbilgilendirilir."
+    },
+    {
+      "ref": "Madde 53(3)",
+      "parent_ref": "Madde 53",
+      "body": "(3) Havaalanlarında şüphelenilen tehlikeli cihazların ve diğer potansiyel tehlikelerin\naraştırılması, etkisiz hale getirilmesi veya gerekli ise imha edilmesi amacıyla havaalanı işletmesi\ntarafından düzenlemeler yapılır."
+    },
+    {
+      "ref": "Madde 53(4)",
+      "parent_ref": "Madde 53",
+      "body": "(4) Havaalanlarında yasadışı eylemlere karşı havaalanı mülki idare amiri tarafından\nmuhtemel harekât tarzı planı oluşturulur ve uygulanması için gerekli kaynakların temin edilmesi\nsağlanır. Muhtemel harekât tarzı planı düzenli aralıklar ile performans gerekliliklerine uygun\nolarak test edilir."
+    },
+    {
+      "ref": "Madde 53(5)",
+      "parent_ref": "Madde 53",
+      "body": "(5) Sivil havacılığa karşı yasadışı eylem girişimi şüphelerine veya gerçekleşen yasadışı\neylemlere özel eğitimli ve yetkili personel müdahale eder. Müdahale edecek\nbirim, 10/6/1949 tarihli ve 5442 sayılı İl İdaresi Kanunu kapsamında havaalanı mülki idare amiri\ntarafından belirlenir. Özel eğitimli ve yetkili personelin görevlendirilmesinden ve eğitilmesinden\nEmniyet Genel Müdürlüğü ve Jandarma Genel Komutanlığı görevli, yetkili ve sorumludur."
+    },
+    {
+      "ref": "Madde 53(6)",
+      "parent_ref": "Madde 53",
+      "body": "(6) MSHGP ile belirlenen güvenlik tedbirlerinin yerine getirilmesinden sorumlu kurum ve\nkuruluşlar hazırlık eylemleri dâhil yasadışı eylemlere dair olayları derhal ilgili havaalanı mülki idare\namirliğine ve kolluk birimlerine rapor ederler."
+    },
+    {
+      "ref": "Madde 54",
+      "heading": "Hava aracına yönelik yasadışı eylemlere karşılık verilmesi",
+      "body": "Hava aracına yönelik yasadışı eylemlere karşılık verilmesi"
+    },
+    {
+      "ref": "Madde 54(1)",
+      "parent_ref": "Madde 54",
+      "body": "(1) Ülke sınırları içerisinde yerde iken yasadışı eylemlere maruz kalmış bir hava\naracının yolcularının ve mürettebatının emniyeti için yolculuklarının devamına kadar ilgili\nhavaalanı mülki idare amiri tarafından uygun tedbirler alınır."
+    },
+    {
+      "ref": "Madde 54(2)",
+      "parent_ref": "Madde 54",
+      "body": "(2) Yasadışı bir eyleme maruz kalan bir hava aracına hava trafik hizmeti sağlanması\ndurumunda, hava aracının uçuşuna ilişkin tüm bilgiler toplanır ve bu bilgiler bilinen veya tahmin\nedilen varış havaalanındakiler de dâhil ilgili hava trafik birimlerinden sorumlu tüm diğer ülkelere\nGenel Müdürlük tarafından iletilir. Konunun aciliyet durumuna göre ilgili hava trafik ünitesi diğer\nhava trafik ünitelerini de bilgilendirebilir."
+    },
+    {
+      "ref": "Madde 54(3)",
+      "parent_ref": "Madde 54",
+      "body": "(3) Yasadışı olarak ele geçirilmiş olan bir hava aracına, seyrüsefer yardımlarının sağlanması,\nhava trafik hizmeti ve iniş iznini de kapsayan durumun gerektirdiği yardımların yapılması Genel\nMüdürlük koordinesinde sağlanır."
+    },
+    {
+      "ref": "Madde 54(4)",
+      "parent_ref": "Madde 54",
+      "body": "(4) Ülke sınırları içerisine iniş gerçekleştiren yasadışı olarak ele geçirilmiş bir hava aracının,\ninsan hayatının korunması amacıyla kalkış yapmasının gerektiği haller dışında yerde tutulması için\nuygun tedbirlerin alınması havaalanı mülki idare amiri tarafından sağlanır. Bu tedbirler alınırken\nuçuşa devamın getireceği ağır bir tehlike dikkate alınır. Mümkün olduğunda, Genel Müdürlük\ntarafından hava aracının işletmesinin devleti ve hava aracının planlanan veya varsayılan varış\nnoktası devleti bilgilendirilir ve gerektiğinde bilgi alışverişinde bulunulur."
+    },
+    {
+      "ref": "Madde 54(5)",
+      "parent_ref": "Madde 54",
+      "body": "(5) Genel Müdürlük tarafından yasadışı bir eyleme maruz kalan bir hava aracına, hava\naracının inişine dair ve ilgili tüm bilgiler en hızlı biçimde hava aracının tescil devleti ve işletmesinin\ndevleti ile vatandaşları ölen ya da yaralanan devletlerin her birine, vatandaşları rehin alınan\ndevletlerin her birine, hava aracında vatandaşları olduğu bilinen devletlerin her birine\nve ICAO’ya iletilir."
+    },
+    {
+      "ref": "Madde 55",
+      "heading": "Bilgi alışverişi ve raporlama",
+      "body": "MADDE 55- (1) Genel Müdürlük sivil havacılık güvenliğine karşı girişilen yasadışı bir\neylemin, sona ermesinden sonra mümkün olan en kısa sürede, havacılık güvenliği boyutuna dair\nbilgilerin ICAO ile paylaşımı hususunda yetkili, görevli ve sorumludur.\n(2) Genel Müdürlük yasadışı bir eylem karşısında, güvenlik kontrollerini ve süreçlerini\nyeniden değerlendirerek, benzer bir eylemin tekrarının önlenmesi amacıyla zayıflıkların\ngiderilmesi için gerekli önlemlerin zamanında alınmasını sağlar."
+    },
+    {
+      "ref": "Madde 56",
+      "heading": "Ulusal düzeyde iş birliği",
+      "body": "MADDE 56- (1) Ulusal ve yerel düzeyde, sivil havacılık güvenliğinin tutarlı ve uygun\nseviyede sağlanması ve sivil havacılığa karşı yasadışı eylemlerin önlenmesi veya gerçekleşmesi\nhalinde bu eylemlere müdahale edilmesi, soruşturulması ve araştırılması amacıyla Genel\nMüdürlük tarafından ilgili kurum, kuruluşlar ve işletmeler arasında eşgüdüm, iş birliği ve risk ve\ntehdit bilgisi dâhil bilgi paylaşımı yapılıp yapılamayacağına karar verilir."
+    },
+    {
+      "ref": "Madde 57",
+      "heading": "Uluslararası düzeyde temsil ve iş birliği",
+      "body": "MADDE 57- (1) Ülkemizin üyesi olduğu ICAO, ECAC ve havacılık ile ilgili diğer uluslararası\nteşkilatlar nezdinde temsil, iletişim ve iş birliği makamı Genel Müdürlüktür. Genel Müdürlük, bu\ngörevini Dışişleri Bakanlığı dahil olmak üzere ilgili diğer kurum ve kuruluşlarla eşgüdüm halinde\nyürütür."
+    },
+    {
+      "ref": "Madde 58",
+      "heading": "Devletlerarası iş birliği ve güvenlik tedbirlerinin denkliği",
+      "body": "MADDE 58- (1) Başka devletlerden belirli bir uçuş veya uçuşlar için gelen ilave güvenlik\ntedbirleri talepleri Genel Müdürlüğe bildirilir. Bu ilave güvenlik tedbirlerinin uygulanabilirliği,\nDışişleri Bakanlığının ve İçişleri Bakanlığının ilgili birimlerinin değerlendirmelerinin ardından\nGenel Müdürlük tarafından onaylanır.\n\n(2) Genel Müdürlük, risk ve tehdit değerlendirmesi veya istihbarat bilgilerine dayanarak\ngerektiğinde havayolu işletmeleri veya devletlerden ilave güvenlik tedbirleri alınmasını talep\nedilip edilmeyeceğine karar verir.\n(3) Diğer devletlerden gelen inceleme veya ziyaret talepleri Dışişleri Bakanlığının ve İçişleri\nBakanlığının ilgili birimlerinin görüşlerinin ardından Genel Müdürlük tarafından mütekabiliyet\nesasına göre değerlendirilir.\n(4) Ülkemize veya ülkemizden gerçekleştirilen uçuşlar için uygulanan havacılık güvenliği\ntedbirlerinin, ülkemizin havacılık güvenliği mevzuatındaki standartlara denkliğinin, karşılıklı veya\ntek taraflı olarak havaalanı bazında veya tüm havaalanlarını kapsayacak şekilde tanınıp\ntanınmayacağına, Dışişleri Bakanlığı ve İçişleri Bakanlığının ilgili birimlerinin görüşlerinin\nalınmasının ardından, Genel Müdürlük tarafından karar verilir.\n(5) Genel Müdürlük tarafından ICAO üyesi bir başka devletin sivil havacılığına yönelik tehdit\nbilgisi edinilmesi halinde bu bilgiler, mümkün olduğu ölçüde, ilgili devletin yetkili kurumları ile\npaylaşılır."
+    },
+    {
+      "ref": "Madde 59",
+      "heading": "Alternatif ve ilave güvenlik tedbirleri",
+      "body": "MADDE 59- (1) Bu Yönetmelik ve MSHGP’de belirlenen standartlardan farklı alternatif\ngüvenlik tedbirlerinin uygulanacağı havaalanları, havaalanlarının ayrılmış alanları veya operasyon\ntürleri, bir risk değerlendirmesine dayalı olarak Genel Müdürlüğün uygun görüşü üzerine\nhavaalanı mülki idare amirliği tarafından belirlenir.\n(2) Acil durumlarda havaalanı mülki idare amiri, il valisinin onayı ile alternatif güvenlik\ntedbiri almaya yetkilidir.\n(3) Bu Yönetmelik ve MSHGP’de belirlenen standartlara ilave güvenlik tedbirleri, uçuş\ngerçekleştirilen ülke sivil havacılık otoritelerinin talep etmesi veya güvenlik risk değerlendirmeleri\nsonucu mevcut tedbirlerin yeterli görülmemesi halinde uygulanabilir. İlave güvenlik tedbirleri,\ntalep eden kurum veya kuruluş ile bu tedbirlerden etkilenecek kurum veya kuruluşların görüşleri\nalınarak havaalanı bazındaki taleplerde mülki idare amirliği ve uluslararası taleplerde Genel\nMüdürlük tarafından yapılacak bir risk değerlendirmesi sonucunda, tehditle ilgili, objektif,\ntarafsız, risk ile orantılı olarak geçici ve makul bir süre için uygulanır. Bu sürenin sonunda ilave\ngüvenlik tedbirlerinin uygulanması yeniden değerlendirilir."
+    },
+    {
+      "ref": "Madde 60",
+      "heading": "Standartlara eş güvenlik tedbirleri",
+      "body": "MADDE 60- (1) Bu Yönetmelikte ve ilgili diğer mevzuatta yer alan standartlardan farklı\nstandartlarda tedbirlerin ve güvenlik cihazlarının sivil havacılık güvenliği alanında kullanılmasına,\nbu Yönetmelik ve ilgili diğer mevzuat ile belirlenen güvenlik tedbirlerine eşdeğer olmaları şartıyla\nstandartlara eş güvenlik tedbirini alacak veya uygulayacak kurum ve kuruluş tarafından yapılacak\nrisk değerlendirmesi sonucuna göre Genel Müdürlük tarafından karar verilir."
+    },
+    {
+      "ref": "Madde 61",
+      "heading": "Muafiyetler",
+      "body": "MADDE 61- (1) Bu Yönetmelik ve MSHGP’de belirlenen standartlardan muafiyetler,\nmuafiyeti gerektiren geçerli nedenlerin olması halinde, Genel Müdürlüğün uygun görüşü üzerine\nhavaalanı mülki idare amirliği tarafından uygulanır."
+    },
+    {
+      "ref": "Madde 62",
+      "heading": "Alt düzenleme yetkisi",
+      "body": "MADDE 62- (1) Bu Yönetmeliğin uygulanması ile ilgili tereddütleri gidermeye, uygulamayı\ndüzenlemeye ve bu Yönetmeliğin uygulanmasını sağlamak üzere alt düzenleyici işlemler yapmaya\nİçişleri Bakanlığı ile Ulaştırma ve Altyapı Bakanlığı müştereken yetkilidir."
+    },
+    {
+      "ref": "Madde 63",
+      "heading": "Yürürlük",
+      "body": "MADDE 63- (1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer."
+    },
+    {
+      "ref": "Madde 64",
+      "heading": "Yürütme",
+      "body": "MADDE 64- (1) Bu Yönetmelik hükümlerini İçişleri Bakanı ve Ulaştırma ve Altyapı Bakanı\nbirlikte yürütür."
+    }
+  ]
+}
