@@ -1,0 +1,285 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-FTL/HG",
+  "revision_label": "Rev.00 (13.04.2018)",
+  "content_sha256": "66d33031ea36ff3af89f85c47bbf9d60c5cb6c01f7f089226fda304c534eafaf",
+  "profile_version": "2.1",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Kapsam hükmü; Bakanlıkça ruhsatlı hava taksi işletmesi olarak Aeroglobe kapsamdadır."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "Boş gün asgarileri uçuş ekibi planlamasına uygulanır."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "applicable",
+      "note": "FTL planlamasından sorumlu personel görevlendirilmesi işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "applicable",
+      "note": "İşletici sorumlulukları (ana üs, çizelge, dinlenme) hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "Ekip üyesi sorumlulukları Aeroglobe uçuş ekibine uygulanır."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "applicable",
+      "note": "Faaliyete göre hüküm seçimi; hava taksi (CAT) hükümleri uygulanır."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "applicable",
+      "note": "Bildirim süreleri uygulanır; hava ambulans/helikopter istisnaları kapsam dışı."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "applicable",
+      "note": "Sabit kanat uçuş içi dinlenme ile UGS uzatma; uzun menzil planı için uygulanır. Teyit gerekli: ilave pilot kullanımı."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt fıkralar ayrıca değerlendirildi."
+    },
+    {
+      "ref": "Madde 12(1)",
+      "suggestion": "applicable",
+      "note": "SKPK ile UGS/dinlenme değişikliği ve raporlama işleticiye uygulanır."
+    },
+    {
+      "ref": "Madde 12(2)",
+      "suggestion": "applicable",
+      "note": "SKPK ile dinlenme kısaltma sınırları uçuş ekibine uygulanır."
+    },
+    {
+      "ref": "Madde 12(3)",
+      "suggestion": "applicable",
+      "note": "SKPK uzatması sonrası dinlenme kısaltma yasağı uygulanır."
+    },
+    {
+      "ref": "Madde 13",
+      "suggestion": "applicable",
+      "note": "Kümülatif görev/uçuş süresi limitleri uygulanır; döner kanat limitleri kapsam dışı."
+    },
+    {
+      "ref": "Madde 14",
+      "suggestion": "applicable",
+      "note": "Konumlandırma süresi kuralları business jet operasyonuna uygulanır."
+    },
+    {
+      "ref": "Madde 15",
+      "suggestion": "applicable",
+      "note": "Açık mesai (yerde mola) ile UGS uzatma koşulları uygulanır."
+    },
+    {
+      "ref": "Madde 16",
+      "suggestion": "applicable",
+      "note": "Ana üs, üs dışı ve uzun menzil dinlenme süreleri uygulanır."
+    },
+    {
+      "ref": "Madde 17",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt fıkralar ayrıca değerlendirildi."
+    },
+    {
+      "ref": "Madde 17(1)",
+      "suggestion": "applicable",
+      "note": "Havaalanı nöbeti hükümleri ekip planlamasına uygulanır."
+    },
+    {
+      "ref": "Madde 17(2)",
+      "suggestion": "applicable",
+      "note": "Havaalanı harici (ev) nöbeti hükümleri ekip planlamasına uygulanır."
+    },
+    {
+      "ref": "Madde 18",
+      "suggestion": "applicable",
+      "note": "Uçuş, görev ve dinlenme kayıtlarının tutulması işleticiye uygulanır."
+    },
+    {
+      "ref": "Madde 19",
+      "suggestion": "applicable",
+      "note": "Genel Müdürlükten sapma/istisna talebi imkânı işleticiye uygulanır."
+    },
+    {
+      "ref": "Madde 20",
+      "suggestion": "applicable",
+      "note": "Kayıtların denetime hazır tutulması ve ihlallerin 7 iş günü içinde bildirimi uygulanır."
+    },
+    {
+      "ref": "Madde 21",
+      "suggestion": "applicable",
+      "note": "FTSS onay başvurusu AOC sürecinde işleticiye uygulanır."
+    },
+    {
+      "ref": "Madde 22",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt fıkralar ayrıca değerlendirildi."
+    },
+    {
+      "ref": "Madde 22(1)",
+      "suggestion": "applicable",
+      "note": "Saat dilimi intibak kuralları uluslararası/NAT uçuşlarına uygulanır."
+    },
+    {
+      "ref": "Madde 22(2)",
+      "suggestion": "applicable",
+      "note": "Sabit kanat günlük azami UGS tablosu CL650 iki pilotlu operasyona uygulanır."
+    },
+    {
+      "ref": "Madde 22(3)",
+      "suggestion": "applicable",
+      "note": "Standart ekiple uzun menzil uçuşu 14 saat UGS sınırı uygulanır."
+    },
+    {
+      "ref": "Madde 22(4)",
+      "suggestion": "not_applicable",
+      "note": "Döner kanat limitleri; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "Madde 22(5)",
+      "suggestion": "not_applicable",
+      "note": "Döner kanat ilave limitleri; Aeroglobe helikopter işletmiyor."
+    },
+    {
+      "ref": "Madde 22(6)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter HEMS/ambulans gece VFR hükmü; kapsam dışı."
+    },
+    {
+      "ref": "Madde 23",
+      "suggestion": "applicable",
+      "note": "Karma operasyon (simülatör+uçuş) kuralları uygulanır; döner kanat kısmı kapsam dışı."
+    },
+    {
+      "ref": "Madde 24",
+      "suggestion": "applicable",
+      "note": "FTL prosedürlerinin işletme el kitabına konması işleticiye uygulanır."
+    },
+    {
+      "ref": "Madde 25",
+      "suggestion": "not_applicable",
+      "note": "Ticari olmayan genel havacılık limitleri; Aeroglobe ticari hava taksi işletmesi."
+    },
+    {
+      "ref": "Madde 26",
+      "suggestion": "not_applicable",
+      "note": "Hava işi faaliyetleri; Aeroglobe hava işi yapmıyor."
+    },
+    {
+      "ref": "Madde 27",
+      "suggestion": "not_applicable",
+      "note": "Eğitim organizasyonu/öğretmen pilot uçuş limitleri; Aeroglobe eğitim faaliyeti yürütmüyor."
+    },
+    {
+      "ref": "Madde 28",
+      "suggestion": "not_applicable",
+      "note": "Hava ambulans faaliyetleri; Aeroglobe Sağlık Bakanlığınca yetkili ambulans işleticisi değil."
+    },
+    {
+      "ref": "Madde 28(1)",
+      "suggestion": "not_applicable",
+      "note": "Hava ambulans kapsam hükmü; Aeroglobe ambulans işleticisi değil."
+    },
+    {
+      "ref": "Madde 28(2)",
+      "suggestion": "not_applicable",
+      "note": "Hava ambulans UGS uzatması; Aeroglobe ambulans işleticisi değil."
+    },
+    {
+      "ref": "Madde 29",
+      "suggestion": "not_applicable",
+      "note": "Ambulans ve farklı görevlerin birlikte kullanımı; ambulans operasyonu yok."
+    },
+    {
+      "ref": "Madde 30",
+      "suggestion": "applicable",
+      "note": "Artırılmış uçuş ekibi başlığı; NAT/EDTO uzun menzil planı için uygulanır. Teyit gerekli: artırılmış ekip kullanımı."
+    },
+    {
+      "ref": "Madde 30(1)",
+      "suggestion": "not_applicable",
+      "note": "Artırılmış ekiple ek uzatma yalnız hava ambulans operasyonları için; ambulans operasyonu yok."
+    },
+    {
+      "ref": "Madde 30(2)",
+      "suggestion": "applicable",
+      "note": "Artırılmış ekip kümülatif limitleri uzun menzil operasyonuna uygulanır. Teyit gerekli: artırılmış ekip kullanımı."
+    },
+    {
+      "ref": "Madde 31",
+      "suggestion": "not_applicable",
+      "note": "Hava ambulans maksatlı uçuşlar; Aeroglobe ambulans işleticisi değil."
+    },
+    {
+      "ref": "Madde 31(1)",
+      "suggestion": "not_applicable",
+      "note": "Hava ambulans operasyon limiti; Aeroglobe ambulans işleticisi değil."
+    },
+    {
+      "ref": "Madde 31(2)",
+      "suggestion": "not_applicable",
+      "note": "Hava ambulans operasyon limiti; Aeroglobe ambulans işleticisi değil."
+    },
+    {
+      "ref": "Madde 31(3)",
+      "suggestion": "not_applicable",
+      "note": "Hava ambulans operasyon limiti; Aeroglobe ambulans işleticisi değil."
+    },
+    {
+      "ref": "Madde 31(4)",
+      "suggestion": "not_applicable",
+      "note": "Hava ambulans operasyon limiti; Aeroglobe ambulans işleticisi değil."
+    },
+    {
+      "ref": "Madde 31(5)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter ambulans operasyonu; Aeroglobe helikopter/ambulans işletmiyor."
+    },
+    {
+      "ref": "Madde 32",
+      "suggestion": "applicable",
+      "note": "İdari yaptırımlar işletici, yönetici personel ve ekibe uygulanır."
+    },
+    {
+      "ref": "Madde 33",
+      "suggestion": "applicable",
+      "note": "Yürürlükten kaldırma; genel hüküm."
+    },
+    {
+      "ref": "Madde 34",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 35",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    }
+  ]
+}

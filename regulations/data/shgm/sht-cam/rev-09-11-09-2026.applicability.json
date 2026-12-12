@@ -1,0 +1,1190 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-CAM",
+  "revision_label": "Rev.09 (11.09.2026)",
+  "content_sha256": "17bcc341953fcc7e3a106bb2b7e54fba47825ff2058336b6e88dc0c1e504c1df",
+  "profile_version": "2.1",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Kapsam; TC-KZU işleticisi ve CAMO olarak Aeroglobe kapsamdadır."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5(1)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5(2)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5(3)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "not_applicable",
+      "note": "Yurt dışı yerleşik CAMO/CAO onayı; Aeroglobe CAMO'su Türkiye'de kurulacak."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "EASA Part-145 CRS kabulü; yurt dışı MRO'lardan alınan bakımda uygulanır."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "applicable",
+      "note": "Standart UES; TC sahibi otoritece tip sertifikalı CL650 için uygulanır."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "applicable",
+      "note": "Standart UES ve geçerli ARC olmadan uçuş yasağı TC-KZU'ya uygulanır."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "applicable",
+      "note": "Standart UES için aranan belgeler; TC-KZU tescil sürecine uygulanır."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "Teknik uygunluk yazısı belgeleri; TC-KZU ithal/tescil sürecine uygulanır."
+    },
+    {
+      "ref": "Madde 13",
+      "suggestion": "not_applicable",
+      "note": "Ulusal UES hükmü; CL650 standart UES'ye tabi, ulusal UES kategorisinde değil."
+    },
+    {
+      "ref": "Madde 14",
+      "suggestion": "not_applicable",
+      "note": "Ulusal UES hükmü; CL650 standart UES'ye tabi, ulusal UES kategorisinde değil."
+    },
+    {
+      "ref": "Madde 15",
+      "suggestion": "not_applicable",
+      "note": "Ulusal UES hükmü; CL650 standart UES'ye tabi, ulusal UES kategorisinde değil."
+    },
+    {
+      "ref": "Madde 16",
+      "suggestion": "not_applicable",
+      "note": "Ulusal UES hükmü; CL650 standart UES'ye tabi, ulusal UES kategorisinde değil."
+    },
+    {
+      "ref": "Madde 17",
+      "suggestion": "applicable",
+      "note": "Part-M'e tabi hava araçları; standart UES'li CAT uçağı CL650 Part-M'e tabidir."
+    },
+    {
+      "ref": "Madde 18",
+      "suggestion": "not_applicable",
+      "note": "Part-ML hafif/karmaşık motorlu olmayan hava araçları içindir; CL650 kapsam dışı."
+    },
+    {
+      "ref": "Madde 19",
+      "suggestion": "not_applicable",
+      "note": "Part-MD ulusal UES'li ticari olmayan hava araçları içindir; CL650 kapsam dışı."
+    },
+    {
+      "ref": "Madde 20",
+      "suggestion": "applicable",
+      "note": "CAT'a dahil etme şartları (AMP, bakım, ARC). Teyit gerekli: TC-KZU'nun önceki işletim statüsü."
+    },
+    {
+      "ref": "Madde 21",
+      "suggestion": "applicable",
+      "note": "CAMO onay gereklilikleri Part-CAMO'da; Aeroglobe SYK onayı alacak."
+    },
+    {
+      "ref": "Madde 22",
+      "suggestion": "not_applicable",
+      "note": "CAO onayı; Aeroglobe CAO değil, CAMO (SYK) onayı alacak."
+    },
+    {
+      "ref": "Madde 23",
+      "suggestion": "not_applicable",
+      "note": "İnsansız hava aracı (İHA/UAS) hükmü; Aeroglobe İHA işletmiyor."
+    },
+    {
+      "ref": "Madde 24",
+      "suggestion": "not_applicable",
+      "note": "İnsansız hava aracı (İHA/UAS) hükmü; Aeroglobe İHA işletmiyor."
+    },
+    {
+      "ref": "Madde 25",
+      "suggestion": "not_applicable",
+      "note": "İnsansız hava aracı (İHA/UAS) hükmü; Aeroglobe İHA işletmiyor."
+    },
+    {
+      "ref": "Madde 26",
+      "suggestion": "not_applicable",
+      "note": "İnsansız hava aracı (İHA/UAS) hükmü; Aeroglobe İHA işletmiyor."
+    },
+    {
+      "ref": "Madde 27",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Geçici Madde 1",
+      "suggestion": "applicable",
+      "note": "Mevcut ARC'lerin uzatılması. Teyit gerekli: TC-KZU ARC'si talimat öncesi düzenlendiyse."
+    },
+    {
+      "ref": "Geçici Madde 2",
+      "suggestion": "not_applicable",
+      "note": "Mevcut onayların CAMO/CAO'ya dönüşümü; Aeroglobe yeni başvuru sahibi."
+    },
+    {
+      "ref": "Geçici Madde 2(1)",
+      "suggestion": "not_applicable",
+      "note": "Mevcut onay/eski mevzuat geçiş hükmü; Aeroglobe yeni CAMO başvuru sahibi."
+    },
+    {
+      "ref": "Geçici Madde 2(2)",
+      "suggestion": "not_applicable",
+      "note": "Mevcut onay/eski mevzuat geçiş hükmü; Aeroglobe yeni CAMO başvuru sahibi."
+    },
+    {
+      "ref": "Geçici Madde 2(3)",
+      "suggestion": "not_applicable",
+      "note": "Mevcut onay/eski mevzuat geçiş hükmü; Aeroglobe yeni CAMO başvuru sahibi."
+    },
+    {
+      "ref": "Geçici Madde 2(4)",
+      "suggestion": "not_applicable",
+      "note": "Mevcut onay/eski mevzuat geçiş hükmü; Aeroglobe yeni CAMO başvuru sahibi."
+    },
+    {
+      "ref": "Geçici Madde 2(5)",
+      "suggestion": "not_applicable",
+      "note": "Mevcut onay/eski mevzuat geçiş hükmü; Aeroglobe yeni CAMO başvuru sahibi."
+    },
+    {
+      "ref": "Geçici Madde 2(6)",
+      "suggestion": "not_applicable",
+      "note": "SHY-6A-ÇH tescilli hava araçlarına özgü; CL650 kapsam dışı."
+    },
+    {
+      "ref": "Geçici Madde 2(7)",
+      "suggestion": "not_applicable",
+      "note": "Tecrübe kazanma maksatlı kiralama uçuşlarına özgü; Aeroglobe kapsam dışı."
+    },
+    {
+      "ref": "Madde 28",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 29",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Ek-1",
+      "suggestion": "applicable",
+      "note": "Part-M eki başlığı; CL650 Part-M'e tabidir."
+    },
+    {
+      "ref": "M.A.201",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt bentler ayrıca değerlendirildi."
+    },
+    {
+      "ref": "M.A.201(a)",
+      "suggestion": "applicable",
+      "note": "Part-M sorumluluk hükmü; CAT işleticisi ve CAMO olarak Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "M.A.201(b)",
+      "suggestion": "applicable",
+      "note": "Kiralama halinde sorumluluk devri. Teyit gerekli: TC-KZU kiralık/sahiplik yapısı."
+    },
+    {
+      "ref": "M.A.201(c)",
+      "suggestion": "applicable",
+      "note": "Bakım uygulayanın sorumluluğu; sözleşmeli bakım arayüzünde uygulanır."
+    },
+    {
+      "ref": "M.A.201(d)",
+      "suggestion": "applicable",
+      "note": "CAT'ta uçuş öncesi kontrolden işletici sorumludur; Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "M.A.201(e)",
+      "suggestion": "applicable",
+      "note": "SHY-6A CAT işleticisi sorumlulukları; Aeroglobe'a doğrudan uygulanır."
+    },
+    {
+      "ref": "M.A.201(ea)",
+      "suggestion": "not_applicable",
+      "note": "Ortaklık içi ortak CAMO istisnası; Aeroglobe kendi CAMO'sunu kuruyor."
+    },
+    {
+      "ref": "M.A.201(eb)",
+      "suggestion": "not_applicable",
+      "note": "Ortaklık içi CAMO durumunda ruhsat iptali; Aeroglobe ortaklık yapısında değil."
+    },
+    {
+      "ref": "M.A.201(f)",
+      "suggestion": "not_applicable",
+      "note": "Ticari özel operasyon/ATO-DTO işleticisine özgü; Aeroglobe CAT işleticisi."
+    },
+    {
+      "ref": "M.A.201(g)",
+      "suggestion": "not_applicable",
+      "note": "CAT dışı (ticari olmayan) karmaşık motorlu operasyonlara özgü; Aeroglobe CAT işleticisi."
+    },
+    {
+      "ref": "M.A.201(h)",
+      "suggestion": "not_applicable",
+      "note": "Karmaşık motorlu olmayan hava aracına özgü; CL650 karmaşık motorlu."
+    },
+    {
+      "ref": "M.A.201(i)",
+      "suggestion": "not_applicable",
+      "note": "Karmaşık motorlu olmayan hava aracına özgü; CL650 karmaşık motorlu."
+    },
+    {
+      "ref": "M.A.201(j)",
+      "suggestion": "applicable",
+      "note": "Genel Müdürlük denetimine erişim sağlama işletici/sahibe uygulanır."
+    },
+    {
+      "ref": "M.A.201(k)",
+      "suggestion": "applicable",
+      "note": "AOC uçağının ticari olmayan uçuşta CAMO yönetimi. Teyit gerekli: ORO.GEN.310 uçuşu yapılacaksa."
+    },
+    {
+      "ref": "M.A.202",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt bentler ayrıca değerlendirildi."
+    },
+    {
+      "ref": "M.A.202(a)",
+      "suggestion": "applicable",
+      "note": "Olay bildirimi; CAMO ve sözleşmeli bakım/ARC arayüzüne uygulanır."
+    },
+    {
+      "ref": "M.A.202(b)",
+      "suggestion": "applicable",
+      "note": "Olay bildirimi; CAMO ve sözleşmeli bakım/ARC arayüzüne uygulanır."
+    },
+    {
+      "ref": "M.A.202(c)",
+      "suggestion": "applicable",
+      "note": "Olay bildirimi; CAMO ve sözleşmeli bakım/ARC arayüzüne uygulanır."
+    },
+    {
+      "ref": "M.A.202(d)",
+      "suggestion": "applicable",
+      "note": "Olay bildirimi; CAMO ve sözleşmeli bakım/ARC arayüzüne uygulanır."
+    },
+    {
+      "ref": "M.A.202(e)",
+      "suggestion": "applicable",
+      "note": "Olay bildirimi; CAMO ve sözleşmeli bakım/ARC arayüzüne uygulanır."
+    },
+    {
+      "ref": "M.A.301",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt bentler ayrıca değerlendirildi."
+    },
+    {
+      "ref": "M.A.301(a)",
+      "suggestion": "applicable",
+      "note": "Sürekli uçuşa elverişlilik görevi; CL650 için CAMO tarafından uygulanır."
+    },
+    {
+      "ref": "M.A.301(b)",
+      "suggestion": "applicable",
+      "note": "Sürekli uçuşa elverişlilik görevi; CL650 için CAMO tarafından uygulanır."
+    },
+    {
+      "ref": "M.A.301(c)",
+      "suggestion": "applicable",
+      "note": "Sürekli uçuşa elverişlilik görevi; CL650 için CAMO tarafından uygulanır."
+    },
+    {
+      "ref": "M.A.301(d)",
+      "suggestion": "applicable",
+      "note": "Sürekli uçuşa elverişlilik görevi; CL650 için CAMO tarafından uygulanır."
+    },
+    {
+      "ref": "M.A.301(e)",
+      "suggestion": "applicable",
+      "note": "Karmaşık motorlu/CAT uçağı için AMP etkinlik analizi; CL650'ye uygulanır."
+    },
+    {
+      "ref": "M.A.301(f)",
+      "suggestion": "applicable",
+      "note": "Sürekli uçuşa elverişlilik görevi; CL650 için CAMO tarafından uygulanır."
+    },
+    {
+      "ref": "M.A.301(g)",
+      "suggestion": "applicable",
+      "note": "Sürekli uçuşa elverişlilik görevi; CL650 için CAMO tarafından uygulanır."
+    },
+    {
+      "ref": "M.A.301(h)",
+      "suggestion": "applicable",
+      "note": "Güncel ağırlık-denge raporunun CAT işleticisine teslimi uygulanır."
+    },
+    {
+      "ref": "M.A.301(i)",
+      "suggestion": "applicable",
+      "note": "Sürekli uçuşa elverişlilik görevi; CL650 için CAMO tarafından uygulanır."
+    },
+    {
+      "ref": "M.A.302",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt bentler ayrıca değerlendirildi."
+    },
+    {
+      "ref": "M.A.302(a)",
+      "suggestion": "applicable",
+      "note": "Bakım programı (AMP) hükmü; CL650 karmaşık motorlu CAT uçağı için uygulanır."
+    },
+    {
+      "ref": "M.A.302(b)",
+      "suggestion": "applicable",
+      "note": "Bakım programı (AMP) hükmü; CL650 karmaşık motorlu CAT uçağı için uygulanır."
+    },
+    {
+      "ref": "M.A.302(c)",
+      "suggestion": "applicable",
+      "note": "AMP dolaylı onayı; CAMO prosedürüyle uygulanabilir."
+    },
+    {
+      "ref": "M.A.302(d)",
+      "suggestion": "applicable",
+      "note": "Bakım programı (AMP) hükmü; CL650 karmaşık motorlu CAT uçağı için uygulanır."
+    },
+    {
+      "ref": "M.A.302(e)",
+      "suggestion": "applicable",
+      "note": "Bakım programı (AMP) hükmü; CL650 karmaşık motorlu CAT uçağı için uygulanır."
+    },
+    {
+      "ref": "M.A.302(f)",
+      "suggestion": "applicable",
+      "note": "Bakım programı (AMP) hükmü; CL650 karmaşık motorlu CAT uçağı için uygulanır."
+    },
+    {
+      "ref": "M.A.302(g)",
+      "suggestion": "applicable",
+      "note": "MSG tabanlı AMP için güvenilirlik programı; karmaşık motorlu CL650'ye uygulanır."
+    },
+    {
+      "ref": "M.A.302(h)",
+      "suggestion": "applicable",
+      "note": "Bakım programı (AMP) hükmü; CL650 karmaşık motorlu CAT uçağı için uygulanır."
+    },
+    {
+      "ref": "M.A.303",
+      "suggestion": "applicable",
+      "note": "AD uygulaması; CL650 için CAMO tarafından uygulanır."
+    },
+    {
+      "ref": "M.A.304",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt bentler ayrıca değerlendirildi."
+    },
+    {
+      "ref": "M.A.304(a)",
+      "suggestion": "applicable",
+      "note": "Modifikasyon/tamir verisi hükmü; CL650 için CAMO tarafından uygulanır."
+    },
+    {
+      "ref": "M.A.304(b)",
+      "suggestion": "applicable",
+      "note": "21.A.172A tip kabullü uçak mod/tamir onayı; CL650 tip kabulü nedeniyle uygulanır."
+    },
+    {
+      "ref": "M.A.304(c)",
+      "suggestion": "applicable",
+      "note": "Modifikasyon/tamir verisi hükmü; CL650 için CAMO tarafından uygulanır."
+    },
+    {
+      "ref": "M.A.304(d)",
+      "suggestion": "applicable",
+      "note": "Modifikasyon/tamir verisi hükmü; CL650 için CAMO tarafından uygulanır."
+    },
+    {
+      "ref": "M.A.304(e)",
+      "suggestion": "applicable",
+      "note": "Modifikasyon/tamir verisi hükmü; CL650 için CAMO tarafından uygulanır."
+    },
+    {
+      "ref": "M.A.304(f)",
+      "suggestion": "applicable",
+      "note": "Modifikasyon/tamir verisi hükmü; CL650 için CAMO tarafından uygulanır."
+    },
+    {
+      "ref": "M.A.304(g)",
+      "suggestion": "applicable",
+      "note": "Ana üs dışı AOG tamirlerinde beyanla servise verme; business jet operasyonuna uygulanır."
+    },
+    {
+      "ref": "M.A.304(h)",
+      "suggestion": "applicable",
+      "note": "Modifikasyon/tamir verisi hükmü; CL650 için CAMO tarafından uygulanır."
+    },
+    {
+      "ref": "M.A.304(i)",
+      "suggestion": "applicable",
+      "note": "İthal öncesi uygulanan tamir/modlar; TC-KZU ithal sürecine uygulanır."
+    },
+    {
+      "ref": "M.A.304(j)",
+      "suggestion": "applicable",
+      "note": "29.12.2025 öncesi tescilli uçak mod/tamirleri. Teyit gerekli: TC-KZU tescil tarihi."
+    },
+    {
+      "ref": "M.A.304(k)",
+      "suggestion": "applicable",
+      "note": "21.A.172A tip kabullü uçaklarda TC sahibi majör mod/tamir verisi; CL650'ye uygulanır."
+    },
+    {
+      "ref": "M.A.305",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt bentler ayrıca değerlendirildi."
+    },
+    {
+      "ref": "M.A.305(a)",
+      "suggestion": "applicable",
+      "note": "Sürekli uçuşa elverişlilik kayıt sistemi; CAMO tarafından uygulanır."
+    },
+    {
+      "ref": "M.A.305(b)",
+      "suggestion": "applicable",
+      "note": "Sürekli uçuşa elverişlilik kayıt sistemi; CAMO tarafından uygulanır."
+    },
+    {
+      "ref": "M.A.305(c)",
+      "suggestion": "applicable",
+      "note": "Sürekli uçuşa elverişlilik kayıt sistemi; CAMO tarafından uygulanır."
+    },
+    {
+      "ref": "M.A.305(d)",
+      "suggestion": "applicable",
+      "note": "Sürekli uçuşa elverişlilik kayıt sistemi; CAMO tarafından uygulanır."
+    },
+    {
+      "ref": "M.A.305(e)",
+      "suggestion": "applicable",
+      "note": "Sürekli uçuşa elverişlilik kayıt sistemi; CAMO tarafından uygulanır."
+    },
+    {
+      "ref": "M.A.305(f)",
+      "suggestion": "applicable",
+      "note": "Sürekli uçuşa elverişlilik kayıt sistemi; CAMO tarafından uygulanır."
+    },
+    {
+      "ref": "M.A.305(g)",
+      "suggestion": "applicable",
+      "note": "Sürekli uçuşa elverişlilik kayıt sistemi; CAMO tarafından uygulanır."
+    },
+    {
+      "ref": "M.A.306",
+      "suggestion": "applicable",
+      "note": "CAT için teknik kayıt (tech log) sistemi; işleticiye uygulanır."
+    },
+    {
+      "ref": "M.A.307",
+      "suggestion": "applicable",
+      "note": "Kayıtların devri; uçak devralma/devretmede işleticiye uygulanır."
+    },
+    {
+      "ref": "M.A.401",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt bentler ayrıca değerlendirildi."
+    },
+    {
+      "ref": "M.A.401(a)",
+      "suggestion": "applicable",
+      "note": "Bakım verisi hükmü; CAMO ve sözleşmeli bakım arayüzüne uygulanır."
+    },
+    {
+      "ref": "M.A.401(b)",
+      "suggestion": "applicable",
+      "note": "Bakım verisi hükmü; CAMO ve sözleşmeli bakım arayüzüne uygulanır."
+    },
+    {
+      "ref": "M.A.401(c)",
+      "suggestion": "applicable",
+      "note": "Bakım verisi hükmü; CAMO ve sözleşmeli bakım arayüzüne uygulanır."
+    },
+    {
+      "ref": "M.A.402",
+      "suggestion": "not_applicable",
+      "note": "Onaylı kuruluş dışı bakım hükmü; CAT uçağı CL650 bakımı yalnız SHT-145/Part-145'te yapılır."
+    },
+    {
+      "ref": "M.A.403",
+      "suggestion": "applicable",
+      "note": "Arıza erteleme/MEL; CAT işleticisi ve CAMO'ya uygulanır."
+    },
+    {
+      "ref": "M.A.501",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt bentler ayrıca değerlendirildi."
+    },
+    {
+      "ref": "M.A.501(a)",
+      "suggestion": "applicable",
+      "note": "Komponent sınıflandırma/kullanım; CAMO komponent kabulünde uygulanır."
+    },
+    {
+      "ref": "M.A.501(b)",
+      "suggestion": "applicable",
+      "note": "Komponent sınıflandırma/kullanım; CAMO komponent kabulünde uygulanır."
+    },
+    {
+      "ref": "M.A.502",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt bentler ayrıca değerlendirildi."
+    },
+    {
+      "ref": "M.A.502(a)",
+      "suggestion": "applicable",
+      "note": "Komponent bakımı onaylı kuruluşça; CAMO bakım yönlendirmesinde uygulanır."
+    },
+    {
+      "ref": "M.A.502(b)",
+      "suggestion": "applicable",
+      "note": "Komponent bakımı onaylı kuruluşça; CAMO bakım yönlendirmesinde uygulanır."
+    },
+    {
+      "ref": "M.A.502(c)",
+      "suggestion": "applicable",
+      "note": "Komponent bakımı onaylı kuruluşça; CAMO bakım yönlendirmesinde uygulanır."
+    },
+    {
+      "ref": "M.A.502(d)",
+      "suggestion": "applicable",
+      "note": "Komponent bakımı onaylı kuruluşça; CAMO bakım yönlendirmesinde uygulanır."
+    },
+    {
+      "ref": "M.A.502(e)",
+      "suggestion": "applicable",
+      "note": "Komponent bakımı onaylı kuruluşça; CAMO bakım yönlendirmesinde uygulanır."
+    },
+    {
+      "ref": "M.A.503",
+      "suggestion": "applicable",
+      "note": "Ömür sınırlı parça takibi; CAMO tarafından uygulanır."
+    },
+    {
+      "ref": "M.A.504",
+      "suggestion": "applicable",
+      "note": "Gayrifaal/kurtarılamaz komponent ayrıştırması; CAMO ve tedarikte uygulanır."
+    },
+    {
+      "ref": "M.A.801",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt bentler ayrıca değerlendirildi."
+    },
+    {
+      "ref": "M.A.801(a)",
+      "suggestion": "applicable",
+      "note": "Part-145 dışı CRS kapsamı; öngörülemeyen AOG durumları için dikkate alınır."
+    },
+    {
+      "ref": "M.A.801(b)",
+      "suggestion": "applicable",
+      "note": "CRS olmadan servise verme yasağı; bakım SHT-145/Part-145 CRS'i ile sağlanır."
+    },
+    {
+      "ref": "M.A.801(c)",
+      "suggestion": "applicable",
+      "note": "Öngörülemeyen durumda (AOG) bakım yetkilendirmesi. Teyit gerekli: CAT'ta kullanım ve CAME prosedürü."
+    },
+    {
+      "ref": "M.A.801(d)",
+      "suggestion": "not_applicable",
+      "note": "Bağımsız onaylayıcı personele yardım; Aeroglobe bakımı Part-145'ten alır."
+    },
+    {
+      "ref": "M.A.801(e)",
+      "suggestion": "applicable",
+      "note": "Bakım çıkış sertifikası (CRS) hükmü; CAMO CRS doğrulamasında uygulanır."
+    },
+    {
+      "ref": "M.A.801(f)",
+      "suggestion": "applicable",
+      "note": "Bakım çıkış sertifikası (CRS) hükmü; CAMO CRS doğrulamasında uygulanır."
+    },
+    {
+      "ref": "M.A.801(g)",
+      "suggestion": "applicable",
+      "note": "Bakım çıkış sertifikası (CRS) hükmü; CAMO CRS doğrulamasında uygulanır."
+    },
+    {
+      "ref": "M.A.802",
+      "suggestion": "applicable",
+      "note": "Komponent CRS/Form 1 zorunluluğu; CAMO komponent kabulünde uygulanır."
+    },
+    {
+      "ref": "M.A.803",
+      "suggestion": "not_applicable",
+      "note": "Hava aracı sahibi pilot bakımı; CAT'ta kullanılan karmaşık motorlu CL650 kapsam dışı."
+    },
+    {
+      "ref": "M.A.803(a)",
+      "suggestion": "not_applicable",
+      "note": "Sahibi pilot bakımı 2730 kg altı, ticari olmayan uçaklar içindir; CL650 kapsam dışı."
+    },
+    {
+      "ref": "M.A.803(b)",
+      "suggestion": "not_applicable",
+      "note": "Sahibi pilot bakımı 2730 kg altı, ticari olmayan uçaklar içindir; CL650 kapsam dışı."
+    },
+    {
+      "ref": "M.A.803(c)",
+      "suggestion": "not_applicable",
+      "note": "Sahibi pilot bakımı 2730 kg altı, ticari olmayan uçaklar içindir; CL650 kapsam dışı."
+    },
+    {
+      "ref": "M.A.803(d)",
+      "suggestion": "not_applicable",
+      "note": "Sahibi pilot bakımı 2730 kg altı, ticari olmayan uçaklar içindir; CL650 kapsam dışı."
+    },
+    {
+      "ref": "M.A.901",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt bentler ayrıca değerlendirildi."
+    },
+    {
+      "ref": "M.A.901(a)",
+      "suggestion": "applicable",
+      "note": "ARC gözden geçirme; CAT, 2730 kg üstü CL650 için CAMO tarafından yapılacak."
+    },
+    {
+      "ref": "M.A.901(b)",
+      "suggestion": "applicable",
+      "note": "ARC gözden geçirme; CAT, 2730 kg üstü CL650 için CAMO tarafından yapılacak."
+    },
+    {
+      "ref": "M.A.901(c)",
+      "suggestion": "applicable",
+      "note": "ARC gözden geçirme; CAT, 2730 kg üstü CL650 için CAMO tarafından yapılacak."
+    },
+    {
+      "ref": "M.A.901(d)",
+      "suggestion": "applicable",
+      "note": "ARC gözden geçirme; CAT, 2730 kg üstü CL650 için CAMO tarafından yapılacak."
+    },
+    {
+      "ref": "M.A.901(e)",
+      "suggestion": "not_applicable",
+      "note": "CAT dışı ve 2730 kg altı uçaklara özgü; CL650 CAT'ta, MTOM 21.863 kg."
+    },
+    {
+      "ref": "M.A.901(f)",
+      "suggestion": "applicable",
+      "note": "ARC gözden geçirme; CAT, 2730 kg üstü CL650 için CAMO tarafından yapılacak."
+    },
+    {
+      "ref": "M.A.901(g)",
+      "suggestion": "applicable",
+      "note": "ARC gözden geçirme; CAT, 2730 kg üstü CL650 için CAMO tarafından yapılacak."
+    },
+    {
+      "ref": "M.A.901(h)",
+      "suggestion": "not_applicable",
+      "note": "Yurt dışı CAMO veya 2730 kg altı uçak koşulu; Aeroglobe CAMO'su yurt içi, CL650 ağır."
+    },
+    {
+      "ref": "M.A.901(i)",
+      "suggestion": "applicable",
+      "note": "ARC gözden geçirme; CAT, 2730 kg üstü CL650 için CAMO tarafından yapılacak."
+    },
+    {
+      "ref": "M.A.901(j)",
+      "suggestion": "applicable",
+      "note": "ARC gözden geçirme; CAT, 2730 kg üstü CL650 için CAMO tarafından yapılacak."
+    },
+    {
+      "ref": "M.A.901(k)",
+      "suggestion": "applicable",
+      "note": "ARC gözden geçirme; CAT, 2730 kg üstü CL650 için CAMO tarafından yapılacak."
+    },
+    {
+      "ref": "M.A.901(l)",
+      "suggestion": "applicable",
+      "note": "ARC gözden geçirme; CAT, 2730 kg üstü CL650 için CAMO tarafından yapılacak."
+    },
+    {
+      "ref": "M.A.901(m)",
+      "suggestion": "applicable",
+      "note": "ARC gözden geçirme; CAT, 2730 kg üstü CL650 için CAMO tarafından yapılacak."
+    },
+    {
+      "ref": "M.A.901(n)",
+      "suggestion": "applicable",
+      "note": "ARC gözden geçirme; CAT, 2730 kg üstü CL650 için CAMO tarafından yapılacak."
+    },
+    {
+      "ref": "M.A.901(o)",
+      "suggestion": "applicable",
+      "note": "ARC gözden geçirme; CAT, 2730 kg üstü CL650 için CAMO tarafından yapılacak."
+    },
+    {
+      "ref": "M.A.901(p)",
+      "suggestion": "applicable",
+      "note": "ARC gözden geçirme; CAT, 2730 kg üstü CL650 için CAMO tarafından yapılacak."
+    },
+    {
+      "ref": "M.A.901(q)",
+      "suggestion": "applicable",
+      "note": "ARC gözden geçirme; CAT, 2730 kg üstü CL650 için CAMO tarafından yapılacak."
+    },
+    {
+      "ref": "M.A.901(r)",
+      "suggestion": "applicable",
+      "note": "ARC gözden geçirme; CAT, 2730 kg üstü CL650 için CAMO tarafından yapılacak."
+    },
+    {
+      "ref": "M.A.901(s)",
+      "suggestion": "applicable",
+      "note": "ARC gözden geçirme; CAT, 2730 kg üstü CL650 için CAMO tarafından yapılacak."
+    },
+    {
+      "ref": "M.A.902",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt bentler ayrıca değerlendirildi."
+    },
+    {
+      "ref": "M.A.902(a)",
+      "suggestion": "applicable",
+      "note": "ARC geçerlilik/uçuş yasağı; TC-KZU için uygulanır."
+    },
+    {
+      "ref": "M.A.902(b)",
+      "suggestion": "applicable",
+      "note": "ARC geçerlilik/uçuş yasağı; TC-KZU için uygulanır."
+    },
+    {
+      "ref": "M.A.902(c)",
+      "suggestion": "applicable",
+      "note": "ARC geçerlilik/uçuş yasağı; TC-KZU için uygulanır."
+    },
+    {
+      "ref": "M.A.903",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt bentler ayrıca değerlendirildi."
+    },
+    {
+      "ref": "M.A.903(a)",
+      "suggestion": "applicable",
+      "note": "Uçak devri/ARC geçerliliği; TC-KZU sahibi/işleticisine uygulanır."
+    },
+    {
+      "ref": "M.A.903(b)",
+      "suggestion": "applicable",
+      "note": "Uçak devri/ARC geçerliliği; TC-KZU sahibi/işleticisine uygulanır."
+    },
+    {
+      "ref": "M.A.903(c)",
+      "suggestion": "applicable",
+      "note": "İhraç uçuşa elverişlilik sertifikası; TC-KZU ihraç/iade edilirse uygulanır."
+    },
+    {
+      "ref": "M.A.904",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt bentler ayrıca değerlendirildi."
+    },
+    {
+      "ref": "M.A.904(a)",
+      "suggestion": "applicable",
+      "note": "İthal uçak işlemleri; TC-KZU ithal/tescil sürecine uygulanır."
+    },
+    {
+      "ref": "M.A.904(b)",
+      "suggestion": "applicable",
+      "note": "İthal uçak işlemleri; TC-KZU ithal/tescil sürecine uygulanır."
+    },
+    {
+      "ref": "M.A.904(c)",
+      "suggestion": "applicable",
+      "note": "İthal uçak işlemleri; TC-KZU ithal/tescil sürecine uygulanır."
+    },
+    {
+      "ref": "M.A.904(d)",
+      "suggestion": "applicable",
+      "note": "İthal uçak işlemleri; TC-KZU ithal/tescil sürecine uygulanır."
+    },
+    {
+      "ref": "M.A.904(e)",
+      "suggestion": "applicable",
+      "note": "İthal uçak işlemleri; TC-KZU ithal/tescil sürecine uygulanır."
+    },
+    {
+      "ref": "M.A.905",
+      "suggestion": "applicable",
+      "note": "Part-M bulgu seviyeleri; işletici/CAMO'ya uygulanır."
+    },
+    {
+      "ref": "Ek-1.1",
+      "suggestion": "not_applicable",
+      "note": "Dış CAMO/CAO ile yönetim sözleşmesi; Aeroglobe CAMO'yu işletme içinde kuruyor."
+    },
+    {
+      "ref": "Ek-1.2",
+      "suggestion": "applicable",
+      "note": "SHGM Form 1 kullanımı; CAMO komponent kabulü ve bakım arayüzünde uygulanır."
+    },
+    {
+      "ref": "Ek-1.4",
+      "suggestion": "applicable",
+      "note": "Karmaşık bakım görevleri listesi; M.A.801(c) AOG durumlarında dikkate alınır."
+    },
+    {
+      "ref": "Ek-1.5",
+      "suggestion": "not_applicable",
+      "note": "Sınırlı sahibi pilot bakımı; CL650 CAT uçağı için kapsam dışı."
+    },
+    {
+      "ref": "Ek-4",
+      "suggestion": "applicable",
+      "note": "Part-CAMO eki başlığı; Aeroglobe SYK onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.105",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.115",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.120",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.125",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt bentler ayrıca değerlendirildi."
+    },
+    {
+      "ref": "CAMO.A.125(a)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.125(b)",
+      "suggestion": "applicable",
+      "note": "CAT'ta CAMO onayı AOC'nin parçasıdır; Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "CAMO.A.125(c)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.125(d)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.125(e)",
+      "suggestion": "applicable",
+      "note": "ARC gözden geçirme yetkisi; ARC CAMO tarafından yapılacak."
+    },
+    {
+      "ref": "CAMO.A.125(f)",
+      "suggestion": "applicable",
+      "note": "Özel uçuş izni yetkisi isteğe bağlı. Teyit gerekli: bu yetki talep edilecekse."
+    },
+    {
+      "ref": "CAMO.A.130",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt bentler ayrıca değerlendirildi."
+    },
+    {
+      "ref": "CAMO.A.130(a)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.130(b)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.130(c)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.135",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.140",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.150",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.155",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.160",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.200",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt bentler ayrıca değerlendirildi."
+    },
+    {
+      "ref": "CAMO.A.200(a)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.200(b)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.200(c)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.200(d)",
+      "suggestion": "applicable",
+      "note": "CAT'ta CAMO yönetim sistemi işletici yönetim sisteminin parçasıdır; uygulanır."
+    },
+    {
+      "ref": "CAMO.A.200(e)",
+      "suggestion": "not_applicable",
+      "note": "Ortaklık içi CAMO yönetim sistemi uyumu; Aeroglobe ortaklık yapısında değil."
+    },
+    {
+      "ref": "CAMO.A.202",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.205",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.215",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.220",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt bentler ayrıca değerlendirildi."
+    },
+    {
+      "ref": "CAMO.A.220(a)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.220(b)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.220(c)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.220(d)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.220(e)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.220(f)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.300",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt bentler ayrıca değerlendirildi."
+    },
+    {
+      "ref": "CAMO.A.300(a)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.300(b)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.300(c)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.305",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt bentler ayrıca değerlendirildi."
+    },
+    {
+      "ref": "CAMO.A.305(a)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.305(b)",
+      "suggestion": "applicable",
+      "note": "CAT'ta sorumlu müdür ve CAMO sorumlusu atanması; Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "CAMO.A.305(ba)",
+      "suggestion": "not_applicable",
+      "note": "M.A.201(ea) ortaklık sözleşmesine özgü; Aeroglobe ortaklık yapısında değil."
+    },
+    {
+      "ref": "CAMO.A.305(c)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.305(d)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.305(e)",
+      "suggestion": "applicable",
+      "note": "ARS bulundurma; ARC CAMO tarafından yapılacağından uygulanır."
+    },
+    {
+      "ref": "CAMO.A.305(f)",
+      "suggestion": "applicable",
+      "note": "ARC uzatma personeli tayini; CAMO ARC uzatacağından uygulanır."
+    },
+    {
+      "ref": "CAMO.A.305(g)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.310",
+      "suggestion": "applicable",
+      "note": "ARS nitelikleri başlığı; ARC CAMO tarafından yapılacağından uygulanır."
+    },
+    {
+      "ref": "CAMO.A.310(a)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.310(b)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.310(c)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.310(d)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.315",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt bentler ayrıca değerlendirildi."
+    },
+    {
+      "ref": "CAMO.A.315(a)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.315(b)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.315(c)",
+      "suggestion": "applicable",
+      "note": "SHT-145/Part-145 bakım destek anlaşması; Aeroglobe bakım kuruluşu olmadığından uygulanır."
+    },
+    {
+      "ref": "CAMO.A.315(d)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.315(e)",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    },
+    {
+      "ref": "CAMO.A.320",
+      "suggestion": "applicable",
+      "note": "ARC gözden geçirme M.A.901'e göre; CAMO tarafından yapılacak."
+    },
+    {
+      "ref": "CAMO.A.325",
+      "suggestion": "applicable",
+      "note": "Part-CAMO gerekliliği; Aeroglobe SYK (CAMO) onayına uygulanır."
+    }
+  ]
+}

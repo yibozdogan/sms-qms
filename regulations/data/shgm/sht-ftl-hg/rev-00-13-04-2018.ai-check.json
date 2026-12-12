@@ -3,6 +3,7 @@
   "regulation_code": "SHT-FTL/HG",
   "revision_label": "Rev.00 (13.04.2018)",
   "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı",
+  "content_sha256": "66d33031ea36ff3af89f85c47bbf9d60c5cb6c01f7f089226fda304c534eafaf",
   "missing_refs": [],
   "results": [
     {

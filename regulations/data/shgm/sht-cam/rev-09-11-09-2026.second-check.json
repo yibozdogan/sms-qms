@@ -1,0 +1,105 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-CAM",
+  "revision_label": "Rev.09 (11.09.2026)",
+  "content_sha256": "17bcc341953fcc7e3a106bb2b7e54fba47825ff2058336b6e88dc0c1e504c1df",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "CAMO.A.220(f)",
+      "result": "match"
+    },
+    {
+      "ref": "M.A.304(j)",
+      "result": "match"
+    },
+    {
+      "ref": "M.A.801(a)",
+      "result": "match"
+    },
+    {
+      "ref": "M.A.501(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAMO.A.305(c)",
+      "result": "match"
+    },
+    {
+      "ref": "CAMO.A.310(b)",
+      "result": "match"
+    },
+    {
+      "ref": "CAMO.A.305(a)",
+      "result": "match"
+    },
+    {
+      "ref": "CAMO.A.305(ba)",
+      "result": "match"
+    },
+    {
+      "ref": "M.A.802",
+      "result": "match"
+    },
+    {
+      "ref": "M.A.904(a)",
+      "result": "match"
+    },
+    {
+      "ref": "M.A.803",
+      "result": "match"
+    },
+    {
+      "ref": "M.A.801",
+      "result": "match"
+    },
+    {
+      "ref": "M.A.401(a)",
+      "result": "match"
+    },
+    {
+      "ref": "M.A.304(e)",
+      "result": "match"
+    },
+    {
+      "ref": "CAMO.A.125(e)",
+      "result": "match"
+    },
+    {
+      "ref": "M.A.401(b)",
+      "result": "match"
+    },
+    {
+      "ref": "M.A.502(a)",
+      "result": "match"
+    },
+    {
+      "ref": "M.A.304(b)",
+      "result": "match"
+    },
+    {
+      "ref": "M.A.304(g)",
+      "result": "match"
+    },
+    {
+      "ref": "CAMO.A.200(a)",
+      "result": "match"
+    },
+    {
+      "ref": "M.A.201(a)",
+      "result": "match"
+    },
+    {
+      "ref": "M.A.901(j)",
+      "result": "match"
+    },
+    {
+      "ref": "M.A.901(q)",
+      "result": "match"
+    },
+    {
+      "ref": "M.A.803(b)",
+      "result": "match"
+    }
+  ]
+}

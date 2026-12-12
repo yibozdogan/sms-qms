@@ -3,6 +3,7 @@
   "regulation_code": "SHY-CA",
   "revision_label": "RG 05.11.2022 / 32004",
   "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı",
+  "content_sha256": "2ca62bbdd772cc4f8c6e4bf404ce55b058fbce44a5c15366e755123156b1a8c4",
   "missing_refs": [],
   "results": [
     {
