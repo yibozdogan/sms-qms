@@ -3,7 +3,7 @@
   "regulation_code": "SHT-UYUMLULUK İZLEME",
   "revision_label": "Rev.00",
   "content_sha256": "3e49242d216caf451ab60f047101dbc2d3a97a174624a11b3cd95976e0a9fda9",
-  "profile_version": "1",
+  "profile_version": "2.1",
   "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
   "results": [
     {
@@ -179,7 +179,7 @@
     {
       "ref": "Madde 9(12)",
       "suggestion": "applicable",
-      "note": "İşletmede geçerli konular denetlenmeli; kabin ekibi konusu teyit gerekli: kabin görevlisi taşınacaksa."
+      "note": "İşletmede geçerli konular denetlenir; (m) kabin ekibi konusu kabin görevlisi taşınmadığından kapsam dışı."
     },
     {
       "ref": "Madde 9(13)",

@@ -3,7 +3,7 @@
   "regulation_code": "SHY-6A",
   "revision_label": "Konsolide 26.07.2024",
   "content_sha256": "885dc1c82c0a2ec35edf751b48dd7b4e419647a393e36d092d5e6bfba96e0dd5",
-  "profile_version": "1",
+  "profile_version": "2.1",
   "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
   "results": [
     {
@@ -144,7 +144,7 @@
     {
       "ref": "Madde 20(2)",
       "suggestion": "applicable",
-      "note": "Ekip planlama, OCC, performans, mali konular sorumluları; kabin/kargo kısmı teyit gerekli."
+      "note": "Ekip planlama, OCC, performans, mali konular sorumluları uygulanır; kabin kısmı uygulanmaz (kabin görevlisi yok); kargo: teyit gerekli."
     },
     {
       "ref": "Madde 21",
@@ -189,17 +189,17 @@
     {
       "ref": "Madde 22(4)",
       "suggestion": "applicable",
-      "note": "Yurt dışı operasyonlarda yabancı personel izinleri SHGM'ce değerlendirilir."
+      "note": "AB/UK/ABD dış hat operasyonlarında TC tescilli uçakta görev alacak yabancı personel izinleri SHGM'ce değerlendirilir."
     },
     {
       "ref": "Madde 22(5)",
-      "suggestion": "applicable",
-      "note": "Kabin ekibinin Türk vatandaşı olması; teyit gerekli: kabin görevlisi taşınacaksa."
+      "suggestion": "not_applicable",
+      "note": "Kabin görevlisi taşınmıyor (profil s.2); kabin ekibi vatandaşlık şartı uygulanmaz. Bugün itibarıyla; kabin ekibi bulundurulursa yeniden değerlendirilir."
     },
     {
       "ref": "Madde 22(6)",
       "suggestion": "applicable",
-      "note": "Başka işletme pilotu çalıştırma imkânı; kullanılırsa SHGM düzenlemesi uygulanır."
+      "note": "Başka işletme pilotlarını çalıştırma imkânı kullanılırsa uygulanır; kabin memuru kısmı kabin görevlisi taşınmadığından uygulanmaz."
     },
     {
       "ref": "Madde 22(7)",
@@ -304,7 +304,7 @@
     {
       "ref": "Madde 34(4)",
       "suggestion": "applicable",
-      "note": "Finans, kalite, emniyet, dispeç vb. birimler denetlenir; kabin hizmetleri teyit gerekli."
+      "note": "Finans, kalite, emniyet, dispeç vb. birimler denetlenir; kabin hizmetleri birimi kabin görevlisi taşınmadığından kapsam dışı."
     },
     {
       "ref": "Madde 35",
@@ -409,7 +409,7 @@
     {
       "ref": "Madde 47(2)",
       "suggestion": "applicable",
-      "note": "Personel belge/lisanslarının askı/iptali işletme personeline uygulanır."
+      "note": "Personel belge/lisans askı-iptali işletme personeline uygulanır; kabin memuru kısmı kabin görevlisi taşınmadığından uygulanmaz."
     },
     {
       "ref": "Madde 47(3)",
