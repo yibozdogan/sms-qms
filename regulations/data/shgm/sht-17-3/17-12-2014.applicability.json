@@ -3,7 +3,7 @@
   "regulation_code": "SHT-17.3",
   "revision_label": "17.12.2014",
   "content_sha256": "b1f5adec058fadbfddc8c8690bf1351a0bbb81031b47c1735b103b3526798a9e",
-  "profile_version": "2.1",
+  "profile_version": "2.2",
   "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
   "results": [
     {
@@ -94,7 +94,7 @@
     {
       "ref": "Madde 17(1)",
       "suggestion": "applicable",
-      "note": "İşletme tarama, uçak gözetimi vb. güvenlik hizmetlerini onaylı kuruluştan alabilir; uygulanır."
+      "note": "İşletme tarama vb. güvenlik hizmetlerini onaylı kuruluştan alır (tarama hizmeti satın alınacak, Yusuf teyidi 12.12.2026)."
     },
     {
       "ref": "Madde 17(2)",

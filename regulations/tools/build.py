@@ -5,6 +5,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from parse import clean_pages, parse
+from parse_genelge import parse_genelge
 
 _ap = argparse.ArgumentParser(description='Ham metinlerden mevzuat JSON dosyalarını üretir.')
 _ap.add_argument('--raw', default=os.environ.get('MEVZUAT_RAW', '/tmp/mevzuat-kaynak/raw'), help='pdftotext/pandoc çıktılarının klasörü')
@@ -78,13 +79,40 @@ docs = {
     rev={"label": "17.12.2014", "published_on": "2014-12-17", "effective_on": "2014-12-17",
          "source_path": BASE + "10.2_Talimatlar/10.2.9_Güvenlik/SHT-17.3 Güvenlik Yönetim Sistemi (SeMS)/SHT-17.3 (17.12.2014).pdf"},
     kw={}),
+  'gm-2025-1': dict(
+    lines=lambda: clean_pages(open(f'{R}/gm-2025-1.txt').read(), drop=[r'T\.C\.', r'ULAŞTIRMA VE ALTYAPI BAKANLIĞI', r'Sivil Havacılık Genel Müdürlüğü', r'İlgi Mevzuatlar', r'4 numaralı CBK', r'Daire/Birim Genel Müdürlük Makamı', r'Koordinatörlük Revizyon No 2', r'Revizyon Tarihi 24\.07\.2025', r'\d/3']),
+    reg={"code": "GM-2025/1", "title": "Yetkili Yönetici Personel Yetki Belgesi Onay İşlemleri Genelgesi", "kind": "genelge", "phase": "faz_1a"},
+    rev={"label": "Rev.02 (24.07.2025)", "published_on": "2025-07-24", "effective_on": "2025-07-24",
+         "source_path": BASE + "10.3_Genelgeler/10.3.1_Lisanslandırma/GM-2025-1 Yetkili Yönetici Personel (Form-4)/GM-2025-1 Rev.02 (24.07.2025).pdf"},
+    kw={}),
+  'sht-6af': dict(
+    lines=lambda: clean_pages(open(f'{R}/sht-6af.txt').read(), drop=[r'\d/4']),
+    reg={"code": "SHT-6AF", "title": "Ticari Hava Taşıma İşletmelerinin Finansal ve Mali Konularda Denetlenmesine İlişkin Talimat", "kind": "talimat", "phase": "faz_1a"},
+    rev={"label": "16.10.2026", "published_on": "2026-10-16", "effective_on": "2026-10-16",
+         "source_path": BASE + "10.2_Talimatlar/10.2.1_Lisanslandırma/SHT-6AF Finansal ve Mali Denetim/SHT-6AF (güncel).pdf"},
+    kw={}),
+  'uod-2015-9': dict(
+    lines=lambda: clean_pages(open(f'{R}/uod-2015-9.txt').read(), drop=[r'T\.C\.', r'ULAŞTIRMA, DENİZCİLİK VE HABERLEŞME BAKANLIĞI', r'Sivil Havacılık Genel Müdürlüğü', r'İlgi Mevzuatlar', r'SHT – FTL', r'Daire/Birim Uçuş Operasyon Dairesi', r'Şube Uçuş Operasyon Müdürlüğü', r'Revizyon No 1', r'Revizyon Tarihi 15\.03\.2017', r'\d/3', r'Bu belge 5070 sayılı kanuna göre elektronik imzalıdır\..*', r'1111097492']),
+    parser=lambda lines: parse_genelge(lines, r'^UOD – 2015/9$', r'^Bilgi edinilmesini', last_heading_tail=r'^Bu Genelge’nin yayınlandığı tarih'),
+    reg={"code": "UOD-2015/9", "title": "Ekip Planlamadan Sorumlu Yönetici Personel Yetkilendirmesi Genelgesi", "kind": "genelge", "phase": "faz_1a"},
+    rev={"label": "Rev.01 (17.03.2017)", "published_on": "2017-03-17", "effective_on": "2017-03-17",
+         "source_path": BASE + "10.3_Genelgeler/10.3.1_Lisanslandırma/UOD-2015-9 Ekip Planlamadan Sorumlu Yönetici Personel/UOD-2015-9 Rev.01 (17.03.2017).pdf"},
+    kw={}),
+  'uod-2017-6': dict(
+    # 2. sayfanın sonunda tek başına "b." satırı vardır; bent 3. sayfada "b. İlgili işletme…" diye tekrar başlar. Yinelenen satır atılır.
+    lines=lambda: clean_pages(open(f'{R}/uod-2017-6.txt').read(), drop=[r'\d/4', r'b\.']),
+    parser=lambda lines: parse_genelge(lines, r'^UOD – 2017/6$', r'^Bilgi edinilmesini'),
+    reg={"code": "UOD-2017/6", "title": "Mali İşlerden Sorumlu Yönetici Personel Yetkilendirmesi Genelgesi", "kind": "genelge", "phase": "faz_1a"},
+    rev={"label": "08.08.2017", "published_on": "2017-08-08", "effective_on": "2017-08-08",
+         "source_path": BASE + "10.3_Genelgeler/10.3.1_Lisanslandırma/UOD-2017-6 Mali İşlerden Sorumlu Yönetici Personel/UOD-2017-6 (08.08.2017).pdf"},
+    kw={}),
 }
 
 for code, d in docs.items():
     lines = d['lines']()
     with open(f'{SRC}/{code}.txt', 'w') as f:
         f.write('\n'.join(lines))
-    reqs = parse(lines, **d['kw'])
+    reqs = d['parser'](lines) if 'parser' in d else parse(lines, **d['kw'])
     if 'post' in d: reqs = d['post'](reqs)
     label = d['rev']['label']
     slug = re.sub(r'[^a-z0-9]+', '-', label.lower().replace('ğ','g').replace('ü','u').replace('ş','s').replace('ı','i').replace('ö','o').replace('ç','c')).strip('-')

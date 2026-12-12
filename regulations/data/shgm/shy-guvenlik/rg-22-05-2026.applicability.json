@@ -3,7 +3,7 @@
   "regulation_code": "SHY-GÜVENLİK",
   "revision_label": "RG 22.05.2026",
   "content_sha256": "09381d347a833a628118f761b305f05246829c43e82b3d8f2bb4e7596cb7095b",
-  "profile_version": "2.1",
+  "profile_version": "2.2",
   "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
   "results": [
     {
@@ -333,28 +333,28 @@
     },
     {
       "ref": "Madde 36",
-      "suggestion": "applicable",
-      "note": "Kargo/postanın güvenlik kontrolünden havayolu işletmesi sorumlu; teyit gerekli: kargo/posta kabul edilecek mi."
+      "suggestion": "not_applicable",
+      "note": "Kargo/posta kabul edilmiyor (Yusuf teyidi 12.12.2026); kabul edilirse yeniden değerlendirilir."
     },
     {
       "ref": "Madde 37",
-      "suggestion": "applicable",
-      "note": "Güvenli tedarik zinciri; işletici yalnız güvenli kargo/posta kabul eder; teyit gerekli: kargo/posta kabul edilecek mi."
+      "suggestion": "not_applicable",
+      "note": "Kargo/posta kabul edilmiyor (Yusuf teyidi 12.12.2026); kabul edilirse yeniden değerlendirilir."
     },
     {
       "ref": "Madde 38",
-      "suggestion": "applicable",
-      "note": "Kargo/posta taramasından havayolu işletmesi sorumlu; teyit gerekli: kargo/posta kabul edilecek mi."
+      "suggestion": "not_applicable",
+      "note": "Kargo/posta kabul edilmiyor (Yusuf teyidi 12.12.2026); kabul edilirse yeniden değerlendirilir."
     },
     {
       "ref": "Madde 39",
-      "suggestion": "applicable",
-      "note": "Kargo/postanın ayrılışa kadar korunmasından havayolu işletmesi sorumlu; teyit gerekli: kargo/posta kabul edilecek mi."
+      "suggestion": "not_applicable",
+      "note": "Kargo/posta kabul edilmiyor (Yusuf teyidi 12.12.2026); kabul edilirse yeniden değerlendirilir."
     },
     {
       "ref": "Madde 40",
-      "suggestion": "applicable",
-      "note": "Yüksek riskli kargo/posta ilave kontrolünden havayolu işletmesi sorumlu; teyit gerekli: kargo/posta kabul edilecek mi."
+      "suggestion": "not_applicable",
+      "note": "Kargo/posta kabul edilmiyor (Yusuf teyidi 12.12.2026); kabul edilirse yeniden değerlendirilir."
     },
     {
       "ref": "Madde 41",
@@ -443,8 +443,8 @@
     },
     {
       "ref": "Madde 47(5)",
-      "suggestion": "applicable",
-      "note": "Tarayıcı personel sertifikasyonu; teyit gerekli: işletme kendi tarama/arama personeli kullanacak mı."
+      "suggestion": "not_applicable",
+      "note": "Tarama/cihaz işletme tarafından kullanılmaz, hizmet alınır (Yusuf teyidi 12.12.2026)."
     },
     {
       "ref": "Madde 47(6)",
@@ -463,13 +463,13 @@
     },
     {
       "ref": "Madde 48(2)",
-      "suggestion": "applicable",
-      "note": "Sorumlu işletmeler gerekli güvenlik cihazlarını temin/bakımını sağlar; teyit gerekli: cihaz kullanılacak mı."
+      "suggestion": "not_applicable",
+      "note": "Tarama/cihaz işletme tarafından kullanılmaz, hizmet alınır (Yusuf teyidi 12.12.2026)."
     },
     {
       "ref": "Madde 48(3)",
-      "suggestion": "applicable",
-      "note": "Cihazla tedbir uygulayan işletmeler müşterek sorumlu; teyit gerekli: işletme cihaz kullanacak mı."
+      "suggestion": "not_applicable",
+      "note": "Tarama/cihaz işletme tarafından kullanılmaz, hizmet alınır (Yusuf teyidi 12.12.2026)."
     },
     {
       "ref": "Madde 48(4)",
@@ -483,8 +483,8 @@
     },
     {
       "ref": "Madde 48(6)",
-      "suggestion": "applicable",
-      "note": "Cihazların kalite kontrol/çalışma testlerinden işleten havayolu işletmesi sorumlu; teyit gerekli: cihaz kullanımı."
+      "suggestion": "not_applicable",
+      "note": "Tarama/cihaz işletme tarafından kullanılmaz, hizmet alınır (Yusuf teyidi 12.12.2026)."
     },
     {
       "ref": "Madde 48(7)",

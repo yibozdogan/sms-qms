@@ -1,0 +1,70 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "UOD-2015/9",
+    "title": "Ekip Planlamadan Sorumlu Yönetici Personel Yetkilendirmesi Genelgesi",
+    "kind": "genelge",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "Rev.01 (17.03.2017)",
+    "published_on": "2017-03-17",
+    "effective_on": "2017-03-17",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.3_Genelgeler/10.3.1_Lisanslandırma/UOD-2015-9 Ekip Planlamadan Sorumlu Yönetici Personel/UOD-2015-9 Rev.01 (17.03.2017).pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Giriş",
+      "heading": "Giriş",
+      "body": "Bilindiği üzere, havayolu işletmelerine yönelik olarak uçuş emniyetinin sağlanması\niçin ekip üyeleri ve işleticilerine yönelik uçuş ve görev süresi sınırlamaları ile dinlenme\ngerekliliklerine ilişkin hususların düzenlendiği “Uçuş ve Görev Süresi Sınırlamaları İle\nDinlenme Gereklilikleri Talimatı (SHT-FTL)” 12.10.2015 tarihinde yayımlanmıştır.\nSHT-FTL Talimatı ile birlikte uçuş ve görev süresi ile dinlenme gereklilikleri daha\ndetay ve karmaşık bir hal alacak olup, planlamanın kurallar dâhilinde yapılabilmesini teminen,\nbu konudan sorumlu olarak görev yapacak olan personele ilişkin asgari gerekliliklerin\nbelirlenmesine ihtiyaç duyulmuştur.\nBu Genelge ile belirlenen gereklilikleri sağlayan Ekip Planlamadan Sorumlu Yönetici\nPersonel, SHT-FTL Talimatı kapsamında Genel Müdürlüğümüze karşı birinci derecede\nsorumlu ve işletme bünyesinde tam zamanlı olarak görev yapacak olup, bu kapsamda anılan\npersonelin yapacağı görevlerle ilgili olarak tam inisiyatif kullanabilecek şekilde havayolu\nişletmesi organizasyon yapısında gerekli güçlendirme ve yetkilendirmelerin yapılması\ngerekmektedir.\nBu kapsamda, Ekip Planlamadan Sorumlu Yönetici Personel için belirlenen minimum\ngereklilikler ile ilgili diğer hususlara ilişkin süreç aşağıda ayrıntılı bir şekilde yer almaktadır:"
+    },
+    {
+      "ref": "Madde 1",
+      "heading": "Minimum Gereklilikler",
+      "body": "1. Minimum Gereklilikler\na) (Değişik: 17.03.2017 tarih - 51859319-401.08/E.718 sayı) 5 (beş) yıl planlama\nkonusunda tecrübeye veya 10 (on) yıl uçuş tecrübesine sahip olmak.\nb) (Değişik: 17.03.2017 tarih - 51859319-401.08/E.718 sayı) Üniversitelerin 2\nyıllık eğitim veren bölümlerinden mezun olmak.\nc) Aşırı Yorgunluk Risk Yönetimi (FRM) eğitimine sahip olmak.\nç) Ekip Kaynak Yönetimi (CRM) eğitimine sahip olmak.\nd) Genel Müdürlük tarafından düzenlenecek FTL eğitimini başarı ile tamamlamak.\ne) İşletme tarafından kullanılmakta olan ekip planlama programının eğitimini\nalmak.\nf) (Değişik: 17.03.2017 tarih - 51859319-401.08/E.718 sayı) 2920 sayılı\nKanunun 18inci maddesi ile belirlenen suçlardan kesin hüküm giymemiş olmak."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Başvuru ve Değerlendirme Süreci",
+      "body": "2. Başvuru ve Değerlendirme Süreci\na) İşletme, önerdiği yönetici personel adayına ilişkin başvuru dosyası ile bu\nGenelgede istenen belgelerle birlikte Sivil Havacılık Bilgi Yönetim Sistemi (SHBYS) üzerinden doğrudan Genel Müdürlüğe başvuruda bulunur.\nb) Başvuru dosyası incelenir ve var ise eksikliklerin tamamlanmasını sağlanır."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Sınav Gereklilikleri",
+      "body": "3. Sınav Gereklilikleri\na) Aday, Genel Müdürlük tarafından yapılacak sınav/sınavlardan en az %75 başarı\npuanı elde etmesi gerekmektedir.\nb) Adayın ilk sınavda %75 başarı puanı elde edememesi durumunda en fazla 1 (bir)\nay içerisinde ikinci bir sınav hakkı verilir. İkinci sınav hakkından da başarısız\nolunması durumunda başvuruda bulunan işletmeye başvurunun reddi ile ilgili\nkarar SH-BYS üzerinden iletilir.\nc) Mevcut sınav sonuçları, başka işletmeler için yapılan yeni bir başvuruda 6 ay\nsüreyle geçerlidir."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Mülakat İşlemleri",
+      "body": "4. Mülakat İşlemleri\nAday eğer ilk defa Ekip Planlamadan Sorumlu Yönetici Personel olarak görev\nyapacak ise Genel Müdürlüğe mülakat için davet edilir. Mülakat için davet edilen\npersonelin;\na) Pozisyonuna ilişkin görev ve sorumluluklarının tam olarak ne olduğu ile ulusal\nve uluslararası mevzuatı,\nb) Ekip Planlama Birimi’ne Genel Müdürlük tarafından yapılan son iki\ndenetlemede tespit edilen bulguların durumunu,\nc) Genel Müdürlük görev ve sorumluluklarını,\nbilmesi ve bunlarla ilgili bir dosya hazırlayarak sunum yapması gerekmektedir."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "İnceleme ve Değerlendirme Sonuçlarının Bildirilmesi",
+      "body": "5. İnceleme ve Değerlendirme Sonuçlarının Bildirilmesi\na) İnceleme ve değerlendirmelerin sonucunda; eksiklik tespit edilmiş ise, söz\nkonusu eksiklikler işletmeye SH-BYS üzerinden gönderilir.\nb) İnceleme ve değerlendirmelerin sonucunda; Genel Müdürlük görüşünün\nolumsuz olması durumunda başvuruda bulunan işletmeye başvurunun reddi ile\nilgili karar SH-BYS üzerinden iletilir."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "Yetki Belgesinin Düzenlenmesi",
+      "body": "6. Yetki Belgesinin Düzenlenmesi\nTüm gereklilikleri karşılayan yönetici adayları için bu Genelgenin ekinde yer alan\n“Yetki Belgesi” düzenlenir ve ilgili işletmeye resmi yazı ile gönderilir."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "Yöneticilik Görevinin Sonlanması",
+      "body": "7. Yöneticilik Görevinin Sonlanması\na) Genel Müdürlük tarafından verilen Yetki Belgesi, söz konusu personelin\nişletmeden ayrılmasıyla veya ilgili işletmede pozisyon değişikliği sebebiyle\nGenel Müdürlüğe yapılacak bildirim ile sonlanmış olur.\nb) İlgili işletme ve personel ayrı ayrı en geç 15 gün içerisinde Genel Müdürlüğe\nayrılma gerekçesini, ayrılma gerekçesinde görevlerini yapmaya aykırı hususlar\nolup olmadığını açıklayan bir yazılı bildirimde bulunur.\nc) Görevin icrasını yerine getiremeyen veya sivil havacılık mevzuatı kurallarına\naykırı hareket eden ya da adli, hukuki nedenlerle görevi yapamayacak durumda\nolan personelin “Yetki Belgesi” Genel Müdürlük tarafından sonlandırılabilir."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "İdari yaptırımlar ve yasaklar",
+      "body": "8. İdari yaptırımlar ve yasaklar\nSHT-FTL Talimatının 9uncu Maddesinde yer alan idari yaptırımlara ek olarak;\na) İlgili Yönetici Personelin görevinden ayrılması, işletme tarafından görevinden\nalınması veya inceleme ve değerlendirme işlemleri neticesinde uygun\ngörülmemesi durumunda işletme tarafından 45 (kırk beş) gün içerisinde uygun\nniteliklere haiz bir personel ataması yapılır.\nb) Bu süre içerisinde ilgili pozisyona atama başvurusu yapmayan işletmelere, ilgili\nmevzuat gereği idari yaptırımlar uygulanır.\nc) Yetki Belgesine sahip yönetici personelin mevcut Yetki Belgesinin Genel\nMüdürlük tarafından iptal edilmesi durumunda, ilgili personel herhangi bir\nhavacılık işletmesinde 2 (iki) yıl boyunca bu görevi üstlenemez."
+    },
+    {
+      "ref": "Son hüküm",
+      "heading": "Geçiş ve başvuru hükmü",
+      "body": "Bu Genelge’nin yayınlandığı tarih itibariyle Ekip Planlamadan Sorumlu Yönetici\nPersonel olarak görev yapan kişilerden, (1)(a), (1)(b) ve (1)(e)’de belirtilen gereklilikler,\ngeçmişte en az 3 (üç) yıl süreyle bu pozisyonda görev yapmış kişilerden de (1)(b)’de belirtilen\ngereklilik aranmaz.\nİşbu Genelgenin yayımlanmasını müteakip havayolu işletmeleri tarafından Ekip\nPlanlamadan Sorumlu Yönetici Personelin mevcut durumlarını Genelgede belirtilen\ngerekliliklere uygun hale getirerek 1 Mart 2016 tarihine kadar \"Yetki Belgesi\" için Genel\nMüdürlüğümüze başvuru yapmaları gerekmektedir."
+    }
+  ]
+}

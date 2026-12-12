@@ -1,0 +1,115 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-6AF",
+  "revision_label": "16.10.2026",
+  "content_sha256": "dd6ccce14efb115aac45850914bd0e093733e4ffc874d5f1704dd6e91c42020f",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "SHY-6A kapsamında ruhsatlandırılacak hava taksi işletmesi olarak Aeroglobe kapsamdadır."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; Aeroglobe (CL650, ≤19 koltuk) hava taksi işletmesi tanımına girer."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "not_applicable",
+      "note": "Finansal Bilgi Seti hava yolu (20+ koltuk) işletmelerine yönelik otorite inceleme usulü; hava taksi Aeroglobe'a uygulanmaz."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "applicable",
+      "note": "7(2): hava taksi yıl sonu vergi beyannamesi ve mali tabloları Nisan sonuna kadar SHGM'ye gönderir."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "Başlık satırı; alt fıkralarda hava taksiye uygulanan hükümler bulunur."
+    },
+    {
+      "ref": "Madde 8(1)",
+      "suggestion": "not_applicable",
+      "note": "Üç aylık finansal bilgi seti yalnız hava yolu (20+ koltuk) işletmelerine; hava taksi Aeroglobe'a uygulanmaz."
+    },
+    {
+      "ref": "Madde 8(2)",
+      "suggestion": "not_applicable",
+      "note": "TDS bağımsız denetim raporu yalnız hava yolu işletmelerine; hava taksi Aeroglobe'a uygulanmaz."
+    },
+    {
+      "ref": "Madde 8(3)",
+      "suggestion": "applicable",
+      "note": "Mali bildirimlerin doğruluğundan mali işler yöneticisi ve GM sorumlu; teyit gerekli: hava taksi için finansal bilgi seti istenip istenmediği."
+    },
+    {
+      "ref": "Madde 8(4)",
+      "suggestion": "not_applicable",
+      "note": "Bağımsız denetim raporu ile finansal bilgi seti karşılaştırması hava yolu işletmelerine yönelik; hava taksiye uygulanmaz."
+    },
+    {
+      "ref": "Madde 8(5)",
+      "suggestion": "applicable",
+      "note": "Hava taksi dahil: sermaye artırımı/hissedar-yönetim değişikliği belgeleri TSG ilanından sonra 15 gün içinde SHGM'ye."
+    },
+    {
+      "ref": "Madde 8(6)",
+      "suggestion": "not_applicable",
+      "note": "Önemli olay bildirimi yalnız hava yolu işletmelerine; hava taksi Aeroglobe'a uygulanmaz."
+    },
+    {
+      "ref": "Madde 8(7)",
+      "suggestion": "not_applicable",
+      "note": "8(6) bildirimlerinin içeriği hava yolu işletmelerine yönelik; hava taksi Aeroglobe'a uygulanmaz."
+    },
+    {
+      "ref": "Madde 8(8)",
+      "suggestion": "applicable",
+      "note": "8(5) dahil bildirimler sorumlu personel imzalı yazıyla yapılır; hava taksiye de uygulanır."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "applicable",
+      "note": "9(2)-(3) hava taksiyi kapsar (özkaynak yeterliliği, tedarikçi borçlarında gecikme olmaması); 9(1) oran değerlendirmesi yalnız hava yolu."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "applicable",
+      "note": "Mali olumsuzlukta uyarı ve geç/yanlış bildirimde SHY-İPC cezası işletme için sonuç doğurur."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 13",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    }
+  ]
+}

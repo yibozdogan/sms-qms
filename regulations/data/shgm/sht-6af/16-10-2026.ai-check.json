@@ -1,0 +1,94 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-6AF",
+  "revision_label": "16.10.2026",
+  "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı",
+  "content_sha256": "dd6ccce14efb115aac45850914bd0e093733e4ffc874d5f1704dd6e91c42020f",
+  "missing_refs": [],
+  "results": [
+    {
+      "ref": "Madde 1",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 2",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 3",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 4",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(6)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(7)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(8)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 12",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 13",
+      "result": "match"
+    }
+  ]
+}

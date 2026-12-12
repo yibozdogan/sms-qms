@@ -43,7 +43,11 @@ Ara temiz metinler (`<kod>.txt`) ham klasörün bir üstüne yazılır.
 | SHT-CAM | Rev.09 (11.09.2026) | 236 | 236 | 0 | 24 | 24 |
 | SHY-GÜVENLİK | RG 22.05.2026 | 132 | 132 | 0 | 14 | 14 |
 | SHT-17.3 | 17.12.2014 | 54 | 54 | 0 | 6 | 6 |
-| **Toplam** | | **1995** | **1995** | **0** | **205** | **205** |
+| GM-2025/1 | Rev.02 (24.07.2025) | 12 | 12 | 0 | 3 | 3 |
+| SHT-6AF | 16.10.2026 | 21 | 21 | 0 | 3 | 3 |
+| UOD-2015/9 | Rev.01 (17.03.2017) | 10 | 10 | 0 | 3 | 3 |
+| UOD-2017/6 | 08.08.2017 | 10 | 10 | 0 | 3 | 3 |
+| **Toplam** | | **2048** | **2048** | **0** | **217** | **217** |
 
 İlk turda ajanlar iki gerçek ayrıştırma hatası buldu; ikisi de düzeltilip yeni bir ajanla yeniden doğrulandı:
 - SHY-6A: `EK MADDE 1` ve `GEÇİCİ MADDE 1–4` tanınmamış, Madde 50'nin içine karışmıştı (8 uyumsuz, 5 eksik madde).
@@ -89,3 +93,12 @@ Ara temiz metinler (`<kod>.txt`) ham klasörün bir üstüne yazılır.
 - SHY-GÜVENLİK: yayım ve yürürlük 22.05.2026 (mevzuat.gov.tr; PDF'te tarih yok). Madde 52'nin başlığı iki satırdır. İlk ajan, fıkralara bölünen bu maddenin üst kaydında başlığın yalnız ikinci satırının kaldığını buldu. `fix_two_line_heading` üst kaydın gövdesini de düzeltecek şekilde güncellendi; Madde 51–52 yeni bir ajanla yeniden kontrol edildi (10/10 uyumlu).
 - SHT-17.3: SHGM mevzuat dizinindeki bağlantı hâlâ 17.12.2014 metnine gidiyor (dizindeki son değişiklik tarihi 15.05.2026, metni yayımlanmamış). İşletme kararıyla bu metin esas alındı (12.12.2026).
 - MSHGP gizli olduğu için kütüphanede yok.
+
+### GM-2025/1, SHT-6AF, UOD-2015/9, UOD-2017/6
+
+- GM-2025/1 ve SHT-6AF `parse.py` ile (MADDE N). Sayfa künyeleri `drop` desenleriyle atıldı.
+- SHT-6AF: Dropbox'ta iki nüsha var (`10.2_Talimatlar/SHT-6AF_16102026.pdf` ve `SHT-6AF (güncel).pdf`); metinleri aynı. 04.08.2015 sürümü bu talimatla kaldırıldı.
+- UOD genelgelerinde MADDE yoktur; `parse_genelge.py` numaralı başlıkları ("1. Amaç") `Madde N` yapar, giriş metni `Giriş`, son numaralı başlıktan sonraki numarasız geçiş hükmü `Son hüküm` olur. Kapanış cümlesi, imza ve ekler alınmaz.
+- UOD-2017/6: 2. sayfanın sonunda tek başına bir "b." satırı vardır, bent 3. sayfada yeniden başlar; yinelenen satır atıldı.
+- UOD-2015/9: yazı tarihi 17.03.2017, alt künyedeki revizyon tarihi 15.03.2017. Etikette yazı tarihi kullanıldı.
+- Uygulanabilirlik profil 2.2 ile üretildi (kargo/posta kabul edilmez; güvenlik taraması hizmet alınır). SHY-GÜVENLİK ve SHT-17.3 önerileri de 2.2'ye göre güncellendi: kargo/posta (Md. 36–40) ve tarama/cihaz (Md. 47(5), 48(2), 48(3), 48(6)) maddeleri uygulanmaz.

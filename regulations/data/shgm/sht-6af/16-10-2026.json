@@ -1,0 +1,125 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "SHT-6AF",
+    "title": "Ticari Hava Taşıma İşletmelerinin Finansal ve Mali Konularda Denetlenmesine İlişkin Talimat",
+    "kind": "talimat",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "16.10.2026",
+    "published_on": "2026-10-16",
+    "effective_on": "2026-10-16",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.2_Talimatlar/10.2.1_Lisanslandırma/SHT-6AF Finansal ve Mali Denetim/SHT-6AF (güncel).pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Amaç",
+      "body": "MADDE 1 – (1) Bu Talimatın amacı, Ticari Hava Taşıma İşletmelerinin finansal ve\nmali konularda sahip olması gereken asgari gereklilikler ile bu gerekliliklerin sağlanmasına\nilişkin denetlemelerin standart şekilde yapılmasını temin edecek usul ve esasları belirlemektir."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Kapsam",
+      "body": "MADDE 2 – (1) Bu Talimat, Ticari Hava Taşıma İşletmeleri Yönetmeliği (SHY-6A)\nkapsamında ruhsatlandırılmış işletmeleri kapsar."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Dayanak",
+      "body": "MADDE 3 – (1) Bu Talimat 19/10/1983 tarihli ve 2920 Sayılı Türk Sivil Havacılık\nKanununun 27 ve 28'inci maddeleri ile 15/7/2018 tarihli ve 30479 sayılı Resmî Gazete'de\nyayımlanan 4 sayılı Bakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar ile Diğer Kurum ve\nKuruluşların Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin 437 nci ve 441 inci\nmaddelerine ve 16/11/2013 tarihli ve 28823 sayılı Ticari Hava Taşıma İşletmeleri Yönetmeliği\n(SHY-6A)'ne dayanılarak hazırlanmıştır."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Tanımlar",
+      "body": "MADDE 4 – (1) Bu Talimatta geçen;\na) Genel Müdürlük: Sivil Havacılık Genel Müdürlüğünü,\nb) Hava Yolu İşletmesi: Koltuk kapasitesi yirmi ve üzeri olan hava araçları ile yolcu\ntaşımacılığı ile sadece yük taşımacılığı yapan ticari hava taşıma işletmelerini,\nc) Hava Taksi İşletmesi: En fazla on dokuz koltuk kapasitesine sahip hava araçları ile\nticari hava taşımacılığı yapan işletmeleri,\nç) TFRS: Kamu Gözetimi Muhasebe ve Denetim Standartları Kurumu (KGK)\ntarafından yayımlanan, Türkiye Finansal Raporlama Standartlarını,\nd) TDS: Kamu Gözetimi Muhasebe ve Denetim Standartları Kurumu tarafından\nyayımlanmış Türkiye Denetim Standartlarını,\ne) Finansal Bilgi Seti: Genel Müdürlükçe oluşturulmuş finansal, mali ve istatistiksel\ntabloların tümünü,\nf) Finansal ve mali analiz oranları: İşletmenin borç ödeme gücünü, mali yapısını,\nfaaliyet sonuçlarını, ekonomik varlıkların verimli ve etkin bir şekilde kullanılıp kullanılmadığı\nkonusunda bilgi verici ve geleceğe dönük kararlarda yardımcı olabilecek verileri,\ng) TCMB: Türkiye Cumhuriyet Merkez Bankası,\nğ) EUROCONTROL: Avrupa Hava Seyrüsefer Emniyet Teşkilatı'nı\nifade eder.\n(2) Bu Talimatta belirtilmeyen tanım ve kısaltmalar için ülkemizin üyesi bulunduğu\nuluslararası sivil havacılık kuruluşları tarafından yayımlanan dokümanlarda belirtilen tanımlar\ngeçerlidir."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "Denetlemelerin Amacı",
+      "body": "MADDE 5 – (1) Denetlemelerin amacı; işletmelerin finansal ve mali durumlarının\nyeterli olup olmadığının değerlendirilmesi ve yapılacak değerlendirme sonucunda uçuş\nemniyetinin en üst seviyede tesis edilebilmesi için operasyon ve teknik birimlere gerekli\nbildirimlerin yapılmasıdır."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "İnceleme Esasları",
+      "body": "MADDE 6 – (1) Genel Müdürlük, hava yolu işletmelerinin finansal ve mali inceleme\nve denetimlerinin ortak bir standarda göre yapılması amacıyla Finansal Bilgi Seti oluşturur.\nGenel Müdürlük, hava yolu işletmelerinin denetimlerinde; yasal mali tablolar ve TFRS ile\nuyumlu mali tablolara göre oluşturularak Genel Müdürlüğe elektronik ortamda gönderilen\nfinansal bilgi setini kullanır.\n(2) Gerekli gördüğü hallerde Genel Müdürlük finansal bilgi setinin içeriğinde veya mali\ntabloların kapsamında değişiklik yapabilir."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "Bildirim ve İnceleme Periyotları",
+      "body": "MADDE 7 – (1) Genel Müdürlüğün internet sayfasında yayınlanan finansal bilgi seti,\nhava yolu işletmeleri tarafından üçer aylık periyotlarda Genel Müdürlüğe gönderilir.\n(2) Hava taksi işletmeleri, yıl sonu vergi beyannamesi ve mali tablolarını, en geç takip\neden yılın Nisan ayı sonuna kadar Genel Müdürlüğe gönderir.\n(3) Hava yolu ve hava taksi işletmeleri tarafından bu madde kapsamında gönderilen\nbilgiler Genel Müdürlükçe incelenir ve buna göre işletmelerin mali durumları izlenir, gerekli\ngörülen durumlarda uyarı, yaptırım dahil idari işlem tesis edilir.\n(4) Bunun dışında Genel Müdürlük gerekli hallerde ayrıca denetim yapabilir veya\nyaptırabilir."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "Finansal Bildirimler",
+      "body": "Finansal Bildirimler"
+    },
+    {
+      "ref": "Madde 8(1)",
+      "parent_ref": "Madde 8",
+      "body": "(1) Havayolu işletmeleri, Genel Müdürlükçe hazırlanan finansal bilgi\nsetini üçer aylık dönemler itibariyle, hesap dönemi sonunu müteakip en geç 8 (sekiz) hafta\niçerisinde; yıl sonu finansal bilgi setini ise takip eden yılın Nisan ayı sonuna kadar Genel\nMüdürlüğe gönderir. Genel Müdürlüğe gönderilecek olan finansal bilgi seti TFRS'ye uygun bir\nşekilde hazırlanmış olacaktır."
+    },
+    {
+      "ref": "Madde 8(2)",
+      "parent_ref": "Madde 8",
+      "body": "(2) Hava yolu işletmeleri yıl sonu finansal bilgi setine ilave olarak, Kamu Gözetim\nKurumu tarafından yayımlanmış Türkiye Denetim Standartları'na (TDS) göre denetim\nyaptırarak dip notlarıyla birlikte hazırlanmış bağımsız denetim raporunu en geç, takip eden yılın\nNisan ayı sonuna kadar Genel Müdürlüğe gönderir."
+    },
+    {
+      "ref": "Madde 8(3)",
+      "parent_ref": "Madde 8",
+      "body": "(3) Finansal bilgi setinde yer alan bilgilerin zamanında, doğru ve eksiksiz bir şekilde\nsunulmasından, işletme tarafından Genel Müdürlüğe bildirilen mali işlerden sorumlu yönetici\npersonel ve işletmenin Genel Müdürü sorumludur."
+    },
+    {
+      "ref": "Madde 8(4)",
+      "parent_ref": "Madde 8",
+      "body": "(4) Genel Müdürlüğe sunulan yıl sonu Bağımsız Denetim Raporu ile Finansal Bilgi\nSetinde yer alan bilgiler karşılaştırılır. Tutarsız, yanlış ve/veya yanıltıcı bilgi bulunduğunun\ntespiti halinde işletmeden açıklama talep edilir. Açıklamanın yeterli veya uygun bulunmaması\nhalinde idari işlem tesis edilir."
+    },
+    {
+      "ref": "Madde 8(5)",
+      "parent_ref": "Madde 8",
+      "body": "(5) Hava yolu ve hava taksi işletmeleri, sermaye artırımına ve/veya işletmenin hissedar\nve yönetim kurulu/ortaklar kurulu yapısında oluşan değişikliklere ilişkin resmi bilgi ve\nbelgeleri, kararın Ticaret Sicil Gazetesi'nde yayımlanmasını müteakip on beş gün içinde Genel\nMüdürlüğe gönderir."
+    },
+    {
+      "ref": "Madde 8(6)",
+      "parent_ref": "Madde 8",
+      "body": "(6) Havayolu işletmelerinin, finansal bilgiler dışında işletmede gerçekleşen aşağıda\nsunulan önemli olayları, gelişmeleri ve değişiklikleri sorumlu personelince imzalı yazıyla\nGenel Müdürlüğe bildirmeleri gereklidir:\na) İşletmenin ticari veya diğer alacaklarında nakit sıkıntısına sebebiyet verebilecek\ntahsilat sorunu yaşanması,\nb) Yurt içinde veya yurt dışında bağlı ortaklık, iştirak satın alımı/kurulması veya elden\nçıkarılması,\nc) İşletmenin filosunda bulunan mülkiyetindeki hava aracının satılması,\nç) İşletmenin gelir ve giderlerini, nakit sıkıntısına sebebiyet verebilecek şekilde\netkileyebilecek diğer olayları."
+    },
+    {
+      "ref": "Madde 8(7)",
+      "parent_ref": "Madde 8",
+      "body": "(7) Havayolu işletmeleri yukarıdaki bildirimleri yaparken ilgili hususlar hakkında\ngerçeğe dayalı yeterli açıklayıcı bilgi ve belgeye yer vermekle yükümlüdür. Genel Müdürlük\nişletmelerin mali yeterliliklerini değerlendirmek üzere gerekli gördüğü her türlü bilgi ve belgeyi\nişletmelerden talep edebilir."
+    },
+    {
+      "ref": "Madde 8(8)",
+      "parent_ref": "Madde 8",
+      "body": "(8) Bu maddede anılan tüm bildirimler sorumlu personel tarafından imzalı yazıyla Genel\nMüdürlüğe yapılır."
+    },
+    {
+      "ref": "Madde 9",
+      "heading": "Temel Mali Göstergeler ve Gereklilikler",
+      "body": "MADDE 9 – (1) Hava yolu işletmeleri tarafından Genel Müdürlüğe sunulan finansal\ntablolar;\na) Finansal Yapı,\nb) Karlılık Oranları,\nc) Likidite Oranları,\nç) Öz kaynak yeterliliği,\nd) Faaliyet Oranları,\ne) İlişkili taraflarla ticari ve ticari olmayan borç/alacak durumları dikkate alınarak, genel\nkabul görmüş finansal analiz oranları ve işletmenin geçmiş dönemlere ait Finansal Bilgi Seti\nverileri kullanılarak değerlendirilir.\n(2) Hava yolu ve hava taksi işletmelerinin mali durumları, SHY-6A Yönetmeliği'nde\nyer alan özkaynak yeterliliği gerekliliklerince değerlendirilir.\n(3) Hava yolu ve hava taksi işletmelerinin personeline, Eurocontrol teşkilatına, uçak\nkiralama şirketlerine, bakım ve yakıt kuruluşlarına, yer hizmeti, meydan işleticileri v.b.\ntedarikçiler ile kamu kurum ve kuruluşlarına ilişkin mali yükümlülüklerinde operasyonlarını\nsürdürmeye engel teşkil edecek herhangi bir gecikme olmaması gerekir."
+    },
+    {
+      "ref": "Madde 10",
+      "heading": "Değerlendirme Sonuçları ve Yaptırımlar",
+      "body": "MADDE 10 – (1) Genel Müdürlük tarafından Bu Talimatın 9 uncu maddesinde yer alan\nkriterlere göre yapılacak değerlendirmeler neticesinde işletmenin mali durumunda olumsuzluk\ntespit edilmesi halinde işletmeye Genel Müdürlükçe uyarıda bulunularak mali durumunu\ndüzeltmeye yönelik gerekli işlemleri yapması talep edilir.\n(2) Finansal Bilgi Setini ve Bağımsız Denetim Raporunu bu Talimatta istenen sürede\nbildirmeyen veya işletmenin mali performansını etkileyecek şekilde yanlış, yanıltıcı veya eksik\nbilgi verdiği tespit edilen işletmelere Sivil Havacılık Genel Müdürlüğü Tarafından Verilecek\nİdari Para Cezaları Hakkında Yönetmelik (SHY-İPC) uyarınca idari para cezası uygulanır."
+    },
+    {
+      "ref": "Madde 11",
+      "heading": "Yürürlükten kaldırılan mevzuat",
+      "body": "MADDE 11 – (1) Bu Talimatın yürürlüğe girmesi ile 04/08/2015 tarihli Ticari Hava\nTaşıma İşletmelerinin Finansal ve Mali Konularda Denetlenmesine İlişkin Talimat (SHT-6AF)\nyürürlükten kalkar."
+    },
+    {
+      "ref": "Madde 12",
+      "heading": "Yürürlük",
+      "body": "MADDE 12 – (1) Bu Talimat yayımı tarihinden itibaren yürürlüğe girer."
+    },
+    {
+      "ref": "Madde 13",
+      "heading": "Yürütme",
+      "body": "MADDE 13 – (1) Bu Talimat hükümlerini Sivil Havacılık Genel Müdürü yürütür."
+    }
+  ]
+}
