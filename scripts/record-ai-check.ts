@@ -35,7 +35,20 @@ async function main() {
     .maybeSingle();
   if (vErr) fail(vErr.message);
   if (!revision) fail(`Revizyon bulunamadı: ${String(head.revision_label)}`);
-  if (revision.status !== "draft") fail("Ajan kontrolü yalnızca taslak revizyona yazılabilir");
+  // Yürürlükteki revizyona yalnız metin düzeltmesinden sonra (yeniden kontrol açıkken) yazılabilir.
+  let rechecking = false;
+  if (revision.status === "current") {
+    const { count, error: cErr } = await db
+      .from("requirement_text_corrections")
+      .select("id", { count: "exact", head: true })
+      .eq("revision_id", revision.id)
+      .is("recheck_closed_at", null);
+    if (cErr) fail(cErr.message);
+    rechecking = (count ?? 0) > 0;
+  }
+  if (revision.status !== "draft" && !rechecking) {
+    fail("Ajan kontrolü yalnızca taslak revizyona ya da metin düzeltmesinden sonra yeniden kontrol bekleyen yürürlükteki revizyona yazılabilir");
+  }
 
   const requirements = await fetchAll<{ id: string; ref: string; body: string }>((from, to) =>
     db.from("requirements").select("id, ref, body").eq("revision_id", revision.id).order("sort_order").order("id").range(from, to),
@@ -73,6 +86,13 @@ async function main() {
   const mismatches = check.results.length - matches.length;
   console.log(`✓ ${check.results.length} madde: ${matches.length} uyumlu, ${mismatches} uyumsuz; örneklem ${sample.size}`);
   console.log(`  İnsan incelemesi gereken: ${mismatches + sample.size} madde. Mevzuat ekranında "İnceleme bekliyor" filtresiyle açın.`);
+  if (rechecking) {
+    const { data: closed, error: clErr } = await db.rpc("close_correction_recheck", { p_revision_id: revision.id });
+    if (clErr) fail(clErr.message);
+    console.log(closed
+      ? "  Metin düzeltmesinin yeniden kontrolü tamamlandı; yürürlükteki revizyonun doğrulaması yeniden kilitlendi."
+      : "  Metin düzeltmesinin yeniden kontrolü sürüyor (ajan kontrolü ya da inceleme bekleyen madde var).");
+  }
 }
 
 main();

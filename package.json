@@ -15,7 +15,8 @@
     "stamp:ai-check": "tsx scripts/stamp-ai-check.ts",
     "record:ai-check": "tsx --env-file=.env.local scripts/record-ai-check.ts",
     "record:second-check": "tsx --env-file=.env.local scripts/record-second-check.ts",
-    "record:applicability": "tsx --env-file=.env.local scripts/record-applicability.ts"
+    "record:applicability": "tsx --env-file=.env.local scripts/record-applicability.ts",
+    "correct:revision": "tsx --env-file=.env.local scripts/correct-revision.ts"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

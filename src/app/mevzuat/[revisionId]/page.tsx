@@ -49,8 +49,11 @@ type Stats = {
   suggested_not_applicable: number;
 };
 
+type CorrectionRow = { requirement_id: string; reason: string; corrected_at: string };
 type PendingRow = { id: string; ref: string; applicability: string; applicability_suggestion: string | null };
-type Row = Omit<RequirementView, "depth"> & { parent_id: string | null };
+type Row = Omit<RequirementView, "depth" | "correction"> & { parent_id: string | null };
+
+const correctionDate = new Intl.DateTimeFormat("tr-TR", { timeZone: "Europe/Istanbul", day: "2-digit", month: "2-digit", year: "numeric" });
 
 async function RevisionContent({
   params,
@@ -118,7 +121,7 @@ async function RevisionContent({
     }
   };
 
-  const [stats, items, pending, editor, review] = await Promise.all([
+  const [stats, items, pending, editor, review, corrections] = await Promise.all([
     supabase.from("regulation_revision_stats").select("*").eq("revision_id", revisionId).maybeSingle<Stats>(),
     loadItems(),
     loadPending(),
@@ -130,10 +133,17 @@ async function RevisionContent({
       .eq("source_id", revisionId)
       .eq("owner_id", user.id)
       .eq("state", "open"),
+    // Yürürlükteki metinde yapılmış denetim izli düzeltmeler (az sayıda; en yenisi gösterilir).
+    supabase
+      .from("requirement_text_corrections")
+      .select("requirement_id, reason, corrected_at")
+      .eq("revision_id", revisionId)
+      .order("corrected_at")
+      .returns<CorrectionRow[]>(),
   ]);
 
-  if (stats.error || items.error || pending.error || editor.error || review.error) {
-    for (const r of [stats, items, pending, editor, review]) if (r.error) console.error("revizyon sayfası sorgusu başarısız:", r.error.message);
+  if (stats.error || items.error || pending.error || editor.error || review.error || corrections.error) {
+    for (const r of [stats, items, pending, editor, review, corrections]) if (r.error) console.error("revizyon sayfası sorgusu başarısız:", r.error.message);
     return <p className="text-red-700">Mevzuat yüklenemedi, lütfen sayfayı yenileyin.</p>;
   }
   const s = stats.data;
@@ -144,7 +154,10 @@ async function RevisionContent({
   const canDecide = isEditor && s.status !== "superseded";
   // Önceki revizyonla karşılaştırılmış (en az bir madde "Yeni" değil) ise değişiklik rozetleri gösterilir.
   const showChange = s.added < s.total;
-  const rows = withDepth(items.data ?? []);
+  const correctionById = new Map(
+    (corrections.data ?? []).map((c) => [c.requirement_id, { date: correctionDate.format(new Date(c.corrected_at)), reason: c.reason }]),
+  );
+  const rows = withDepth(items.data ?? []).map((r) => ({ ...r, correction: correctionById.get(r.id) ?? null }));
   const sections = pendingSections(pending.data ?? []);
 
   const cards: [string, number][] = [
