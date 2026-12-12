@@ -1,0 +1,180 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "UED-2023/2",
+  "revision_label": "Rev.04 (27.07.2026)",
+  "content_sha256": "adef8e3a5a9c43b640bb1fa96e83d8bc8ce398233c92e632b3b449eba9f10c16",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Kapsam; SHY-CA kapsamında yetkilendirilecek CAMO (SYK) kapsamdadır."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4(1)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4(2)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "Başvuru süreci genel hükümleri SYK/CAMO başvurularına uygulanır."
+    },
+    {
+      "ref": "Madde 5(1)",
+      "suggestion": "applicable",
+      "note": "CAMO ilk yetki/değişiklik başvurusu öncesi uyumluluk izleme denetimi ve beyan gerekir."
+    },
+    {
+      "ref": "Madde 5(2)",
+      "suggestion": "applicable",
+      "note": "SHT-CAM başvuruları KDM-ERP (CTM) veya KEP/Belgenet üzerinden yapılır."
+    },
+    {
+      "ref": "Madde 5(3)",
+      "suggestion": "applicable",
+      "note": "Uçuşa elverişlilik denetimi başvurusunda bakım çıkışı yapan personel yetkisi kontrol edilir."
+    },
+    {
+      "ref": "Madde 5(4)",
+      "suggestion": "applicable",
+      "note": "Olay, SMS ve diğer bildirimler ued.bildirim ve reporting@shgm adreslerine yapılır."
+    },
+    {
+      "ref": "Madde 5(5)",
+      "suggestion": "not_applicable",
+      "note": "Tasarım/üretim ve ürün sertifikasyonu başvurularına özgü; Aeroglobe bu başvuruları yapmaz."
+    },
+    {
+      "ref": "Madde 5(6)",
+      "suggestion": "not_applicable",
+      "note": "Tip sertifikası kabulü SHT-21 ilk uçuşa elverişlilik işlemi; CL650 tescilli, yeni tip ithalinde değerlendirilir."
+    },
+    {
+      "ref": "Madde 5(7)",
+      "suggestion": "applicable",
+      "note": "CAMO, TC-KZU için hasar değerlendirmesi, büyük modifikasyon/tamir başvurularını KDM-ERP'den yapar."
+    },
+    {
+      "ref": "Madde 5(8)",
+      "suggestion": "not_applicable",
+      "note": "Sertifikasyon projesi ve YSU başvurularına özgü (SHT-21 tasarım); Aeroglobe'u bağlamaz."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "not_applicable",
+      "note": "Bakım kuruluşu yetkilendirme süreci; Aeroglobe bakım kuruluşu değildir."
+    },
+    {
+      "ref": "Madde 6(1)",
+      "suggestion": "not_applicable",
+      "note": "SHT-145 ön izin başvurusuna özgü; Aeroglobe bakım kuruluşu onayı almayacak."
+    },
+    {
+      "ref": "Madde 6(2)",
+      "suggestion": "not_applicable",
+      "note": "Bakım kuruluşu ilk yetki/değişiklik başvurusuna özgü; Aeroglobe'u bağlamaz."
+    },
+    {
+      "ref": "Madde 6(3)",
+      "suggestion": "not_applicable",
+      "note": "Bakım kuruluşu denetim bulgu süreleri; Aeroglobe bakım kuruluşu değildir."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "applicable",
+      "note": "SYK/CAMO ilk yetki ve değişiklik başvurusu inceleme ve denetim süreleri Aeroglobe CAMO'suna uygulanır."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "Uçuşa elverişlilik ve özel uçuş izni denetim talep süreci TC-KZU için uygulanır."
+    },
+    {
+      "ref": "Madde 8(1)",
+      "suggestion": "applicable",
+      "note": "UE denetim talebi 1 ay, özel uçuş izni talebi 2 hafta önceden yapılır."
+    },
+    {
+      "ref": "Madde 8(2)",
+      "suggestion": "applicable",
+      "note": "Form-8/özel uçuş izni formları işletici yetkilisince imzalanarak sunulur."
+    },
+    {
+      "ref": "Madde 8(3)",
+      "suggestion": "applicable",
+      "note": "Denetim dosyası KDM-ERP'ye yüklenir, kayıtlar 5 iş günü içinde Bulut2'ye aktarılır."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "not_applicable",
+      "note": "İthal teknik uygunluk izni; TC-KZU zaten tescilli, ikinci uçak ithalinde uygulanır."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "applicable",
+      "note": "ARC düzenleme/temdit sonrası işlemler CAMO ve ARS için uygulanır."
+    },
+    {
+      "ref": "Madde 10(1)",
+      "suggestion": "applicable",
+      "note": "ARC düzenleme/uzatma sonrası dosyalama ve 5 gün içinde Bulut2 arşivleme CAMO'ca yapılır."
+    },
+    {
+      "ref": "Madde 10(2)",
+      "suggestion": "applicable",
+      "note": "ARC kopyası ve ekleri 10 gün içinde KEP/Belgenet ile SHGM'ye gönderilir."
+    },
+    {
+      "ref": "Madde 10 (mükerrer)",
+      "suggestion": "not_applicable",
+      "note": "HBL-66 lisans süreçleri bireysel başvurulardır; işletme/CAMO'yu bağlamaz."
+    },
+    {
+      "ref": "Madde 10 (mükerrer)(1)",
+      "suggestion": "not_applicable",
+      "note": "İlk lisans tanzimi bireysel başvurusu; işletme/CAMO'yu bağlamaz."
+    },
+    {
+      "ref": "Madde 10 (mükerrer)(2)",
+      "suggestion": "not_applicable",
+      "note": "HBL-66 tip/kategori ilavesi ve temdit bireysel başvurusu; işletme/CAMO'yu bağlamaz."
+    },
+    {
+      "ref": "Madde 10 (mükerrer)(3)",
+      "suggestion": "not_applicable",
+      "note": "Lisans dönüşümü bireysel başvurusu; işletme/CAMO'yu bağlamaz."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    }
+  ]
+}

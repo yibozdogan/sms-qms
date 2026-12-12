@@ -1,0 +1,110 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "UED-2023/6",
+  "revision_label": "Rev.00 (29.12.2023)",
+  "content_sha256": "e9af8a3221bf60a3a9b48f7d70a4b678dd0318ae76f79e46a569ea594ccb1b15",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "EASA onaysız yabancı MRO'nun SHT-145 onayı; CAMO, sözleşmeli yurt dışı MRO'da doğrular."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Kapsam; CAMO, sözleşmeli yurt dışı MRO'da doğrular; teyit gerekli: EASA onaysız NAA onaylı MRO kullanılırsa."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "Uygunluk, iş kapsamı sınırı ve Türk CAMO sözleşmesi/niyet yazısı; CAMO, sözleşmeli yurt dışı MRO'da doğrular."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "not_applicable",
+      "note": "MRO'nun SHGM'ye SHT-145 başvuru usulü; Aeroglobe'u doğrudan bağlamaz."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "not_applicable",
+      "note": "MRO'nun onay ücreti ve ödeme bilgisi; Aeroglobe'u etkilemez."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "not_applicable",
+      "note": "MRO'nun iç organizasyon ve personel atama şartları; Aeroglobe'u etkilemez."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "applicable",
+      "note": "Onaylayıcı personelin TC tescilli uçak bakım çıkışı bilgisi CRS geçerliliğini etkiler; CAMO, sözleşmeli yurt dışı MRO'da doğrular."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "applicable",
+      "note": "TC-KZU'ya takılan komponentlerin kabul usulü (Form 1 eşdeğeri); CAMO, sözleşmeli yurt dışı MRO'da doğrular."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "applicable",
+      "note": "TC tescilli uçak için özel SHT-145 CRS ifadesi zorunlu; CAMO, sözleşmeli yurt dışı MRO'da doğrular."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "MRO'nun SHGM'ye olay bildirimi (occurrence report); CAMO, sözleşmeli yurt dışı MRO'da doğrular."
+    },
+    {
+      "ref": "Madde 13",
+      "suggestion": "applicable",
+      "note": "SHT-145 MOE onay kapsamını ve CRS formatını belirler; CAMO, sözleşmeli yurt dışı MRO'da doğrular."
+    },
+    {
+      "ref": "Madde 13(1)",
+      "suggestion": "applicable",
+      "note": "MOE ve SHGM taahhüdü onay kapsamını belirler; CAMO, sözleşmeli yurt dışı MRO'da doğrular."
+    },
+    {
+      "ref": "Madde 13(2)",
+      "suggestion": "not_applicable",
+      "note": "MOE kontrol formu rehberliği MRO'nun iç dokümantasyonuna yöneliktir; Aeroglobe'u etkilemez."
+    },
+    {
+      "ref": "Madde 14",
+      "suggestion": "not_applicable",
+      "note": "MRO organizasyon değişikliklerinin SHGM'ye bildirimi MRO'nun iç sürecidir."
+    },
+    {
+      "ref": "Madde 15",
+      "suggestion": "applicable",
+      "note": "SHT-145 onay geçerliliği ve 24 ayda Türk CAMO niyet teyidi gerekir; CAMO, sözleşmeli yurt dışı MRO'da doğrular."
+    },
+    {
+      "ref": "Madde 16",
+      "suggestion": "applicable",
+      "note": "NAA onayı kısıtlanırsa SHT-145 onayı kullanılamaz; CAMO, sözleşmeli yurt dışı MRO'da doğrular."
+    },
+    {
+      "ref": "Madde 17",
+      "suggestion": "not_applicable",
+      "note": "MRO onayı yazışmaları için SHGM iletişim adresi; Aeroglobe'u doğrudan bağlamaz."
+    },
+    {
+      "ref": "Madde 18",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    }
+  ]
+}

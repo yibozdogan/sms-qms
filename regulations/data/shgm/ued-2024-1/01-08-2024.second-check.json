@@ -1,0 +1,29 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "UED-2024/1",
+  "revision_label": "01.08.2024",
+  "content_sha256": "abd4ddc60378415e0f844de6c5e43de1f7f195ad298591e376932fbe5602125f",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "Madde 10(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11(7)",
+      "result": "match"
+    },
+    {
+      "ref": "Geçici Madde 1",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11(1)",
+      "result": "match"
+    }
+  ]
+}

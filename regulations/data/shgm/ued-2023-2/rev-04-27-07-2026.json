@@ -1,0 +1,189 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "UED-2023/2",
+    "title": "Uçuşa Elverişlilik Dairesine Yapılacak Başvuru İşlemleri ve Gönderilecek Bildirimler Genelgesi",
+    "kind": "genelge",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "Rev.04 (27.07.2026)",
+    "published_on": "2026-07-27",
+    "effective_on": "2026-07-27",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.3_Genelgeler/10.3.2_CAMO/UED-2023-2 Uçuşa Elverişlilik Başvuruları/UED-2023-2 Rev.04.pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Amaç",
+      "body": "MADDE 1- (1) Genel Müdürlüğe yapılan başvuruların daha etkin değerlendirilmesi ve hızlı\nsonuçlanmasını sağlamak."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Kapsam",
+      "body": "MADDE 2- (1) Bu Genelge, Cumhurbaşkanlığı Kararnamesi'ne ve 05/11/2022 tarihli ve 32004\nsayılı Resmî Gazetede yayımlanarak yürürlüğe giren SHY-CA Yönetmeliği ve 20/08/2013\ntarihli ve 28741 sayılı Resmî Gazetede yayımlanarak yürürlüğe giren SHY-21 Yönetmeliği\nkapsamında yetkilendirilmiş ve yetkilendirilecek kuruluşları ve diğer başvuru sahiplerini\nkapsar."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Dayanak",
+      "body": "MADDE 3- (1) Bu Genelge, 14/10/1983 tarihli ve 2920 sayılı Türk Sivil Havacılık Kanunu'na,\n15/07/2018 tarihli ve 30479 sayılı Resmî Gazetede yayımlanarak yürürlüğe giren 4 numaralı\nBakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar ile Diğer Kurum ve Kuruluşların\nTeşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi'ne ve Resmî Gazetede yayımlanarak\nyürürlüğe giren Sürekli Uçuşa Elverişlilik Yönetmeliği ve Hava Aracı ve İlgili Ürün, Parça ve\nCihazın Uçuşa Elverişlilik ve Çevresel Sertifikasyonu Yönetmeliği dayanılarak hazırlanmıştır."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Tanımlar ve Kısaltmalar",
+      "body": "Tanımlar ve Kısaltmalar"
+    },
+    {
+      "ref": "Madde 4(1)",
+      "parent_ref": "Madde 4",
+      "body": "(1) Bu Genelgede geçen;\na) Genel Müdürlük: Sivil Havacılık Genel Müdürlüğü’nü,\nb) SHY-CA: Sürekli Uçuşa Elverişlilik Yönetmeliğini,\nc) SHT-145: Onaylı Hava Aracı Bakım Kuruluşları Talimatını (16/09/2025),\nç) SHT-CAM: Sürekli Uçuşa Elverişlilik Yönetimi Talimatını(09/02/2023),\nd) SHT-21: Hava Aracı ve İlgili Ürün, Parça ve Cihazın Uçuşa Elverişlilik ve Çevresel\nSertifikasyonu Talimatını (02/01/2024),\ne) SHT-66: Hava Aracı Bakım Lisansı Talimatını (22/09/2025),\nf) HBL-66: SHY-CA Yönetmeliği gereklerine uygun olarak fiziksel veya elektronik olarak\ndüzenlenmiş olan hava aracı bakım personeli lisansını,\ng) Part-66: Avrupa Birliği Havacılık Emniyeti Ajansı (EASA) tarafından hava aracı bakım\nlisansları için yürütülen mevzuatı ve mevzuat kapsamında düzenlenen lisansı,\nğ) KDM-ERP: Kurumsal Dönüşüm Modeli Operasyonel Yazılım Platformunu,\nı) Sürekli uçuşa elverişlilik: Hava aracının, işletim ömründeki herhangi bir zamanda\nyürürlükteki uçuşa elverişlilik gerekliliklerine uygun ve emniyetli işletim için elverişli bir\ndurumda olmasını sağlayan süreçleri,\nh) İlk uçuşa elverişlilik: SHT-21 Talimatı kapsamında gerçekleştirilen faaliyetleri ifade eder.\ni) EASA: Avrupa Birliği Havacılık Güvenliği Ajansı,\nj) Adil kültür: Kabul edilebilir insan hataları ile kabul edilemez davranışlar arasında ayrım\nyapan ve emniyet bilgilerinin açıkça raporlanmasını teşvik eden bir çalışma ortamıdır,\nk) SHT-Olay: Sivil Havacılık Emniyet Olaylarının Raporlanmasına Dair Talimatı (31/12/2012)\nl) FAA: ABD Federal Havacılık İdaresi,\nm) TCCA: Kanada Ulaştırma Bakanlığı Sivil Havacılık Dairesi,\nn) ENAC: Brezilya'nın sivil havacılık otoritesi,\no) PSU: Proje Sertifikasyon Uzmanı,\nö) ARS: Uçuşa elverişlilik gözden geçirme personeli,\np) YSU: Yetkilendirilmiş Sertifikasyon Uzmanı,\nr) CTM: Kurumsal Dönüşüm Merkezi,\ns) AD: Uçuşa elverişlilik direktifi,\nş) SB: Servis bülteni,\nt) CRS (Certificate of Release To Service): Hava aracı veya komponentine uygulanan bakım\nişlemi sonrasında işlemi gerçekleştiren bakım kuruluşu veya kişi tarafından yayımlanan ve\nhava aracının veya komponentinin servise verilmeye hazır olduğunu gösteren belge,\nu) SYK:Sürekli uçuşa elverişlilik yönetimi kuruluşu,\nü) UEGG: Uçuşa Elverişlilik Gözden Geçirme,\nv) FDR/CVR: uçuş bilgi kayıt/kokpit ses kayıt sistemi,\ny) ADC: Hava bilgi komputürü,\nz) ELT: Acil durum yer bildirim cihazı,\naa) Transponder, hava trafik kontrolü radar sistemlerine uçağın kimliğini ve diğer bilgilerini\ngönderen elektronik bir aviyonik cihazı,\nbb) Altimetre: Hava aracının deniz seviyesine göre yüksekliğini (irtifasını) gösteren uçuş aleti,\ncc) Shop Visit: bir hava aracı komponentinin, motorunun veya ekipmanının bakım, muayene,\ntamir, modifikasyon veya overhaul amacıyla yetkili bir bakım kuruluşuna gönderilmesi işlemi,"
+    },
+    {
+      "ref": "Madde 4(2)",
+      "parent_ref": "Madde 4",
+      "body": "(2) Bu Genelgede yer almayan tanımlar ve kısaltmalar için 2920 sayılı Kanun, 4 sayılı\nCumhurbaşkanlığı Kararnamesi ve bu Kanun ve Kararnameye dayanılarak çıkarılan\nyönetmelik ve talimatlar ile ülkemizin üyesi bulunduğu Uluslararası Sivil Havacılık Teşkilatı\nve EASA tarafından yayımlanan belgelerde belirtilen tanımlar ve kısaltmalar esas alınır."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "Başvuru Süreci",
+      "body": "Başvuru Süreci"
+    },
+    {
+      "ref": "Madde 5(1)",
+      "parent_ref": "Madde 5",
+      "body": "(1) İlk uçuşa elverişlilik, sürekli uçuşa elverişlilik ve bakım kuruluşu yetkilendirmesi\nkapsamında yetki ilavesi, yetki kapsam değişikliği, yetki imtiyaz değişiklikleri, tip ilavesi, hat\nbakım ilavesi, vb. tüm ilk yetki veya değişiklik başvurularından önce başvuru sahibi\norganizasyonun uyumluluk izleme birimi tarafından ilgili alanda denetleme yapılarak\neksikliklerin giderilmesi ve başvuru öncesinde herhangi bir eksik kalmadığının beyanı ile\nbaşvuru yapılması gerekmektedir."
+    },
+    {
+      "ref": "Madde 5(2)",
+      "parent_ref": "Madde 5",
+      "body": "(2) SHT-21, SHT-CAM, SHT-145 ve SHT-66 Talimatları kapsamında şahıslar ve\nkuruluşlarca yapılacak başvurular mümkün olduğu durumda Sivil Havacılık Bilgi Yönetim\nSistemi KDM-ERP (CTM) sistemi üzerinden, aksi halde KEP/Belgenet sistemi\n(belgenet.shgm.gov.tr) üzerinden kabul edilecek olup, Genel Müdürlükçe uygun görülecek\nistisna durumlar hariç basılı olarak yapılan başvurular kabul edilmeyecektir."
+    },
+    {
+      "ref": "Madde 5(3)",
+      "parent_ref": "Madde 5",
+      "body": "(3) Genel Müdürlüğe SHT-21 ve SHT-CAM Talimatları kapsamında yapılacak uçuşa\nelverişlilik denetimi başvurularında, denetimin planlanması öncesinde SHT-CAM Talimatının\nM.A.801 (b) ve ML.A.801 (b) gerekleri doğrultusunda bağımsız onaylayıcı personeller için\nilgili mevzuatlar,\nSHT-66 Talimatı gereklerinin yerine getirildiği ve söz konusu personelin Genel\nMüdürlüğümüzce bakım çıkış işlemlerini gerçekleştirmek üzere yetkilendirildiği kontrol edilir.\nGerekleri karşılamayan veya yetkilendirilmeyen personellerce gerçekleştirilen bakım çıkış\nişlemlerinin yetkilendirilmiş bakım personelince yeniden kontrolünün yapılarak bakım çıkış\nişlemine tabi tutulması sonrasında denetim planlanır."
+    },
+    {
+      "ref": "Madde 5(4)",
+      "parent_ref": "Madde 5",
+      "body": "(4) Uçuşa Elverişlilik Daire Başkanlığı sorumluluğundaki hususlar ile ilgili her türlü olay\nbildirimi, Emniyet Yönetim Sistemi bildirimleri, Talimat ve Genelgelerde belirtilen bildirimler,\nşikâyet ve ihbarlar ile diğer bildirimler; aksi söz konusu mevzuatta farklı belirtilmediği sürece\nued.bildirim@shgm.gov.tr Elektronik posta adresi aracılığı ile adil kültür kapsamında\ndeğerlendirilmek üzere gerçekleştirilir. Ayrıca, uçak olay bildirimlerinin SHT-Olay\nkapsamında reporting@shgm.gov.tr adresine raporlama yapılması gerekmektedir."
+    },
+    {
+      "ref": "Madde 5(5)",
+      "parent_ref": "Madde 5",
+      "body": "(5) İlk uçuşa elverişlilik kapsamında hava aracı, parçası ve cihazı sertifikasyonu ile tasarım\nve üretim organizasyonu başvurusu sonrasında, Genel Müdürlükçe yapılacak değerlendirmenin\nbaşvuru sahibine iletilmesi sonrası, başvuru sahibi tarafından 12 ay içerisinde yapılan\ndeğerlendirmeye ilişkin herhangi bir faaliyet gerçekleştirilmediği durumda ya da mevzuatta\nsürelerle ilgili aksi bir düzenleme bulunduğu durumlar hariç olmak üzere ilk başvuru sonrası\nbaşvurunun kabul edildiğine dair bildirim tarihinden sonra 2 yıl içerisinde onay sürecinin\ntamamlanamadığı durumda başvuru iptal edilmiş kabul edilir. Söz konusu iptal durumunda,\nbaşvuru sahibinin yeniden başvuru yapması gerekmekte olup, önceki faaliyetlere izin verilmesi\nGenel Müdürlükçe ayrıca değerlendirilir."
+    },
+    {
+      "ref": "Madde 5(6)",
+      "parent_ref": "Madde 5",
+      "body": "(6) EASA, FAA, TCCA, ANAC ve Genel Müdürlük ile yapılan uçuşa elverişlilik\nkapsamında sürekli uçuşa elverişlilik desteğini garanti altına alan ikili anlaşmaya, mutabakat\nzaptına ya da çalışma anlaşmasına taraf olan ülke havacılık otoritesi tarafından tip sertifikası\nyayımlanan hava araçları için tip sertifikası kabulü, söz konusu tip tasarım onayından sorumlu\nTasarım Ülkesi tarafından yayımlanan tip sertifikası veri sayfası gerekliliklerine uygun olarak\nSHT-21 Talimatı gereğince Genel Müdürlükçe yapılacak değerlendirme sonrası kabul edilir."
+    },
+    {
+      "ref": "Madde 5(7)",
+      "parent_ref": "Madde 5",
+      "body": "(7) Genel Müdürlüğe bir kuruluş ya da personel tarafından hava aracına veya komponente\nuygulanacak hasar değerlendirmeleri, büyük modifikasyonlar ve büyük tamirler için KDM-\nERP (CTM) sistemi üzerinden başvurular kabul edilir. Genel Müdürlükçe SHT-21 Talimatı\ngereğince başvuru evrakları incelenerek değerlendirme yapılır."
+    },
+    {
+      "ref": "Madde 5(8)",
+      "parent_ref": "Madde 5",
+      "body": "(8) Genel Müdürlüğe yapılan tüm sertifikasyon proje başvuruları KDM-ERP (CTM)\nsistemi üzerinden alınır, PSU tarafından SHT-21 Talimatı kapsamında gereklilik incelemesi\nyapılır, gereklilikleri kontrol edilir ve tüm gerekliliklerin Genel Müdürlüğe sağlandığı\ngörüldüğü takdirde başvuru, gerekliliklerin uygun bulunması ile sertifikasyon modülüne\naktarılır. Söz konusu projelerde sertifikasyon panellerinde Genel Müdürlük adına uzman olarak\ngörev yapacak YSU başvuruları KDM-ERP (CTM) sistemi üzerinden alınır. Başvuru ve\nyetkilendirme gereklilikleri 22/06/2023 tarihli Hava Aracı Sertifikasyonu Uzmanlık Desteği\nSağlanması Genelgesine göre yürütülür."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "Bakım Kuruluşu Yetkilendirme Süreci",
+      "body": "Bakım Kuruluşu Yetkilendirme Süreci"
+    },
+    {
+      "ref": "Madde 6(1)",
+      "parent_ref": "Madde 6",
+      "body": "(1) Ön İzin Başvurularının İncelenmesi ;\na) Onaylı Hava Aracı Bakım Kuruluşları Talimatı kapsamında ilk defa yetkilendirilmek\nüzere başvuran kuruluşların AMC 145.A.15 (c) maddesinde belirtilen bilgi ve belgeleri KDM-\nERP (CTM) sistemi üzerinden Genel Müdürlüğe sunmaları gerekmektedir.\nb) Ön izin başvurusu, hizmet standartları dokümanında belirtilen süre (30 gün) içerisinde\ndeğerlendirilir.\nc) Yapılan değerlendirmenin ardından başvurunun onaylanması veya iadesi Genel\nMüdürlük makamı tarafından gerçekleştirilir.\nd) Başvurunun uygun görülmesi durumunda kuruluşa asıl yetki başvurusu öncesinde tüm\nhazırlıkları tamamlayabilmesi amacıyla 3 ay süre verilir. Kuruluşun hazırlıkları bu süre\niçerisinde tamamlayamaması durumunda, bu süre bitmeden kabul edilebilir bir eylem planı\nsunması şartıyla 3 ay ek süre verilir. Havalimanı işleticisinin tesis yeri tahsis etme sürecinin\nuzaması, hazırlıkların hangar inşaatı, zemin kaplaması vb. uzun süreli işlemler olması,\nalet/ekipman temin sürecinin kuruluşun kontrolü dışında uzaması gibi durumlarda ön izin\nsüresi uzatılabilir.\ne) Ön izin alma sürecinde SHT-145 Talimatının AMC 145.A.15 (c) maddesi kapsamında\nsunulan bilgi ve belgelerden herhangi birinin söz konusu hazırlık süreci içerisinde değişmesi\ndurumunda, değişiklik tarihinden itibaren 5 iş günü içerisinde anılan değişiklik Genel\nMüdürlüğe kuruluş tarafından yazılı olarak bildirilir. Bahse konu değişiklik (-ler)in Onaylı\nBakım Kuruluşları Talimatı (SHT-145) gerekliliklerine uygun olması gerekmektedir.\nf) Verilen süre içerisinde asıl başvuruyu Genel Müdürlüğe sunmayan kuruluşların ön izin\nonayı iptal edilir."
+    },
+    {
+      "ref": "Madde 6(2)",
+      "parent_ref": "Madde 6",
+      "body": "(2) İlk Yetkilendirme ve Değişiklik Başvurularının İncelenmesi:\nGenel Müdürlüğümüz tarafından bakım kuruluşlarına gerçekleştirilecek ilk yetkilendirme ve\ndeğişiklik başvuruları, hizmet standartları dokümanında belirtilen süre (1 ay) içerisinde\nincelenir. İnceleme neticesinde uygunsuzluk (eksik, yanlış bilgi ve belge) tespit edilmesi\ndurumunda söz konusu başvuru kuruluşa iade edilir ve yeniden başvuru yapılır. Bununla\nbirlikte ilk yetkilendirme başvuru inceleme aşamasında tespit edilen uygunsuzlukların kuruluş\ntarafından giderilerek başvurunun saha denetimine taşınma süreci 3 aydan fazla olamaz. Bahse\nkonu sürenin aşılması durumunda Onaylı Bakım Kuruluşları Talimatı (SHT-145) kapsamında\nkuruluşa verilen ön izin onayı da iptal edilir."
+    },
+    {
+      "ref": "Madde 6(3)",
+      "parent_ref": "Madde 6",
+      "body": "(3) Denetlemeler;\nİlk yetkilendirme ve değişiklik denetlemelerinde tespit edilen uygunsuzlukların belirtilen süre\niçerisinde giderilmesi mümkün olmayanların ispatı halinde; bakım kuruluşuna Genel\nMüdürlüğün uygun göreceği bir iş planına göre ek olarak en fazla üç ay süre verilebilir. Verilen\nsüre içerisinde uygunsuzlukların giderilmemesi halinde kuruluşun başvurusu iptal edilir."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "Sürekli Uçuşa Elverişlilik Yönetimi Kuruluşu ve Birleşik Uçuşa Elverişlilik Yönetim kuruluşları Yetkilendirme süreci",
+      "body": "MADDE 7- (1) İlk Yetkilendirme ve Değişiklik Başvurularının İncelenmesi:\nGenel Müdürlüğümüz tarafından sürekli uçuşa elverişlilik kuruluşlarına gerçekleştirilecek ilk\nyetkilendirme ve değişiklik başvuruları, hizmet standartları dokümanında belirtilen süre (1\nay/15 gün) içerisinde incelenir. İnceleme neticesinde uygunsuzluk (eksik, yanlış bilgi ve belge)\ntespit edilmesi durumunda söz konusu başvuru kuruluşa iade edilir ve yeniden başvuru yapılır.\nBununla birlikte ilk yetkilendirme başvuru inceleme aşamasında tespit edilen uygunsuzlukların\nkuruluş tarafından giderilerek başvurunun saha denetimine taşınma süreci 3 aydan fazla\nolamaz. Bahse konu sürenin aşılması durumunda söz konusu başvuru reddedilir.\n(2) Denetlemeler;\nİlk yetkilendirme ve değişiklik denetlemelerinde tespit edilen uygunsuzlukların belirtilen süre\niçerisinde giderilmesi mümkün olmayanların ispatı halinde; sürekli uçuşa elverişlilik\nkuruluşuna Genel Müdürlüğün uygun göreceği bir iş planına göre ek olarak en fazla üç ay süre\nverilebilir. Verilen süre içerisinde uygunsuzlukların giderilmemesi halinde kuruluşun\nbaşvurusu iptal edilir.\nAra denetlemelerinde tespit edilen uygunsuzlukların belirtilen süre içerisinde giderilmesi\nmümkün olmayanların ispatı halinde; sürekli uçuşa elverişlilik kuruluşuna Genel Müdürlüğün\nuygun göreceği bir iş planına göre ek olarak en fazla üç ay süre verilebilir."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "Uçuşa Elverişlilik ve Özel Uçuş İzni Denetim Talep Süreci",
+      "body": "Uçuşa Elverişlilik ve Özel Uçuş İzni Denetim Talep Süreci"
+    },
+    {
+      "ref": "Madde 8(1)",
+      "parent_ref": "Madde 8",
+      "body": "(1) Genel Müdürlüğümüz tarafından denetlemenin uygun zamana planlanabilmesi\niçin uçuşa elverişlilik, ihraç uçuşa elverişlilik denetim taleplerinin 1 ay önce; özel uçuş izni\ndenetim taleplerinin, istisnai durumlar hariç olmak üzere 2 hafta önce yapılması gerekmektedir."
+    },
+    {
+      "ref": "Madde 8(2)",
+      "parent_ref": "Madde 8",
+      "body": "(2) Genel Müdürlüğün internet sitesinde yer alan, doldurulmuş ve hava aracı sahibi (veya\nişletici kuruluş yetkilisi) tarafından imzalanmış ilgisine göre uçuşa elverişlilik başvuru formu\n(Form-8), özel uçuş izni başvuru formları (Form 21, Form 37, Form 214, Form 233 ve Form\n335) ve ilgili ek dokümanlar başvuru ekinde Genel Müdürlüğe sunulur. Başvuru sahibi\ntarafından yapılan hizmet bedeli ödemesi akabinde yapılacak inceleme neticesinde\nuygunsuzluk (eksik, yanlış bilgi ve belge) tespit edilmesi durumunda söz konusu başvuru iade\nedilir. Uçuşa elverişlilik sertifikası başvuru formu Form-8’de ve eklerinde belirtilen bilgi ve\nbelgelerin yanlış/yanıltıcı olduğu tespit edildiği durumlardan, dokümanı imzalayan hava aracı\nsahibi (veya işletici kuruluş yetkilisi) sorumludur."
+    },
+    {
+      "ref": "Madde 8(3)",
+      "parent_ref": "Madde 8",
+      "body": "(3) Denetlemeler;\nGenel Müdürlüğümüzce gerçekleştirilecek denetleme öncesinde KDM-ERP (CTM) sistemi\nüzerinden, aksi durumda KEP/Belgenet sistemi üzerinden) asgari içeriği aşağıda tanımlanan\ndokümanların yüklenmesi ve denetleme dosyasının hazırlanması gerekmektedir. Denetleme\ndosyasının içeriğinde uygulama statülerini gösterir listelerin yanı sıra listelerde yer alan her bir\nkayıt için uygulamayı gösterir kanıtların da bulunması gerekir. Gözden geçirmenin imtiyaz\nsahibi organizasyonlarca gerçekleştirildiği durumda, söz konusu kayıtlar ve uygulama kanıtları\nimtiyaza dair onaylı prosedürlerde belirtilen örnekleme sayılarına uygun olarak oluşturulur.\nKDM-ERP (CTM) sistemi denetim işlemleri modülünde asgari aşağıdaki bilgilerin bulunması\ngerekmektedir:\na) Denetleme tarihindeki hava aracı, motor ve pervane uçuş saat ve sayıları,\nb) Güncel bakım takip listesi ve son bir yıldaki bütün CRS’ler,\nc) Son ertelenen ve giderilen arıza kayıt listesi,\nç) Güncel AD/zorunlu SB takip listesi ve son bir yıl içerisinde uygulanan AD uygulama\nkayıtları,\nd) Hava aracına yapılan tüm mod ve tamir kayıtlarının listesi,\ne) Hava aracı ömürlü parça listesi ve son bir yıl içerisinde değişen parçaların kayıtları\nf) Güncel bakım kartları durumu ve bakım destek anlaşmaları,\ng) Son ağırlık denge raporu,\nğ) Gürültü sertifikası,\nh) En Son UEGG denetiminden sonra yapılan bakımların listesi,\nı) En Son UEGG denetiminden Sonra Yapılan Büyük Modifikasyon ve Büyük Tamirlerin listesi\n(Ayrıca yapılan büyük modifikasyon ve büyük tamirler için istenen belgeler KDM-ERP (CTM)\nsistemi Sürekli Uçuşa Elverişlilik Modülü bölümünden de temin edilebilir.)\ni) Denetleme tarihinde onaylı olan veya onaylanacak Bakım Programının tamamı,\nj) Sigorta, Vergi borcu ve Hizmet bedeli kayıtları,\nk) Fiziksel kontrol için hazırlanan iş emri bakım çıkış sertifikası,\nl) Dent&Buckle Chart (gerekli olan hava araçları için),\nm) Hava aracı tescil sertifikası, UEGG, UE sertifikası, mevcutsa İşletme Şartları, SYK yetki\nbelgesi,\nn) Güncel uçuş el kitabı,\no) Kıyı Emniyeti Genel Müdürlüğünden alınmış geçerli telsiz ruhsatı,\nö) Hava aracında takılı olan Motor, Pervane, APU gibi komponentlerin Form-1 ya da eşdeğer\nbelgeleri, Overhaul veya tamir olmuşsa shop visit report belgeleri\np) Hava aracı bağımsız onaylı bakım personeli tarafından bakımı yapıldıysa, hava aracı bakım\nlisansının fotokopisi,\nr) İlgili otoritenin yayınlamış olduğu Hava aracı, Motor ve Pervaneye ait tip sertifikaları,\ns) Operasyonel gereklilik olan alet ve teçhizatlara ait hava aracında mevcut bulunan test ve\nişlemler (FDR/CVR - Transponder ( Mode-S) – ELT - ADC , Altımetre (Pito-statik) vb.)\nş) Elektrik Yük Analizi raporu ( İlk girişte aranır)\nt) Tescil ülkesi tarafından düzenlenen ihraç uçuşa elverişlilik sertifikası ( İlk girişte aranır)\nu) İşletme ile hava aracı sahibi arasında yapılan AOC veya SYK anlaşması ( ilk girişte aranır)\nü) Hava aracı kullanılmış ise önceki operatörün onaylı bakım programı ile yeni operatörün\nhazırlanan bakım programı arasındaki farkları tespit eden köprüleme bakımı taahhüdü ve bu\ntaahhüdün yerine getirilmesine yönelik bir uygulama planı, iş emri veya CRS ( İlk girişte aranır)\nv) Hava aracı emniyetini doğrudan ya da dolaylı olarak etkileyebilecek, kanıt dokümanı olarak\ndeğerlendirilebilecek denetçi tarafından talep edilen ilave gereklilik ve dokümanlar\n(Buradaki gereklilik maddelerinin hava aracı tipine, özel uçuş izninin amacına vb. kriterlere\ngöre uygulanabilir olup olmadığı teknik denetçi tarafından ayrıca değerlendirilebilir)\nDenetleme tamamlandıktan sonra, Denetim ekibinin onayı ile, denetleme öncesi ve denetim\nesnasında KDM-ERP (CTM) Denetim işlemleri modülüne yüklenen ve denetleme esnasında\nilave edilen veya değiştirilen belgelerin bir kopyası Bulut2 sisteminde ilgili uçağın bulunduğu\ndosyaya yüklenir. Ayrıca, imtiyaz kapsamında organizasyonlarca gerçekleştirilen gözden\ngeçirme işlemleri de dahil olmak üzere yukarıda belirtilen kayıtlar\nhttps://bulut2.shgm.gov.tr/UED bulut adresine gözden geçirme tarihinden sonra 5 iş günü\niçerisinde yüklenir. Kayıtların, teslim edilmediği veya bulut adresine yüklenmediği durumların\ntespit edilmesi durumunda söz konusu uygunsuzluk Seviye 2 bulgu olarak değerlendirilerek\nkayıt altına alınır. Ayrıca, KDM-ERP (CTM) sisteminde yeni oluşturulan Sürekli Uçuşa\nElverişlilik Yönetimi (Continuing Airworthiness Management) modülü ile tüm uçak verileri bu\nmodül içerisinde kaydedilmesi sağlanacaktır. Sistemin tamamen işlevsel hale gelmesi ile\nbirlikte Bulut2 arşivleme sistemi kapatılacaktır.\nUçuşa elverişlilik denetimi esnasında yukarıda belirtilen belge ve dokümanların KDM-\nERP(CTM) sistemine yüklenmemiş olması veya temin edilememesi durumunda, heyette\ngörevli teknik denetçinin kararı ile denetim iptal edilerek, denetim tekrarı yapılabilir.\nDenetimde tespit edilen bulguların üst yazı ile bildirilmesi sonrası veya KDM-ERP (CTM)\nsistemi üzerinden gönderilen eksikliklerin 60 gün içerinde kapatılmaması halinde, yeniden\nuçuşa elverişlilik denetimi talep edilerek yeni denetim yapılır."
+    },
+    {
+      "ref": "Madde 9",
+      "heading": "İthal teknik uygunluk izni işlemi başvuruları",
+      "body": "MADDE 9- (1) Hava aracı ithalini gerçekleştirecek işletme/şahıs Genel Müdürlüğe istisnai\ndurumlar hariç 2 hafta önceden Form-295 ve ilgili ekleri ile müracaat yapar. Genel Müdürlüğe\nyapılacak müracaatlar KDM-ERP (CTM) sistemi üzerinden, aksi durumda KEP/Belgenet\nsistemi üzerinden) yapılır. İnceleme neticesinde uygunsuzluk (eksik, yanlış bilgi ve belge)\ntespit edilmesi durumunda söz konusu başvurunun ilgili maddesi veya tüm müracaat KDM-\nERP (CTM) sistemi üzerinden iade edilir. Başvuru detayında:\na) EASA, FAA, TCCA, veya ANAC tarafından onaylı tip sertifikası ve teknik data listesi,\nb) Hava aracının ithal edildiği ülkenin sivil havacılık otoritesi tarafından ülkemize hitaben son\n2 ay içerisinde düzenlenmiş olan “İhraç Uçuşa Elverişlilik Belgesi/Sertifikası” veya eşdeğer\nbir doküman veya yeni hava aracı ise hava aracının üreticisi tarafından yayınlanan uygunluk\nbelgesi veya yeni hava aracı ise hava aracının üreticisi tarafından yayınlanan uygunluk\nbelgesi veya üreticinin işletici firmaya hitaben yazdığı uçak tipi, üretici seri numarası ile\nmotor tipi ve seri numaralarının yazılı olduğu belge,\nc) Onaylı veya onaya sunulan bakım programı kapsamında gerekli tüm bakım faaliyetlerinin\nSHY-CA Yönetmeliği şartlarına uygun olarak servise verilmiş olmasını sağlamak üzere\nyapılan/yapılacak köprüleme bakımına ait bilgi ve detayları içeren bir rapor/taahhüt,\nd) Hava aracının “İhraç Uçuşa Elverişlilik Sertifikası” veya eşdeğer bir doküman düzenlenmesi\nsonrası hava aracına ait güncel durumu yansıtan AD/SB takip listesi, bakım takip listesi,\nTamir/Modifikasyon listesi, ömürlü parça takip listesi ve varsa sertifika yayımlandıktan sonra\ntakvimden gelen bakım işlemine ait doküman kayıtları aranır.(Yeni hava araçları için aranmaz),\ne) Hava aracının son bakım çıkış belgesi (CRS) (Yeni hava araçları için aranmaz)\nf) İthali gerçekleştirilecek SHT-CAM Talimatı Ek-3’te yer alan Part-MD Talimatı kapsamına\ngiren hava araçları için ithal izni verilmesi aşamasında hava aracını ihraç edecek ülke otoritesi\ntarafından verilecek tescile girmediğine ya da tescilden çıktığına dair belge ve son 2 ay\niçerisinde düzenlenmiş olan “İhraç Uçuşa Elverişlilik Belgesi/Sertifikası” veya eşdeğer bir\ndoküman veya hava aracının üreticisi tarafından yayınlanan uygunluk belgesi (belge temin\nedilemiyorsa ilgili otoriteden ihraç uçuşa elverişlilik sertifikasının düzenlenmediğine dair yazı)\nyer alır."
+    },
+    {
+      "ref": "Madde 10",
+      "heading": "Uçuşa Elverişlilik Gözden Geçirme Yetkisi bulunan ve ARS tarafından yapılan inceleme sonrası düzenlenmiş veya uçuşa elverişlilik yönetim kuruluşu yetkilisince temdit edilmiş uçuşa elverişlilik gözden geçirme sertifikaları",
+      "body": "Uçuşa Elverişlilik Gözden Geçirme Yetkisi bulunan ve ARS tarafından yapılan inceleme sonrası düzenlenmiş veya uçuşa elverişlilik yönetim kuruluşu yetkilisince temdit edilmiş uçuşa elverişlilik gözden geçirme sertifikaları"
+    },
+    {
+      "ref": "Madde 10(1)",
+      "parent_ref": "Madde 10",
+      "body": "(1) Genel Müdürlüğün işletmelere verdiği imtiyaz doğrultusunda hava aracı uçuşa\nelverişlilik gözden geçirme işlemi sonrası veya hava aracı (aynı) kontrollü ortamda kaldığı sürece,\nher seferinde bir yıllığına olmak üzere en çok iki defa uzatma işlemi yapıldığında aşağıda belirtilen\nişlemler yapılır;\na) Gerçekleştirilen uçuşa elverişlilik veya uzatma işlemi sonrası, bu Genelgenin Madde 8 (3)\nbendinde bulunan dosya içerikleri ilgili maddeye göre oluşturulacaktır.\nb) Oluşturulacak bu dosyalamada, major modifikasyon ile SRM'de geçmeyen tamirlerin de yer\naldığı paketlerin tamamının ilgili CRS'ler ile birlikte yer alması gerekmektedir.\nc) Tavsiye raporu düzenlenerek gerçekleştirilen denetim esnasında yetkili ARS tarafından SHT-\nCAM Talimatının M.A.901 maddesi uyarınca kontrol edilen tüm uçuşa elverişlilik inceleme\nkayıtlarını, ve diğer her uçuşa elverişlilik işlemi için \"TCXXX_20260710_temdit\" formatında\n(tarih _YılAyGün_temdit/ihraç şeklinde) dosya adı verilerek,*.rar veya *.zip uzantılı\nsıkıştırılmış dosya formatının kullanılması beklenmektedir. Aynı klasör için ek dosya\nyüklenmesi gerektiğinde ise dosya adı \"TCXXX_20241016_temdit_EK01\"olarak\nisimlendirilecektir.\nYapılan uçuşa elverişlilik işlemleri sonrası tüm işlemler için, 5 gün içerisinde Genel\nMüdürlüğün arşiv sistemine (https://bulut2.shgm.gov.tr/UED), işletme tarafından arşivleme\nişlemlerinin gerçekleştirilmesi gerekmektedir."
+    },
+    {
+      "ref": "Madde 10(2)",
+      "parent_ref": "Madde 10",
+      "body": "(2) Hava aracı için düzenlenmiş veya temdit edilmiş uçuşa elverişlilik gözden geçirme\nsertifikasının bir kopyası 10 gün içerisinde aşağıda belirtilen evraklar ile KEP/Belgenet sistemi\nüzerinden Genel Müdürlüğe gönderilmeye devam edilecektir.\na) Güncel sigorta,\nb) Borcu yoktur belgesi,\nc) Hava aracına yeni uçuşa elverişlilik gözden geçirme sertifikası düzenlenmiş ise kullanmış\nolduğu kontrol listesinin fotokopisi.\nç) Hava aracının uçuşa elverişlilik gözden geçirme sertifikasının geçerliliği uzatılmış (temdit\nedilmiş) ise yapılan son yıllık bakıma ait bakım çıkış sertifikasının fotokopisi gönderilir."
+    },
+    {
+      "ref": "Madde 10 (mükerrer)",
+      "heading": "Lisanslandırma Süreçleri",
+      "body": "Lisanslandırma Süreçleri"
+    },
+    {
+      "ref": "Madde 10 (mükerrer)(1)",
+      "parent_ref": "Madde 10 (mükerrer)",
+      "body": "(1) Genel Müdürlüğe İlk defa lisans tanzimi için başvuruda bulunulduğunda:\na) Hava Aracı Bakım Lisansı Talimatı kapsamında ilk defa lisanslandırılmak üzere başvuran\nkişilerin talimatın 15. Maddesinde belirtilen bilgi ve belgeleri KDM-ERP (CTM) sistemi\nüzerinden Genel Müdürlüğe sunmaları gerekmektedir.\nb) Başvurular, hizmet standartları dokümanında belirtilen süre (45 gün) içerisinde\ndeğerlendirilir.\nc) Yapılan değerlendirmenin ardından başvurunun onaylanması veya iadesi Uçuşa Elverişlilik\nDaire Başkanlığı tarafından gerçekleştirilir."
+    },
+    {
+      "ref": "Madde 10 (mükerrer)(2)",
+      "parent_ref": "Madde 10 (mükerrer)",
+      "body": "(2) İlave Değişiklik ve Temdit için başvuruda bulunulduğunda:\na) HBL-66 Lisansına tip ilavesi başvurusu yapan kişilerin SHT-66 Talimatının 19 veya 21.\nMaddelerinde belirtilen bilgi ve belgeleri KDM-ERP(CTM) sistemi üzerinden Genel\nMüdürlüğe sunmaları gerekmektedir.\nb) HBL-66 Lisansına kategori ilavesi başvurusu yapan kişilerin SHT-66 Talimatının 17.\nMaddesinde belirtilen bilgi ve belgeleri KDM-ERP (CTM) sistemi üzerinden Genel Müdürlüğe\nsunmaları gerekmektedir.\nc) HBL-66 Lisansından sınırlama kaldırma başvurusu yapan kişilerin SHT-66 Talimatının 22.\nMadde ve Ek-12’sinde belirtilen bilgi ve belgeleri KDM-ERP (CTM) sistemi üzerinden Genel\nMüdürlüğe sunmaları gerekmektedir.\nç) HBL-66 Lisansının temdidi için başvuru yapan kişilerin SHT-66 Talimatının 18.\nMaddesinde belirtilen bilgi ve belgeleri KDM-ERP (CTM) sistemi üzerinden Genel Müdürlüğe\nsunmaları gerekmektedir.\nd) Başvurular, hizmet standartları dokümanında belirtilen süreler içerisinde değerlendirilir.\ne) Yapılan değerlendirmenin ardından başvurunun onaylanması veya iadesi Uçuşa Elverişlilik\nDaire Başkanlığı tarafından gerçekleştirilir."
+    },
+    {
+      "ref": "Madde 10 (mükerrer)(3)",
+      "parent_ref": "Madde 10 (mükerrer)",
+      "body": "(3) Lisans Dönüşümü için başvuruda bulunulduğunda:\na) Mevcut SHT-66U Lisansı veya EASA Part-66 Lisansını HBL-66 Lisansına dönüştürmek\nisteyen kişilerin SHT-66 Talimatı 24, 25 ve 26. Maddeler kapsamında gereken bilgi ve belgeleri\nKDM-ERP (CTM) sistemi üzerinden Genel Müdürlüğe sunmaları gerekmektedir.\nb) Başvurular, hizmet standartları dokümanında belirtilen süreler içerisinde değerlendirilir.\nc) Yapılan değerlendirmenin ardından başvurunun onaylanması veya iadesi Uçuşa Elverişlilik\nDaire Başkanlığı tarafından gerçekleştirilir."
+    },
+    {
+      "ref": "Madde 11",
+      "heading": "Yürürlük",
+      "body": "MADDE 11- (1) Bu Genelge yayım tarihinde yürürlüğe girer."
+    },
+    {
+      "ref": "Madde 12",
+      "body": "MADDE 12- (1) Bu Genelge hükümlerini Sivil Havacılık Genel Müdürü yürütür."
+    }
+  ]
+}

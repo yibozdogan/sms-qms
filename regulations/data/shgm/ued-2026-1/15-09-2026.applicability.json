@@ -1,0 +1,185 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "UED-2026/1",
+  "revision_label": "15.09.2026",
+  "content_sha256": "eddbb858dada7ab64408b48a4a9fbdf3970544f9a91e5fb3b92e52e8d1f099a2",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Kapsam; SHY-CA kapsamında yetkilendirilecek CAMO kapsamdadır."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5(1)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5(2)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "applicable",
+      "note": "Ulusal AMC/GM uygulama esasları CAMO faaliyetlerine uygulanır."
+    },
+    {
+      "ref": "Madde 6(1)",
+      "suggestion": "applicable",
+      "note": "SHGM onaylı Part-CAMO AMC/GM ve ulusal farklılıklar CAMO tarafından izlenir."
+    },
+    {
+      "ref": "Madde 6(2)",
+      "suggestion": "applicable",
+      "note": "AMC/GM'den farklı uygulama için 9. madde başvurusu; teyit gerekli: AltMoC başvurusu yapılırsa."
+    },
+    {
+      "ref": "Madde 6(3)",
+      "suggestion": "applicable",
+      "note": "Ek'teki Türkçe AMC/GM SHT-CAM faaliyetlerinde öncelikli uygulanır; CAMO'yu bağlar."
+    },
+    {
+      "ref": "Madde 6(4)",
+      "suggestion": "applicable",
+      "note": "Ekte yer almayan EASA AMC/GM'lerin kabul edilebilirliği sürer; CAMO için genel hüküm."
+    },
+    {
+      "ref": "Madde 6(5)",
+      "suggestion": "applicable",
+      "note": "Ekteki konu yerine EASA metni uygulanacaksa 9. madde başvurusu; teyit gerekli: AltMoC başvurusu yapılırsa."
+    },
+    {
+      "ref": "Madde 6(6)",
+      "suggestion": "applicable",
+      "note": "Eklerin SHGM'ce düzenli güncellenmesi; CAMO revizyonları izler (genel hüküm)."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "not_applicable",
+      "note": "SHT-21 sertifikasyon şartnamesi sürüm belirleme; tasarım/sertifikasyon projesi yapılmaz."
+    },
+    {
+      "ref": "Madde 7(1)",
+      "suggestion": "not_applicable",
+      "note": "SHT-21 21.B.70 sertifikasyon şartnamelerine özgü; Aeroglobe tasarım/üretim yapmaz."
+    },
+    {
+      "ref": "Madde 7(2)",
+      "suggestion": "not_applicable",
+      "note": "Sertifikasyon projesi temeli belirleme; Aeroglobe tasarım/üretim yapmaz."
+    },
+    {
+      "ref": "Madde 7(3)",
+      "suggestion": "not_applicable",
+      "note": "Özel koşul/CRI değerlendirmesi sertifikasyon projesine özgü; kapsam dışı."
+    },
+    {
+      "ref": "Madde 7(4)",
+      "suggestion": "not_applicable",
+      "note": "Sertifikasyon şartnamelerinin SHGM'ce gözden geçirilmesi; otorite yükümlülüğü, tasarıma özgü."
+    },
+    {
+      "ref": "Madde 7(5)",
+      "suggestion": "not_applicable",
+      "note": "Şartname gözden geçirme kayıtları SHGM yükümlülüğü; Aeroglobe'u bağlamaz."
+    },
+    {
+      "ref": "Madde 7(6)",
+      "suggestion": "not_applicable",
+      "note": "SHT-21 değişikliği ve SHT-EFOD bildirimi SHGM yükümlülüğü; kapsam dışı."
+    },
+    {
+      "ref": "Madde 7(7)",
+      "suggestion": "not_applicable",
+      "note": "Sertifikasyon temeli değişikliklerine ilişkin; tasarım/sertifikasyona özgü, kapsam dışı."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "not_applicable",
+      "note": "İnsansız hava aracı sertifikasyon şartnameleri; Aeroglobe İHA tasarım/işletimi yapmaz."
+    },
+    {
+      "ref": "Madde 8(1)",
+      "suggestion": "not_applicable",
+      "note": "İHA sertifikasyon projelerine özgü; kapsam dışı."
+    },
+    {
+      "ref": "Madde 8(2)",
+      "suggestion": "not_applicable",
+      "note": "İHA şartname sürüm belirleme; kapsam dışı."
+    },
+    {
+      "ref": "Madde 8(3)",
+      "suggestion": "not_applicable",
+      "note": "İHA ADS kabulüne özgü; kapsam dışı."
+    },
+    {
+      "ref": "Madde 8(4)",
+      "suggestion": "not_applicable",
+      "note": "İHA şartname/ADS uyum yöntemlerine özgü; kapsam dışı."
+    },
+    {
+      "ref": "Madde 8(5)",
+      "suggestion": "not_applicable",
+      "note": "İHA özel koşul tesisine özgü; kapsam dışı."
+    },
+    {
+      "ref": "Madde 8(6)",
+      "suggestion": "not_applicable",
+      "note": "İHA için Ek-8 uyum/fark değerlendirmesi; kapsam dışı."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "applicable",
+      "note": "AltMoC başvurusu Form 201 ile yapılır; teyit gerekli: AltMoC başvurusu yapılırsa."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "applicable",
+      "note": "AltMoC değerlendirme süreci ve ücret; teyit gerekli: AltMoC başvurusu yapılırsa."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "applicable",
+      "note": "Onaylı AltMoC yalnız ilgili yetki sahibince kullanılır; teyit gerekli: AltMoC başvurusu yapılırsa."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "Yürürlükten kaldırma (UED-2023/4); genel hüküm, kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 13",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 14",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    }
+  ]
+}

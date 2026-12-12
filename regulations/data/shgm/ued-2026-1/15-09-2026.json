@@ -1,0 +1,195 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "UED-2026/1",
+    "title": "Uçuşa Elverişlilik Talimatları Kabul Edilebilir Uygulama Usul ve Esasları ile Rehber Dokümanlar ve Alternatif Uyum Gösterim Yöntemi Onayı Genelgesi",
+    "kind": "genelge",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "15.09.2026",
+    "published_on": "2026-09-15",
+    "effective_on": "2026-09-15",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.3_Genelgeler/10.3.2_CAMO/UED-2026-1 Uçuşa Elverişlilik AMC-GM ve Alternatif Uyum Gösterim Yöntemi/UED-2026-1 Uçuşa Elverişlilik Talimatları Kabul Edilebilir Uygulama Usul ve Esasları ile Rehber Dokümanlar ve Alternatif Uyum Gösterim Yöntemi Onayı Genelgesi.pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Amaç",
+      "body": "MADDE 1- (1) Bu Genelgenin amacı;\na) Uçuşa Elverişlilik Daire Başkanlığının görev alanına giren mevzuatın uygulanmasında\nyararlanılan EASA AMC, GM ve CM, FAA AC, EASA Part-21 ile Part-M/ML/CAMO/CAO\nAMC ve GM ve ICAO Doc 9501 Cilt 1, 2 ve 3 gerekliliklerinden farklı şekilde uygulanmak\nistenen hususların uygunluğunun Genel Müdürlükçe değerlendirilmesine,\nb) Söz konusu mevzuatın uygulanmasında yararlanılan ve Genel Müdürlükçe değerlendirilerek\nonaylanan EASA Part-21 ile Part-M/ML/CAMO/CAO AMC ve GM gerekliliklerinin\nbelirlenmesine ve varsa ulusal farklılıkların belirli hâle getirilmesine,\nc) Sertifikasyon şartnamelerinin uygulanabilir sürümünün belirlenmesi ile sertifikasyon\ntemelinin oluşturulmasına,\nilişkin usul ve esasları düzenlemektir."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Kapsam",
+      "body": "MADDE 2- (1) Bu Genelge, 5/11/2022 tarihli ve 32004 sayılı Resmî Gazete'de yayımlanan\nSürekli Uçuşa Elverişlilik Yönetmeliği (SHY-CA) ile 28/4/2025 tarihli ve 32884 sayılı Resmî\nGazete'de yayımlanan Hava Aracı ve İlgili Ürün, Parça ve Cihazın Uçuşa Elverişlilik ve\nÇevresel Sertifikasyonu Yönetmeliği (SHY-21) kapsamında yetkilendirilmiş ve\nyetkilendirilecek kuruluşları ve diğer başvuru sahiplerini kapsar."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Dayanak",
+      "body": "MADDE 3- (1) Bu Genelge, 14/10/1983 tarihli ve 2920 sayılı Türk Sivil Havacılık Kanununa,\n15/7/2018 tarihli ve 30479 sayılı Resmî Gazete'de yayımlanan 4 numaralı Bakanlıklara Bağlı,\nİlgili, İlişkili Kurum ve Kuruluşlar ile Diğer Kurum ve Kuruluşların Teşkilatı Hakkında\nCumhurbaşkanlığı Kararnamesine, SHY-21 Yönetmeliğinin 5 inci maddesinin beşinci fıkrası\nile 11 inci maddesine, SHY-CA Yönetmeliğinin 20 nci maddesine ve bu Yönetmeliklerle ilgili\nTalimatlarda ve Genel Müdürlüğün diğer düzenleyici işlemlerinde belirtilen alternatif uyum\nyöntemlerinin kullanılabileceğine dair hükümlere dayanılarak hazırlanmıştır."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "AB mevzuatına uyum",
+      "body": "MADDE 4- (1) Bu Genelgenin Ek-1'inde yer alan hususların hazırlanmasında EASA\ntarafından yayımlanan 2012/020/R, 2014/007/R, 2015/016/R, 2017/024/R, 2019/018/R,\n2021/001/R, 2021/007/R, 2021/011/R, 2022/021/R, 2023/014/R ve 2025/016/R sayılı İcra\nDirektörü kararları esas alınmıştır.\n(2) Bu Genelgenin Ek-2'sinde yer alan hususların hazırlanmasında EASA tarafından\nyayımlanan 2007/001/R, 2015/029/R, 2016/011/R, 2019/009/R, 2020/002/R, 2021/009/R,\n2022/011/R, 2022/017/R, 2023/013/R ve 2023/019/R sayılı İcra Direktörü kararları esas\nalınmıştır.\n(3) Birinci ve ikinci fıkralarda belirtilen kararların yürürlükteki hâlleri esas alınır."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "Tanımlar ve kısaltmalar",
+      "body": "Tanımlar ve kısaltmalar"
+    },
+    {
+      "ref": "Madde 5(1)",
+      "parent_ref": "Madde 5",
+      "body": "(1) Bu Genelgede geçen;\na) AC (Advisory Circular): FAA tarafından yayımlanan; düzenlemelerin ve standartların\nuygulanmasına ilişkin rehberlik, açıklama, yorum, örnek uygulamalar ve/veya kabul\nedilebilir uyum yöntemleri sağlayan dokümanı,\nb) AD (Airworthiness Directive): Hava aracı, motor, pervane, aviyonik veya diğer sistemlerle\nilgili emniyetsiz bir durumun olduğunu ve mutlaka düzeltilmesi gerektiğini tip sertifikasını\nhaiz hava araçlarının sahiplerine ve/veya işletmecilerine bildiren özel talimatı,\nc) ALS (Airworthiness Limitations Section): Uçuşa Elverişlilik Sınırlamaları Bölümünü,\nç) AltMoC (Alternative Means of Compliance): Genel Müdürlükçe kabul edilen kabul\nedilebilir uyum yöntemleri ve rehber dokümanlara alternatif olarak, başvuru sahibi\ntarafından önerilen ve Genel Müdürlükçe onaylanan uyum yöntemini,\nd) AMC (Acceptable Means of Compliance): Sağlanması zorunlu olan gerekliliklerin kabul\nedilebilir uygulama usul ve esaslarını,\ne) AMM (Aircraft Maintenance Manual): Hava Aracı Bakım El Kitabını,\nf) AMOC (Alternative Method of Compliance): Hava aracı, motor veya pervane tasarım\norganizasyonunun bağlı bulunduğu ülke otoritesi tarafından onaylanan, söz konusu\notoritelerce yayımlanmış uçuşa elverişlilik direktifleri (AD) için onaylanan alternatif uyum\nyöntemini,\ng) APU (Auxiliary Power Unit): Yardımcı Güç Ünitesini,\nğ) CDCCL (Critical Design Configuration Control Limitations): Kritik Tasarım\nKonfigürasyonu Kontrol Sınırlamalarını,\nh) CMM (Component Maintenance Manual): Komponent Bakım El Kitabını,\nı) CMR (Certification Maintenance Requirement): Sertifikasyon Bakım Gereksinimini,\ni) CS (Certification Specification): Sertifikasyon Şartnamesini,\nj) DAH (Design Approval Holder): Tasarım Onayı Sahibini,\nk) EASA (European Union Aviation Safety Agency): Avrupa Birliği Havacılık Emniyet\nAjansını,\nl) ETOPS (Extended Range Operations with Two-Engined Aeroplanes): İki Motorlu\nUçaklarla Uzatılmış Menzil Operasyonlarını,\nm) FAA (Federal Aviation Administration): Amerika Birleşik Devletleri’nin sivil havacılıktan\nsorumlu yetkili otoritesini,\nn) Genel Müdür: Sivil Havacılık Genel Müdürünü,\no) Genel Müdürlük: Sivil Havacılık Genel Müdürlüğünü,\nö) GM (Guidance Material): Yayımlanan kurallar için ilave rehber dokümanı,\np) ICAO (International Civil Aviation Organization): Uluslararası Sivil Havacılık Teşkilatını,\nr) ICAO Dokümanı (Doc): Uluslararası Sivil Havacılık Teşkilatı (ICAO) tarafından\nnumaralandırılarak yayımlanan; Şikago Sözleşmesi ve Eklerinde yer alan Standartlar ve\nTavsiye Edilen Uygulamaların (SARP'lar) uygulanmasına yönelik prosedür, teknik usul ve\nrehber nitelikli dokümanları,\ns) İlk uçuşa elverişlilik: Bir hava aracı tipinin, ürünün, parça ve cihazın tasarım ve üretim\naşamasında; uygulanabilir tip sertifikasyon temeline, uçuşa elverişlilik gereksinimlerine ve\nçevresel koruma gereksinimlerine uygunluğunun gösterilmesi suretiyle, hizmete ilk\ngirişinde emniyetli işletme için elverişli durumda bulunmasını temin eden sertifikasyon\nfaaliyetleri ile gerekliliklerin bütününü,\nş) JARUS (Joint Authorities for Rulemaking of Unmanned Systems): İnsansız hava aracı\nsistemlerine yönelik ulusal otoritelere tavsiye niteliğinde regülasyon hazırlayan, EASA ve\nEUROCONTROL ile birlikte Türkiye dâhil ulusal otorite uzmanları desteğiyle faaliyet\ngösteren çatı organizasyonu,\nt) Kuruluş (Organizasyon): Bir gerçek kişi, tüzel kişi veya tüzel kişiliğin bir parçasını,\nu) MPD (Maintenance Planning Document): Bakım Planlama Dokümanını,\nü) MRBR (Maintenance Review Board Report): Bakım Gözden Geçirme Kurulu Raporunu,\nv) NDT (Non-Destructive Testing): Tahribatsız Muayeneyi,\ny) Sertifikasyon: Ürün, parça veya teçhizatın, organizasyonların veya personelin SHY-21\nYönetmeliği veya ilgili Talimatların hükümleri dâhil geçerli gereksinimlere uyumunun\nonaylanma şeklini,\nz) Sertifikasyon Açıklama Notları (CM): Avrupa Birliği Havacılık Emniyeti Ajansının belirli\nilk uçuşa elverişlilik, validasyon, sürekli uçuşa elverişlilik veya organizasyon konularına\nilişkin genel yaklaşımını açıklayan, belirli bir konuda rehberlik sağlamak amacıyla\nhazırlanan, kabul edilebilir uyum yöntemleri ve rehber dokümana (AMC ve GM) benzer\nşekilde, uygunluğun gösterilmesine yönelik tamamlayıcı bilgiyi,\naa) Sertifikasyon Gözden Geçirme Maddesi (CRI – Certification Review Item): Bir\nsertifikasyon projesinde ortaya çıkan teknik, düzenleyici veya idari hususların Genel\nMüdürlük ile başvuru sahibi arasında tanımlanması, kayıt altına alınması ve\nsonuçlandırılması amacıyla düzenlenen ve sertifikasyon temelinin bir unsuru olarak\nmuhafaza edilen dokümanı,\nbb) Sertifikasyon şartnameleri: Hava aracı, ürün, parça ve teçhizatın tasarımı, malzemesi, imal\nekipmanı ve sürekli uçuşa elverişliliği konusunda uyulması gereken operasyonel uygunluk\nverisi için gerekenler de dâhil asgari standartların tümünü,\ncc) SHT-145: 16/9/2025 tarihli Onaylı Hava Aracı Bakım Kuruluşları Talimatını,\nçç) SHT-21: 2/1/2024 tarihli Hava Aracı ve İlgili Ürün, Parça ve Cihazın Uçuşa Elverişlilik ve\nÇevresel Sertifikasyonu Talimatını,\ndd) SHT-CAM: 9/2/2023 tarihli Sürekli Uçuşa Elverişlilik Yönetimi Talimatını,\nee) SHT-EFOD: 12/6/2025 tarihli Farklılıkların Bildirimine ve Yayımlanmasına İlişkin\nTalimatı,\nff) SHY-21: 28/4/2025 tarihli ve 32884 sayılı Resmî Gazete'de yayımlanan Hava Aracı ve İlgili\nÜrün, Parça ve Cihazın Uçuşa Elverişlilik ve Çevresel Sertifikasyonu Yönetmeliğini,\ngg) SHY-CA: 5/11/2022 tarihli ve 32004 sayılı Resmî Gazete'de yayımlanan Sürekli Uçuşa\nElverişlilik Yönetmeliğini,\nğğ) Sürekli uçuşa elverişlilik: Hava aracı, motor, pervane, parça veya cihazın işletim\nömründeki herhangi bir zamanda yürürlükteki uçuşa elverişlilik gerekliliklerine uygun ve\nemniyetli işletim için elverişli bir durumda olmasını sağlayan süreçleri,\nhh) Tip sertifikası: Hava aracı, motor veya pervane için tasarım kriterlerine ve uçuşa elverişlilik\nkurallarına uygunluğu belirleyen, tip tasarımını, teknik özellikleri ile işletme limitlerini\niçeren ve tasarımın gerçekleştirildiği ülke otoritesi tarafından verilen belgeyi,\nıı) Tip sertifikası sahibi (TCH – Type Certificate Holder): Onaylanan tip tasarımının\nuygunluğunun korunmasından, tip sertifikasında yapılacak değişikliklerin yönetilmesinden,\nürünün hizmet ömrü boyunca sürekli uçuşa elverişlilik desteğinin sağlanmasından ve bu\nkapsamda yayımlanan talimat, veri ve dokümanların ilgili taraflara iletilmesinden sorumlu\nolan tip sertifikasının yayımlandığı gerçek veya tüzel kişiyi,\nii) Uçuşa Elverişlilik Tasarım Standardı (ADS – Airworthiness Design Standards): Hava aracı\ntasarımından bağımsız olarak belirlenen sertifikasyon şartnamelerindeki objektif\ngereklilikleri temel alarak, bunların karşılanmasına yönelik tasarıma özgü ayrıntılı\ngereklilikleri ve gerektiğinde bunlara ilişkin kabul edilebilir uyum yöntemlerini içeren; tip\nsertifikası, tahditli tip sertifikası veya ilave tip sertifikası yayımlanmasına esas teşkil eden\nuçuşa elverişlilik tasarım standardını,\njj) Üçüncü ülke: Türkiye dışındaki ülkeyi,\nifade eder."
+    },
+    {
+      "ref": "Madde 5(2)",
+      "parent_ref": "Madde 5",
+      "body": "(2) Bu Genelgede belirtilmeyen tanımlar ve kısaltmalar için 2920 sayılı Kanun, 4 sayılı\nCumhurbaşkanlığı Kararnamesi, SHY-21 Yönetmeliği ve ülkemizin üyesi bulunduğu ICAO,\nEASA ve JARUS tarafından yayımlanan dokümanlarda belirtilen tanımlar ve kısaltmalar ile\nGenel Müdürlük tarafından yayımlanan diğer sivil havacılık mevzuatında belirtilen tanımlar\nve kısaltmalar esas alınır."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "Uygulama",
+      "body": "Uygulama"
+    },
+    {
+      "ref": "Madde 6(1)",
+      "parent_ref": "Madde 6",
+      "body": "(1) Uçuşa Elverişlilik Daire Başkanlığı görev ve sorumlulukları kapsamında\nyayımlanan mevzuatta yer alan hükümlerle ilgili esasların uygulanmasında yararlanılan, bu\nGenelgenin 4 üncü maddesinde belirtilen İcra Direktörü kararlarına dayanan ve Genel\nMüdürlükçe değerlendirilerek onaylanan EASA Part-21 ile Part-M/ML/CAMO/CAO AMC ve\nGM gereklilikleri ile bu gerekliliklere ilişkin ulusal farklılıklar bu Genelge eklerinde\nbelirtilmektedir."
+    },
+    {
+      "ref": "Madde 6(2)",
+      "parent_ref": "Madde 6",
+      "body": "(2) Birinci fıkra kapsamındaki gereklilikler ile uygun kabul edilen EASA AMC, GM ve CM,\nFAA AC ve ICAO Doc 9501 Cilt 1, 2 ve 3 gerekliliklerinden farklı şekilde uygulanmak istenen\nhususlar için bu Genelgenin 9 uncu maddesi kapsamında Genel Müdürlüğe başvuru yapılır."
+    },
+    {
+      "ref": "Madde 6(3)",
+      "parent_ref": "Madde 6",
+      "body": "(3) Bu Genelge eklerinde Türkçe olarak yer verilen kabul edilebilir uyum yöntemleri ve rehber\ndokümanlar, Genel Müdürlük düzenleyici işlemi niteliğinde olup SHT-21 ve SHT-CAM\nkapsamındaki faaliyetlerde öncelikle uygulanır. Bu kapsamda, eklerde yer verilen bir konuda\nEASA tarafından yayımlanan metin yerine ekteki metin esas alınır."
+    },
+    {
+      "ref": "Madde 6(4)",
+      "parent_ref": "Madde 6",
+      "body": "(4) Üçüncü fıkra, EASA tarafından yayımlanmakla birlikte bu Genelge eklerinde yer\nverilmeyen kabul edilebilir uyum yöntemleri ve rehber dokümanların SHT-21’in 6 ncı maddesi\nile SHT-CAM’in 6 ncı maddesi kapsamındaki kabul edilebilirliğini etkilemez."
+    },
+    {
+      "ref": "Madde 6(5)",
+      "parent_ref": "Madde 6",
+      "body": "(5) Eklerde yer verilen bir konuda EASA tarafından yayımlanan metnin uygulanması talep\nedildiğinde, SHT-21’in 6 ncı maddesinin üçüncü fıkrası veya SHT-CAM’in 6 ncı maddesinin\ndördüncü fıkrası uyarınca bu Genelgenin 9 uncu maddesi kapsamında başvuru yapılır."
+    },
+    {
+      "ref": "Madde 6(6)",
+      "parent_ref": "Madde 6",
+      "body": "(6) Eklerde yer verilen kabul edilebilir uyum yöntemleri ve rehber dokümanlar, EASA\ntarafından yapılan güncellemeler dikkate alınarak düzenli olarak gözden geçirilir ve\ngerektiğinde bu Genelgede gecikmeksizin değişiklik yapılır. Gözden geçirme sonuçları,\ndeğişiklik yapılmasına gerek bulunmadığı hâller de dâhil olmak üzere gerekçesiyle birlikte\nkayıt altına alınır."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "Sertifikasyon şartnamelerinin uygulanabilir sürümünün belirlenmesi ve gözden geçirilmesi",
+      "body": "Sertifikasyon şartnamelerinin uygulanabilir sürümünün belirlenmesi ve gözden geçirilmesi"
+    },
+    {
+      "ref": "Madde 7(1)",
+      "parent_ref": "Madde 7",
+      "body": "(1) Sertifikasyon şartnameleri, SHT-21’in 21.B.70 maddesi uyarınca Genel\nMüdürlükçe kullanılan şartnamelerdir. Bu maddede; anılan şartnamelerin bir sertifikasyon\nprojesinde uygulanabilir sürümünün belirlenmesine ve SHT-21’in 21.B.70 maddesinde\nreferans verilen şartnamelerin geçerliliğinin gözden geçirilmesine ilişkin usul ve esaslar\ndüzenlenir."
+    },
+    {
+      "ref": "Madde 7(2)",
+      "parent_ref": "Madde 7",
+      "body": "(2) Genel Müdürlük, bir sertifikasyon projesi için SHT-21’in 21.B.70(a) maddesinde belirtilen\nsertifikasyon şartnamelerinin, başvuru tarihi itibarıyla uygulanabilir sürümünü EASA\ntarafından yayımlanan güncel sertifikasyon şartnameleri esas alınarak belirler ve başvuru\nsahibine bildirir. Belirlenen sürüm, belirleme tarihi ile birlikte projenin sertifikasyon temeli\nkapsamında kayıt altına alınır. Uygulanabilir sürüm asgari niteliktedir; başvuru sahibinin\nSHT-21’in 21.B.80(a)(1) maddesi kapsamındaki hakları saklıdır."
+    },
+    {
+      "ref": "Madde 7(3)",
+      "parent_ref": "Madde 7",
+      "body": "(3) Uygulanabilir sürümün belirlenmesinde, ürünün tasarım özelliklerinin ilgili sertifikasyon\nşartnamesini uygunsuz kılması hâlinde SHT-21’in 21.B.75 maddesi uyarınca özel koşul tesis\nedilmesi ile SHT-21’in 21.B.80(c) maddesi uyarınca Sertifikasyon Gözden Geçirme Maddesi\n(CRI) düzenlenmesi hususları değerlendirilir. Bu değerlendirmelerin sonuçları sertifikasyon\ntemeli kapsamında kayıt altına alınır."
+    },
+    {
+      "ref": "Madde 7(4)",
+      "parent_ref": "Madde 7",
+      "body": "(4) SHT-21'in 21.B.70 maddesinde referans verilen sertifikasyon şartnamelerinin geçerliliği,\nEASA tarafından yayımlanan kararların Genel Müdürlük süreç dokümanları kapsamında\nizlenmesi suretiyle gözden geçirilir. Gözden geçirmede her bir şartname bakımından;\na) referans verilen şartnamenin yürürlükte olup olmadığı,\nb) yerine başka bir şartnamenin geçip geçmediği veya kapsamının değişip değişmediği,\nc) hâlihazırda sertifikalı ürünlere veya operasyonel uygunluk verilerine yönelik geriye\ndönük bir gereklilik doğurup doğurmadığı,\nç) Şikago Sözleşmesinin 8 ve 16 numaralı Ekleri gerekliliklerine uyum bakımından bir\nfarklılık oluşturup oluşturmadığı,\nd) emniyeti etkileyen yeni bir hususu gündeme getirip getirmediği,\nhususları esas alınır."
+    },
+    {
+      "ref": "Madde 7(5)",
+      "parent_ref": "Madde 7",
+      "body": "(5) Dördüncü fıkra kapsamında yapılan gözden geçirmeler, herhangi bir işlem yapılmasına\ngerek bulunmadığı sonucuna varılan hâller de dâhil olmak üzere gerekçesiyle birlikte kayıt\naltına alınır."
+    },
+    {
+      "ref": "Madde 7(6)",
+      "parent_ref": "Madde 7",
+      "body": "(6) Gözden geçirme sonucunda; sertifikasyon şartnameleri kapsamının güncellenmesi\ngerektiğinde SHT-21’de değişiklik yapılmasına yönelik işlem başlatılır, Şikago Sözleşmesinin\n8 numaralı Eki gerekliliklerine uyum bakımından bir farklılık tespit edilmesi hâlinde\nSHT-EFOD kapsamında gerekli bildirim yapılır ve geriye dönük gereklilik doğuran\ndeğişiklikler ilgili taraflara bildirilir."
+    },
+    {
+      "ref": "Madde 7(7)",
+      "parent_ref": "Madde 7",
+      "body": "(7) Sertifikasyon şartnamelerinde meydana gelen değişiklikler, daha önce düzenlenmiş\nsertifikaların sertifikasyon temelini etkilemez."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "İnsansız hava aracı sistemlerine yönelik sertifikasyon şartnameleri ve özel koşullar",
+      "body": "İnsansız hava aracı sistemlerine yönelik sertifikasyon şartnameleri ve özel koşullar"
+    },
+    {
+      "ref": "Madde 8(1)",
+      "parent_ref": "Madde 8",
+      "body": "(1) SHT-21’in 21.B.70(c) maddesi kapsamındaki sertifikasyon şartnameleri ve\nözel koşulların kullanıldığı projelerde, sertifikasyon temelinin belirlenmesi ve Şikago\nSözleşmesinin 8 numaralı Ekine uyumun değerlendirilmesinde bu madde hükümleri uygulanır."
+    },
+    {
+      "ref": "Madde 8(2)",
+      "parent_ref": "Madde 8",
+      "body": "(2) Şartnameyi yayımlayan otorite veya organizasyon tarafından yayımlanan güncel metin esas\nalınır ve uygulanabilir sürümün belirlenmesi ve gözden geçirilmesi ile özel koşul ve\nSertifikasyon Gözden Geçirme Maddesi değerlendirmelerinde bu Genelgenin 7 nci maddesi\nhükümleri kıyasen uygulanır."
+    },
+    {
+      "ref": "Madde 8(3)",
+      "parent_ref": "Madde 8",
+      "body": "(3) Şartnameye uyum, Genel Müdürlükçe kabul edilen bir ADS ile gösterilir. ADS, objektif\ngerekliliklerin karşılanmasına yönelik ayrıntılı gereklilikler bütünü olup sertifikasyon\ntemelinin bir unsuru olarak kayıt altına alınır. Kabul edilmiş bir ADS'in kabul edilebilir uyum\nyöntemlerinin değiştirilmesi hâlinde, değiştirilmiş ADS yeni bir ADS olarak değerlendirilir."
+    },
+    {
+      "ref": "Madde 8(4)",
+      "parent_ref": "Madde 8",
+      "body": "(4) Şartnamede veya ADS'te referans verilen kabul edilebilir uyum yöntemleri hakkında bu\nGenelgenin 6 ncı maddesinin birinci fıkrası uygulanır. Bu kaynaklarda yer almayan yöntemler\niçin bu Genelgenin 9 uncu maddesi kapsamında işlem yapılır."
+    },
+    {
+      "ref": "Madde 8(5)",
+      "parent_ref": "Madde 8",
+      "body": "(5) Şartnamenin kendi uygulanabilirlik koşullarının dışında kalan hususlar ile şartname\nmetninde geliştirilmediği beyan edilen konularda SHT-21’in 21.B.75 maddesi uyarınca özel\nkoşul tesis edilmesi değerlendirilir."
+    },
+    {
+      "ref": "Madde 8(6)",
+      "parent_ref": "Madde 8",
+      "body": "(6) SHT-21’in 21.B.70(c) maddesi uyarınca yapılan Şikago Sözleşmesinin 8 numaralı Ekine\nuyum değerlendirmesi ve fark tespiti sonuçları, fark tespit edilmediği hâller de dâhil olmak\nüzere gerekçesiyle birlikte sertifikasyon temeli kapsamında kayıt altına alınır. Tespit edilen\nfarkların emniyet etkisi değerlendirilir; gerekli hâllerde özel koşul veya işletme sınırlaması\nbelirlenir ve SHT-EFOD kapsamında gerekli bildirim yapılır."
+    },
+    {
+      "ref": "Madde 9",
+      "heading": "Başvuru süreci",
+      "body": "MADDE 9- (1) Başvuru sahipleri; ilk uçuşa elverişlilik, sürekli uçuşa elverişlilik ve hava aracı\nbakım personeli lisanslandırma hususlarında ilgili mevzuatta uygun görülen hâllerle sınırlı\nolmak üzere, bu Genelge eklerinde ve ilgili Talimatlarda yer verilen kabul edilebilir uyum\nyöntemleri ve rehber dokümanlar ile uygun kabul edilen EASA AMC, GM ve CM, FAA AC\nve ICAO Doc 9501 Cilt 1, 2 ve 3'te yer alan yöntemlerden farklı olmakla birlikte aynı emniyet\nseviyesini sağlayan ve bu yöntemlerden ciddi bir sapma oluşturmayan uyum yöntemleri için,\nbu Genelgenin Ek-3'ünde yer alan Form 201 ve ekleri ile Genel Müdürlüğe AltMoC başvurusu\nyapar.\n(2) Bir sertifikasyon projesinde, sertifikasyon şartnamelerinin kabul edilebilir uyum yöntemi\nbölümlerinde yer alan yöntemlerden farklı bir uyum gösterim yönteminin önerilmesi hâlinde\nbirinci fıkra uygulanmaz; söz konusu yöntem, SHT-21'in 21.A.15(b) maddesi uyarınca\nsertifikasyon programında önerilir, SHT-21'in 6 ncı maddesinin ikinci fıkrası uyarınca Genel\nMüdürlük süreç dokümanlarında belirlenen panel usulüyle değerlendirilir ve bu Genelgenin 7\nnci maddesinin üçüncü fıkrası kapsamında sertifikasyon temeline işlenir."
+    },
+    {
+      "ref": "Madde 10",
+      "heading": "Değerlendirme süreci",
+      "body": "MADDE 10- (1) Gerçekleştirilen başvuru, söz konusu AltMoC hükümlerinin mevzuat\ngerekliliklerinin uygulanması için referans alınan gerekliliklerden farklı olmakla birlikte aynı\nemniyet seviyesini sağlayacak olması ve aynı zamanda söz konusu gerekliliklerden ciddi bir\nsapmaya sebebiyet vermeyecek olması kriterleri açısından değerlendirilir ve uygun bulunduğu\ntakdirde değerlendirmeyi yapan uzman ve birim amirlerinin onayının ardından Genel Müdür\noluruna sunulur.\n(2) AltMoC başvuru, değerlendirme ve onay süreçlerinin tümü Form 201 aracılığı ile yürütülür\nve sonrasında onaylanan form, mevcutsa destekleyici ek dokümanlar ile birlikte olura sunulur.\n(3) Başvuru ve değerlendirme süreçleri için Genel Müdürlük hizmet tarifesinde belirtilen\nUçuşa Elverişlilik Daire Başkanlığı sorumluluğundaki el kitabı onay ücretlerinden ilgisine göre\nen yüksek olan tutar alınır."
+    },
+    {
+      "ref": "Madde 11",
+      "heading": "Onaylı AltMoC’lerin duyurulması ve uygulama",
+      "body": "MADDE 11- (1) Değerlendirilerek onaylanan ve olur alan AltMoC'ler Genel Müdürlük\ninternet sitesinde duyurulur. Ayrıca, internet sitesinde mevzuat sayfasına eklenir. Duyuru\nbilgilendirme amaçlıdır ve dördüncü fıkra hükmü saklıdır.\n(2) AltMoC’lerin kaydedilmesi, takibi ve revizyonu gibi hususlar için Uçuşa Elverişlilik Daire\nBaşkanlığı bulut sistemi kullanılır.\n(3) Genel Müdürlükçe onaylanan AltMoC, ilgili gerekliliğin karşılanmasında kabul edilebilir\nuyum yöntemi olarak uygulanır. AltMoC onayı, uyumun gösterileceği Talimat hükmünün\nkendisini değiştirmez.\n(4) Onaylanan AltMoC, onayda belirtilen kapsam, koşul ve sınırlamalar dâhilinde yalnız ilgili\nbaşvuru veya yetki sahibi tarafından kullanılır. Aynı uyum yönteminin başka bir başvuru veya\nyetki sahibince kullanılmak istenmesi hâlinde bu Genelgenin 9 uncu maddesi kapsamında\nayrıca başvuru yapılır ve bu Genelgenin 10 uncu maddesi uyarınca değerlendirilir.\n(5) Onaylanan bir AltMoC'ün genel olarak uygulanabilir nitelikte olduğunun veya aynı konuda\nbirden fazla onay verildiğinin tespit edilmesi hâlinde, ilgili uyum yönteminin bu Genelge\neklerine işlenmesi bu Genelgenin 6 ncı maddesinin altıncı fıkrası kapsamında, uyum\nyönteminin eklerin kapsamı dışındaki bir Talimata ilişkin olması hâlinde ise ilgili Talimatta\ndeğişiklik yapılması değerlendirilir. Bu şekilde eklere işlenen veya Talimata alınan uyum\nyöntemine ilişkin AltMoC onayları, ilgili düzenlemenin yürürlüğe girdiği tarihte sona erer."
+    },
+    {
+      "ref": "Madde 12",
+      "heading": "Yürürlükten kaldırılan mevzuat",
+      "body": "MADDE 12- (1) Bu Genelgenin yayımı tarihinde, 11/4/2023 tarihli ve UED-2023/4 numaralı\nUçuşa Elverişlilik Talimatları Alternatif Uyum Gösterimi Onayı Genelgesi yürürlükten\nkaldırılmıştır.\n(2) Diğer düzenlemelerde UED-2023/4 numaralı Genelgeye yapılan atıflar, bu Genelgeye\nyapılmış sayılır."
+    },
+    {
+      "ref": "Madde 13",
+      "heading": "Yürürlük",
+      "body": "MADDE 13- (1) Bu Genelge yayımı tarihinde yürürlüğe girer."
+    },
+    {
+      "ref": "Madde 14",
+      "heading": "Yürütme",
+      "body": "MADDE 14- (1) Bu Genelge hükümlerini Sivil Havacılık Genel Müdürü yürütür."
+    }
+  ]
+}

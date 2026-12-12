@@ -1,0 +1,250 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "UED-2024/1",
+  "revision_label": "01.08.2024",
+  "content_sha256": "abd4ddc60378415e0f844de6c5e43de1f7f195ad298591e376932fbe5602125f",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Kapsam; SHY-6A işletmesinin onaylı CAMO'su ve ARS'si kapsamdadır."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4(1)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4(2)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "CAMO bünyesinde ARS olacağından CAMO'nun UEGG/özel uçuş izni yetki talebi ve risk puanı şartı uygulanır."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "applicable",
+      "note": "CAMO'nun ARS görevlendirme süreci (el kitabı güncellemesi, SHGM başvurusu) uygulanır."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "applicable",
+      "note": "ARS nitelik/görev ve UEGG prosedürleri CAMO el kitabında tanımlanmalıdır."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "CAMO'nun ARS kayıtlarını tutma ve saklama yükümlülükleri uygulanır."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "applicable",
+      "note": "CAMO, her ARS için asgari kayıt içeriğini tutar."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "applicable",
+      "note": "ARS pozisyonu (bağımsızlık/tam yetki) CAMO için uygulanır."
+    },
+    {
+      "ref": "Madde 10(1)",
+      "suggestion": "applicable",
+      "note": "CAMO'daki ARS bağımsız veya tam yetkili olmalıdır; tek uçaklı küçük CAMO'da tasarım gerekir."
+    },
+    {
+      "ref": "Madde 10(2)",
+      "suggestion": "applicable",
+      "note": "CAMO, ARS bağımsızlığını bu yöntemlerden biriyle (ör. uyumluluk izleme personeli) sağlar."
+    },
+    {
+      "ref": "Madde 10(3)",
+      "suggestion": "applicable",
+      "note": "Tam yetki yöntemleri (Form-4 yönetici, tek sorumlu kişi) Aeroglobe CAMO'su için seçenektir."
+    },
+    {
+      "ref": "Madde 10(4)",
+      "suggestion": "applicable",
+      "note": "ARS yetkisini CAMO'nun yönettiği CL650 tipinde kullanır."
+    },
+    {
+      "ref": "Madde 10(5)",
+      "suggestion": "applicable",
+      "note": "SHGM, CAMO'daki ARS'yi başka CAMO uçağına geçici görevlendirebilir; CAMO'yu bağlar."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "applicable",
+      "note": "ARS adayının ilk yetkilendirme şartları Aeroglobe CAMO ARS'si için uygulanır."
+    },
+    {
+      "ref": "Madde 11(1)",
+      "suggestion": "applicable",
+      "note": "ARS adayı teorik bilgi sınavı (75 puan) şartı uygulanır."
+    },
+    {
+      "ref": "Madde 11(2)",
+      "suggestion": "applicable",
+      "note": "ARS adayı İngilizce yeterlilik şartı uygulanır."
+    },
+    {
+      "ref": "Madde 11(3)",
+      "suggestion": "applicable",
+      "note": "Sınav geçerlilik süresi (10 yıl) ARS adayı için uygulanır."
+    },
+    {
+      "ref": "Madde 11(4)",
+      "suggestion": "applicable",
+      "note": "Başarısızlık halinde ikinci sınav/yeniden başvuru kuralı ARS adayı için uygulanır."
+    },
+    {
+      "ref": "Madde 11(5)",
+      "suggestion": "applicable",
+      "note": "ARS adayı gözetim altında UEGG incelemesi yapar; CAMO prosedürü gerekir."
+    },
+    {
+      "ref": "Madde 11(6)",
+      "suggestion": "applicable",
+      "note": "HBL-66 lisanslı aday ARS olarak yetkilendirilebilir; aday profiline göre seçenektir."
+    },
+    {
+      "ref": "Madde 11(7)",
+      "suggestion": "applicable",
+      "note": "Lisanssız aday için türbin motorlu uçak modül sınavları (Modül 11, 15) uygulanır."
+    },
+    {
+      "ref": "Madde 11(8)",
+      "suggestion": "applicable",
+      "note": "CL650 lisansında kayıtlı değilse Seviye 1 tip eğitimi şartı ARS adayına uygulanır."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "ARS yetki devamı ve 5 yıllık bildirim yükümlülüğü CAMO/ARS için uygulanır."
+    },
+    {
+      "ref": "Madde 13",
+      "suggestion": "applicable",
+      "note": "Yetkisini koruyamayan ARS'nin yeniden kazanma süreci CAMO/ARS için uygulanır."
+    },
+    {
+      "ref": "Madde 14",
+      "suggestion": "applicable",
+      "note": "ARS nitelikleri; CL650 MTOW 5.700 kg üzeri olduğundan ilgili fıkra uygulanır."
+    },
+    {
+      "ref": "Madde 14(1)",
+      "suggestion": "applicable",
+      "note": "CL650 MTOW 5.700 kg üzeri; ARS için 5 yıl deneyim ve ilgili nitelikler uygulanır."
+    },
+    {
+      "ref": "Madde 14(2)",
+      "suggestion": "not_applicable",
+      "note": "5.700 kg altı (2.730 kg üzeri) hava araçlarına yönelik; CL650 için 14(1) nitelikleri geçerli."
+    },
+    {
+      "ref": "Madde 14(3)",
+      "suggestion": "not_applicable",
+      "note": "2.730 kg altı piston motorlu ve Grup 3/4 hava araçlarına özgü; CL650 kapsam dışı."
+    },
+    {
+      "ref": "Madde 15",
+      "suggestion": "applicable",
+      "note": "ARS havacılık eğitimi şartı uygulanır."
+    },
+    {
+      "ref": "Madde 15(1)",
+      "suggestion": "applicable",
+      "note": "Havacılık eğitiminin doğrulanması ve kaydı CAMO uyumluluk izleme/SMS yöneticisince yapılır."
+    },
+    {
+      "ref": "Madde 15(2)",
+      "suggestion": "applicable",
+      "note": "ARS eğitim içeriği (RVSM, NAT HLA, EDTO, MEL, SMS/HF/EWIS) Aeroglobe için uygulanır."
+    },
+    {
+      "ref": "Madde 16",
+      "suggestion": "applicable",
+      "note": "ARS adayının mühendislik/havacılık diploması şartı uygulanır."
+    },
+    {
+      "ref": "Madde 17",
+      "suggestion": "not_applicable",
+      "note": "Bakım kuruluşundaki teknisyenin ARS yetkilendirilmesine özgü; Aeroglobe bakım kuruluşu değildir."
+    },
+    {
+      "ref": "Madde 18",
+      "suggestion": "applicable",
+      "note": "CAMO, ARS'nin yaptığı UEGG kayıtlarını en az 3 yıl saklar."
+    },
+    {
+      "ref": "Madde 19",
+      "suggestion": "applicable",
+      "note": "ARS yetki iptali/askıya alma hükümleri CAMO ve ARS için uygulanır."
+    },
+    {
+      "ref": "Madde 19(1)",
+      "suggestion": "applicable",
+      "note": "ARS adayı seçiminde idari yaptırım/adli sicil şartı uygulanır."
+    },
+    {
+      "ref": "Madde 19(2)",
+      "suggestion": "applicable",
+      "note": "Yaptırım uygulanan ARS'nin yetki iptali Aeroglobe ARS'si için uygulanır."
+    },
+    {
+      "ref": "Madde 19(3)",
+      "suggestion": "applicable",
+      "note": "Sağlık/bağımlılık/yargı nedenli askıya alma ARS için uygulanır."
+    },
+    {
+      "ref": "Madde 19(4)",
+      "suggestion": "applicable",
+      "note": "Mevzuata aykırılık/nüfuz kötüye kullanımında yetki sonlandırma ARS için uygulanır."
+    },
+    {
+      "ref": "Madde 19(5)",
+      "suggestion": "applicable",
+      "note": "Tek ARS'li CAMO'da ARS ayrılırsa UEGG yetkisi askıya alınır; yedek ARS planlanmalı."
+    },
+    {
+      "ref": "Madde 19(6)",
+      "suggestion": "applicable",
+      "note": "ARS bağımsızlığına müdahalede CAMO yetkileri 2 yıl askıya alınır; CAMO'yu bağlar."
+    },
+    {
+      "ref": "Geçici Madde 1",
+      "suggestion": "not_applicable",
+      "note": "2024 başvuru dönemleri geçmiş ve mevcut ARS kazanılmış hakkına özgü; Aeroglobe'da mevcut ARS yok."
+    },
+    {
+      "ref": "Madde 20",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 21",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    }
+  ]
+}

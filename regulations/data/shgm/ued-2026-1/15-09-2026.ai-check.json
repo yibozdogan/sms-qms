@@ -1,0 +1,150 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "UED-2026/1",
+  "revision_label": "15.09.2026",
+  "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı",
+  "content_sha256": "eddbb858dada7ab64408b48a4a9fbdf3970544f9a91e5fb3b92e52e8d1f099a2",
+  "missing_refs": [],
+  "results": [
+    {
+      "ref": "Madde 1",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 2",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 3",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 4",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6(6)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(6)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(7)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(6)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 12",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 13",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 14",
+      "result": "match"
+    }
+  ]
+}

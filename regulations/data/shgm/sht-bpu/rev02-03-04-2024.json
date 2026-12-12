@@ -1,0 +1,129 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "SHT-BPU",
+    "title": "Hava Aracı Bakım Programı Periyotlarının Belirlenmesi ve Kısa Süreli Uzatılması Talimatı",
+    "kind": "talimat",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "Rev02 (03.04.2024)",
+    "published_on": "2024-04-03",
+    "effective_on": "2024-04-03",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.2_Talimatlar/10.2.5_CAMO/SHT-BPU Bakım Programı Periyotları/SHT-BPU_Rev02 (03.04.2024).pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Amaç",
+      "body": "MADDE 1- (1) Bu Talimatın amacı, Ticari Hava Taşıma İşletmeleri Yönetmeliği ve Genel\nHavacılık Yönetmeliği kapsamında ruhsatlandırılmış İşletmelerin, onaylı bakım\nprogramlarında tanımlanan bakım periyotlarının belirlenmesi ve kısa süreli uzatılmasının hangi\nşartlar altında ve kimin sorumluluğunda gerçekleştirilebileceği konusunda usul ve esasları\nbelirlemektir.\n(2) Ayrıca Genel Havacılık Yönetmeliğine göre karmaşık motorlu olmayan hava araçları ile\nyapılan ticari olmayan uçuş operasyonları ve Amatör Havacılık Faaliyetleri Yönetmeliği\nkapsamında bulunan hava araçlarında pistonlu motor ve pervane yenileme sürelerinin\nuzatılması konusunda usul ve esasları belirlemektir."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Kapsam",
+      "body": "MADDE 2- (1) Bu Talimat, 16/11/2013 tarihli ve 28823 sayılı Resmî Gazete’de yayımlanan\nSHY-6A Ticari Hava Taşıma İşletmeleri Yönetmeliği ve 24/04/2020 tarihli ve 31108 sayılı\nResmî Gazete’de yayımlanan Genel Havacılık Yönetmeliği kapsamında yetkilendirilmiş\nişleticileri ve hava aracı sahiplerini, 09/01/2016 tarihli ve 29588 sayılı Resmî Gazete’de\nyayımlanan Amatör Havacılık Faaliyetleri Yönetmeliği kapsamında bulunan hava araçları\nsahiplerini kapsar."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Dayanak",
+      "body": "MADDE 3- (1) Bu Talimat, 14/10/1983 tarihli ve 2920 sayılı Türk Sivil Havacılık Kanunu'na,\n15/07/2018 tarihli ve 30479 sayılı Resmî Gazetede yayımlanarak yürürlüğe giren 4 numaralı\nBakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar ile Diğer Kurum ve Kuruluşların\nTeşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi'ne ve 05/11/2022 tarihli ve 32004 sayılı\nResmî Gazetede yayımlanarak yürürlüğe giren Sürekli Uçuşa Elverişlilik Yönetmeliği'nin 8\ninci maddesine dayanılarak hazırlanmıştır."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Tanımlar ve kısaltmalar",
+      "body": "Tanımlar ve kısaltmalar"
+    },
+    {
+      "ref": "Madde 4(1)",
+      "parent_ref": "Madde 4",
+      "body": "(1) Bu Talimatta yer alan;\na) AD: İlgili hava aracı/komponenti için tasarım kuruluşunun bağlı bulunduğu ülke otoritesi\nveya uçağın işleticisinin/sahibinin bağlı bulunduğu sivil havacılık otoritesi tarafından\nyayımlanmış olan uçuşa elverişlilik talimatlarını,\nb) ALI: Uçuşa elverişlilik sınırlamalarını,\nc) AMM: Hava aracı bakım el kitabı\nç) AWL: Uçuşa elverişlilik sınırlamalarını,\nd) CMM: Komponent bakım el kitabı\ne) CMR: Sertifikasyon bakım gereksinimlerini,\nf) EASA: Avrupa Birliği Havacılık Emniyeti Ajansını,\ng) ETOPS: Çift motorlu uçaklarda uzatılmış menzil operasyonlarını,\nğ) ETSO: Avrupa teknik standart usul yetkilendirmesini,\nh) FAL: Yakıt uçuşa elverişlilik sınırlamalarını,\nı) Hava aracı: Havalanabilen ve havada seyredebilme kabiliyetine sahip her türlü aracı,\ni) Hava aracı sahibi: Hava aracının tescil sertifikası üzerinde belirtilen sahibini,\nj) ICAO: Uluslararası Sivil Havacılık Teşkilatını,\nk) İlave tip sertifikası: Ürün tip sertifikasından farklı olarak, tip sertifikası sahibi dışındaki\norganizasyon tarafından, ürün üzerinde yapılan modifikasyonların onayı için ülke otoritesi\ntarafından verilen belgeyi,\nl) İşletici: Ticari Hava Taşıma İşletmeleri Yönetmeliği ve Genel Havacılık Yönetmeliği\nkapsamında ruhsat almış gerçek ve tüzel kişileri,\nm) MEL: İşletici tarafından yayınlanan ve SHGM tarafından onaylanarak yürürlüğe giren\nasgari teçhizat listesini,\nn) MPD: Bakım planlama dokümanını,\no) MRB: Bakım inceleme kurulunu,\nö) MSG: Bakım yönlendirme grubunu,\np) SB: Hava aracı imalatçısı tarafından yayınlanmış teknik bültenleri,\nr) SHGM: Sivil Havacılık Genel Müdürlüğünü,\ns) SHT-21: 25/11/2013 tarihinde yayınlanan Hava Aracı ve İlgili Ürün, Parça ve Cihazın Uçuşa\nElverişlilik ve Çevresel Sertifikasyonu Talimatını,\nş) SHT-CAM: 09/02/2023 tarihinde yayınlanan Sürekli Uçuşa Elverişlilik Yönetimi\nTalimatını,\nt) SHT-OLAY: 31/12/2012 tarihinde yayınlanan Sivil Havacılık Emniyet Olaylarının\nRaporlanmasına Dair Talimatını,\nu) SHY-6A:16/11/2013 tarihli ve 28823 sayılı Resmî Gazete’de yayınlanan Ticari Hava\nTaşıma İşletmeleri Yönetmeliğini,\nü) SHY-6B:24/04/2020 tarihli ve 31108 sayılı Resmî Gazete’de yayınlanan Genel Havacılık\nYönetmeliğini,\nv) SHY-6C: 09/01/2016 tarihli ve 29588 sayılı Resmî Gazete' de yayımlanan ticari faaliyetlerde\nkullanılmayan Amatör Havacılık Faaliyetleri Yönetmeliğini,\ny) SHY-CA: 05/11/2022 tarihli ve 32004 sayılı Resmî Gazete’de yayınlanan Sürekli Uçuşa\nElverişlilik Yönetmeliğini,\nz) SYK: Sürekli uçuşa elverişlilik yönetimi kuruluşunu,\naa) Tahditli tip sertifikası: bir uçak veya motor veya pervane tipinin tasarımının, SHGM\ntarafından belirlenen geçerli tip tasarım standartlarını tam olarak karşılamadığını ifade eder.\nbb) TCDS: Tip sertifikası veri sayfası\ncc) Tip sertifikası: Hava aracı, motor veya pervane için tasarım kriterlerine ve uçuşa elverişlilik\nkurallarına uygunluğu belirleyen, tip tasarımını, teknik özellikleri ile işletme limitlerini içeren\nve tasarımın gerçekleştirildiği ülke otoritesi tarafından verilen belgeyi,"
+    },
+    {
+      "ref": "Madde 4(2)",
+      "parent_ref": "Madde 4",
+      "body": "(2) (Değişik: 03.04.2024-75527) Bu Talimatta belirtilmeyen tanımlar ve kısaltmalar için\n2920 sayılı Kanun, 4 numaralı Cumhurbaşkanlığı Kararnamesi, SHY-CA Yönetmeliği, SHT-CAM Talimatı ve ülkemizin üyesi bulunduğu ICAO ve EASA tarafından yayımlanan\ndokümanlarda belirtilen tanımlar ve kısaltmalar ile SHGM tarafından yayımlanan diğer sivil\nhavacılık mevzuatlarında belirtilen tanımlar ve kısaltmalar esas alınır."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "Bakım programı",
+      "body": "MADDE 5- (1) Bakım programı;\na) (Değişik: 03.04.2024-75527) Tip sertifikası, tahditli tip sertifikası, ilave tip sertifikası,\nbüyük tamir tasarım onayı ve ETSO yetkisi sahiplerinin veya onaylı tasarım kuruluşlarının\nyayımladığı ve SHT-21 Talimatında belirtilen uçuşa elverişlilik ile ilgili talimatlara uygun\nolarak hazırlanır.\nb) Operasyonların tip ve özelliklerine ilişkin her bir özel bakım işlemini de kapsayacak ve\nuygulanacak tüm bakım detaylarını içerecek şekilde, SHT-CAM Talimatına uygun hazırlanır."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "Bakım programı periyotları",
+      "body": "MADDE 6- (1) SHY-6A veya SHY-6B Yönetmeliği kapsamında yetkilendirilmiş işletmeler\nveya hava aracı sahipleri tarafından, bu Talimatın 5’inci maddesinde yer alan gerekliliklere\ngöre hazırlanan bakım programında belirlenen bakım aralıkları, zaman sınırlamaları\noluşturulur. İşletmeler veya hava aracı sahipleri, SHT-BPU Talimatın 7., 8., 9. ve 10.\nmaddelerinde belirtilen hususlara uygun olduğu durumlarda, söz konusu zaman\nsınırlamalarının geçici olarak dışına çıkabilirler. Bakım periyotları uçuş saati, iniş sayısı,\ntakvim zamanı ve bunların kombinasyonları şeklinde ifade edilir."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "Bakım programı periyotlarında yapılabilecek değişiklikler",
+      "body": "MADDE 7- (1) Büyük hava araçları için, bakım programının MSG mantığına veya durum\nizlemeye dayalı olduğu hallerde, hava aracı bakım programı bir güvenilirlik programı içerir.\nBu kapsamda bakım programı periyotları, işletmenin güvenilirlik programına göre bakım\nprogramının etkinliğini izlemesi ve bakım periyodunun değiştirilebilmesi için yeterli veri elde\nedilmesi sonucunda, SHGM tarafından verilecek onaya müteakip değiştirilebilir."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "Bakım programı periyotlarının kısa süreli uzatılması",
+      "body": "MADDE 8- (Değişik: 03.04.2024-75527)"
+    },
+    {
+      "ref": "Madde 8(1)",
+      "parent_ref": "Madde 8",
+      "body": "(1) Kapsam dışı bakım işlemleri hariç bakım\nprogramı periyotlarında 5’inci fıkrada gösterilen süre kadar uzatma işlemi, bu maddede\nbelirtilen kriterlere göre yapılabilir.\na) Bakım periyodu uzatma işleminin yapılabilmesi için söz konusu uzatma ihtiyacının\nolağandışı gelişmeler sonucu oluştuğu ispatlanmalıdır,\nb) Kısa süreli bakım uzatma işlemi bakım planlama aracı olarak kullanılmamalıdır. Bakım\nuzatması gerçekleştirilen hava aracının bir sonraki bakım işlemi, uzatma süresi bakım\nperiyoduna eklenerek hesaplanmamalı ve uzatma yapılmadan önceki programa göre\ngerçekleştirilmelidir."
+    },
+    {
+      "ref": "Madde 8(2)",
+      "parent_ref": "Madde 8",
+      "body": "(2) İlk bakım uzatma işlemi SYK Teknik Müdürü teklifi ve SYK Kalite Müdürü onayı ile\nyapılabilir. Yapılan bu uzatma onayı 72 saat içerisinde gerekçesi ile birlikte Kısa Süreli\nBakım Uzatma Bilgilendirme Formu kullanılarak ued.bildirim@shgm.gov.tr adresine\nbildirilir.\na) SHY-6A kapsamında faaliyet yürüten işletmelerin, hava aracı bakım periyodu\nuzatabilmeleri için;\ni.) Değerlendirme tarihi itibariyle işletmenin son 1 yıllık SAFA denetim bulgu oranının 0,8’in\naltında olması,\nii.) İlgili hava aracı tipi için 10/02/2022 tarihinde yayınlanan UED-2022/1 sayılı “Hava Aracı\nGüvenilirlik Programları ve Raporları” Genelgesinde belirtilen esaslara uygun olarak\nhesaplanmış, tamamlanan son 3 ay içerisinde teknik dispeç güvenilirliği ortalamasının %\n95’in üzerinde olması,\niii.) İlgili hava aracı için son 6 ay içerisinde herhangi bir kaza veya uzatma yapılmak istenen\ntask’ların bağlı veya ilişkili olduğu sistemle alakalı 30/09/2015 tarihinde yayınlanan SHT-OLAY Talimatı, Ek-1, 2.Hava Aracı Teknik ile 3.Hava Aracı Bakım ve Tamiri bölümlerinde\nbelirtilen konularda olay veya ciddi olayın yaşanmamış olması gerekmektedir.\nb) SHY-6A kapsamında olmayan ancak sürekli uçuşa elverişlilik yönetimi kuruluşu (CAMO/\nCAO) yönetimindeki hava araçlarında bakım periyodu uzatmak için ilgili hava aracında son 6\nay içerisinde 30/09/2015 tarihinde yayınlanan SHT-OLAY Talimatı, Ek-1, 2.Hava Aracı\nTeknik ile 3.Hava Aracı Bakım ve Tamiri bölümlerinde belirtilen konularda, olay veya ciddi\nolay yaşanmamış olmalıdır."
+    },
+    {
+      "ref": "Madde 8(3)",
+      "parent_ref": "Madde 8",
+      "body": "(3) MEL referansına göre Ertelenen Bakım Listesine (HIL) kaydedilmiş arızaların ya da\nüretici yayınlarına veya Genel Müdürlükçe onaylanmış dokümana dayanılarak bakım\nzamanının ilk defa ertelenmesi sonrasında olağandışı gelişmelerden kaynaklanarak aynı\nuçakta aynı bakım işleminde ikinci ertelemenin de ihtiyaç olması durumunda Genel\nMüdürlüğe yazı ile müracaat edilir. Bu yazının ekinde en azından;\na) Önceden yapılan işlemi gösterir Kısa Süreli Bakım Uzatma Bilgilendirme Formu,\nb) Üreticinin bu uzatma hakkındaki olumlu görüşünü yansıtan rapor,\nc) Uzatma yapılan kart ile ilişkili öncesinde gerçekleştirilen işlemleri gösteren dokümanlar\nbulunur."
+    },
+    {
+      "ref": "Madde 8(4)",
+      "parent_ref": "Madde 8",
+      "body": "(4) CAMO/CAO yönetiminde olmayan SHY-6C, SHY-6A-ÇH veya SHY-6B (B1 uçuş\noperasyon kategorisi) kapsamında işletilen hava araçları için bakım periyodu uzatma\nuygulaması yürütülmez."
+    },
+    {
+      "ref": "Madde 8(5)",
+      "parent_ref": "Madde 8",
+      "body": "(5) Bakım programındaki periyodik bakım sürelerinin kısa süreli uzatılması hakkında karar\nverirken her durumda tip sertifikası sahibi kuruluşun belirttiği limitler içerisinde kalmak\nşartıyla aşağıdaki sınırlamalar dikkate alınmalıdır:\na) Uçuş saatleri ile kontrol edilen bakım gereklilikleri için:\ni.) 5000 uçuş saati veya daha az bakım periyotları için %10'a kadar,\nii.) 5000 uçuş saatinden fazla bakım periyotları için 500 uçuş saatine kadar uzatma verilebilir.\nb) Takvim zamanı ile kontrol edilen bakım gereklilikleri için:\ni.) l yıl veya daha az bakım periyotları için %10'a kadar veya\nii.) 1 yıldan fazla fakat 3 yılı aşmayan bakım periyotları için 2 aya kadar\niii.) 3 yıldan fazla bakım periyotları için 3 aya kadar uzatma verilebilir.\nc) İniş sayıları ile kontrol edilen bakım gereklilikleri için:\ni.) 500 iniş sayısı veya daha az bakım periyotları için %5'e veya 25 iniş sayısı kadar, hangisi\ndaha az ise,\nii.) 500 iniş sayısından fazla bakım periyotları için %5'e veya 250 iniş sayısı, hangisi daha az\nise, uzatma verilebilir.\nç) Birden fazla limitle kontrol edilen bakım gereklilikleri için daha kısıtlayıcı olan limit\nuygulanacaktır."
+    },
+    {
+      "ref": "Madde 9",
+      "body": "MADDE 9- (Değişik: 03.04.2024-75527)"
+    },
+    {
+      "ref": "Madde 9(1)",
+      "parent_ref": "Madde 9",
+      "body": "(1) SHY-6B (B1: Karmaşık motorlu olmayan hava\naraçları ile yapılan ticari olmayan uçuş operasyonları) ve SHY-6C amatör havacılık\nfaaliyetleri yönetmelikleri kapsamında bulunan hava araçlarında pistonlu motor ve pervane\nyenileme süreleri aşağıdaki şartları taşıdığı durumlarda gerekli kontroller yapılarak birer yıllık\nsürelerle uzatılabilir.\na) Hava aracı/motor/pervane üreticileri tarafından yayımlanan bakım el kitaplarında belirtilen\nprosedürlere ve limitlere uygun şekilde yapılmasını sağlayacak bir mühendislik/iş emri\nhazırlanarak Ek-2: Motor Pervane Yenileme Periyodu Uzatma İşlemi Kontrol Listesi'nde yer\nalan kontroller, söz konusu pistonlu motor ve pervane bakım yetkisine sahip onaylı bakım\nkuruluşu veya bakım yetkisi bulunan birleşik uçuşa elverişlilik yönetimi kuruluşu tarafından\nyerine getirilebilir.\nb) Tip Sertifikası yayınlayan sivil havacılık otoritesinin tip listesinden düşürdüğü veya tip\nsertifikası sahibinin hava aracının uçuşa elverişliliğini desteklemediğini beyan ettiği hava\naraçları için onaylı bakım kuruluşu veya bakım yetkisi bulunan birleşik uçuşa elverişlilik\nyönetimi kuruluşu SHGM'den tek seferlik yetki alarak motor ve/veya pervane için uzatma\nişlemi yapabilir.\nc) SHGM Form-1 veya eşdeğer belgede imalat veya yenileme tarihi belirlenemeyen motor\nveya pervane için takvime bağlı yenileme zamanı, gerekli kontroller yapılarak, bu Talimatın\nonaylandığı tarihten başlayarak birer yıllık sürelerle en çok 2 defa uzatılabilir.\nç) SHGM Form-1 veya eşdeğer belgede imalat veya yenileme tarihi tespit edilebilen motor\nveya pervane için imalatçının yayınladığı bakım el kitabı, servis bülteni, servis mektubu ve\nbenzeri dokümanlarda yenileme (overhaul) süresinin ertelenebileceği belirtiliyor ise\ntanımlanan işlemler doğrultusunda, gerekli kontroller yapılarak yenileme zamanı birer yıllık\nsürelerle uzatılabilir. Bu konuda imalatçının yayımladığı doküman olmadığı durumda, her bir\nyenileme süresi ertelenmeden önce, imalatçıdan olumlu görüş alınması gerekir.\nd) Yenileme zamanının uzatılması motor, pervane üzerinde bulunan aksesuarları, parçaları\nbakım el kitaplarında veya servis bültenlerinde yenileme periyodu belirtilen komponentleri ve\nayrıca motor üzerinde bulunan yakıt, soğutma borularını ve diğer ekipmanları\nkapsamamaktadır."
+    },
+    {
+      "ref": "Madde 9(2)",
+      "parent_ref": "Madde 9",
+      "body": "(2) Bağımsız çalışan hava aracı bakım teknisyeninin motor veya pervane yenileme sürelerini\nuzatabilmesi için SHGM’den yetki alması gerekmektedir. Bunun için;\na) Lisansında herhangi bir kısıtlama, sınırlama olmaması ve yetkin olduğu hava aracı tipi ve\nkategorisinin işlem yapacağı hava aracına uygun olması,\nb) 2730 Kg altı piston motorlu hava araçları üzerinde, motor bölümleri (ATA Chapter 70/80)\ndahil en az 10 defa yıllık bakım yapmış olması,\nc) Yetkilendirilmeden önce SHT-147 Hava Aracı Bakım Eğitimi Kuruluşları Talimatına göre\nyetkilendirilmiş kuruluşlar tarafından yapılan aşağıdaki modül sınavlarından 100 tam puan\nüzerinden en az 50 almış olması:\nModül 16 Piston Motorlar,\nModül 17B Pervane,\nç) 13.09.2023 tarihli E-41466435-200.01-61300 sayılı UED sınavlarının gerçekleştirilmesi\nkonulu Genel Müdürlük Makamı Olur yazısına göre Sektörel Düzenleme ve Eğitim Daire\nBaşkanlığı tarafından yapılan dil yeterliliği (İngilizce) sınavından 100 tam puan üzerinden\nasgari 50 almış olması gerekir.\nTamamen İngilizce dilinde yapılan Modül 16 ve Modül 17B sınavlarında 100 tam puan\nüzerinden asgari 50 alan teknisyenin ayrıca İngilizce dil puanı sunması beklenmez.\nd) Bu sınavlardan alınan başarı notu 10 yıl süreyle geçerli kabul edilir.\ne) Bu değerlendirmeler sonrasında bağımsız çalışan hava aracı bakım teknisyenine motor veya\npervane yenileme sürelerini uzatma yetkisi 5 yıl süreyle verilir."
+    },
+    {
+      "ref": "Madde 10",
+      "heading": "Kapsam dışı bakım işlemleri",
+      "body": "MADDE 10- (1) Bu Talimat kapsamında aşağıdaki hususlar için bakım periyotlarında kısa\nsüreli uzatma yapılamaz.\na) Ömürlü parçalar,\nb) Uçuşa elverişliliği kısıtlayıcı işlemler (ALI, FAL, AWL, CDCCL, vb.),\nc) Uçuşa elverişlilik direktiflerinde (AD) belirtilen süreler, tip sertifikası sahibi veya otoritesi\nveya SHGM tarafından mecburi olarak sınıflandırılan bakım programı içerikleri,\nç) MRB tarafından aksi belirtilmediği sürece sertifikasyon bakımı gereklilikleri (CMR),\nMELʹ de belirtilen bakım gereklilikleri,\nd) Örnekleme (sampling) programına dâhil olan bakım gereklilikleri,\ne) ETOPS gereği yapılan bakım işlemleri,\nf) Özel yapısal kontrol programları gereği olan veya ayrı olması halinde korozyon önleme ve\nkontrol programları gereği olan bakım gereklilikleri.\n(2) Yukarıda belirtilen hususlarda SHGM, tip sertifikası sahibi kuruluş ve/veya tip sertifikasını\nyayınlayan otoriteden alınan görüşleri de dikkate alarak bu görüşlerde belirtilen sınırları\ngeçmemek üzere bakım periyotlarını uzatmaya izin verebilir."
+    },
+    {
+      "ref": "Madde 11",
+      "heading": "Yürürlükten kaldırılan mevzuatlar",
+      "body": "MADDE 11- (1) Bu Talimatın yayınlandığı tarihten itibaren 23/08/2016 tarihli Hava Aracı\nBakım Programı Periyotlarının Belirlenmesi ve Kısa Süreli Uzatılması Talimatı ve 08/11/2021\ntarihli UED-2018/2 Pistonlu Motor ve Pervane Yenileme Süreleri Genelgesi yürürlükten\nkalkar."
+    },
+    {
+      "ref": "Madde 12",
+      "heading": "Yürürlük",
+      "body": "MADDE 12- (1) Bu Talimat, yayımlandığı tarihte yürürlüğe girer."
+    },
+    {
+      "ref": "Madde 13",
+      "heading": "Yürütme",
+      "body": "MADDE 13- (1) Bu Talimat hükümlerini Sivil Havacılık Genel Müdürü yürütür."
+    }
+  ]
+}

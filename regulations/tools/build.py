@@ -108,6 +108,60 @@ def split_numbered_items(reqs, limit=1500):
             out.append({'ref': f"{r['ref']}({k + 1})", 'parent_ref': r['ref'], 'body': tidy(lines[st:e])})
     return out
 
+def squash_layout(text, inline_drop=None):
+    # pdftotext -layout çıktısında satır başı girintisi ve sütun boşlukları tek boşluğa indirilir; sayfa ayracı (\f) korunur.
+    # inline_drop: satır sonuna sütun boşluğuyla eklenmiş, metin olmayan parçanın deseni (ör. filigran rakamı).
+    out = []
+    for l in text.split('\n'):
+        if inline_drop:
+            l = re.sub(r' {3,}(?:' + inline_drop + r')\s*$', '', l)
+        out.append(re.sub(r' {2,}', ' ', l).strip(' '))
+    return '\n'.join(out)
+
+def join_lone_label(lines, expect):
+    # -layout çıktısında bent harfi ("d)") metnin ilk satırının altına düşmüş: harf, üstteki satırın başına alınır.
+    out, n = [], 0
+    for l in lines:
+        if re.fullmatch(r'[a-zçğıöşü]\)', l.strip()) and out and out[-1].strip():
+            out[-1] = l.strip() + ' ' + out[-1].strip(); n += 1
+        else:
+            out.append(l)
+    assert n == expect, n
+    return out
+
+def join_bare_article(lines):
+    # "MADDE 5-" satırı tek başına, "(1) …" bir alt satırda: ikisi birleştirilir (fıkra bölmesi maddenin ilk satırından başlar).
+    out = []
+    for l in lines:
+        if out and re.fullmatch(r'MADDE \d+\s*[–-]', out[-1].strip()) and l.strip():
+            out[-1] = out[-1].strip() + ' ' + l.strip()
+        else:
+            out.append(l)
+    return out
+
+def rename_duplicate(reqs, ref, new_ref):
+    # Kaynakta aynı numarayla ikinci kez geçen madde: ikinci kayıt (ve fıkraları) new_ref adını alır; gövde kaynaktaki gibi kalır.
+    idx = [i for i, r in enumerate(reqs) if r['ref'] == ref]
+    assert len(idx) == 2, idx
+    for r in reqs[idx[1]:]:
+        if r['ref'] == ref:
+            r['ref'] = new_ref
+        elif r.get('parent_ref') == ref:
+            r['ref'] = new_ref + r['ref'][len(ref):]; r['parent_ref'] = new_ref
+    return reqs
+
+def fix_hyphen_joins(lines, words):
+    # Varsayılan pdftotext satır sonundaki kısa çizgiyi birleştirirken siler ("SHT-\nCAM" -> "SHTCAM"); bilinen kodlar düzeltilir.
+    return [re.sub(r'\b(' + '|'.join(re.escape(w.replace('-', '')) for w in words) + r')\b',
+                   lambda m: next(w for w in words if w.replace('-', '') == m.group(1)), l) for l in lines]
+
+UED_PAGE = [r'T\.C\.', r'ULAŞTIRMA VE ALTYAPI BAKANLIĞI', r'Sivil Havacılık Genel Müdürlüğü', r'']
+# UED-2023/2 PDF'inin her sayfasında çapraz filigran rakamları var; pdftotext bunları tek başına satırlar olarak verir.
+UED_2023_2_WM = r'5|6-|16|91|34|-5|66|11|49|53'
+# İngilizce UED genelgelerinin sayfa üst bloğu ve alt künyesi.
+UED_EN_PAGE = [r'Airworthiness Department', r'GENELGE', r'UED-20\d\d/\d', r'Memorandum on .*\(Rev\.\d+\)',
+               r'Doküman No: SHGM\.SDE\.52217814\.FR\.24', r'Yürürlük Tarihi: 01\.06\.2020', r'Revizyon No-Tarihi: 00-00\.00\.0000', r'\d/\d', r'']
+
 docs = {
   'shy-sms': dict(
     lines=lambda: clean_pages(open(f'{R}/shy-sms.txt').read(), header_end='YÖNETMELİK', drop=[r'Sayfa \d+ / \d+']),
@@ -250,6 +304,63 @@ docs = {
     rev={"label": "Konsolide 03.07.2026", "published_on": "2026-07-03", "effective_on": "2026-07-03",
          "source_path": BASE + "10.1_Yönetmelikler/10.1.2_Hava Aracı Tescil/SHY-7 Milliyet ve Tescil İşaretleri/SHY-7 Tescil 7.5.34702.docx"},
     kw={'end_marker': r'^Ekleri için tıklayınız'}),
+  'sht-bpu': dict(
+    # Bölüm satırları bazen bitişik ("İKİNCİBÖLÜM"); parse.BOLUM bunu da tanır. Madde 9'un kaynakta başlığı yoktur.
+    lines=lambda: fix_hyphen_joins(clean_pages(open(f'{R}/sht-bpu.txt').read(), drop=UED_PAGE + [r'\d\|7']), ['SHT-CAM', 'SHT-OLAY']),
+    reg={"code": "SHT-BPU", "title": "Hava Aracı Bakım Programı Periyotlarının Belirlenmesi ve Kısa Süreli Uzatılması Talimatı", "kind": "talimat", "phase": "faz_1a"},
+    rev={"label": "Rev02 (03.04.2024)", "published_on": "2024-04-03", "effective_on": "2024-04-03",
+         "source_path": BASE + "10.2_Talimatlar/10.2.5_CAMO/SHT-BPU Bakım Programı Periyotları/SHT-BPU_Rev02 (03.04.2024).pdf"},
+    kw={'no_heading': ('Madde 9',)}),
+  'ued-2024-1': dict(
+    # -layout çıktısı kullanılır: varsayılan çıktıda tanım bentlerinin harfi ("a.)") metinden ayrı satıra düşüyor ve Madde 8'in
+    # iki yana yaslı satırı sözcük sözcük bölünüyor. Gövdedeki "Ek-4: …" / "Ek-3: …" satırları "(Bakınız …)" atıflarının devamıdır, metindir.
+    # Numarasız "GEÇİCİ MADDE- (1)" ayrıştırıcının tanıması için "GEÇİCİ MADDE 1 – (1)" biçimine getirilir; başlığı yoktur
+    # (önündeki satır BEŞİNCİ BÖLÜM adıdır). "Ekler" listesinden sonrası (Ek-1…Ek-4) SHGM form/anketleridir, alınmaz.
+    lines=lambda: [re.sub(r'^GEÇİCİ MADDE- ', 'GEÇİCİ MADDE 1 – ', l) for l in clean_pages(squash_layout(open(f'{R}/ued-2024-1.layout.txt').read()), drop=UED_PAGE + [r'\d+ \| 30'])],
+    reg={"code": "UED-2024/1", "title": "Uçuşa Elverişlilik Gözden Geçirme Personeli Yetkilendirme Genelgesi", "kind": "genelge", "phase": "faz_1a"},
+    rev={"label": "01.08.2024", "published_on": "2024-08-01", "effective_on": "2024-08-01",
+         "source_path": BASE + "10.3_Genelgeler/10.3.2_CAMO/UED-2024-1 Uçuşa Elverişlilik Gözden Geçirme Personeli/UED-2024-1 (01.08.2024).pdf"},
+    kw={'end_marker': r'^Ekler$', 'no_heading': ('Geçici Madde 1',)}),
+  'ued-2023-2': dict(
+    # Varsayılan pdftotext okuma sırası filigran nedeniyle karışık (ör. Madde 10'da "a) Güncel sigorta" (2)'den önce); -layout
+    # çıktısında sıra doğrudur ve o kullanılır. Filigran rakamları (tek başına satırlar ve bir satır sonundaki "49") atılır.
+    # Madde 6(1)(d)'nin harfi -layout'ta metnin altına düşmüş, yerine alınır. Madde 12'nin kaynakta başlığı yoktur.
+    # Kaynakta "MADDE 10" iki kez geçer; ikincisi (Lisanslandırma Süreçleri) "Madde 10 (mükerrer)" ref'ini alır.
+    lines=lambda: join_bare_article(join_lone_label(clean_pages(squash_layout(open(f'{R}/ued-2023-2.layout.txt').read(), inline_drop=UED_2023_2_WM),
+                                              drop=UED_PAGE + [UED_2023_2_WM]), expect=1)),
+    reg={"code": "UED-2023/2", "title": "Uçuşa Elverişlilik Dairesine Yapılacak Başvuru İşlemleri ve Gönderilecek Bildirimler Genelgesi", "kind": "genelge", "phase": "faz_1a"},
+    rev={"label": "Rev.04 (27.07.2026)", "published_on": "2026-07-27", "effective_on": "2026-07-27",
+         "source_path": BASE + "10.3_Genelgeler/10.3.2_CAMO/UED-2023-2 Uçuşa Elverişlilik Başvuruları/UED-2023-2 Rev.04.pdf"},
+    kw={'no_heading': ('Madde 12',)},
+    # Madde 7 başlığı iki, Madde 10 başlığı üç satırdır.
+    post=lambda reqs: rename_duplicate(
+        fix_two_line_heading(fix_two_line_heading(fix_two_line_heading(reqs, 'Madde 6', 'Madde 7', 'Sürekli Uçuşa Elverişlilik Yönetimi Kuruluşu ve Birleşik Uçuşa Elverişlilik Yönetim'),
+                                                  'Madde 9', 'Madde 10', 'sonrası düzenlenmiş veya uçuşa elverişlilik yönetim kuruluşu yetkilisince temdit edilmiş'),
+                             'Madde 9', 'Madde 10', 'Uçuşa Elverişlilik Gözden Geçirme Yetkisi bulunan ve ARS tarafından yapılan inceleme'),
+        'Madde 10', 'Madde 10 (mükerrer)')),
+  'ued-2026-1': dict(
+    # 592 sayfalık PDF; yalnız genelgenin Madde 1–14'ü alınır. "Ek:" listesinden sonrası (Ek-1 Part-21 AMC/GM, Ek-2 Part-M/ML/
+    # CAMO/CAO AMC/GM, Ek-3 Form 201) rehber niteliğinde kabul edilebilir uyum yöntemleridir, alınmaz.
+    lines=lambda: clean_pages(open(f'{R}/ued-2026-1.txt').read(), drop=UED_PAGE + [r'\d+ \| 592']),
+    reg={"code": "UED-2026/1", "title": "Uçuşa Elverişlilik Talimatları Kabul Edilebilir Uygulama Usul ve Esasları ile Rehber Dokümanlar ve Alternatif Uyum Gösterim Yöntemi Onayı Genelgesi", "kind": "genelge", "phase": "faz_1a"},
+    rev={"label": "15.09.2026", "published_on": "2026-09-15", "effective_on": "2026-09-15",
+         "source_path": BASE + "10.3_Genelgeler/10.3.2_CAMO/UED-2026-1 Uçuşa Elverişlilik AMC-GM ve Alternatif Uyum Gösterim Yöntemi/UED-2026-1 Uçuşa Elverişlilik Talimatları Kabul Edilebilir Uygulama Usul ve Esasları ile Rehber Dokümanlar ve Alternatif Uyum Gösterim Yöntemi Onayı Genelgesi.pdf"},
+    kw={'end_marker': r'^Ek:$'},
+    post=lambda reqs: fix_two_line_heading(reqs, 'Madde 6', 'Madde 7', 'Sertifikasyon şartnamelerinin uygulanabilir sürümünün belirlenmesi ve gözden')),
+  'ued-2017-1': dict(
+    # İngilizce genelge: maddeler "ARTICLE N-"; PART satırları ve bölüm adları parse.BOLUM ile gövde dışında kalır.
+    # Son maddeden sonraki "Sincerely," imzası ve "ENCL:" listesi alınmaz. Madde 21'deki Wingdings ok imi (U+F0D8) "•" yapılır.
+    lines=lambda: [l.replace('bylaw', 'by-law').replace('\uf0d8', '•') for l in clean_pages(open(f'{R}/ued-2017-1.txt').read(), drop=UED_EN_PAGE)],
+    reg={"code": "UED-2017/1", "title": "Memorandum on Maintenance Release of Turkish Registered Aircraft (SHT-145 Approval of Foreign AMOs)", "kind": "genelge", "phase": "faz_1a"},
+    rev={"label": "Rev.06 (29.12.2023)", "published_on": "2023-12-29", "effective_on": "2023-12-29",
+         "source_path": BASE + "10.3_Genelgeler/10.3.2_CAMO/UED-2017-1 Yabancı Bakım Kuruluşları SHT-145 Onayı/UED-2017-1_Rev06 (29.12.2023).pdf"},
+    kw={'end_marker': r'^Sincerely,$'}),
+  'ued-2023-6': dict(
+    lines=lambda: [l.replace('bylaw', 'by-law') for l in clean_pages(open(f'{R}/ued-2023-6.txt').read(), drop=UED_EN_PAGE)],
+    reg={"code": "UED-2023/6", "title": "Memorandum on SHT-145 Approval of Foreign Maintenance Organisations Holding NAA Approval", "kind": "genelge", "phase": "faz_1a"},
+    rev={"label": "Rev.00 (29.12.2023)", "published_on": "2023-12-29", "effective_on": "2023-12-29",
+         "source_path": BASE + "10.3_Genelgeler/10.3.2_CAMO/UED-2023-6 Yabancı Bakım Kuruluşları NAA Onaylı/UED-2023-6 (29.12.2023).pdf"},
+    kw={'end_marker': r'^Sincerely,$'}),
 }
 
 for code, d in docs.items():
