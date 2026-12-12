@@ -1,0 +1,25 @@
+{
+  "authority_code": "EASA",
+  "regulation_code": "EU 452/2014",
+  "revision_label": "Konsolide 11.04.2023",
+  "content_sha256": "808c52977701c709624028aa0a6e2e9d1737a7a7ab0b9c26c53ecd51b42a6bd4",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "TCO.305(d)",
+      "result": "match"
+    },
+    {
+      "ref": "TCO.320",
+      "result": "match"
+    },
+    {
+      "ref": "TCO.325",
+      "result": "match"
+    },
+    {
+      "ref": "TCO.315",
+      "result": "match"
+    }
+  ]
+}

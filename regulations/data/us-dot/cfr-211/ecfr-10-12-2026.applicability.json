@@ -1,0 +1,235 @@
+{
+  "authority_code": "US-DOT",
+  "regulation_code": "14 CFR 211",
+  "revision_label": "eCFR 10.12.2026",
+  "content_sha256": "ccda2b966a7d6880cf919765bb7adc75d3ba6867b09bc7acce3ba50b78397224",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "§ 211.1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "§ 211.2",
+      "suggestion": "applicable",
+      "note": "Yabancı taşıyıcı izin başvurusu kapsamı; foreign charter operator kaydı istisnası var, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 211.10",
+      "suggestion": "applicable",
+      "note": "Başvuru biçim şartları (İngilizce, ABD birimleri); Meksika hava taksisi istisnası hariç uygulanır."
+    },
+    {
+      "ref": "§ 211.11",
+      "suggestion": "applicable",
+      "note": "Başvuru usulü; AOC sonrası ABD izni başvurusunda uygulanır."
+    },
+    {
+      "ref": "§ 211.12",
+      "suggestion": "applicable",
+      "note": "Başvuru usulü; AOC sonrası ABD izni başvurusunda uygulanır."
+    },
+    {
+      "ref": "§ 211.13",
+      "suggestion": "applicable",
+      "note": "Başvuru usulü; AOC sonrası ABD izni başvurusunda uygulanır."
+    },
+    {
+      "ref": "§ 211.14",
+      "suggestion": "applicable",
+      "note": "Başvuru usulü; AOC sonrası ABD izni başvurusunda uygulanır."
+    },
+    {
+      "ref": "§ 211.15",
+      "suggestion": "applicable",
+      "note": "Başvuru usulü; AOC sonrası ABD izni başvurusunda uygulanır."
+    },
+    {
+      "ref": "§ 211.16",
+      "suggestion": "applicable",
+      "note": "Başvuru usulü; AOC sonrası ABD izni başvurusunda uygulanır."
+    },
+    {
+      "ref": "§ 211.20",
+      "suggestion": "applicable",
+      "note": "Başvuru içeriği; AOC sonrası ABD izni başvurusunda uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 211.20(a)",
+      "suggestion": "applicable",
+      "note": "Başvuru içeriği; AOC sonrası ABD izni başvurusunda uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 211.20(b)",
+      "suggestion": "applicable",
+      "note": "Başvuru içeriği; AOC sonrası ABD izni başvurusunda uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 211.20(c)",
+      "suggestion": "applicable",
+      "note": "Talep edilen yetki ve hizmet tanımı (charter/non-scheduled); AOC sonrası ABD izni başvurusunda uygulanır."
+    },
+    {
+      "ref": "§ 211.20(d)",
+      "suggestion": "applicable",
+      "note": "Başvuru içeriği; AOC sonrası ABD izni başvurusunda uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 211.20(e)",
+      "suggestion": "applicable",
+      "note": "Başvuru içeriği; AOC sonrası ABD izni başvurusunda uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 211.20(f)",
+      "suggestion": "applicable",
+      "note": "Başvuru içeriği; AOC sonrası ABD izni başvurusunda uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 211.20(g)",
+      "suggestion": "applicable",
+      "note": "Başvuru içeriği; AOC sonrası ABD izni başvurusunda uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 211.20(h)",
+      "suggestion": "applicable",
+      "note": "Part 205 sorumluluk sigortası beyanı; AOC sonrası ABD izni başvurusunda uygulanır."
+    },
+    {
+      "ref": "§ 211.20(i)",
+      "suggestion": "applicable",
+      "note": "Başvuru içeriği; AOC sonrası ABD izni başvurusunda uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 211.20(j)",
+      "suggestion": "applicable",
+      "note": "Başvuru içeriği; AOC sonrası ABD izni başvurusunda uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 211.20(k)",
+      "suggestion": "applicable",
+      "note": "Uçak listesi (TC-KZU, Türk tescil); AOC sonrası ABD izni başvurusunda uygulanır."
+    },
+    {
+      "ref": "§ 211.20(l)",
+      "suggestion": "applicable",
+      "note": "Bakım yeri ve ICAO uyumu beyanı; AOC sonrası ABD izni başvurusunda uygulanır."
+    },
+    {
+      "ref": "§ 211.20(m)",
+      "suggestion": "applicable",
+      "note": "Başvuru içeriği; AOC sonrası ABD izni başvurusunda uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 211.20(n)",
+      "suggestion": "applicable",
+      "note": "Başvuru içeriği; AOC sonrası ABD izni başvurusunda uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 211.20(o)",
+      "suggestion": "applicable",
+      "note": "Başvuru içeriği; AOC sonrası ABD izni başvurusunda uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 211.20(p)",
+      "suggestion": "applicable",
+      "note": "Başvuru içeriği; AOC sonrası ABD izni başvurusunda uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 211.20(q)",
+      "suggestion": "applicable",
+      "note": "Başvuru içeriği; AOC sonrası ABD izni başvurusunda uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 211.20(r)",
+      "suggestion": "applicable",
+      "note": "Başvuru içeriği; AOC sonrası ABD izni başvurusunda uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 211.20(s)",
+      "suggestion": "applicable",
+      "note": "Başvuru içeriği; AOC sonrası ABD izni başvurusunda uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 211.20(t)",
+      "suggestion": "applicable",
+      "note": "OST Form 4523 Varşova limit feragati; AOC sonrası ABD izni başvurusunda uygulanır."
+    },
+    {
+      "ref": "§ 211.21",
+      "suggestion": "applicable",
+      "note": "İzin değişikliği/yenilemesi; ABD izni alındıktan sonra uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 211.21(a)",
+      "suggestion": "applicable",
+      "note": "İzin değişikliği/yenilemesi; ABD izni alındıktan sonra uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 211.21(b)",
+      "suggestion": "applicable",
+      "note": "İzin değişikliği/yenilemesi; ABD izni alındıktan sonra uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 211.21(c)",
+      "suggestion": "applicable",
+      "note": "İzin değişikliği/yenilemesi; ABD izni alındıktan sonra uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 211.21(d)",
+      "suggestion": "applicable",
+      "note": "İzin değişikliği/yenilemesi; ABD izni alındıktan sonra uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 211.21(e)",
+      "suggestion": "applicable",
+      "note": "İzin değişikliği/yenilemesi; ABD izni alındıktan sonra uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 211.30",
+      "suggestion": "not_applicable",
+      "note": "Mikronezya/Marshall/Palau 'Freely Associated State' taşıyıcılarına özgü; Türk işletmeye uygulanmaz."
+    },
+    {
+      "ref": "§ 211.31",
+      "suggestion": "not_applicable",
+      "note": "Mikronezya/Marshall/Palau 'Freely Associated State' taşıyıcılarına özgü; Türk işletmeye uygulanmaz."
+    },
+    {
+      "ref": "§ 211.32",
+      "suggestion": "not_applicable",
+      "note": "Mikronezya/Marshall/Palau 'Freely Associated State' taşıyıcılarına özgü; Türk işletmeye uygulanmaz."
+    },
+    {
+      "ref": "§ 211.33",
+      "suggestion": "not_applicable",
+      "note": "Mikronezya/Marshall/Palau 'Freely Associated State' taşıyıcılarına özgü; Türk işletmeye uygulanmaz."
+    },
+    {
+      "ref": "§ 211.33(a)",
+      "suggestion": "not_applicable",
+      "note": "Mikronezya/Marshall/Palau 'Freely Associated State' taşıyıcılarına özgü; Türk işletmeye uygulanmaz."
+    },
+    {
+      "ref": "§ 211.33(b)",
+      "suggestion": "not_applicable",
+      "note": "Mikronezya/Marshall/Palau 'Freely Associated State' taşıyıcılarına özgü; Türk işletmeye uygulanmaz."
+    },
+    {
+      "ref": "§ 211.33(c)",
+      "suggestion": "not_applicable",
+      "note": "Mikronezya/Marshall/Palau 'Freely Associated State' taşıyıcılarına özgü; Türk işletmeye uygulanmaz."
+    },
+    {
+      "ref": "§ 211.34",
+      "suggestion": "not_applicable",
+      "note": "Mikronezya/Marshall/Palau 'Freely Associated State' taşıyıcılarına özgü; Türk işletmeye uygulanmaz."
+    },
+    {
+      "ref": "§ 211.35",
+      "suggestion": "not_applicable",
+      "note": "Mikronezya/Marshall/Palau 'Freely Associated State' taşıyıcılarına özgü; Türk işletmeye uygulanmaz."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "authority_code": "US-DOT",
+  "regulation_code": "14 CFR 211",
+  "revision_label": "eCFR 10.12.2026",
+  "content_sha256": "ccda2b966a7d6880cf919765bb7adc75d3ba6867b09bc7acce3ba50b78397224",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "§ 211.21(a)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 211.33(b)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 211.21(d)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 211.20(c)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 211.20(h)",
+      "result": "match"
+    }
+  ]
+}

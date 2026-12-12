@@ -1,0 +1,226 @@
+{
+  "authority_code": "US-DOT",
+  "regulation_code": "14 CFR 212",
+  "revision_label": "eCFR 10.12.2026",
+  "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı",
+  "content_sha256": "0b94d70572c6c3b92ded03f05a215635e97ab9c2c17715d739a6e34a7bbf2e03",
+  "missing_refs": [],
+  "results": [
+    {
+      "ref": "§ 212.1",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.2",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.3",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.3(a)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.3(b)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.3(c)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.3(d)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.3(e)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.3(f)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.3(g)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.3(h)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.3(i)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.3(j)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.3(k)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.3(l)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.3(m)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.4",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.5",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.5(a)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.5(b)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.5(c)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.5(d)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.5(e)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.5(f)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.6",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.7",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.7(a)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.7(b)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.7(c)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.8",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.8(a)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.8(b)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.8(c)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.8(d)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.8(e)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.9",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.9(a)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.9(b)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.9(c)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.9(d)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.9(e)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.10",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.10(a)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.10(b)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.10(c)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.10(d)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.10(e)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.10(f)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.11",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.11(a)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.11(b)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.11(c)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.11(d)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.12",
+      "result": "match"
+    }
+  ]
+}

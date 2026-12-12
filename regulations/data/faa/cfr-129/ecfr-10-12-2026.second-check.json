@@ -1,0 +1,57 @@
+{
+  "authority_code": "FAA",
+  "regulation_code": "14 CFR 129",
+  "revision_label": "eCFR 10.12.2026",
+  "content_sha256": "2cb9f3410d3d8985239c9f8cdc6cea02aeb442e14f290149e71330aa4736d44d",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "§ 129.29",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.7(c)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.17(a)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.111(a)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.11(e)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.11(b)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.105(b)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.5(b)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.113(d)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.11(d)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.14(a)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.113(b)",
+      "result": "match"
+    }
+  ]
+}

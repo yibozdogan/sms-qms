@@ -1,0 +1,122 @@
+{
+  "authority_code": "UK-CAA",
+  "regulation_code": "UK 452/2014",
+  "revision_label": "Revised 31.12.2020",
+  "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı",
+  "content_sha256": "3f5d7e58a8f4c1f80f25d51ebd6c455314efa9ff4a1971fdf6a5e2f95bab1423",
+  "missing_refs": [],
+  "results": [
+    {
+      "ref": "Article 1",
+      "result": "match"
+    },
+    {
+      "ref": "Article 2",
+      "result": "match"
+    },
+    {
+      "ref": "Article 3",
+      "result": "match"
+    },
+    {
+      "ref": "Article 4",
+      "result": "match"
+    },
+    {
+      "ref": "TCO.100",
+      "result": "match"
+    },
+    {
+      "ref": "TCO.105",
+      "result": "match"
+    },
+    {
+      "ref": "TCO.110",
+      "result": "match"
+    },
+    {
+      "ref": "TCO.115",
+      "result": "match"
+    },
+    {
+      "ref": "TCO.200",
+      "result": "match"
+    },
+    {
+      "ref": "TCO.200(a)",
+      "result": "match"
+    },
+    {
+      "ref": "TCO.200(b)",
+      "result": "match"
+    },
+    {
+      "ref": "TCO.200(c)",
+      "result": "match"
+    },
+    {
+      "ref": "TCO.200(d)",
+      "result": "match"
+    },
+    {
+      "ref": "TCO.200(e)",
+      "result": "match"
+    },
+    {
+      "ref": "TCO.205",
+      "result": "match"
+    },
+    {
+      "ref": "TCO.210",
+      "result": "match"
+    },
+    {
+      "ref": "TCO.215",
+      "result": "match"
+    },
+    {
+      "ref": "TCO.300",
+      "result": "match"
+    },
+    {
+      "ref": "TCO.300(a)",
+      "result": "match"
+    },
+    {
+      "ref": "TCO.300(b)",
+      "result": "match"
+    },
+    {
+      "ref": "TCO.300(c)",
+      "result": "match"
+    },
+    {
+      "ref": "TCO.300(d)",
+      "result": "match"
+    },
+    {
+      "ref": "TCO.300(e)",
+      "result": "match"
+    },
+    {
+      "ref": "TCO.305",
+      "result": "match"
+    },
+    {
+      "ref": "TCO.310",
+      "result": "match"
+    },
+    {
+      "ref": "TCO.315",
+      "result": "match"
+    },
+    {
+      "ref": "TCO.320",
+      "result": "match"
+    },
+    {
+      "ref": "TCO.325",
+      "result": "match"
+    }
+  ]
+}

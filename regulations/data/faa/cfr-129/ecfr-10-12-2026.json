@@ -1,0 +1,580 @@
+{
+  "authority": {
+    "code": "FAA",
+    "name": "Federal Aviation Administration"
+  },
+  "regulation": {
+    "code": "14 CFR 129",
+    "title": "Operations: Foreign Air Carriers and Foreign Operators of U.S.-Registered Aircraft Engaged in Common Carriage",
+    "kind": "diger",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "eCFR 10.12.2026",
+    "published_on": "2026-12-10",
+    "effective_on": "2026-12-10",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.4_Yabancı Otoriteler/FAA/14 CFR Part 129 (up to date as of 10.12.2026).pdf"
+  },
+  "requirements": [
+    {
+      "ref": "§ 129.1",
+      "heading": "Applicability and definitions.",
+      "body": "§ 129.1 Applicability and definitions."
+    },
+    {
+      "ref": "§ 129.1(a)",
+      "parent_ref": "§ 129.1",
+      "body": "(a) Foreign air carrier operations in the United States. This part prescribes rules governing the\noperation within the United States of each foreign air carrier holding the following:\n\n(1) A permit issued by the U.S. Department of Transportation under 49 U.S.C. 41301 through\n41306, or\n\n(2) Other appropriate economic or exemption authority issued by the U.S. Department of\nTransportation."
+    },
+    {
+      "ref": "§ 129.1(b)",
+      "parent_ref": "§ 129.1",
+      "body": "(b) Operations of U.S.-registered aircraft solely outside the United States. In addition to the\noperations specified under paragraph (a) of this section, §§ 129.5, 129.7, 129.9, 129.11, 129.14,\n129.20 and 129.24, and subpart B of this part also apply to operations of U.S.-registered aircraft\noperated solely outside the United States in common carriage by a foreign person or foreign air\ncarrier."
+    },
+    {
+      "ref": "§ 129.1(c)",
+      "parent_ref": "§ 129.1",
+      "body": "(c) Definitions. For the purpose of this part—\n\n(1) Foreign person means any person who is not a citizen of the United States and who operates a\nU.S.-registered aircraft in common carriage solely outside the United States.\n\n(2) Regional Safety Oversight Organization means an association or organization that comprises a\ngroup of member States, which—\n\n(i) Has provided notification to the International Civil Aviation Organization of the scope of tasks\nand functions delegated or transferred to the Regional Safety Oversight Organization, including but\nnot limited to: sharing common or harmonized aviation regulations, licensing, certification,\nauthorization, approval, and surveillance of civil aviation activities, and any legal authority\ndelegated or transferred by a member State to the Regional Safety Oversight Organization; and\n\n(ii) Has stipulated the specific tasks, functions, delegations, and transfers by member States\ndiscussed in paragraph (c)(2)(i) of this section, and any other collective understandings of member\nStates in Regional Safety Oversight Organization formation documentation, such as an agreement,\ntreaty, or informal record, that is available for review by the Administrator.\n(3) State of the operator means the State in which the operator's principal place of business is\nlocated or, if there is no such place of business, the operator's permanent residence.\n\n(4) Years in service means the calendar time elapsed since an aircraft was issued its first U.S. or first\nforeign airworthiness certificate."
+    },
+    {
+      "ref": "§ 129.5",
+      "heading": "Operations specifications.",
+      "body": "§ 129.5 Operations specifications."
+    },
+    {
+      "ref": "§ 129.5(a)",
+      "parent_ref": "§ 129.5",
+      "body": "(a) Each foreign air carrier conducting operations within the United States, and each foreign air\ncarrier or foreign person operating U.S.-registered aircraft solely outside the United States in\ncommon carriage must conduct its operations in accordance with operations specifications issued by\nthe Administrator under this part."
+    },
+    {
+      "ref": "§ 129.5(b)",
+      "parent_ref": "§ 129.5",
+      "body": "(b) Each foreign air carrier conducting operations within the United States must conduct its\noperations in accordance with the Standards contained in Annex 1 (Personnel Licensing), Annex 6\n(Operation of Aircraft), Part I (International Commercial Air Transport—Aeroplanes) or Part III\n(International Operations—Helicopters), as appropriate, and in Annex 8 (Airworthiness of Aircraft)\nto the Convention on International Civil Aviation."
+    },
+    {
+      "ref": "§ 129.5(c)",
+      "parent_ref": "§ 129.5",
+      "body": "(c) No foreign air carrier may operate to or from locations within the United States without, or in\nviolation of, appropriate operations specifications."
+    },
+    {
+      "ref": "§ 129.5(d)",
+      "parent_ref": "§ 129.5",
+      "body": "(d) No foreign air carrier or foreign person shall operate U.S.-registered aircraft solely outside the\nUnited States in common carriage without, or in violation of, appropriate operations specifications."
+    },
+    {
+      "ref": "§ 129.5(e)",
+      "parent_ref": "§ 129.5",
+      "body": "(e) Each foreign air carrier must keep each of its employees and other persons used in its operations\ninformed of the provisions of its operations specifications that apply to that employee's or person's\nduties and responsibilities."
+    },
+    {
+      "ref": "§ 129.5(f)",
+      "parent_ref": "§ 129.5",
+      "body": "(f) Operations specifications issued under this part are effective until—\n\n(1) The foreign air carrier or foreign person surrenders them to the FAA;\n\n(2) The Administrator suspends or terminates the operations specifications; or\n\n(3) The operations specifications are amended as provided in § 129.11."
+    },
+    {
+      "ref": "§ 129.5(g)",
+      "parent_ref": "§ 129.5",
+      "body": "(g) Within 30 days after a foreign air carrier or foreign person terminates operations under part 129\nof this subchapter, the operations specifications must be surrendered by the foreign air carrier or\nforeign person to the responsible Flight Standards office."
+    },
+    {
+      "ref": "§ 129.5(h)",
+      "parent_ref": "§ 129.5",
+      "body": "(h) No person operating under this part may operate or list on its operations specifications any\nairplane listed on operations specifications issued under part 125 of this chapter."
+    },
+    {
+      "ref": "§ 129.7",
+      "heading": "Application, issuance, or denial of operations specifications.",
+      "body": "§ 129.7 Application, issuance, or denial of operations specifications."
+    },
+    {
+      "ref": "§ 129.7(a)",
+      "parent_ref": "§ 129.7",
+      "body": "(a) A foreign air carrier or foreign person applying to the FAA for operations specifications under\nthis part must submit an application—\n\n(1) In a form and manner prescribed by the Administrator; and\n\n(2) At least 90 days before the intended date of operation."
+    },
+    {
+      "ref": "§ 129.7(b)",
+      "parent_ref": "§ 129.7",
+      "body": "(b) An authorized officer or employee of the applicant, having knowledge of the matters stated in the\napplication, must sign the application and certify in writing that the statements in the application are\ntrue. The application must include two copies of the appropriate written authority issued to that\nofficer or employee by the applicant."
+    },
+    {
+      "ref": "§ 129.7(c)",
+      "parent_ref": "§ 129.7",
+      "body": "(c) A foreign applicant may be issued operations specifications, if after review, the Administrator\nfinds the applicant—\n\n(1) Meets the applicable requirements of this part;\n\n(2) Holds the economic or exemption authority required by the Department of Transportation,\napplicable to the operations to be conducted;\n\n(3) Complies with the applicable security requirements of 49 CFR chapter XII;\n\n(4) Is properly and adequately equipped to conduct the operations described in the operations\nspecifications; and\n\n(5) Holds a valid air operator certificate, if acceptable to the Administrator, issued by:\n\n(i) The State of the Operator; or\n\n(ii) A Regional Safety Oversight Organization (RSOO) if the State of the Operator is a member\nState of that RSOO."
+    },
+    {
+      "ref": "§ 129.7(d)",
+      "parent_ref": "§ 129.7",
+      "body": "(d) An application may be denied if the Administrator finds that the applicant does not meet one or\nmore of the criteria listed in paragraph (c) of this section."
+    },
+    {
+      "ref": "§ 129.9",
+      "heading": "Contents of operations specifications.",
+      "body": "§ 129.9 Contents of operations specifications."
+    },
+    {
+      "ref": "§ 129.9(a)",
+      "parent_ref": "§ 129.9",
+      "body": "(a) The contents of operations specifications issued to a foreign air carrier conducting operations\nwithin the United States under § 129.1(a) shall include:\n\n(1) The specific location and mailing address of the applicant's principal place of business in the\nState of the Operator and, if different, the address that will serve as the primary point of contact for\ncorrespondence between the FAA and the foreign air carrier;\n\n(2) Within 1 year after February 10, 2011, the designation of an agent for service within the United\nStates, including the agent's full name and office address or usual place of residence;\n\n(3) The certificate number and validity of the foreign air carrier's air operator certificate;\n\n(4) Each regular and alternate airport to be used in scheduled operations;\n\n(5) The type of aircraft and registration markings of each aircraft;\n\n(6) The approved maintenance program and minimum equipment list for United States registered\naircraft authorized for use; and\n\n(7) Any other item the Administrator determines is necessary."
+    },
+    {
+      "ref": "§ 129.9(b)",
+      "parent_ref": "§ 129.9",
+      "body": "(b) The contents of operations specifications issued to a foreign air carrier or foreign person\noperating U.S.-registered aircraft solely outside the United States in common carriage in accordance\nwith § 129.1(b) shall include—\n\n(1) The specific location and mailing address of the principal place of business in the State of the\nOperator and, if different, the address that will serve as the primary point of contact for\ncorrespondence between the FAA and the foreign air carrier or foreign person;\n\n(2) Within 1 year after February 10, 2011, the designation of an agent for service within the United\nStates, including the agent's full name and office address or usual place of residence;\n\n(3) In the case of a foreign air carrier, the certificate number and validity of the foreign air carrier's\nair operator certificate;\n\n(4) Any other business names under which the foreign air carrier or foreign person may operate;\n\n(5) The type, registration markings, and serial number of each United States registered aircraft\nauthorized for use;\n\n(6) The approved maintenance program and minimum equipment list for United States registered\naircraft authorized for use; and\n\n(7) Any other item the Administrator determines is necessary."
+    },
+    {
+      "ref": "§ 129.11",
+      "heading": "Amendment, suspension and termination of operations specifications.",
+      "body": "§ 129.11 Amendment, suspension and termination of operations specifications."
+    },
+    {
+      "ref": "§ 129.11(a)",
+      "parent_ref": "§ 129.11",
+      "body": "(a) The Administrator may amend any operations specifications issued under this part if—\n\n(1) The Administrator determines that safety in air commerce and the public interest require the\namendment; or\n\n(2) The foreign air carrier or foreign person applies for an amendment, and the Administrator\ndetermines that safety in air commerce and the public interest allows the amendment."
+    },
+    {
+      "ref": "§ 129.11(b)",
+      "parent_ref": "§ 129.11",
+      "body": "(b) The Administrator may suspend or terminate any operations specifications issued under this part\nif the Administrator determines that safety in air commerce and the public interest require the\nsuspension or termination;"
+    },
+    {
+      "ref": "§ 129.11(c)",
+      "parent_ref": "§ 129.11",
+      "body": "(c) Except as provided in paragraphs (f) and (g) of this section, when the Administrator initiates an\naction to amend, suspend or terminate a foreign air carrier or foreign person's operations\nspecifications, the following procedure applies:\n\n(1) The responsible Flight Standards office notifies the foreign air carrier or foreign person in\nwriting of the proposed amendment, suspension or termination.\n\n(2) The responsible Flight Standards office sets a reasonable period (but not less than 7 days) within\nwhich the foreign air carrier or foreign person may submit written information, views, and\narguments on the amendment, suspension or termination.\n\n(3) After considering all material presented, the responsible Flight Standards office notifies the\nforeign air carrier or foreign person of—\n\n(i) The adoption of the proposed amendment, suspension or termination;\n\n(ii) The partial adoption of the proposed amendment, suspension or termination; or\n\n(iii) The withdrawal of the proposed amendment, suspension or termination.\n\n(4) If the responsible Flight Standards office issues an action to amend, suspend or terminate the\noperations specifications, it becomes effective not less than 30 days after the foreign air carrier or\nforeign person receives notice of it unless—\n(i) The responsible Flight Standards office finds under paragraph (g) of this section that there is an\nemergency requiring immediate action with respect to safety in air commerce; or\n\n(ii) The foreign air carrier or foreign person petitions for reconsideration of the amendment,\nsuspension or termination under paragraph (e) of this section."
+    },
+    {
+      "ref": "§ 129.11(d)",
+      "parent_ref": "§ 129.11",
+      "body": "(d) When the foreign air carrier or foreign person applies for an amendment to its operations\nspecifications, the following procedure applies:\n\n(1) The foreign air carrier or foreign person must file an application to amend its operations\nspecifications—\n\n(i) At least 90 days before the date proposed by the applicant for the amendment to become effective\nin cases of mergers; acquisitions of airline operational assets that require an additional showing to\nDepartment of Transportation for economic authority; major changes in the type of operation; and\nresumption of operations following a suspension of operations as a result of bankruptcy actions,\nunless a shorter time is approved by the Administrator.\n\n(ii) At least 30 days before the date proposed by the applicant for the amendment to become\neffective in all other cases.\n\n(2) The application must be submitted to the responsible Flight Standards office in a form and\nmanner prescribed by the Administrator.\n\n(3) After considering all material presented, the responsible Flight Standards office notifies the\nforeign air carrier or foreign person of—\n\n(i) The adoption of the applied for amendment;\n\n(ii) The partial adoption of the applied for amendment; or\n\n(iii) The denial of the applied for amendment.\n\n(4) If the responsible Flight Standards office approves the amendment, following coordination with\nthe foreign air carrier or foreign person regarding its implementation, the amendment is effective on\nthe date the responsible Flight Standards office approves it."
+    },
+    {
+      "ref": "§ 129.11(e)",
+      "parent_ref": "§ 129.11",
+      "body": "(e) The foreign air carrier or foreign person may petition for reconsideration of a full or partial\nadoption of an amendment, a denial of an amendment or a suspension or termination of operations\nspecifications."
+    },
+    {
+      "ref": "§ 129.11(f)",
+      "parent_ref": "§ 129.11",
+      "body": "(f) When a foreign air carrier or foreign person seeks reconsideration of a decision from the\nresponsible Flight Standards office concerning the amendment, suspension or termination of\noperations specifications, the following procedure applies:\n\n(1) The foreign air carrier or foreign person must petition for reconsideration of that decision within\n30 days after the date that the foreign air carrier or foreign person receives a notice of the decision.\n\n(2) The foreign air carrier or foreign person must address its petition to the Executive Director,\nFlight Standards Service.\n\n(3) A petition for reconsideration, if filed within the 30-day period, suspends the effectiveness of any\namendment, suspension or termination issued by the responsible Flight Standards office unless the\nresponsible Flight Standards office has found, under paragraph (g) of this section, that an emergency\nexists requiring immediate action with respect to safety in air transportation or air commerce."
+    },
+    {
+      "ref": "§ 129.11(g)",
+      "parent_ref": "§ 129.11",
+      "body": "(g) If the responsible Flight Standards office finds that an emergency exists requiring immediate\naction with respect to safety in air commerce or air transportation that makes the procedures set out\nin this section impracticable or contrary to the public interest, that office may make the amendment,\nsuspension or termination effective on the day the foreign air carrier or foreign person receives\nnotice of it. In the notice to the foreign air carrier or foreign person, the responsible Flight Standards\noffice will articulate the reasons for its finding that an emergency exists requiring immediate action\nwith respect to safety in air transportation or air commerce or that makes it impracticable or contrary\nto the public interest to stay the effectiveness of the amendment, suspension or termination."
+    },
+    {
+      "ref": "§ 129.13",
+      "heading": "Airworthiness and registration certificates.",
+      "body": "(a) No foreign air carrier may operate any aircraft within the United States unless that aircraft\ncarries a current registration certificate and displays the nationality and registration markings of the\nState of Registry, and an airworthiness certificate issued or validated by:\n\n(1) The State of Registry; or\n\n(2) The State of the Operator, provided that the State of the Operator and the State of Registry have\nentered into an agreement under Article 83bis of the Convention on International Civil Aviation that\ncovers the aircraft.\n\n(b) No foreign air carrier may operate a foreign aircraft within the United States except in\naccordance with the limitations on maximum certificated weights prescribed for that aircraft and that\noperation by the country of manufacture of the aircraft."
+    },
+    {
+      "ref": "§ 129.14",
+      "heading": "Maintenance program and minimum equipment list requirements for U.S.-registered aircraft.",
+      "body": "§ 129.14 Maintenance program and minimum equipment list requirements for U.S.-registered aircraft."
+    },
+    {
+      "ref": "§ 129.14(a)",
+      "parent_ref": "§ 129.14",
+      "body": "(a) Each foreign air carrier and each foreign person operating a U.S.-registered aircraft within or\noutside the United States in common carriage must ensure that each aircraft is maintained in\naccordance with a program approved by the Administrator in the operations specifications."
+    },
+    {
+      "ref": "§ 129.14(b)",
+      "parent_ref": "§ 129.14",
+      "body": "(b) No foreign air carrier or foreign person may operate a U.S.-registered aircraft with inoperable\ninstruments or equipment unless the following conditions are met:\n\n(1) A master minimum equipment list exists for the aircraft type.\n\n(2) The foreign operator submits for review and approval its aircraft minimum equipment list based\non the master minimum equipment list, to the responsible Flight Standards office for the operator.\nThe foreign operator must show, before minimum equipment list approval can be obtained, that the\nmaintenance procedures used under its maintenance program are adequate to support the use of its\nminimum equipment list.\n\n(3) For leased aircraft maintained and operated under a U.S. operator's continuous airworthiness\nmaintenance program and FAA-approved minimum equipment list, the foreign operator submits the\nU.S. operator's approved continuous airworthiness maintenance program and approved aircraft\nminimum equipment list to the FAA office prescribed in paragraph (b)(2) of this section for review\nand evaluation. The foreign operator must show that it is capable of operating under the lessor's\napproved maintenance program and that it is also capable of meeting the maintenance and\noperational requirements specified in the lessor's approved minimum equipment list.\n\n(4) The FAA operations specification permitting the operator to use an approved minimum\nequipment list is carried aboard the aircraft. An approved minimum equipment list, as authorized by\nthe operations specifications, constitutes an approved change to the type design without requiring\nrecertification.\n\n(5) The approved minimum equipment list provides for the operation of the aircraft with certain\ninstruments and equipment in an inoperable condition.\n(6) The aircraft records available to the pilot must include an entry describing the inoperable\ninstruments and equipment.\n\n(7) The aircraft is operated under all applicable conditions and limitations contained in the minimum\nequipment list and the operations specification authorizing the use of the list."
+    },
+    {
+      "ref": "§ 129.15",
+      "heading": "Flightcrew member certificates.",
+      "body": "Each person acting as a flightcrew member must hold a certificate or license that shows the person's\nability to perform duties in connection with the operation of the aircraft. The certificate or license\nmust have been issued or rendered valid by:\n\n(a) The State in which the aircraft is registered; or\n\n(b) The State of the Operator, provided that the State of the Operator and the State of Registry have\nentered into an agreement under Article 83bis of the Convention on International Civil Aviation that\ncovers the aircraft."
+    },
+    {
+      "ref": "§ 129.16",
+      "heading": "Radio Altimeter Systems.",
+      "body": "(a) After December 30, 2030, unless otherwise authorized by the Administrator, no person may\noperate an aircraft with 30 or more passenger seats or a payload capacity of more than 7,500 pounds\nunder this part in the airspace of the 48 contiguous United States and the District of Columbia with a\nradio altimeter unless the radio altimeter system meets the performance requirements of § 91.220(b)\nof this chapter.\n\n(b) After October 31, 2034, unless otherwise authorized by the Administrator, no person may\noperate an aircraft under this part in the airspace of the 48 contiguous United States and the District\nof Columbia with a radio altimeter unless the radio altimeter system meets the performance\nrequirements of § 91.220(b) of this chapter."
+    },
+    {
+      "ref": "§ 129.17",
+      "heading": "Aircraft communication and navigation equipment for operations under IFR or over the top.",
+      "body": "§ 129.17 Aircraft communication and navigation equipment for operations under IFR or over the top."
+    },
+    {
+      "ref": "§ 129.17(a)",
+      "parent_ref": "§ 129.17",
+      "body": "(a) Aircraft navigation equipment requirements—General. No foreign air carrier may conduct\noperations under IFR or over the top unless—\n\n(1) The en route navigation aids necessary for navigating the aircraft along the route (e.g., ATS\nroutes, arrival and departure routes, and instrument approach procedures, including missed approach\nprocedures if a missed approach routing is specified in the procedure) are available and suitable for\nuse by the aircraft navigation equipment required by this section;\n\n(2) The aircraft used in those operations is equipped with at least the following—\n\n(i) Except as provided in paragraph (c) of this section, two approved independent navigation\nsystems suitable for navigating the aircraft along the route to be flown within the degree of accuracy\nrequired for ATC;\n\n(ii) One marker beacon receiver providing visual and aural signals; and\n\n(iii) One ILS receiver; and\n(3) Any RNAV system used to meet the navigation equipment requirements of this section is\nauthorized in the foreign air carrier's operations specifications."
+    },
+    {
+      "ref": "§ 129.17(b)",
+      "parent_ref": "§ 129.17",
+      "body": "(b) Aircraft communication equipment requirements. No foreign air carrier may operate an aircraft\nunder IFR or over the top, unless it is equipped with—\n\n(1) At least two independent communication systems necessary under normal operating conditions\nto fulfill the functions specified in § 121.347(a) of this chapter; and\n\n(2) At least one of the communication systems required by paragraph (b)(1) of this section must\nhave two-way voice communication capability."
+    },
+    {
+      "ref": "§ 129.17(c)",
+      "parent_ref": "§ 129.17",
+      "body": "(c) Use of a single independent navigation system for operations under IFR or over the top.\nNotwithstanding the requirements of paragraph (a)(2)(i) of this section, the aircraft may be equipped\nwith a single independent navigation system suitable for navigating the aircraft along the route to be\nflown within the degree of accuracy required for ATC if:\n\n(1) It can be shown that the aircraft is equipped with at least one other independent navigation\nsystem suitable, in the event of loss of the navigation capability of the single independent navigation\nsystem permitted by this paragraph at any point along the route, for proceeding safely to a suitable\nairport and completing an instrument approach; and\n\n(2) The aircraft has sufficient fuel so that the flight may proceed safely to a suitable airport by use of\nthe remaining navigation system, and complete an instrument approach and land."
+    },
+    {
+      "ref": "§ 129.17(d)",
+      "parent_ref": "§ 129.17",
+      "body": "(d) VOR navigation equipment. If VOR navigation equipment is required by paragraph (a) or (c) of\nthis section, no foreign air carrier may operate an aircraft unless it is equipped with at least one\napproved DME or suitable RNAV system."
+    },
+    {
+      "ref": "§ 129.18",
+      "heading": "Collision avoidance system.",
+      "body": "Effective January 1, 2005, any airplane you, as a foreign air carrier, operate under part 129 must be\nequipped and operated according to the following table:\n\nCollision Avoidance Systems\nIf you operate in the Then you must operate that airplane with:\nUnited States any . . .\n(a) Turbine-powered (1) An appropriate class of Mode S transponder that meets Technical Standard\nairplane of more than Order (TSO) C-112, or a later version, and one of the following approved units;(i)\n33,000 pounds maximum TCAS II that meets TSO C-119b (version 7.0), or takeoff weight a later version.\ncertificated takeoff weight\n(ii) TCAS II that meets TSO C-119a (version 6.04A Enhanced) that was installed in\nthat airplane before May 1, 2003. If that TCAS II version 6.04A Enhanced no longer\ncan be repaired to TSO C-119a standards, it must be replaced with a TCAS II that\nmeets TSO C-119b (version 7.0), or a later version.(iii) A collision avoidance\nsystem equivalent to TSO C-119b (version 7.0), or a later version, capable of\ncoordinating with units that meet TSO C-119a (version 6.04A Enhanced), or a later\nversion.\n(b) Turbine-powered (1) TCAS I that meets TSO C-118, or a later version, or(2) A collision avoidance\nairplane with a passenger- system equivalent to excluding any TSO C-118, or a later version, or(3) A collision\nseat configuration, avoidance system and Mode S transponder that meet paragraph (a)(1) of this\nexcluding any pilot seat, of section.\n10-30 seats"
+    },
+    {
+      "ref": "§ 129.19",
+      "heading": "Air traffic rules and procedures.",
+      "body": "(a) Each pilot must be familiar with the applicable rules, the navigational and communications\nfacilities, and the air traffic control and other procedures, of the areas to be traversed by him within\nthe United States.\n\n(b) Each foreign air carrier shall establish procedures to assure that each of its pilots has the\nknowledge required by paragraph (a) of this section and shall check the ability of each of its pilots\nto operate safely according to applicable rules and procedures.\n\n(c) Each foreign air carrier shall conform to the practices, procedures, and other requirements\nprescribed by the Administrator for U.S. air carriers for the areas to be operated in."
+    },
+    {
+      "ref": "§ 129.20",
+      "heading": "Digital flight data recorders.",
+      "body": "No person may operate an aircraft under this part that is registered in the United States unless it is\nequipped with one or more approved flight recorders that use a digital method of recording and\nstoring data and a method of readily retrieving that data from the storage medium. The flight data\nrecorder must record the parameters that would be required to be recorded if the aircraft were\noperated under part 121, 125, or 135 of this chapter, and must be installed by the compliance times\nrequired by those parts, as applicable to the aircraft."
+    },
+    {
+      "ref": "§ 129.21",
+      "heading": "Control of traffic.",
+      "body": "(a) Subject to applicable immigration laws and regulations, each foreign air carrier must furnish\nsufficient personnel necessary to provide two-way voice communications between its aircraft and\nstations at places where the FAA finds that communication is necessary but cannot be maintained in\na language with which station operators are familiar.\n\n(b) Each person furnished by a foreign air carrier under paragraph (a) of this section must be able to\nspeak English and the language necessary to maintain communications with its aircraft and must\nassist station operators in directing traffic."
+    },
+    {
+      "ref": "§ 129.22",
+      "heading": "Communication and navigation equipment for rotorcraft operations under VFR over routes navigated by pilotage.",
+      "body": "(a) No foreign air carrier may operate a rotorcraft under VFR over routes that can be navigated by\npilotage unless the rotorcraft is equipped with the radio communication equipment necessary under\nnormal operating conditions to fulfill the following:\n\n(1) Communicate with at least one appropriate station from any point on the route;\n\n(2) Communicate with appropriate air traffic control facilities from any point within Class B, Class\nC, or Class D airspace, or within a Class E surface area designated for an airport in which flights are\nintended; and\n\n(3) Receive meteorological information from any point en route.\n\n(b) No foreign air carrier may operate a rotorcraft at night under VFR over routes that can be\nnavigated by pilotage unless that rotorcraft is equipped with—\n\n(1) Radio communication equipment necessary under normal operating conditions to fulfill the\nfunctions specified in paragraph (a) of this section; and\n\n(2) Navigation equipment suitable for the route to be flown."
+    },
+    {
+      "ref": "§ 129.23",
+      "heading": "Transport category cargo service airplanes: Increased zero fuel and landing weights.",
+      "body": "§ 129.23 Transport category cargo service airplanes: Increased zero fuel and landing weights."
+    },
+    {
+      "ref": "§ 129.23(a)",
+      "parent_ref": "§ 129.23",
+      "body": "(a) Notwithstanding the applicable structural provisions of the transport category airworthiness\nregulations, but subject to paragraphs (b) through (g) of this section, a foreign air carrier may\noperate (for cargo service only) any of the following transport category airplanes (certificated under\npart 4b of the Civil Air Regulations effective before March 13, 1956) at increased zero fuel and\nlanding weights—\n\n(1) DC-6A, DC-6B, DC-7B, and DC-7C; and\n\n(2) L-1049 B, C, D, E, F, G, and H, and the L-1649A when modified in accordance with\nsupplemental type certificate SA 4-1402."
+    },
+    {
+      "ref": "§ 129.23(b)",
+      "parent_ref": "§ 129.23",
+      "body": "(b) The zero fuel weight (maximum weight of the airplane with no disposable fuel and oil) and the\nstructural landing weight may be increased beyond the maximum approved in full compliance with\napplicable rules only if the Administrator finds that—\n\n(1) The increase is not likely to reduce seriously the structural strength;\n\n(2) The probability of sudden fatigue failure is not noticeably increased;\n\n(3) The flutter, deformation, and vibration characteristics do not fall below those required by\napplicable regulations; and\n\n(4) All other applicable weight limitations will be met."
+    },
+    {
+      "ref": "§ 129.23(c)",
+      "parent_ref": "§ 129.23",
+      "body": "(c) No zero fuel weight may be increased by more than five percent, and the increase in the\nstructural landing weight may not exceed the amount, in pounds, of the increase in zero fuel weight."
+    },
+    {
+      "ref": "§ 129.23(d)",
+      "parent_ref": "§ 129.23",
+      "body": "(d) Each airplane must be inspected in accordance with the approved special inspection procedures,\nfor operations at increased weights, established and issued by the manufacturer of the type of\nairplane."
+    },
+    {
+      "ref": "§ 129.23(e)",
+      "parent_ref": "§ 129.23",
+      "body": "(e) A foreign air carrier may not operate an airplane under this section unless the country of registry\nrequires the airplane to be operated in accordance with the passenger-carrying transport category\nperformance operating limitations in part 121 or the equivalent."
+    },
+    {
+      "ref": "§ 129.23(f)",
+      "parent_ref": "§ 129.23",
+      "body": "(f) The Airplane Flight Manual for each airplane operated under this section must be appropriately\nrevised to include the operating limitations and information needed for operation at the increased\nweights."
+    },
+    {
+      "ref": "§ 129.23(g)",
+      "parent_ref": "§ 129.23",
+      "body": "(g) Each airplane operated at an increased weight under this section must, before it is used in\npassenger service, be inspected under the special inspection procedures for return to passenger\nservice established and issued by the manufacturer and approved by the Administrator."
+    },
+    {
+      "ref": "§ 129.24",
+      "heading": "Cockpit voice recorders.",
+      "body": "No person may operate an aircraft under this part that is registered in the United States unless it is\nequipped with an approved cockpit voice recorder that meets the standards of TSO-C123a, or later\nrevision. The cockpit voice recorder must record the information that would be required to be\nrecorded if the aircraft were operated under part 121, 125, or 135 of this chapter, and must be\ninstalled by the compliance times required by that part, as applicable to the aircraft."
+    },
+    {
+      "ref": "§ 129.25",
+      "heading": "Airplane security.",
+      "body": "Foreign air carriers conducting operations under this part must comply with the applicable security\nrequirements in 49 CFR chapter XII."
+    },
+    {
+      "ref": "§ 129.28",
+      "heading": "Flightdeck security.",
+      "body": "§ 129.28 Flightdeck security."
+    },
+    {
+      "ref": "§ 129.28(a)",
+      "parent_ref": "§ 129.28",
+      "body": "(a) After August 20, 2002, except for a newly manufactured airplane on a non-revenue delivery\nflight, no foreign air carrier covered by § 129.1(a), may operate:\n\n(1) A passenger carrying transport category airplane within the United States, except for overflights,\nunless the airplane is equipped with a door between the passenger and pilot compartment that\nincorporates features to restrict the unwanted entry of persons into the flightdeck that are operable\nfrom the flightdeck only; or\n\n(2) A transport category all-cargo airplane within the United States, except for overflights, that has a\ndoor installed between the pilot compartment and any other occupied compartment on or after June\n21, 2002, unless the door incorporates features to restrict the unwanted entry of persons into the\nflightdeck that are operable from the flightdeck only."
+    },
+    {
+      "ref": "§ 129.28(b)",
+      "parent_ref": "§ 129.28",
+      "body": "(b) To the extent necessary to meet the requirements of paragraph (a) of this section, the\nrequirements of § 129.13(a) to maintain airworthiness certification are waived until April 9, 2003.\nAfter that date, the requirements of § 129.13(a) apply in full."
+    },
+    {
+      "ref": "§ 129.28(c)",
+      "parent_ref": "§ 129.28",
+      "body": "(c) After April 9, 2003, except for a newly manufactured airplane on a non-revenue delivery flight,\nno foreign air carrier covered by § 129.1(a) may operate a passenger carrying transport category\nairplane, or a transport category all-cargo airplane that has a door installed between the pilot\ncompartment and any other occupied compartment on or after June 21, 2002, within the United\nStates, except for overflights, unless the airplane's flightdeck door installation meets the\nrequirements of paragraphs (c)(1) and(2) of this section or an alternative standard found acceptable\nto the Administrator.\n\n(1) Except for a newly manufactured airplane on a non-revenue delivery flight, no foreign air carrier\ncovered by § 129.1(a) may operate:\n\n(i) After April 9, 2003, a passenger carrying transport category airplane within the United States,\nexcept on overflights, unless the airplane's flightdeck door installation meets the requirements of\nparagraphs (c)(2) and (c)(3) of this section or an alternative standard found acceptable to the\nAdministrator.\n\n(ii) After October 1, 2003, a transport category all-cargo airplane that had a door installed between\nthe pilot compartment and any other occupied compartment on or after June 21, 2002, within the\nUnited States, except on overflights, unless the airplane's flightdeck door installation meets the\nrequirements of paragraphs (c)(2) and (c)(3) of this section or an alternative standard found\nacceptable to the Administrator; or the operator must implement a security program approved by the\nTransportation Security Administration (TSA) for the operation of all airplanes in that operator's\nfleet.\n\n(2) The door must resist forcible intrusion by unauthorized persons and be capable of withstanding\nimpacts of 300 joules (221.3 foot-pounds) at the critical locations on the door, as well as a 1,113-\nnewton (250 pounds) constant tensile load on the knob or handle, and\n\n(3) The door must resist penetration by small arms fire and fragmentation devices to a level\nequivalent to Level IIIa of the National Institute of Justice Standard (NIJ) 0101.04."
+    },
+    {
+      "ref": "§ 129.28(d)",
+      "parent_ref": "§ 129.28",
+      "body": "(d) After August 20, 2002, no foreign air carrier covered by § 129.1 may operate a passenger\ncarrying transport category airplane, or a transport category all-cargo airplane that has a door\ninstalled between the pilot compartment and any other occupied compartment on or after June 21,\n2002, within the United States, except for overflights, unless the carrier has procedures in place that\nare acceptable to the civil aviation authority responsible for oversight of the foreign air carriers\noperating under this part to prevent access to the flightdeck except as authorized as follows:\n\n(1) No person other than a person who is assigned to perform duty on the flight deck may have a key\nto the flight deck door that will provide access to the flightdeck.\n\n(2) Except when it is necessary to permit access and egress by persons authorized in accordance\nwith paragraph (d)(3) of this section, a pilot in command of an airplane that has a lockable flight\ndeck door in accordance with § 129.28(a) and that is carrying passengers shall ensure that the door\nseparating the flight crew compartment from the passenger compartment is closed and locked at all\ntimes when the airplane is being operated.\n\n(3) No person may admit any person to the flight deck of an airplane unless the person being\nadmitted is—\n\n(i) A crewmember,\n\n(ii) An inspector of the civil aviation authority responsible for oversight of the part 129 operator, or\n\n(iii) Any other person authorized by the civil aviation authority responsible for oversight of the part\n129 operator."
+    },
+    {
+      "ref": "§ 129.28(e)",
+      "parent_ref": "§ 129.28",
+      "body": "(e) The requirements of paragraph (a) through (d) except (d)(3), do not apply to transport category\npassenger carrying airplanes originally type certificated with a maximum passenger seating\nconfiguration of 19 seats or less, or to all-cargo airplanes with a payload capacity of 7,500 pounds or\nless."
+    },
+    {
+      "ref": "§ 129.29",
+      "heading": "Smoking prohibitions.",
+      "body": "(a) No person may smoke and no operator may permit smoking in any aircraft lavatory.\n\n(b) Unless otherwise authorized by the Secretary of Transportation, no person may smoke and no\noperator may permit smoking anywhere on the aircraft (including the passenger cabin and the flight\ndeck) during scheduled passenger foreign air transportation or during any scheduled passenger\ninterstate or intrastate air transportation."
+    },
+    {
+      "ref": "§ 129.101",
+      "heading": "Purpose and definition.",
+      "body": "(a) This subpart requires a foreign person or foreign air carrier operating a U.S. registered airplane\nin common carriage to support the continued airworthiness of each airplane. These requirements\nmay include, but are not limited to, revising the maintenance program, incorporating design\nchanges, and incorporating revisions to Instructions for Continued Airworthiness.\n\n(b) [Reserved]"
+    },
+    {
+      "ref": "§ 129.105",
+      "heading": "Aging airplane inspections and records reviews for U.S.-registered multiengine aircraft.",
+      "body": "§ 129.105 Aging airplane inspections and records reviews for U.S.-registered multiengine aircraft."
+    },
+    {
+      "ref": "§ 129.105(a)",
+      "parent_ref": "§ 129.105",
+      "body": "(a) Operation after inspection and records review. After the dates specified in this paragraph, a\nforeign air carrier or foreign person may not operate a U.S.-registered multiengine airplane under\nthis part unless the Administrator has notified the foreign air carrier or foreign person that the\nAdministrator has completed the aging airplane inspection and records review required by this\nsection. During the inspection and records review, the foreign air carrier or foreign person must\ndemonstrate to the Administrator that the maintenance of age sensitive parts and components of the\nairplane has been adequate and timely enough to ensure the highest degree of safety.\n\n(1) Airplanes exceeding 24 years in service on December 8, 2003; initial and repetitive inspections\nand records reviews. For an airplane that has exceeded 24 years in service on December 8, 2003, no\nlater than December 5, 2007, and thereafter at intervals not to exceed 7 years.\n\n(2) Airplanes exceeding 14 years in service but not 24 years in service on December 8, 2003; initial\nand repetitive inspections and records reviews. For an airplane that has exceeded 14 years in service,\nbut not 24 years in service, on December 8, 2003, no later than December 4, 2008, and thereafter at\nintervals not to exceed 7 years.\n\n(3) Airplanes not exceeding 14 years in service on December 8, 2003; initial and repetitive\ninspections and records reviews. For an airplane that has not exceeded 14 years in service on\nDecember 8, 2003, no later than 5 years after the start of the airplane's 15th year in service and\nthereafter at intervals not to exceed 7 years."
+    },
+    {
+      "ref": "§ 129.105(b)",
+      "parent_ref": "§ 129.105",
+      "body": "(b) Unforeseen schedule conflict. In the event of an unforeseen scheduling conflict for a specific\nairplane, the Administrator may approve an extension of up to 90 days beyond an interval specified\nin paragraph (b) of this section."
+    },
+    {
+      "ref": "§ 129.105(c)",
+      "parent_ref": "§ 129.105",
+      "body": "(c) Airplane and records availability. The foreign air carrier or foreign person must make available\nto the Administrator each U.S.-registered multiengine airplane for which an inspection and records\nreview is required under this section, in a condition for inspection specified by the Administrator,\ntogether with the records containing the following information:\n\n(1) Total years in service of the airplane;\n\n(2) Total time in service of the airframe;\n\n(3) Total flight cycles of the airframe;\n\n(4) Date of the last inspection and records review required by this section;\n\n(5) Current status of life-limited parts of the airframe;\n\n(6) Time since the last overhaul of all structural components required to be overhauled on a specific\ntime basis;\n\n(7) Current inspection status of the airplane, including the time since the last inspection required by\nthe inspection program under which the airplane is maintained;\n\n(8) Current status of applicable airworthiness directives, including the date and methods of\ncompliance, and if the airworthiness directive involves recurring action, the time and date when the\nnext action is required;\n\n(9) A list of major structural alterations; and\n\n(10) A report of major structural repairs and the current inspection status for those repairs."
+    },
+    {
+      "ref": "§ 129.105(d)",
+      "parent_ref": "§ 129.105",
+      "body": "(d) Notification to Administrator. Each foreign air carrier or foreign person must notify the\nAdministrator at least 60 days before the date on which the airplane and airplane records will be\nmade available for the inspection and records review."
+    },
+    {
+      "ref": "§ 129.107",
+      "heading": "Repairs assessment for pressurized fuselages.",
+      "body": "(a) No foreign air carrier or foreign persons operating a U.S. registered airplane may operate an\nAirbus Model A300 (excluding −600 series), British Aerospace Model BAC 1-11, Boeing Model\n707, 720, 727, 737, or 747, McDonnell Douglas Model DC-8, DC-9/MD-80 or DC-10, Fokker\nModel F28, or Lockheed Model L-1011 beyond the applicable flight cycle implementation time\nspecified below, or May 25, 2001, whichever occurs later, unless operations specifications have been\nissued to reference repair assessment guidelines applicable to the fuselage pressure boundary\n(fuselage skin, door skin, and bulkhead webs), and those guidelines are incorporated in its\nmaintenance program. The repair assessment guidelines must be approved by the responsible\nAircraft Certification Service office for the type certificate for the affected airplane.\n\n(1) For the Airbus Model A300 (excluding the -600 series), the flight cycle implementation time is:\n\n(i) Model B2: 36,000 flights.\n\n(ii) Model B4-100 (including Model B4-2C): 30,000 flights above the window line, and 36,000\nflights below the window line.\n\n(iii) Model B4-200: 25,500 flights above the window line, and 34,000 flights below the window line.\n\n(2) For all models of the British Aerospace BAC 1-11, the flight cycle implementation time is\n60,000 flights.\n\n(3) For all models of the Boeing 707, the flight cycle implementation time is 15,000 flights.\n\n(4) For all models of the Boeing 720, the flight cycle implementation time is 23,000 flights.\n\n(5) For all models of the Boeing 727, the flight cycle implementation time is 45,000 flights.\n\n(6) For all models of the Boeing 737, the flight cycle implementation time is 60,00 flights.\n\n(7) For all models of the Boeing 747, the flight cycle implementation time is 15,000 flights.\n\n(8) For all models of the McDonnell Douglas DC-8, the flight cycle implementation time is 30,000\nflights.\n\n(9) For all models of the McDonnell Douglas DC-9/MD-80, the flight cycle implementation time is\n60,000 flights.\n\n(10) For all models of the McDonnell Douglas DC-10, the flight cycle implementation time is\n30,000 flights.\n\n(11) For all models of the Lockheed L-1011, the flight cycle implementation time is 27,000 flights.\n\n(12) For the Fokker F-28 Mark 1000, 2000, 3000, and 4000, the flight cycle implementation time is\n60,000 flights.\n\n(b) [Reserved]"
+    },
+    {
+      "ref": "§ 129.109",
+      "heading": "Supplemental inspections for U.S.-registered aircraft.",
+      "body": "§ 129.109 Supplemental inspections for U.S.-registered aircraft."
+    },
+    {
+      "ref": "§ 129.109(a)",
+      "parent_ref": "§ 129.109",
+      "body": "(a) Applicability. This section applies to U.S.-registered, transport category, turbine powered\nairplanes with a type certificate issued after January 1, 1958 that as a result of original type\ncertification or later increase in capacity have—\n\n(1) A maximum type certificated passenger seating capacity of 30 or more; or\n\n(2) A maximum payload capacity of 7,500 pounds or more."
+    },
+    {
+      "ref": "§ 129.109(b)",
+      "parent_ref": "§ 129.109",
+      "body": "(b) General requirements. After December 20, 2010, a certificate holder may not operate an airplane\nunder this part unless the following requirements have been met:\n\n(1) Baseline Structure. The certificate holder's maintenance program for the airplane includes FAA-\napproved damage-tolerance-based inspections and procedures for airplane structure susceptible to\nfatigue cracking that could contribute to a catastrophic failure. For the purpose of this section, this\nstructure is termed “fatigue critical structure.”\n\n(2) Adverse effects of repairs, alterations, and modifications. The maintenance program for the\nairplane includes a means for addressing the adverse effects repairs, alterations, and modifications\nmay have on fatigue critical structure and on inspections required by paragraph (b)(1) of this\nsection. The means for addressing these adverse effects must be approved by the responsible\nAircraft Certification Service office.\n\n(3) Changes to maintenance program. The changes made to the maintenance program required by\nparagraph (b)(1) and (b)(2) of this section, and any later revisions to these changes, must be\nsubmitted to the Principal Maintenance Inspector for review and approval."
+    },
+    {
+      "ref": "§ 129.111",
+      "heading": "Electrical wiring interconnection systems (EWIS) maintenance program.",
+      "body": "§ 129.111 Electrical wiring interconnection systems (EWIS) maintenance program."
+    },
+    {
+      "ref": "§ 129.111(a)",
+      "parent_ref": "§ 129.111",
+      "body": "(a) Except as provided in paragraph (f) of this section, this section applies to transport category,\nturbine-powered airplanes with a type certificate issued after January 1, 1958, that, as a result of\noriginal type certification or later increase in capacity, have—\n\n(1) A maximum type-certificated passenger capacity of 30 or more, or\n\n(2) A maximum payload capacity of 7500 pounds or more."
+    },
+    {
+      "ref": "§ 129.111(b)",
+      "parent_ref": "§ 129.111",
+      "body": "(b) After March 10, 2011, no foreign person or foreign air carrier may operate a U.S.-registered\nairplane identified in paragraph (a) of this section unless the maintenance program for that airplane\nincludes inspections and procedures for EWIS."
+    },
+    {
+      "ref": "§ 129.111(c)",
+      "parent_ref": "§ 129.111",
+      "body": "(c) The proposed EWIS maintenance program changes must be based on EWIS Instructions for\nContinued Airworthiness (ICA) that have been developed in accordance with the provisions of\nAppendix H of part 25 of this chapter applicable to each affected airplane (including those ICA\ndeveloped for supplemental type certificates installed on each airplane) and that have been approved\nby the responsible Aircraft Certification Service office.\n\n(1) For airplanes subject to § 26.11 of this chapter, the EWIS ICA must comply with paragraphs\nH25.5(a)(1) and (b).\n\n(2) For airplanes subject to § 25.1729 of this chapter, the EWIS ICA must comply with paragraph\nH25.4 and all of paragraph H25.5."
+    },
+    {
+      "ref": "§ 129.111(d)",
+      "parent_ref": "§ 129.111",
+      "body": "(d) After March 10, 2011, before returning a U.S.-registered airplane to service after any alterations\nfor which EWIS ICA are developed, the foreign person or foreign air carrier must include in the\nmaintenance program for that airplane inspections and procedures for EWIS based on those ICA."
+    },
+    {
+      "ref": "§ 129.111(e)",
+      "parent_ref": "§ 129.111",
+      "body": "(e) The EWIS maintenance program changes identified in paragraphs (c) and (d) of this section and\nany later EWIS revisions must be submitted to the Principal Inspector or Flight Standards office\nresponsible for review and approval."
+    },
+    {
+      "ref": "§ 129.111(f)",
+      "parent_ref": "§ 129.111",
+      "body": "(f) This section does not apply to the following airplane models:\n\n(1) Lockheed L-188\n\n(2) Bombardier CL-44\n\n(3) Mitsubishi YS-11\n\n(4) British Aerospace BAC 1-11\n\n(5) Concorde\n\n(6) deHavilland D.H. 106 Comet 4C\n\n(7) VFW-Vereinigte Flugtechnische Werk VFW-614\n\n(8) Illyushin Aviation IL 96T\n\n(9) Bristol Aircraft Britannia 305\n\n(10) Handley Page Herald Type 300\n\n(11) Avions Marcel Dassault—Breguet Aviation Mercure 100C\n\n(12) Airbus Caravelle\n\n(13) Lockheed L-300"
+    },
+    {
+      "ref": "§ 129.113",
+      "heading": "Fuel tank system maintenance program.",
+      "body": "§ 129.113 Fuel tank system maintenance program."
+    },
+    {
+      "ref": "§ 129.113(a)",
+      "parent_ref": "§ 129.113",
+      "body": "(a) Except as provided in paragraph (g) of this section, this section applies to transport category,\nturbine-powered airplanes with a type certificate issued after January 1, 1958, that, as a result of\noriginal type certification or later increase in capacity, have—\n\n(1) A maximum type-certificated passenger capacity of 30 or more, or\n\n(2) A maximum payload capacity of 7500 pounds or more."
+    },
+    {
+      "ref": "§ 129.113(b)",
+      "parent_ref": "§ 129.113",
+      "body": "(b) For each U.S.-registered airplane on which an auxiliary fuel tank is installed under a field\napproval, before June 16, 2008, the foreign person or foreign air carrier operating the airplane must\nsubmit to the responsible Aircraft Certification Service office proposed maintenance instructions for\nthe tank that meet the requirements of Special Federal Aviation Regulation No. 88 (SFAR 88) of this\nchapter."
+    },
+    {
+      "ref": "§ 129.113(c)",
+      "parent_ref": "§ 129.113",
+      "body": "(c) After December 16, 2008, no foreign person or foreign air carrier may operate a U.S.-registered\nairplane identified in paragraph (a) of this section unless the maintenance program for that airplane\nhas been revised to include applicable inspections, procedures, and limitations for fuel tank systems."
+    },
+    {
+      "ref": "§ 129.113(d)",
+      "parent_ref": "§ 129.113",
+      "body": "(d) The proposed fuel tank system maintenance program revisions must be based on fuel tank\nsystem Instructions for Continued Airworthiness (ICA) that have been developed in accordance with\nthe applicable provisions of SFAR 88 of this chapter or § 25.1529 and part 25, Appendix H, of this\nchapter, in effect on June 6, 2001 (including those developed for auxiliary fuel tanks, if any,\ninstalled under supplemental type certificates or other design approval) and that have been approved\nby the responsible Aircraft Certification Service office."
+    },
+    {
+      "ref": "§ 129.113(e)",
+      "parent_ref": "§ 129.113",
+      "body": "(e) After December 16, 2008, before returning a U.S.-registered airplane to service after any\nalteration for which fuel tank ICA are developed under SFAR 88, or under § 25.1529 in effect on\nJune 6, 2001, the foreign person or foreign air carrier must include in the maintenance program for\nthe airplane inspections and procedures for the fuel tank system based on those ICA."
+    },
+    {
+      "ref": "§ 129.113(f)",
+      "parent_ref": "§ 129.113",
+      "body": "(f) The fuel tank system maintenance program changes identified in paragraphs (d) and (e) of this\nsection and any later fuel tank system revisions must be submitted to the Principal Inspector or\nFlight Standards office responsible for review and approval."
+    },
+    {
+      "ref": "§ 129.113(g)",
+      "parent_ref": "§ 129.113",
+      "body": "(g) This section does not apply to the following airplane models:\n\n(1) Bombardier CL-44\n\n(2) Concorde\n\n(3) deHavilland D.H. 106 Comet 4C\n\n(4) VFW-Vereinigte Flugtechnische Werk VFW-614\n\n(5) Illyushin Aviation IL 96T\n\n(6) Bristol Aircraft Britannia 305\n\n(7) Handley Page Herald Type 300\n\n(8) Avions Marcel Dassault—Breguet Aviation Mercure 100C\n\n(9) Airbus Caravelle\n\n(10) Lockheed L-300"
+    },
+    {
+      "ref": "§ 129.115",
+      "heading": "Limit of validity.",
+      "body": "§ 129.115 Limit of validity."
+    },
+    {
+      "ref": "§ 129.115(a)",
+      "parent_ref": "§ 129.115",
+      "body": "(a) Applicability. This section applies to foreign air carriers or foreign persons operating any U.S.-\nregistered transport category, turbine-powered airplane with a maximum takeoff gross weight\ngreater than 75,000 pounds and a type certificate issued after January 1, 1958, regardless of whether\nthe maximum takeoff gross weight is a result of an original type certificate or a later design change.\nThis section also applies to foreign air carriers or foreign persons operating any other U.S.-\nregistered transport category, turbine-powered airplane with a type certificate issued after January 1,\n1958, regardless of the maximum takeoff gross weight, for which a limit of validity of the\nengineering data that supports the structural maintenance program (hereafter referred to as LOV) is\nrequired in accordance with § 25.571 or § 26.21 of this chapter after January 14, 2011."
+    },
+    {
+      "ref": "§ 129.115(b)",
+      "parent_ref": "§ 129.115",
+      "body": "(b) Limit of validity. No foreign air carrier or foreign person may operate a U.S.-registered airplane\nidentified in paragraph (a) of this section after the applicable date identified in Table 1 of this\nsection, unless an Airworthiness Limitations section (ALS) approved under Appendix H to part 25\nor § 26.21 of this chapter is incorporated into its maintenance program. The ALS must—\n\n(1) Include an LOV approved under § 25.571 or § 26.21 of this chapter, as applicable, except as\nprovided in paragraph (f) of this section; and\n\n(2) Be clearly distinguishable within its maintenance program."
+    },
+    {
+      "ref": "§ 129.115(c)",
+      "parent_ref": "§ 129.115",
+      "body": "(c) Operation of airplanes excluded from § 26.21. No certificate holder may operate an airplane\nidentified in § 26.21(g) of this chapter after July 14, 2013, unless an ALS approved under Appendix\nH to part 25 or § 26.21 of this chapter is incorporated into its maintenance program. The ALS must\n—\n\n(1) Include an LOV approved under § 25.571 or § 26.21 of this chapter, as applicable, except as\nprovided in paragraph (f) of this section; and\n\n(2) Be clearly distinguishable within its maintenance program"
+    },
+    {
+      "ref": "§ 129.115(d)",
+      "parent_ref": "§ 129.115",
+      "body": "(d) Extended limit of validity. No foreign air carrier or foreign person may operate an airplane\nbeyond the LOV or extended LOV specified in paragraph (b)(1), (c), (d), or (f) of this section, as\napplicable, unless the following conditions are met:\n\n(1) An ALS must be incorporated into its maintenance program that—\n\n(i) Includes an extended LOV and any widespread fatigue damage airworthiness limitation items\n(ALIs) approved under § 26.23 of this chapter; and\n\n(ii) Is approved under § 26.23 of this chapter;\n\n(2) The extended LOV and the airworthiness limitation items pertaining to widespread fatigue\ndamage must be clearly distinguishable within its maintenance program."
+    },
+    {
+      "ref": "§ 129.115(e)",
+      "parent_ref": "§ 129.115",
+      "body": "(e) Principal Maintenance Inspector approval. Foreign air carriers or foreign persons must submit\nthe maintenance program revisions required by paragraphs (b), (c), and (d) of this section to the\nPrincipal Maintenance Inspector or Flight Standards office for review and approval."
+    },
+    {
+      "ref": "§ 129.115(f)",
+      "parent_ref": "§ 129.115",
+      "body": "(f) Exception. For any airplane for which an LOV has not been approved as of the applicable\ncompliance date specified in paragraph (c) or Table 1 of this section, instead of including an\napproved LOV in the ALS, an operator must include the applicable default LOV specified in Table 1\nor Table 2 of this section, as applicable, in the ALS.\n\nTable 1—Airplanes Subject to § 26.21\nAirplane model Compliance Date—months Default\nafter January 14, 2011 LOV[flight cycles\n(FC)or flight hours\n(FH)]\nAirbus—Existing 1 Models Only:\nA300 B2-1A, B2-1C, B2K-3C, B2-203 30 48,000 FC\nA300 B4-2C, B4-103 30 40,000 FC\nA300 B4-203 30 34,000 FC\nA300-600 Series 60 30,000 FC/67,500\nFH\nA310-200 Series 60 40,000 FC/60,000\nFH\nA310-300 Series 60 35,000 FC/60,000\nFH\nA318 Series 60 48,000 FC/60,000\nFH\nA319 Series 60 48,000 FC/60,000\nFH\nA320-100 Series 60 48,000 FC/48,000\nFH\nA320-200 Series 60 48,000 FC/60,000\nFH\nA321 Series 60 48,000 FC/60,000\nFH\nA330-200, -300 Series (except WV050 family) (non 60 40,000 FC/60,000\nenhanced) FH\nA330-200, -300 Series WV050 family (enhanced) 60 33,000 FC/100,000\nFH\nA330-200 Freighter Series 60 See NOTE.\nA340-200, -300 Series (except WV 027 and WV050 60 20,000 FC/80,000\nfamily) (non enhanced) FH\nA340-200, -300 Series WV 027 (non enhanced) 60 30,000 FC/60,000\nFH\nA340-300 Series WV050 family (enhanced) 60 20,000 FC/100,000\nFH\nA340-500, -600 Series 60 16,600 FC/100,000\nFH\nA380-800 Series 72 See NOTE.\nBoeing—Existing 1 Models Only:\n717 60 60,000 FC/60,000\nFH\n727 (all series) 30 60,000 FC\n737 (Classics): 737-100, -200, -200C, -300, -400, -500 30 75,000 FC\n737 (NG): 737-600, -700, -700C, -800, -900, -900ER 60 75,000 FC\n747 (Classics): 747-100, -100B, -100B SUD, -200B, 30 20,000 FC\n-200C, -200F, -300, 747SP, 747SR\n747-400: 747-400, -400D, -400F 60 20,000 FC\n757 60 50,000 FC\n767 60 50,000 FC\n777-200, -300 60 40,000 FC\n777-200LR, 777-300ER 72 40,000 FC\n777F 72 11,000 FC\nBombardier—Existing 1 Models Only:\nCL-600: 2D15 (Regional Jet Series 705), 2D24 (Regional 72 60,000 FC\nJet Series 900)\nEmbraer—Existing 1 Models Only:\nERJ 170 72 See NOTE.\nERJ 190 72 See NOTE.\nFokker—Existing 1 Models Only:\nF.28 Mark 0070, Mark 0100 30 90,000 FC\nLockheed—Existing 1 Models Only:\nL-1011 30 36,000 FC\n188 30 26,600 FC\n382 (all series) 30 20,000 FC/50,000\nFH\nMcDonnell Douglas—Existing 1 Models Only:\nDC-8, -8F 30 50,000 FC/50,000\nFH\nDC-9 (except for MD-80 models) 30 100,000\nFC/100,000 FH\nMD-80 (DC-9-81, -82, -83, -87, MD-88) 30 50,000 FC/50,000\nFH\nMD-90 60 60,000 FC/90,000\nFH\nDC-10-10, -15 30 42,000 FC/60,000\nFH\nDC-10-30, -40, -10F, -30F, -40F 30 30,000 FC/60,000\nFH\nMD-10-10F 60 42,000 FC/60,000\nFH\nMD-10-30F 60 30,000 FC/60,000\nFH\nMD-11, MD-11F 60 20,000 FC/60,000\nFH\nMaximum Takeoff Gross Weight Changes:\nAll airplanes whose maximum takeoff gross weight has 30, or within 12 months after Not applicable.\nbeen decreased to 75,000 pounds or below after January the LOV is approved, or before\n14, 2011, or increased to greater than 75,000 pounds at operating the airplane,\nany time by an amended type certificate or supplemental whichever occurs latest\ntype certificate\nAll Other Airplane Models (TCs and amended TCs) not 72, or within 12 months after Not applicable.\nListed in Table 2 the LOV is approved, or before\noperating the airplane,\nwhichever occurs latest\n1 Type certificated as of January 14, 2011.\nNote: Airplane operation limitation is stated in the\nAirworthiness Limitation section.\n\nNote: Airplane operation limitation is stated in the Airworthiness Limitation section.\n\nTable 2—Airplanes Excluded From § 26.21\nAirplane model Default LOV [flight cycles (FC) or flight hours (FH)]\nAirbus:\nCaravelle 15,000 FC/24,000 FH\nAvions Marcel Dassault:\nBreguet Aviation Mercure 100C 20,000 FC/16,000 FH\nBoeing:\nBoeing 707 (-100 Series and -200 Series) 20,000 FC\nBoeing 707 (-300 Series and -400 Series) 20,000 FC\nBoeing 720 30,000 FC\nBombardier:\nCL-44D4 and CL-44J 20,000 FC\nBD-700 15,000 FC\nBristol Aeroplane Company:\nBritannia 305 10,000 FC\nBritish Aerospace Airbus, Ltd.:\nBAC 1-11 (all models) 85,000 FC\nBritish Aerospace (Commercial Aircraft) Ltd.:\nArmstrong Whitworth Argosy A.W. 650 Series 101 20,000 FC\nBAE Systems (Operations) Ltd.:\nBAe 146-100A (all models) 50,000 FC\nBAe 146-200-07 50,000 FC\nBAe 146-200-07 Dev 50,000 FC\nBAe 146-200-11 50,000 FC\nBAe 146-200-07A 47,000 FC\nBAe 146-200-11 Dev 43,000 FC\nBAe 146-300 (all models) 40,000 FC\nAvro 146-RJ70A (all models) 40,000 FC\nAvro 146-RJ85A and 146-RJ100A (all models) 50,000 FC\nD & R Nevada, LLC:\nConvair Model 22 1,000 FC/1,000 FH\nConvair Model 23M 1,000 FC/1,000 FH\ndeHavilland Aircraft Company, Ltd.:\nD.H. 106 Comet 4C 8,000 FH\nGulfstream:\nGV 40,000 FH\nGV-SP 40,000 FH\nIlyushin Aviation Complex:\nIL-96T 10,000 FC/30,000 FH\nLockheed:\n300-50A01 (USAF C 141A) 20,000 FC"
+    },
+    {
+      "ref": "§ 129.117",
+      "heading": "Flammability reduction means.",
+      "body": "§ 129.117 Flammability reduction means."
+    },
+    {
+      "ref": "§ 129.117(a)",
+      "parent_ref": "§ 129.117",
+      "body": "(a) Applicability. Except as provided in paragraph (o) of this section, this section applies to U.S.-\nregistered transport category, turbine-powered airplanes with a type certificate issued after January\n1, 1958, that as a result of original type certification or later increase in capacity have:\n\n(1) A maximum type-certificated passenger capacity of 30 or more, or\n\n(2) A maximum payload capacity of 7,500 pounds or more."
+    },
+    {
+      "ref": "§ 129.117(b)",
+      "parent_ref": "§ 129.117",
+      "body": "(b) New Production Airplanes. Except in accordance with § 129.14, no foreign air carrier or foreign\nperson may operate an airplane identified in Table 1 of this section (including all-cargo airplanes)\nfor which application is made for original certificate of airworthiness or export airworthiness\napproval after December 27, 2010 unless an Ignition Mitigation Means (IMM) or Flammability\nReduction Means (FRM) meeting the requirements of § 26.33 of this chapter is operational.\n\nTable 1\nModel—Boeing Model—Airbus\n747 Series A318, A319, A320, A321 Series\n737 Series A330, A340 Series\n777 Series\n767 Series"
+    },
+    {
+      "ref": "§ 129.117(c)",
+      "parent_ref": "§ 129.117",
+      "body": "(c) Auxiliary Fuel Tanks. After the applicable date stated in paragraph (e) of this section, no foreign\nair carrier or foreign person may operate any airplane subject § 26.33 of this chapter that has an\nAuxiliary Fuel Tank installed pursuant to a field approval, unless the following requirements are\nmet:\n\n(1) The foreign air carrier or foreign person complies with 14 CFR 26.35 by the applicable date\nstated in that section.\n\n(2) The foreign air carrier or foreign person installs Flammability Impact Mitigation Means\n(FIMM), if applicable, that are approved by the responsible Aircraft Certification Service office.\n\n(3) Except in accordance with § 129.14, the FIMM, if applicable, are operational."
+    },
+    {
+      "ref": "§ 129.117(d)",
+      "parent_ref": "§ 129.117",
+      "body": "(d) Retrofit. After the dates specified in paragraph (e) of this section, no foreign air carrier or foreign\nperson may operate an airplane to which this section applies unless the requirements of paragraphs\n(d)(1) and (d)(2) of this section are met.\n\n(1) IMM, FRM or FIMM, if required by §§ 26.33, 26.35, or 26.37 of this chapter, that are approved\nby the responsible Aircraft Certification Service office, are installed within the compliance times\nspecified in paragraph (e) of this section.\n\n(2) Except in accordance with § 129.14, the IMM, FRM or FIMM, as applicable, are operational."
+    },
+    {
+      "ref": "§ 129.117(e)",
+      "parent_ref": "§ 129.117",
+      "body": "(e) Compliance Times. Except as provided in paragraphs (k) and (l) of this section, the installations\nrequired by paragraph (d) of this section must be accomplished no later than the applicable dates\nspecified in paragraph (e)(1) or (e)(2) of this section.\n\n(1) Fifty percent of each foreign air carrier or foreign person's fleet identified in paragraph (d)(1) of\nthis section must be modified no later than December 26, 2014.\n\n(2) One hundred percent of each foreign air carrier or foreign person's fleet of airplanes subject to\nparagraph (d)(1) or this section must be modified no later than December 26, 2017.\n\n(3) For those foreign air carriers or foreign persons that have only one airplane for a model\nidentified in Table 1, the airplane must be modified no later than December 26, 2017."
+    },
+    {
+      "ref": "§ 129.117(f)",
+      "parent_ref": "§ 129.117",
+      "body": "(f) Compliance after Installation. Except in accordance with § 129.14, no person may—\n\n(1) Operate an airplane on which IMM or FRM has been installed before the dates specified in\nparagraph (e) of this section unless the IMM or FRM is operational.\n\n(2) Deactivate or remove an IMM or FRM once installed unless it is replaced by a means that\ncomplies with paragraph (d) of this section."
+    },
+    {
+      "ref": "§ 129.117(g)",
+      "parent_ref": "§ 129.117",
+      "body": "(g) Maintenance Program Revisions. No foreign air carrier or foreign person may operate an\nairplane for which airworthiness limitations have been approved by the responsible Aircraft\nCertification Service office in accordance with §§ 26.33, 26.35, or 26.37 of this chapter after the\nairplane is modified in accordance with paragraph (d) of this section unless the maintenance\nprogram for that airplane is revised to include those applicable airworthiness limitations."
+    },
+    {
+      "ref": "§ 129.117(h)",
+      "parent_ref": "§ 129.117",
+      "body": "(h) After the maintenance program is revised as required by paragraph (g) of this section, before\nreturning an airplane to service after any alteration for which airworthiness limitations are required\nby §§ 25.981, 26.33, 26.35, or 26.37 of this chapter, the foreign person or foreign air carrier must\nrevise the maintenance program for the airplane to include those airworthiness limitations."
+    },
+    {
+      "ref": "§ 129.117(i)",
+      "parent_ref": "§ 129.117",
+      "body": "(i) The maintenance program changes identified in paragraphs (g) and (h) of this section must be\nsubmitted to the operator's responsible Flight Standards office or Principal Inspector for review and\napproval prior to incorporation."
+    },
+    {
+      "ref": "§ 129.117(j)",
+      "parent_ref": "§ 129.117",
+      "body": "(j) The requirements of paragraph (d) of this section do not apply to airplanes operated in all-cargo\nservice, but those airplanes are subject to paragraph (f) of this section."
+    },
+    {
+      "ref": "§ 129.117(k)",
+      "parent_ref": "§ 129.117",
+      "body": "(k) The compliance dates specified in paragraph (e) of this section may be extended by one year,\nprovided that—\n\n(1) No later than March 26, 2009, the foreign air carrier or foreign person notifies its responsible\nFlight Standards office or Principal Inspector that it intends to comply with this paragraph;\n\n(2) No later than June 24, 2009, the foreign air carrier or foreign person applies for an amendment to\nits operations specifications in accordance with § 129.11 to include a requirement for the airplane\nmodels specified in Table 2 of this section to use ground air conditioning systems for actual gate\ntimes of more than 30 minutes, when available at the gate and operational, whenever the ambient\ntemperature exceeds 60 degrees Fahrenheit; and\n\n(3) Thereafter, the certificate holder uses ground air conditioning systems as described in paragraph\n(k)(2) of this section on each airplane subject to the extension.\nTable 2\nModel—Boeing Model—Airbus\n747 Series A318, A319, A320, A321 Series\n737 Series A300, A310 Series\n777 Series A330, A340 Series\n767 Series\n757 Series"
+    },
+    {
+      "ref": "§ 129.117(l)",
+      "parent_ref": "§ 129.117",
+      "body": "(l) For any foreign air carrier or foreign person for which the operating certificate is issued after\nDecember 26, 2008, the compliance date specified in paragraph (e) of this section may be extended\nby one year, provided that the foreign air carrier or foreign person meets the requirements of\nparagraph (k)(2) of this section when its initial operations specifications are issued and, thereafter,\nuses ground air conditioning systems as described in paragraph (k)(2) of this section on each\nairplane subject to the extension."
+    },
+    {
+      "ref": "§ 129.117(m)",
+      "parent_ref": "§ 129.117",
+      "body": "(m) After the date by which any person is required by this section to modify 100 percent of the\naffected fleet, no person may operate in passenger service any airplane model specified in Table 2 of\nthis section unless the airplane has been modified to comply with § 26.33(c) of this chapter.\nTable 3\nModel—Boeing Model—Airbus\n747 Series A318, A319, A320, A321 Series\n737 Series A300, A310 Series\n777 Series A330, A340 Series\n767 Series\n757 Series"
+    },
+    {
+      "ref": "§ 129.117(n)",
+      "parent_ref": "§ 129.117",
+      "body": "(n) No foreign air carrier or foreign person may operate any airplane on which an auxiliary fuel tank\nis installed after December 26, 2017 unless the FAA has certified the tank as compliant with §\n25.981 of this chapter, in effect on December 26, 2008."
+    },
+    {
+      "ref": "§ 129.117(o)",
+      "parent_ref": "§ 129.117",
+      "body": "(o) Exclusions. The requirements of this section do not apply to the following airplane models:\n\n(1) Convair CV-240, 340, 440, including turbine powered conversions.\n\n(2) Lockheed L-188 Electra.\n\n(3) Vickers VC-10.\n\n(4) Douglas DC-3, including turbine powered conversions.\n\n(5) Bombardier CL-44.\n\n(6) Mitsubishi YS-11.\n\n(7) BAC 1-11.\n\n(8) Concorde.\n\n(9) deHavilland D.H. 106 Comet 4C.\n(10) VFW—Vereinigte Flugtechnische VFW-614.\n\n(11) Illyushin Aviation IL 96T.\n\n(12) Bristol Aircraft Britannia 305.\n\n(13) Handley Page Herald Type 300.\n\n(14) Avions Marcel Dassault—Breguet Aviation Mercure 100C.\n\n(15) Airbus Caravelle.\n\n(16) Fokker F-27/Fairchild Hiller FH-227.\n\n(17) Lockheed L-300."
+    },
+    {
+      "ref": "§ 129.119",
+      "heading": "Fuel tank vent explosion protection.",
+      "body": "(a) Applicability. This section applies to transport category, turbine-powered airplanes with a type\ncertificate issued after January 1, 1958, that have:\n\n(1) A maximum type-certificated passenger capacity of 30 or more; or\n\n(2) A maximum payload capacity of 7,500 pounds or more.\n\n(b) New production airplanes. No certificate holder may operate an airplane for which the State of\nManufacture issued the original certificate of airworthiness or export airworthiness approval after\nAugust 23, 2018 unless means, approved by the Administrator, to prevent fuel tank explosions\ncaused by propagation of flames from outside the fuel tank vents into the fuel tank vapor spaces are\ninstalled and operational."
+    },
+    {
+      "ref": "§ 129.201",
+      "heading": "SFAR No. 111—Lavatory Oxygen Systems.",
+      "body": "The requirements of § 121.1500 of this chapter also apply to this part."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "authority_code": "UK-CAA",
+  "regulation_code": "UK 452/2014",
+  "revision_label": "Revised 31.12.2020",
+  "content_sha256": "3f5d7e58a8f4c1f80f25d51ebd6c455314efa9ff4a1971fdf6a5e2f95bab1423",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "TCO.325",
+      "result": "match"
+    },
+    {
+      "ref": "TCO.320",
+      "result": "match"
+    },
+    {
+      "ref": "TCO.310",
+      "result": "match"
+    }
+  ]
+}

@@ -1,0 +1,570 @@
+{
+  "authority_code": "FAA",
+  "regulation_code": "14 CFR 129",
+  "revision_label": "eCFR 10.12.2026",
+  "content_sha256": "2cb9f3410d3d8985239c9f8cdc6cea02aeb442e14f290149e71330aa4736d44d",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "§ 129.1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "§ 129.1(a)",
+      "suggestion": "applicable",
+      "note": "DOT izinli yabancı hava taşıyıcısının ABD içi operasyonu; AOC sonrası FAA Part 129 ops specs ile uygulanır."
+    },
+    {
+      "ref": "§ 129.1(b)",
+      "suggestion": "not_applicable",
+      "note": "TC-KZU Türk tescillidir; ABD tescilli uçaklara özgü hüküm uygulanmaz."
+    },
+    {
+      "ref": "§ 129.1(c)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "§ 129.5",
+      "suggestion": "applicable",
+      "note": "Ops specs genel hükmü; AOC sonrası FAA ops specs ile uygulanır."
+    },
+    {
+      "ref": "§ 129.5(a)",
+      "suggestion": "applicable",
+      "note": "FAA ops specs'e göre işletim; AOC sonrası Part 129 başvurusuyla uygulanır."
+    },
+    {
+      "ref": "§ 129.5(b)",
+      "suggestion": "applicable",
+      "note": "ICAO Ek 1, Ek 6 Kısım I ve Ek 8 standartlarına uyum; CL650 ABD uçuşlarında uygulanır."
+    },
+    {
+      "ref": "§ 129.5(c)",
+      "suggestion": "applicable",
+      "note": "Ops specs olmadan ABD'ye/ABD'den uçuş yasağı; uygulanır."
+    },
+    {
+      "ref": "§ 129.5(d)",
+      "suggestion": "not_applicable",
+      "note": "TC-KZU Türk tescillidir; ABD tescilli uçaklara özgü hüküm uygulanmaz."
+    },
+    {
+      "ref": "§ 129.5(e)",
+      "suggestion": "applicable",
+      "note": "Personelin ops specs hükümleri hakkında bilgilendirilmesi; uygulanır."
+    },
+    {
+      "ref": "§ 129.5(f)",
+      "suggestion": "applicable",
+      "note": "Ops specs geçerlilik süresi; ops specs alındıktan sonra uygulanır."
+    },
+    {
+      "ref": "§ 129.5(g)",
+      "suggestion": "applicable",
+      "note": "Part 129 operasyonu sonlanırsa ops specs iadesi; uygulanır."
+    },
+    {
+      "ref": "§ 129.5(h)",
+      "suggestion": "applicable",
+      "note": "Part 125 ops specs'teki uçağın listelenme yasağı; genel kısıt olarak uygulanır."
+    },
+    {
+      "ref": "§ 129.7",
+      "suggestion": "applicable",
+      "note": "Ops specs başvurusu; AOC sonrası FAA Part 129 başvurusunda uygulanır."
+    },
+    {
+      "ref": "§ 129.7(a)",
+      "suggestion": "applicable",
+      "note": "Başvuru en az 90 gün önce; AOC sonrası FAA Part 129 başvurusunda uygulanır."
+    },
+    {
+      "ref": "§ 129.7(b)",
+      "suggestion": "applicable",
+      "note": "Yetkili imza ve beyan; AOC sonrası FAA Part 129 başvurusunda uygulanır."
+    },
+    {
+      "ref": "§ 129.7(c)",
+      "suggestion": "applicable",
+      "note": "Ops specs verilme kriterleri (DOT yetkisi, 49 CFR XII güvenlik); AOC sonrası başvuruda uygulanır."
+    },
+    {
+      "ref": "§ 129.7(d)",
+      "suggestion": "applicable",
+      "note": "Başvurunun reddi koşulları; AOC sonrası FAA başvurusunda uygulanır."
+    },
+    {
+      "ref": "§ 129.9",
+      "suggestion": "applicable",
+      "note": "Ops specs içeriği; AOC sonrası FAA Part 129 başvurusunda uygulanır."
+    },
+    {
+      "ref": "§ 129.9(a)",
+      "suggestion": "applicable",
+      "note": "ABD'de operasyon yapan yabancı taşıyıcının ops specs içeriği (ABD temsilcisi dahil); uygulanır."
+    },
+    {
+      "ref": "§ 129.9(b)",
+      "suggestion": "not_applicable",
+      "note": "TC-KZU Türk tescillidir; ABD tescilli uçaklara özgü hüküm uygulanmaz."
+    },
+    {
+      "ref": "§ 129.11",
+      "suggestion": "applicable",
+      "note": "Ops specs değişikliği/askıya alma usulleri; ops specs alındıktan sonra uygulanır."
+    },
+    {
+      "ref": "§ 129.11(a)",
+      "suggestion": "applicable",
+      "note": "Ops specs değişikliği/askıya alma usulleri; ops specs alındıktan sonra uygulanır."
+    },
+    {
+      "ref": "§ 129.11(b)",
+      "suggestion": "applicable",
+      "note": "Ops specs değişikliği/askıya alma usulleri; ops specs alındıktan sonra uygulanır."
+    },
+    {
+      "ref": "§ 129.11(c)",
+      "suggestion": "applicable",
+      "note": "Ops specs değişikliği/askıya alma usulleri; ops specs alındıktan sonra uygulanır."
+    },
+    {
+      "ref": "§ 129.11(d)",
+      "suggestion": "applicable",
+      "note": "Ops specs değişikliği/askıya alma usulleri; ops specs alındıktan sonra uygulanır."
+    },
+    {
+      "ref": "§ 129.11(e)",
+      "suggestion": "applicable",
+      "note": "Ops specs değişikliği/askıya alma usulleri; ops specs alındıktan sonra uygulanır."
+    },
+    {
+      "ref": "§ 129.11(f)",
+      "suggestion": "applicable",
+      "note": "Ops specs değişikliği/askıya alma usulleri; ops specs alındıktan sonra uygulanır."
+    },
+    {
+      "ref": "§ 129.11(g)",
+      "suggestion": "applicable",
+      "note": "Ops specs değişikliği/askıya alma usulleri; ops specs alındıktan sonra uygulanır."
+    },
+    {
+      "ref": "§ 129.13",
+      "suggestion": "applicable",
+      "note": "Tescil ve Türkiye düzenlenmiş CofA ile azami ağırlık sınırları; TC-KZU için uygulanır."
+    },
+    {
+      "ref": "§ 129.14",
+      "suggestion": "not_applicable",
+      "note": "TC-KZU Türk tescillidir; ABD tescilli uçaklara özgü hüküm uygulanmaz."
+    },
+    {
+      "ref": "§ 129.14(a)",
+      "suggestion": "not_applicable",
+      "note": "TC-KZU Türk tescillidir; ABD tescilli uçaklara özgü hüküm uygulanmaz."
+    },
+    {
+      "ref": "§ 129.14(b)",
+      "suggestion": "not_applicable",
+      "note": "TC-KZU Türk tescillidir; ABD tescilli uçaklara özgü hüküm uygulanmaz."
+    },
+    {
+      "ref": "§ 129.15",
+      "suggestion": "applicable",
+      "note": "Uçuş ekibinin Türkiye düzenlenmiş/geçerli lisansı şartı; uygulanır."
+    },
+    {
+      "ref": "§ 129.16",
+      "suggestion": "applicable",
+      "note": "(a) 30+ koltuk/7.500 lb eşiği CL650'yi kapsamaz ancak (b) 31.10.2034 sonrası tüm uçaklara uygulanır."
+    },
+    {
+      "ref": "§ 129.17",
+      "suggestion": "applicable",
+      "note": "IFR seyrüsefer/haberleşme teçhizatı; CL650 IFR ABD uçuşlarında uygulanır."
+    },
+    {
+      "ref": "§ 129.17(a)",
+      "suggestion": "applicable",
+      "note": "IFR seyrüsefer/haberleşme teçhizatı; CL650 IFR ABD uçuşlarında uygulanır."
+    },
+    {
+      "ref": "§ 129.17(b)",
+      "suggestion": "applicable",
+      "note": "IFR seyrüsefer/haberleşme teçhizatı; CL650 IFR ABD uçuşlarında uygulanır."
+    },
+    {
+      "ref": "§ 129.17(c)",
+      "suggestion": "applicable",
+      "note": "IFR seyrüsefer/haberleşme teçhizatı; CL650 IFR ABD uçuşlarında uygulanır."
+    },
+    {
+      "ref": "§ 129.17(d)",
+      "suggestion": "applicable",
+      "note": "IFR seyrüsefer/haberleşme teçhizatı; CL650 IFR ABD uçuşlarında uygulanır."
+    },
+    {
+      "ref": "§ 129.18",
+      "suggestion": "applicable",
+      "note": "CL650 türbinli ve MTOW 33.000 lb üstü; Mode S ve TCAS II (TSO-C119b+) şartı uygulanır."
+    },
+    {
+      "ref": "§ 129.19",
+      "suggestion": "applicable",
+      "note": "ABD hava trafik kuralları bilgisi ve pilot kontrolü; ABD uçuşlarında uygulanır."
+    },
+    {
+      "ref": "§ 129.20",
+      "suggestion": "not_applicable",
+      "note": "TC-KZU Türk tescillidir; ABD tescilli uçaklara özgü hüküm uygulanmaz."
+    },
+    {
+      "ref": "§ 129.21",
+      "suggestion": "applicable",
+      "note": "FAA gerekli görürse dil desteği personeli sağlama; uygulanır."
+    },
+    {
+      "ref": "§ 129.22",
+      "suggestion": "not_applicable",
+      "note": "Rotorcraft VFR hükmü; işletmede helikopter yok, CL650 uçaktır."
+    },
+    {
+      "ref": "§ 129.23",
+      "suggestion": "not_applicable",
+      "note": "Yalnız kargo hizmetindeki eski DC-6/L-1049 tiplerine özgü; CL650 yolcu uçağıdır."
+    },
+    {
+      "ref": "§ 129.23(a)",
+      "suggestion": "not_applicable",
+      "note": "Yalnız kargo hizmetindeki eski DC-6/L-1049 tiplerine özgü; CL650 yolcu uçağıdır."
+    },
+    {
+      "ref": "§ 129.23(b)",
+      "suggestion": "not_applicable",
+      "note": "Yalnız kargo hizmetindeki eski DC-6/L-1049 tiplerine özgü; CL650 yolcu uçağıdır."
+    },
+    {
+      "ref": "§ 129.23(c)",
+      "suggestion": "not_applicable",
+      "note": "Yalnız kargo hizmetindeki eski DC-6/L-1049 tiplerine özgü; CL650 yolcu uçağıdır."
+    },
+    {
+      "ref": "§ 129.23(d)",
+      "suggestion": "not_applicable",
+      "note": "Yalnız kargo hizmetindeki eski DC-6/L-1049 tiplerine özgü; CL650 yolcu uçağıdır."
+    },
+    {
+      "ref": "§ 129.23(e)",
+      "suggestion": "not_applicable",
+      "note": "Yalnız kargo hizmetindeki eski DC-6/L-1049 tiplerine özgü; CL650 yolcu uçağıdır."
+    },
+    {
+      "ref": "§ 129.23(f)",
+      "suggestion": "not_applicable",
+      "note": "Yalnız kargo hizmetindeki eski DC-6/L-1049 tiplerine özgü; CL650 yolcu uçağıdır."
+    },
+    {
+      "ref": "§ 129.23(g)",
+      "suggestion": "not_applicable",
+      "note": "Yalnız kargo hizmetindeki eski DC-6/L-1049 tiplerine özgü; CL650 yolcu uçağıdır."
+    },
+    {
+      "ref": "§ 129.24",
+      "suggestion": "not_applicable",
+      "note": "TC-KZU Türk tescillidir; ABD tescilli uçaklara özgü hüküm uygulanmaz."
+    },
+    {
+      "ref": "§ 129.25",
+      "suggestion": "applicable",
+      "note": "49 CFR XII (TSA) güvenlik şartları; uygulanır, tarama hizmeti dışarıdan alınsa da sorumluluk işletmededir."
+    },
+    {
+      "ref": "§ 129.28",
+      "suggestion": "applicable",
+      "note": "Kokpit güvenliği başlığı; (e) muafiyeti dışında kalan (d)(3) uygulanır."
+    },
+    {
+      "ref": "§ 129.28(a)",
+      "suggestion": "not_applicable",
+      "note": "§ 129.28(e) uyarınca ≤19 koltuklu tip sertifikalı yolcu uçağı muaf; CL650 TCDS ≤19, teyit gerekli: TCDS koltuk sayısı."
+    },
+    {
+      "ref": "§ 129.28(b)",
+      "suggestion": "not_applicable",
+      "note": "§ 129.28(e) uyarınca ≤19 koltuklu tip sertifikalı yolcu uçağı muaf; CL650 TCDS ≤19, teyit gerekli: TCDS koltuk sayısı."
+    },
+    {
+      "ref": "§ 129.28(c)",
+      "suggestion": "not_applicable",
+      "note": "§ 129.28(e) uyarınca ≤19 koltuklu tip sertifikalı yolcu uçağı muaf; CL650 TCDS ≤19, teyit gerekli: TCDS koltuk sayısı."
+    },
+    {
+      "ref": "§ 129.28(d)",
+      "suggestion": "applicable",
+      "note": "(e) muafiyetine rağmen (d)(3) kokpite giriş kısıtı CL650'ye uygulanır; OM prosedürü gerekir."
+    },
+    {
+      "ref": "§ 129.28(e)",
+      "suggestion": "applicable",
+      "note": "≤19 koltuklu yolcu uçağı muafiyeti; CL650 için (a)–(d) kapsamını belirler, uygulanır."
+    },
+    {
+      "ref": "§ 129.29",
+      "suggestion": "applicable",
+      "note": "Lavaboda ve tarifeli uçuşlarda sigara yasağı; CL650 lavabolu yolcu uçağına uygulanır."
+    },
+    {
+      "ref": "§ 129.101",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.105",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.105(a)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.105(b)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.105(c)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.105(d)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.107",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.109",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.109(a)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.109(b)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.111",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.111(a)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.111(b)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.111(c)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.111(d)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.111(e)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.111(f)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.113",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.113(a)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.113(b)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.113(c)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.113(d)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.113(e)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.113(f)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.113(g)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.115",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.115(a)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.115(b)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.115(c)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.115(d)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.115(e)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.115(f)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.117",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.117(a)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.117(b)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.117(c)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.117(d)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.117(e)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.117(f)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.117(g)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.117(h)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.117(i)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.117(j)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.117(k)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.117(l)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.117(m)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.117(n)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.117(o)",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.119",
+      "suggestion": "not_applicable",
+      "note": "Subpart B ABD tescilli uçaklara yöneliktir; TC-KZU Türk tescillidir."
+    },
+    {
+      "ref": "§ 129.201",
+      "suggestion": "not_applicable",
+      "note": "TC-KZU Türk tescillidir; SFAR 111 lavabo oksijen şartı ABD tescilli uçaklara yöneliktir."
+    }
+  ]
+}

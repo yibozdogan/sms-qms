@@ -1,0 +1,458 @@
+{
+  "authority_code": "FAA",
+  "regulation_code": "14 CFR 129",
+  "revision_label": "eCFR 10.12.2026",
+  "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı",
+  "content_sha256": "2cb9f3410d3d8985239c9f8cdc6cea02aeb442e14f290149e71330aa4736d44d",
+  "missing_refs": [],
+  "results": [
+    {
+      "ref": "§ 129.1",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.1(a)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.1(b)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.1(c)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.5",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.5(a)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.5(b)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.5(c)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.5(d)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.5(e)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.5(f)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.5(g)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.5(h)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.7",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.7(a)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.7(b)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.7(c)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.7(d)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.9",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.9(a)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.9(b)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.11",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.11(a)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.11(b)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.11(c)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.11(d)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.11(e)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.11(f)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.11(g)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.13",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.14",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.14(a)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.14(b)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.15",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.16",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.17",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.17(a)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.17(b)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.17(c)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.17(d)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.18",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.19",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.20",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.21",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.22",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.23",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.23(a)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.23(b)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.23(c)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.23(d)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.23(e)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.23(f)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.23(g)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.24",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.25",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.28",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.28(a)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.28(b)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.28(c)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.28(d)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.28(e)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.29",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.101",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.105",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.105(a)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.105(b)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.105(c)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.105(d)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.107",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.109",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.109(a)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.109(b)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.111",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.111(a)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.111(b)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.111(c)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.111(d)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.111(e)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.111(f)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.113",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.113(a)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.113(b)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.113(c)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.113(d)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.113(e)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.113(f)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.113(g)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.115",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.115(a)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.115(b)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.115(c)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.115(d)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.115(e)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.115(f)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.117",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.117(a)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.117(b)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.117(c)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.117(d)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.117(e)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.117(f)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.117(g)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.117(h)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.117(i)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.117(j)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.117(k)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.117(l)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.117(m)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.117(n)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.117(o)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.119",
+      "result": "match"
+    },
+    {
+      "ref": "§ 129.201",
+      "result": "match"
+    }
+  ]
+}
