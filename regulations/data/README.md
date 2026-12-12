@@ -50,7 +50,8 @@ Ara temiz metinler (`<kod>.txt`) ham klasörün bir üstüne yazılır.
 | SHY-OLAY | RG 18.09.2026 / 33374 | 39 | 39 | 0 | 4 | 4 |
 | SHT-OLAY | Değ. 02 (02.09.2015) | 39 | 39 | 0 | 4 | 4 |
 | HKY-13 (UAB) | RG 08.11.2022 / 32007 | 85 | 85 | 0 | 9 | 9 |
-| **Toplam** | | **2211** | **2211** | **0** | **234** | **234** |
+| SHT-18 | 04.06.2025 | 75 | 75 | 0 | 8 | 8 |
+| **Toplam** | | **2286** | **2286** | **0** | **242** | **242** |
 
 İlk turda ajanlar iki gerçek ayrıştırma hatası buldu; ikisi de düzeltilip yeni bir ajanla yeniden doğrulandı:
 - SHY-6A: `EK MADDE 1` ve `GEÇİCİ MADDE 1–4` tanınmamış, Madde 50'nin içine karışmıştı (8 uyumsuz, 5 eksik madde).
@@ -126,3 +127,10 @@ Ara temiz metinler (`<kod>.txt`) ham klasörün bir üstüne yazılır.
 - Kaynak: Dropbox `10.1.6_Olay/HKY-13_...pdf` (mevzuat.gov.tr, MevzuatNo 39820; RG 08.11.2022 / 32007). Metinde değişiklik işareti yok. Ekler PDF'te yer almadığından yüklenmedi.
 - Madde 20'nin iki satırlık başlığı ve önündeki DÖRDÜNCÜ BÖLÜM satırları Madde 19'un gövdesine karışıyordu; `strip_tail` ve `fix_two_line_heading` ile düzeltildi.
 - Uygulanabilirlik önerisi (profil 2.2): 37 uygulanır, 48 uygulanmaz. Uygulanmazlar Başkanlığın, inceleme grubunun, akredite temsilci/danışmanın, mülki amir/kolluğun ve havaalanı işletmecisinin görevleri ile devletler arası usuller.
+
+### SHT-18
+
+- Kaynak: Dropbox `SHT-18.pdf`; SHGM'deki `SHT-18_20250604.pdf` ile metin olarak aynı (değişiklik yok). 75 kayıt.
+- YEDİNCİ BÖLÜM'ün iki satırlık adı Madde 40'ın gövdesine karışıyordu; `strip_tail` ile atıldı.
+- Ek-1 iki sütunlu bir tablodur (izne tabi sınıflar / yetkili bakanlıklar); metinde önce sol, sonra sağ sütun gelir, satır eşleşmesi kaynak PDF'ten okunmalıdır.
+- Uygulanabilirlik önerisi (profil 2.2: DG taşıma onayı yok, kargo/posta yok): 39 uygulanır, 36 uygulanmaz. DG kargo kabulü, yükleme ve gönderici hükümleri "teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır" notuyla uygulanmaz. İşletme kendi malzemesini (COMAT) hava yoluyla gönderirse gönderici hükümleri (md. 22–29) yeniden değerlendirilmelidir.

@@ -1,0 +1,395 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "SHT-18",
+    "title": "Tehlikeli Maddelerin Hava Yoluyla Emniyetli Taşınması Talimatı",
+    "kind": "talimat",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "04.06.2025",
+    "published_on": "2025-06-04",
+    "effective_on": "2025-06-04",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.2_Talimatlar/10.2.2_Operasyon/SHT-18 Tehlikeli Maddelerin Hava Yoluyla Emniyetli Taşınması/SHT-18.pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Amaç",
+      "body": "MADDE 1- (1) Bu Talimatın amacı, tehlikeli maddelerin hava yolu ile emniyetli ve\ngüvenli şekilde taşınmasına ilişkin usul ve esasların belirlenmesidir."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Kapsam",
+      "body": "MADDE 2- (1) Bu Talimat sivil havacılık alanında tehlikeli maddelerin hava yoluyla\ntaşınmasında yer alan gerçek ve tüzel kişileri kapsar."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Dayanak",
+      "body": "MADDE 3- (1) Bu Talimat;\na) 14/10/1983 tarihli ve 2920 sayılı Türk Sivil Havacılık Kanununa, 5/6/1945 tarihli ve\n4749 sayılı Şikago'da 7 Aralık 1944 tarihinde Akit ve İmza Edilmiş Olan Milletlerarası Sivil\nHavacılık Anlaşması ile Sivil Havacılık Geçici Sözleşmesi ve Bunların Eklerinin Onanması\nHakkında Kanuna, 15/7/2018 tarihli ve 30479 sayılı Resmi Gazete'de yayımlanan 4 numaralı\nBakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar ile Diğer Kurum ve Kuruluşların Teşkilatı\nHakkında Cumhurbaşkanlığı Kararnamesine, 16/11/2013 tarihli ve 28823 sayılı Resmi\nGazete'de yayımlanan Ticari Hava Taşıma İşletmeleri Yönetmeliği (SHY-6A)’ne, 24/4/2020\ntarihli ve 31108 sayılı Resmi Gazete'de yayımlanan Genel Havacılık Yönetmeliği (SHY-6B)’ne,\n23/8/2016 tarihli ve 29810 sayılı Resmi Gazete'de yayımlanan Havalimanları/Havaalanları Yer\nHizmetleri Yönetmeliği (SHY-22)’ne, 3/3/2018 tarihli ve 30349 sayılı Resmi Gazete'de\nyayımlanan Sivil Hava Ulaşımına Açık Havaalanlarında Yer Alan Terminaller ile Sıhhi İşyerleri\nİçin İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelik (SHY-33B)’e dayanılarak,\nb) Şikago Sözleşmesinin Tehlikeli Maddelerin Havayoluyla Emniyetli Taşınması başlıklı\n18 numaralı Eki’ne ve Uluslararası Sivil Havacılık Teşkilatı tarafından yayınlanan; Tehlikeli\nMaddelerin Hava Yoluyla Emniyetli Taşınmasına İlişkin Teknik Talimatlar başlıklı 9284 sayılı\nDokümanına, Tehlikeli Maddeler Eğitimi ve Değerlendirmesinde Yetkinlik Esaslı Yaklaşıma\nİlişkin Kılavuz başlıklı 10147 sayılı Dokümana ve Tehlikeli Maddeleri İçeren Hava Aracı\nOlayları için Acil Durum Müdahale Kılavuzu başlıklı 9481 sayılı Dokümana uygun olarak,\nhazırlanmıştır."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Tanımlar",
+      "body": "Tanımlar"
+    },
+    {
+      "ref": "Madde 4(1)",
+      "parent_ref": "Madde 4",
+      "body": "(1) Bu Talimatta geçen;\na) Alt yüklenici: İşletici ile düzenlenen sözleşme kapsamında işletici adına tehlikeli\nmaddelerin hava yoluyla taşınmasına yönelik faaliyet yürüten işletmeyi,\n\nb) Belirlenmiş posta işleticisi: UPU üyesi bir devlet tarafından, kendi topraklarında posta\nhizmetlerini işletmek ve UPU Sözleşmesinden kaynaklanan ilgili yükümlülükleri yerine\ngetirmek üzere resmi olarak görevlendirilen kamu veya kamu dışı tüzel kişiyi,\nc) Birim yükleme ünitesi: Overpack haricinde her türlü yük konteyneri, hava aracı\nkonteyneri, ağlı uçak paleti veya iglo üzerinde ağ bulunan hava aracı paletini,\nç) Ciddi olay: Oluşan durum itibariyle kaza ihtimalinin yüksek olduğu ancak sonucunda\ncan kaybı, yaralanma veya uçuş performansını etkileyecek nitelikte hasar oluşmadığından kaza\nolarak sınıflandırılmayan vakayı,\nd) Ciddi yaralanma: Bir kazada bir kişinin maruz kaldığı;\n1) Yaralanmanın başladığı tarihten itibaren 7 (yedi) gün içerisinde, toplam 48 (kırk sekiz)\nsaatin üzerinde hastanede tedavi görmeyi gerektiren yaralanmayı,\n2) El, ayak parmakları ile burundaki basit kırıklar hariç herhangi bir kemiğin kırılmasıyla\nsonuçlanan yaralanmayı,\n3) Şiddetli kanamaya ya da sinir, kas veya tendon hasarına sebebiyet veren yırtılmaları\niçeren yaralanmayı,\n4) Herhangi bir iç organın zedelenmesini veya hasar görmesini içeren yaralanmayı,\n5) İkinci veya üçüncü derece yanıkları veya vücut yüzeyinin %5’inden fazlasına tesir\neden her türlü yanıkları içeren yaralanmayı,\n6) Maruz kaldığının doğrulanması şartıyla zararlı seviyede radyasyon veya bulaşıcı\nmadde ile oluşan yaralanmayı,\ne) COMAT: İşleticinin kendi hava aracında kendi amaçları için taşıdığı işletmeye ait\nmalzemeyi,\nf) Ekip üyesi: İşletici tarafından uçuş görev süresi boyunca hava aracında görev yapmak\nüzere görevlendirilen kişiyi,\ng) Emniyet yönetim sistemi: Gerekli organizasyonel yapılar, sorumluluklar, politikalar\nve prosedürler dâhil olmak üzere emniyet yönetimine yönelik sistematik yaklaşımı,\nğ) Genel Müdürlük: Sivil Havacılık Genel Müdürlüğünü,\nh) Gönderi: Bir işletici tarafından tek bir göndericiden tek bir zamanda ve tek bir adreste\nkabul edilen, tek bir partide faturalandırılan ve tek bir varış adresinde tek bir alıcıya taşınan bir\nveya daha fazla tehlikeli maddeler paketini,\nı) Gönderici: Hava yoluyla taşınmak üzere tehlikeli maddeler içeren gönderiyi taşımaya\nsunan gerçek veya tüzel kişiyi,\ni) Gümrüklü geçici depolama alanı ve/veya antrepo hizmetleri işletmesi: Tehlikeli\nmaddelerin havalimanında gümrüklü saha içerisinde geçici depolanabilmesi amacıyla Genel\nMüdürlük tarafından yetkilendirilmiş olan ve havalimanı dışında da konuşlandırılabilen, özel\nyetki ve izin belgeleri bulunan gümrüklü geçici depolama alanı ve/veya antrepo hizmetleri sunan\nişletmeleri,\nj) Hava aracı: Havalanabilen ve havada seyredebilme kabiliyetine sahip her türlü aracı,\nk) Hava aracı kazası: Herhangi bir hava aracının operasyonu ile ilişkili olan, insanlı hava\naracı halinde, herhangi bir kişinin söz konusu hava aracına uçuş amacıyla bindiği an ile bu tür\ntüm kişilerin söz konusu hava aracından indiği an arasında gerçekleşen veya insansız hava aracı\nhalinde, söz konusu hava aracının uçuş gerçekleştirmek amacıyla harekete hazır olduğu an ile\nsöz konusu hava aracının ilgili uçuşun sonunda tamamen durduğu ve birincil tahrik sisteminin\nkapatıldığı an arasında gerçekleşen;\n\n1) Yaralanmaların doğal sebeplerden kaynaklandığı, kendi kendine olduğu veya\nbaşkalarından dolayı olduğu durumlar veya yaralananların normalde yolcu ve uçuş ekibinin\nbulunduğu alanlar dışında başka bir yerde saklanan biletsiz kaçak yolcular olduğu durumlar hariç\nolmak üzere; hava aracında olma, hava aracından ayrılmış parçalar da dâhil olmak üzere hava\naracının herhangi bir parçası ile doğrudan temas, jet akımına doğrudan maruz kalma\nsebeplerinden ötürü herhangi bir kişinin hayatını kaybetmesi veya ciddi şekilde yaralanması;\n2) Motor kapakları veya aksesuarları dahil olmak üzere hasarın tek motor, pervaneler,\nkanat uçları, antenler, problar, kanatçıklar, lastikler, frenler, tekerlekler, karenajlar, paneller, iniş\ntakımı kapıları, kokpit camları, hava aracı yüzeyindeki küçük çentikler, çökmeler veya delikler\nile sınırlı olduğu haller ile motor arızası ve hasarı veya ana rotor pallerindeki, kuyruk rotor\npallerindeki, iniş takımlarındaki, radomdaki küçük çaplı hasarlar ve doludan veya kuş\nçarpmasından kaynaklanan hasarlar hariç olmak üzere hava aracının; yapısal mukavemetini,\nperformansını veya uçuş karakteristiklerini olumsuz etkileyecek şekilde veya hasar gören\nkomponentin büyük çaplı onarımını veya ikame edilmesini gerektirecek şekilde hasar görmesi\nveya yapısal olarak arızalanması;\n3) Hava aracının kaybolması veya tamamen erişilemez hale gelmesi durumlarını içeren\nvakayı,\nl) Hava aracı olayı: Kaza haricinde, bir operasyonun emniyetini etkileyen veya\netkileyebilecek, hava aracı operasyonu ile ilişkili vakayı,\nm) HKY-13: 8/11/2022 tarihli ve 32007 sayılı Resmi Gazete’de yayımlanan Sivil Hava\nAracı Kaza veya Ciddi Olaylarını Araştırma ve İnceleme Yönetmeliğini,\nn) ICAO: Uluslararası Sivil Havacılık Teşkilatını,\no) İstisna: Bu Talimatta yer alan ve belirli tehlikeli maddeleri normalde geçerli olan\ngerekliliklerden hariç tutan hükmü,\nö) İşletici: Hava aracı işletmeciliği yapan veya yapmak üzere başvuruda bulunan gerçek\nveya tüzel kişiyi,\np) İşletici devleti: İşleticinin birincil ticari merkezinin bulunduğu veya böyle bir ticari\nmerkezin bulunmadığı durumda işleticinin daimî ikametinin bulunduğu devleti,\nr) İşletme: Sivil havacılık faaliyetlerinde bulunmak üzere Genel Müdürlük tarafından\nyetkilendirilmiş gerçek veya tüzel kişiyi,\ns) İşletme el kitabı: İşletmelerin operasyonel ve eğitim prosedürlerinin yer aldığı el\nkitaplarını,\nş) İşletme şartları: İşletme ruhsatı sahibine sunulan özel onayların, güncel işletme filo\nbilgisinin ve operasyonel limitlerinin listelendiği Genel Müdürlük tarafından verilen belgeyi,\nt) Kabul kontrol listesi: Hava yoluyla taşımaya sunulan tehlikeli maddeler içeren paketin\ntaşımaya kabulü için, fiziksel bütünlüğünün ve gerekli dokümanlarının ilgili gereklilikleri\nsağlayıp sağlamadığının belirlenmesine yönelik olarak yapılan kontrolün yürütülmesine\nyardımcı olmak amacıyla kullanılan dokümanı,\nu) Kap: Kabı ve kabın muhafaza işlevini yerine getirmesi için gerekli olan bileşenleri\nveya malzemeleri,\nü) Kargo hava aracı: Yolcu hava aracı dışında, mal veya eşya taşıyan hava aracını,\nv) Menşe devlet: Gönderinin hava aracına ilk yüklendiği devleti,\ny) MSHGP: Milli Sivil Havacılık Güvenlik Programını,\n\nz) Muafiyet: Genel Müdürlük tarafından verilen ve bu Talimat ve Teknik Talimatların\nhükümlerinden muafiyet sağlayan özel izin dışındaki yetkilendirmeyi,\naa) Overpack: Tek bir gönderici tarafından bir veya daha fazla kabı içermek ve taşıma ve\nistifleme kolaylığı için tek bir taşıma birimi oluşturmak maksadıyla kullanılan muhafazayı,\nbb) Özel izin: Teknik Talimatlarda hava araçlarında taşınması yasak olan tehlikeli\nmaddelerin özel izin ile taşınabileceğinin belirtildiği durumlar veya yine Teknik Talimatlarda\nöngörülen diğer amaçlar doğrultusunda ilgili yükün taşınması için ilgili otorite tarafından verilen\nyetkiyi,\ncc) Paket: Taşıma için hazırlanan kap ve içeriklerinden oluşan paketleme işleminin\ntamamlanmış ürününü,\nçç) SHT-EGITIM/CBTA DGR: 22/6/2023 tarihli Yetkinlik Esaslı Eğitim ve\nDeğerlendirmeye Dayalı Tehlikeli Maddelerin Havayoluyla Taşınması Eğitim Talimatını,\ndd) SHT-MUAFİYET OPS/FCL: 27/8/2024 tarihli Uçuş Operasyon, Tehlikeli Maddeler\nVe Uçuş Ekibi Lisanslandırma Alanlarındaki İstisnai Uygulama Taleplerinin\nDeğerlendirilmesine İlişkin Usul ve Esaslar Talimatını,\nee) SHT-OLAY: 31/12/2012 tarihli Sivil Havacılık Emniyet Olaylarının Raporlanmasına\nDair Talimatı,\nff) SHT-OPS: 1/10/2020 tarihli Uçuş Operasyonlarına Yönelik Usul ve Esaslar\nTalimatını,\ngg) SHY-SMS: 13/1/2012 tarihli ve 28172 sayılı Resmi Gazete’de yayımlanan Sivil\nHavacılıkta Emniyet Yönetim Sistemi Yönetmeliğini\nğğ) Sorumlu kaptan pilot: İşletici veya genel havacılık durumunda sahibi tarafından\nuçuşun emniyetli bir şekilde yürütülmesinden sorumlu olarak tayin edilen pilotu,\nhh) Tehlikeli madde: Emniyet, can, mal veya çevre için risk oluşturabilen ve Teknik\nTalimatlardaki tehlikeli maddeler listesinde gösterilen veya bu Dokümana göre sınıflandırılan\neşya veya maddeleri,\nıı) Tehlikeli maddeler için gönderici beyan formu: Teknik Talimatlarda belirtilen ve\ntehlikeli maddeleri havayolu ile taşımaya sunan kişi tarafından doldurulan ve söz konusu\ntehlikeli maddeler hakkında bilgileri içeren tehlikeli maddeler taşıma evrakını,\nii) Tehlikeli maddeler kazası: Bir kişinin ölümü veya ciddi yaralanması ya da büyük\nmaddi veya çevresel zarar ile sonuçlanan, tehlikeli maddelerin taşınmasıyla bağlantılı ve ilişkili\nvakayı,\njj) Tehlikeli maddeler olayı: Tehlikeli maddeler kazası dışında, tehlikeli maddelerin hava\nyoluyla taşınmasıyla ilişkili ve bağlantılı olan; mutlaka bir hava aracında gerçekleşmesi\ngerekmeyen, bir kişinin yaralanmasına, mala veya çevreye zarar verilmesine ya da yangına,\nkırılmaya, dökülmeye, sıvı veya radyasyon sızıntısına neden olan veya paketin bütünlüğünün\nbozulduğu vakalar ile tehlikeli maddelerin taşınmasıyla ilgili olarak hava aracını veya\niçindekileri ciddi şekilde tehlikeye atan vakayı,\nkk) Teknik Talimatlar: ICAO tarafından yayınlanan, Tehlikeli Maddelerin Havayoluyla\nEmniyetli Taşınmasına İlişkin Teknik Talimatları başlıklı 9284 sayılı Dokümanın değişiklikler\nve her türlü ekleri de dâhil olmak üzere yürürlükteki güncel halini,\nll) Uçuş ekibi üyesi: Bir uçuş görev süresi boyunca hava aracının işletilmesi için gerekli\ngörevlerden sorumlu lisanslı ekip üyesini,\n\nmm) UN numarası: Birleşmiş Milletler’in ilgili uzmanlar kurulu tarafından bir eşya veya\nmaddeyi veya belirli bir eşya veya madde grubunu tanımlamak için atanan dört basamaklı sayıyı,\nnn) UPU: Evrensel Posta Birliğini,\noo) Vaka: Kaza ve ciddi olay da dâhil olmak üzere, hava aracı operasyonlarını etkileyen,\nhava araçlarını, hava aracının içindekileri, diğer kişileri, ekipmanı ve teçhizatı tehdit eden ya da\ndüzeltilmemesi veya ele alınmaması halinde tehdit edebilecek olan, emniyet ile ilişkili\ndurumları,\nöö) Varış devleti: Gönderinin son olarak hava aracından boşaltılacağı devleti,\npp) Vuku devleti: Kaza veya olayın meydana geldiği devleti,\nrr) Yer hizmetleri kuruluşu: Havalimanlarında/havaalanlarında yer hizmetleri yapmak\nüzere çalışma ruhsatı alan veya yetkilendirilen kamu ya da özel tüzel kişiliği statüsündeki\nkuruluşları,\nss) Yetkili acente: Hava yolu taşımacılığı ile iştigal bir kuruluş ile iş ilişkisi kuran ve\nkargo veya posta güvenliği ile ilgili yetkili otorite tarafından kabul edilen veya istenen güvenlik\nkontrollerini sağlayan bir havayolu işletmesi, yer hizmetleri kuruluşu, taşıma işleri\norganizatörleri veya entegre depolama ve nakil hizmetlerinden sorumlu lojistik sağlayıcısını,\nşş) Yolcu hava aracı: Hava aracının ekip üyesi, işleticinin resmi görevli çalışanları, ilgili\nulusal otoritenin yetkili temsilcisi veya herhangi bir gönderiye ya da taşınan kargoya refakat eden\nkişi dışında herhangi bir kişiyi taşıyan hava aracını,"
+    },
+    {
+      "ref": "Madde 4(2)",
+      "parent_ref": "Madde 4",
+      "body": "(2) Bu Talimatta yer alan ancak bu maddede yer almayan tanımlar için taraf olduğumuz\nve usulüne uygun yürürlüğe giren ilgili uluslararası anlaşmalarda belirtilen tanımlar esas alınır."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "Tehlikeli maddelerin emniyetle taşınması",
+      "body": "MADDE 5- (1) Tehlikeli maddelerin hava yoluyla taşınmasında yer alan taraflar, söz\nkonusu tehlikeli maddelerin emniyetli ve güvenli bir şekilde taşınmasını sağlamak ve gerekli\ntedbirleri almakla yükümlüdür.\n(2) İşletme, tehlikeli maddelerin hava yoluyla taşınmasına ilişkin faaliyetlerini SHYSMS kapsamında emniyet yönetim sistemine dâhil eder."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "Tehlikeli maddeler taşıma özel onayı",
+      "body": "MADDE 6 - (1) Tehlikeli maddelerin hava yoluyla taşınması faaliyetinde bulunmak\nisteyen işleticinin SHT-OPS kapsamında Genel Müdürlükten alınan ve işletme şartlarında\nbelirtilen Tehlikeli Maddeler Taşıma Özel Onayı’na sahip olması zorunludur.\n(2) İşletici, Tehlikeli Maddeler Taşıma Özel Onayı olmadan havayolu ile tehlikeli\nmaddeler taşımacılığı yapamaz.\n(3) Ülkemiz hava sahasını kullanan yabancı işletici, tehlikeli maddeler taşıması halinde\nkendi devletinin yetkili otoritesi tarafından düzenlenen, tehlikeli maddeler taşıma yetkisi\nolduğuna dair belgeyi Genel Müdürlüğe ibraz etmekle yükümlüdür. Genel Müdürlük ek şartlar\ntalep etmeye yetkilidir."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "Teknik Talimatlar",
+      "body": "MADDE 7- (1) Bu Talimat kapsamında gerçekleştirilen tehlikeli maddelerin hava\nyoluyla taşınmasına ilişkin faaliyetlerde Teknik Talimatların hükümleri uygulanır."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "Bildirim ve izinler",
+      "body": "MADDE 8- (1) Tehlikeli maddelerin hava yoluyla taşınmasında yer alan taraflar, onay\nveya izin gerektiren tehlikeli maddeler içeren gönderilere ilişkin olarak taşınan tehlikeli\nmaddelerin niteliğine göre yetkili otoritelere bildirim yapıldığından ve gönderici tarafından\ngerekli onay ve izinlerin alındığından emin olur."
+    },
+    {
+      "ref": "Madde 9",
+      "heading": "Özel izin",
+      "body": "MADDE 9- (1) Genel Müdürlük, Teknik Talimatlarda özellikle belirtilen durumlarda,\nhavacılık emniyetinin sağlanması koşuluyla özel izin vermeye yetkilidir.\n(2) Genel Müdürlük, Teknik Talimatlarda aksi belirtilmedikçe menşe devlet ve/veya\nişletici devleti olarak özel izin verir.\n(3) Teknik Talimatlarda belirtilen durumlarda, bu Talimatın Ek-1’inde belirtilen kamu\nkurumlarının görüşü dikkate alınır."
+    },
+    {
+      "ref": "Madde 10",
+      "heading": "Muafiyet",
+      "body": "MADDE 10- (1) Bu Talimat kapsamında verilecek muafiyetler SHT-MUAFİYET\nOPS/FCL hükümlerine göre düzenlenir.\n(2) Genel Müdürlük, ülkemiz üzerinden gerçekleştirilen, muafiyet gerektiren üst geçiş\nuçuşlarında bu maddenin birinci fıkrasında belirtilen durumların sağlanmaması halinde, kabul\nedilebilir emniyet düzeyinin sağlanması koşuluyla muafiyet vermeye yetkilidir.\n(3) Taşınan tehlikeli maddelerin niteliğine göre ihtiyaç halinde, bu Talimatın Ek-1’inde\nbelirtilen kamu kurumlarının görüşü dikkate alınır."
+    },
+    {
+      "ref": "Madde 11",
+      "heading": "İstisnalar",
+      "body": "MADDE 11- (1) Tehlikeli maddeler olarak sınıflandırılmış olan ancak operasyon\nkuralları ve uçuşa elverişlilik gereklilikleri uyarınca hava aracında bulunması gereken veya\nTeknik Talimatlarda özel amaçları tanımlanmış olan eşya ve maddeler bu Talimat hükümlerine\ntabi değildir.\n(2) Bu maddenin birinci fıkrasında belirtilen eşya ve maddeleri değiştirmek için\nkullanılacak olan veya değiştirildikten sonra çıkarılan eşya ve maddelerin COMAT kapsamında\nhava aracında taşınması halinde, Teknik Talimatlarda izin verilen durumlar haricinde, bu\nTalimat hükümleri uygulanır.\n(3) Teknik Talimatlarda tanımlanmış olan ve belirtilen sınırları aşmayan, yolcu veya ekip\nüyesi tarafından taşınan belirli eşya ve maddeler, bu Talimat hükümlerine tabi değildir."
+    },
+    {
+      "ref": "Madde 12",
+      "heading": "Varyasyonlar",
+      "body": "MADDE 12- (1) Genel Müdürlük, Teknik Talimatlarda belirtilenlerden farklı\ngereklilikler uygulaması halinde, devlet varyasyonu olarak Teknik Talimatlarda yayınlanmak\nüzere ICAO'ya bildirir.\n\n(2) İşletici, Teknik Talimatlarda belirtilenlerden farklı gereklilikler uygulaması halinde,\nsöz konusu durumu işletici varyasyonu olarak Teknik Talimatlarda yayınlatılmak üzere Genel\nMüdürlüğe bildirir. İşletici varyasyonu, Teknik Talimatların gerekliliklerinden daha az\nkısıtlayıcı olamaz, özel elleçleme veya işleme gerekliliklerine atıfta bulunamaz, ancak emniyet\nile ilgili hususlara atıfta bulunur."
+    },
+    {
+      "ref": "Madde 13",
+      "heading": "Tehlikeli maddeler eğitim programı",
+      "body": "MADDE 13- (1) Tehlikeli maddeler temel ve tazeleme eğitim programı, Teknik\nTalimatlara ve SHT-EGITIM/CBTA DGR’a uygun olarak oluşturulur ve sürdürülür.\n(2) İşletici, belirlenmiş posta işleticisi ve tehlikeli maddelerin hava yoluyla taşınmasında\nyer alan diğer tarafların tehlikeli maddeler eğitim programları, Genel Müdürlük tarafından\nonaylanır.\n(3) Tehlikeli maddeler eğitim programları, tehlikeli maddeler taşıma özel onayı bulunup\nbulunmadığına bakılmaksızın tüm işleticiler için gereklidir.\n(4) Tehlikeli maddelerin hava yoluyla taşınmasında yer alan taraflar, tehlikeli maddelerin\nhava yoluyla taşınmasında görev alan çalışanlarına SHT-EGITIM/CBTA DGR hükümlerinde\nbelirtilen iş fonksiyonuna uygun eğitimi aldırır."
+    },
+    {
+      "ref": "Madde 14",
+      "heading": "Tehlikeli maddeler güvenliği",
+      "body": "MADDE 14- (1) Tehlikeli maddelerin hava yoluyla taşınmasında yer alan taraflar;\ntehlikeli maddelerin hırsızlık veya kötü amaçlı kullanımı sebebiyle; cana, mala veya çevreye\nzarar vermesini önlemek amacıyla, Şikago Sözleşmesinin ilgili Ek’lerindeki güvenliğe ilişkin\nhükümler, Teknik Talimatlar ve MSHGP’de belirtilen kurallar çerçevesinde, gerekli güvenlik\nönlemlerini almak, bunlara ilişkin prosedürleri oluşturmak ve uygulamakla yükümlüdür."
+    },
+    {
+      "ref": "Madde 15",
+      "heading": "Tehlikeli maddeler kaza ve olay raporlaması",
+      "body": "Tehlikeli maddeler kaza ve olay raporlaması"
+    },
+    {
+      "ref": "Madde 15(1)",
+      "parent_ref": "Madde 15",
+      "body": "(1) Tehlikeli maddeler kazası, tehlikeli maddeler olayı ve hava aracında\nbeyan edilmemiş veya yanlış beyan edilmiş tehlikeli maddelerin tespit edildiği durumlar; vuku\ndevletinin ve işletici devletinin ilgili otoritelerine Teknik Talimatlarda belirtilen kurallar\nçerçevesinde raporlanır."
+    },
+    {
+      "ref": "Madde 15(2)",
+      "parent_ref": "Madde 15",
+      "body": "(2) Tehlikeli maddeler olayı ve hava aracında beyan edilmemiş veya yanlış beyan edilmiş\ntehlikeli maddelerin tespit edildiği durumlar için ülkemiz otoritesi Genel Müdürlüktür. Bu\nraporlamalar öncelikli olarak Genel Müdürlüğün otomasyon sistemi üzerinden, otomasyon\nsisteminin kullanılamaz olduğu durumlarda ise Genel Müdürlük internet sayfasında belirtilen eposta adresi veya resmi yazışma üzerinden, mücbir haller dışında 72 (yetmiş iki) saat içinde\nSHT-OLAY hükümlerine uygun olarak yapılır."
+    },
+    {
+      "ref": "Madde 15(3)",
+      "parent_ref": "Madde 15",
+      "body": "(3) Tehlikeli maddeler kazası ve tehlikeli maddeler ile ilgili ciddi olay için ülkemiz\notoritesi Ulaştırma ve Altyapı Bakanlığı Ulaşım Emniyeti İnceleme Merkezi Başkanlığıdır. Bu\nraporlamalar 48 (kırk sekiz) saat içinde HKY-13 hükümlerine uygun olarak yapılır."
+    },
+    {
+      "ref": "Madde 15(4)",
+      "parent_ref": "Madde 15",
+      "body": "(4) İşleticinin yanı sıra bu Talimat kapsamında tehlikeli maddelerin hava yoluyla\ntaşınmasında yer alan işletmeler raporlama yapmakla yükümlüdür."
+    },
+    {
+      "ref": "Madde 15(5)",
+      "parent_ref": "Madde 15",
+      "body": "(5) Raporlar, Teknik Talimatlarda belirtilen asgari bilgileri içerir."
+    },
+    {
+      "ref": "Madde 15(6)",
+      "parent_ref": "Madde 15",
+      "body": "(6) Genel Müdürlük ve işletici, raporlaması yapılan durum, olay, ciddi olay ve kazalara\nilişkin bilgilerin derlenmesi ve incelenmesine yönelik prosedürler oluşturur."
+    },
+    {
+      "ref": "Madde 15(7)",
+      "parent_ref": "Madde 15",
+      "body": "(7) Tehlikeli maddelerin; Teknik Talimatlara uygun olarak yüklenmemiş, ayrılmamış,\nayrıştırılmamış veya emniyete alınmamış halde taşınması, sorumlu kaptan pilota bilgi\nverilmeden taşınması ve istemsiz olarak serbest kalması da tehlikeli maddeler olayı kapsamında\ndeğerlendirilir."
+    },
+    {
+      "ref": "Madde 15(8)",
+      "parent_ref": "Madde 15",
+      "body": "(8) Genel Müdürlük ve işletici tarafından, tehlikeli maddeler olayının ve hava aracında\nbeyan edilmemiş veya yanlış beyan edilmiş tehlikeli maddelerin tespit edildiği durumların\nraporlanması teşvik edilir."
+    },
+    {
+      "ref": "Madde 16",
+      "heading": "Posta yoluyla taşınan tehlikeli maddeler",
+      "body": "MADDE 16- (1) Belirlenmiş posta işleticisinin, postadaki tehlikeli maddelerin hava\ntaşımacılığına kabulüne ilişkin kontrol prosedürleri, Genel Müdürlük tarafından onaylanır.\n(2) UPU Sözleşmesi uyarınca, Teknik Talimatlarda belirtilenler dışında tehlikeli\nmaddeler postaya verilemez.\n(3) Belirlenmiş posta işleticisi, faaliyetlerini UPU tarafından oluşturulan tehlikeli\nmaddelerin posta hizmetleri aracılığıyla hava taşımacılığına kabulüne ilişkin kontrol\nprosedürlerine uygun olarak yürütür."
+    },
+    {
+      "ref": "Madde 17",
+      "heading": "Bilgi ve belgelerin saklanması",
+      "body": "MADDE 17- (1) Tehlikeli maddelerin hava yoluyla taşınmasında yer alan taraflar, bir\ntehlikeli maddelerin hava yoluyla taşınmasına ilişkin asgari olarak; tehlikeli maddeler taşıma\nevrakı, uygulanabilir olduğu durumlarda kabul kontrol listesi, kabul kontrolünü gerçekleştiren\nkişinin kimliği ve sorumlu kaptan pilota verilen yazılı bilginin en az bir kopyasının, tehlikeli\nmaddelerin taşındığı uçuştan sonra en az 3 (üç) ay süreyle, erişilebilir şekilde saklanmasını\nsağlar. Tehlikeli maddelerin taşındığı uçuşta tehlikeli maddeler kazası veya olayı gerçekleşmesi\nhalinde, bilgi ve belgeler en az 5 (beş) yıl süreyle saklanır.\n(2) Tehlikeli maddelerin hava yoluyla taşınmasında görev alan çalışanların eğitim\nkayıtları, işten ayrılan personel de dâhil olmak üzere en az 36 (otuz altı) ay süreyle saklanır.\n(3) Tehlikeli maddelerin hava yoluyla taşınmasında yer alan taraflar, işletmeden\nayrılanlar da dâhil olmak üzere tehlikeli maddeler taşımacılığı faaliyetleri sırasında taşınan\nradyoaktif maddeye maruz kalan çalışanların maruz kaldığı radyasyon dozlarına ilişkin\nkayıtların saklanmasını sağlar.\n(4) Bilgi ve belgelerin elektronik ortamda saklanması halinde, basılı kopya üretilebilir\nşekilde saklanır."
+    },
+    {
+      "ref": "Madde 18",
+      "heading": "Sınıflandırma",
+      "body": "MADDE 18 – (1) Tehlikeli maddeler, Teknik Talimatlar hükümlerine uygun olarak\nsınıflandırılır."
+    },
+    {
+      "ref": "Madde 19",
+      "heading": "Hava yoluyla taşınmasına izin verilen tehlikeli maddeler",
+      "body": "MADDE 19- (1) Tehlikeli maddeler hava yoluyla ancak bu Talimatta ve Teknik\nTalimatlarda belirtilen hükümlere uyulması halinde taşınır. Tehlikeli maddelerin bu Talimat ve\nTeknik Talimatlara aykırı şekilde taşınması yasaktır."
+    },
+    {
+      "ref": "Madde 20",
+      "heading": "Hava yoluyla taşınmasına şartlı izin verilen tehlikeli maddeler",
+      "body": "MADDE 20- (1) Muafiyet veya Teknik Talimatlarda menşe devletin özel izni ile\ntaşınabileceği belirtilen durumlar haricinde, hava yoluyla taşınması normal şartlarda yasak olan\ntehlikeli maddeler ile hastalıklı canlı hayvanların hava aracında taşınması yasaktır.\n(2) Taşınan tehlikeli maddelerin niteliğine göre yetkili otoritelere bildirimi yapılmamış,\ngerekli izinleri alınmamış tehlikeli maddeler içeren gönderilerin hava aracına yüklenmesi\nyasaktır."
+    },
+    {
+      "ref": "Madde 21",
+      "heading": "Hava yoluyla taşınmasına izin verilmeyen tehlikeli maddeler",
+      "body": "MADDE 21- (1) Teknik Talimatlarda ismen veya genel tanımla hava yoluyla\ntaşınmasının her koşulda yasak olduğu özel olarak belirtilen eşya ve maddeler hava aracında\ntaşınamaz."
+    },
+    {
+      "ref": "Madde 22",
+      "heading": "Paketleme genel gereklilikleri",
+      "body": "MADDE 22 – (1) Tehlikeli maddeler, bu Talimat ve Teknik Talimatlarda belirtilen\nhükümlere uygun olarak paketlenir."
+    },
+    {
+      "ref": "Madde 23",
+      "heading": "Kaplar",
+      "body": "Kaplar"
+    },
+    {
+      "ref": "Madde 23(1)",
+      "parent_ref": "Madde 23",
+      "body": "(1) Tehlikeli maddelerin hava yoluyla taşınması için kullanılan kaplar,\nnormal taşıma koşullarında; sıcaklık, nem veya basınç değişikliklerinden veya titreşimden\nkaynaklanabilecek sızıntıları önleyecek şekilde ve iyi kalitede yapılır, emniyetli bir şekilde\nkapatılır."
+    },
+    {
+      "ref": "Madde 23(2)",
+      "parent_ref": "Madde 23",
+      "body": "(2) Tehlikeli maddelerin içeriğine uygun kap kullanılır. Tehlikeli maddelerle doğrudan\ntemas halinde olması halinde kaplar, bu maddelerin kimyasal veya diğer etkilerine karşı\ndayanıklı olacak şekilde belirlenir."
+    },
+    {
+      "ref": "Madde 23(3)",
+      "parent_ref": "Madde 23",
+      "body": "(3) Kaplar, Teknik Talimatlarda yer alan malzeme ve yapı özelliklerini karşılar."
+    },
+    {
+      "ref": "Madde 23(4)",
+      "parent_ref": "Madde 23",
+      "body": "(4) Kaplar, Teknik Talimatların hükümlerine uygun olarak test edilir."
+    },
+    {
+      "ref": "Madde 23(5)",
+      "parent_ref": "Madde 23",
+      "body": "(5) Sıvı tutmanın temel bir işlev olduğu kaplar, Teknik Talimatlarda belirtilen basınca,\nsızdırma olmaksızın dayanabilmelidir."
+    },
+    {
+      "ref": "Madde 23(6)",
+      "parent_ref": "Madde 23",
+      "body": "(6) İç kaplar, normal hava taşımacılığı koşulları sırasında kırılmalarını veya sızmalarını\nönleyecek ve dış kaplar içindeki hareketlerini kontrol edecek şekilde paketlenir, sabitlenir veya\nyastıklanır. Yastıklamada kullanılan malzemeler ve emici malzemeler, kapların içeriğiyle\ntehlikeli bir reaksiyona girmeyecek şekilde belirlenir."
+    },
+    {
+      "ref": "Madde 23(7)",
+      "parent_ref": "Madde 23",
+      "body": "(7) Hiçbir kap kontrol edilmeden ve korozyon ya da diğer hasarlardan arındırılmadan\ntekrar kullanılamaz. Kabın yeniden kullanılması halinde, sonraki içeriklerin kirlenmesini\nengelleyecek önlemler alınır."
+    },
+    {
+      "ref": "Madde 23(8)",
+      "parent_ref": "Madde 23",
+      "body": "(8) Eski içeriklerinin doğası nedeniyle temizlenmemiş boş kapların tehlike oluşturması\nhalinde, bunlar sıkıca kapatılır ve oluşturdukları tehlikeye göre işleme tabi tutulur."
+    },
+    {
+      "ref": "Madde 23(9)",
+      "parent_ref": "Madde 23",
+      "body": "(9) Paketlerin dış kısmına, paket bütünlüğünü bozabilecek herhangi bir nesne\niliştirilemez."
+    },
+    {
+      "ref": "Madde 24",
+      "heading": "Etiketleme",
+      "body": "MADDE 24 – (1) Bu Talimat ve Teknik Talimatlarda aksi belirtilmedikçe, her tehlikeli\nmaddeler paketi uygun etiketlerle ve Teknik Talimatlarda belirtilen hükümlere uygun olarak\netiketlenir."
+    },
+    {
+      "ref": "Madde 25",
+      "heading": "İşaretleme",
+      "body": "MADDE 25 – (1) Bu Talimat ve Teknik Talimatlarda aksi belirtilmedikçe, her tehlikeli\nmaddeler paketi; içeriğinin uygun sevkiyat adı, UN numarası ve söz konusu Talimatlarda\nbelirtilen diğer işaretlerle işaretlenir.\n(2) Bu Talimat ve Teknik Talimatlarda aksi belirtilmedikçe, Teknik Talimatlarda\nbelirtilen kriterlere göre üretilen her kap, söz konusu Talimatların ilgili hükümlerinde belirtilen\nteknik özelliklerine uygun şekilde işaretlenir. Kaplar, Teknik Talimatlarda belirtilen uygun kap\nteknik özelliklerini karşılamamaları halinde teknik özellik işareti ile işaretlenemez ve tehlikeli\nmaddeler taşımacılığında kullanılamaz."
+    },
+    {
+      "ref": "Madde 26",
+      "heading": "İşaretleme dili",
+      "body": "MADDE 26 – (1) Tehlikeli maddelere ilişkin işaretlemeler için asgari olarak İngilizce\ndili kullanılır."
+    },
+    {
+      "ref": "Madde 27",
+      "heading": "Genel gereklilikler",
+      "body": "MADDE 27- (1) Gönderici, tehlikeli maddeler paketini veya overpack’ini hava yoluyla\ntaşınmak üzere sunmadan önce, tehlikeli maddelerin hava yoluyla taşınmasının yasak\nolmadığından ve bu Talimat ve Teknik Talimatlara uygun olarak sınıflandırıldığından,\npaketlendiğinden, işaretlendiğinden, etiketlendiğinden ve uygun şekilde düzenlenmiş bir\ntehlikeli maddeler taşıma evrakı ile sunulduğundan emin olur."
+    },
+    {
+      "ref": "Madde 28",
+      "heading": "Tehlikeli maddeler taşıma evrakı",
+      "body": "MADDE 28- (1) Bu Talimat ve Teknik Talimatlarda aksi belirtilmedikçe, tehlikeli\nmaddeleri hava yoluyla taşınmak üzere sunan gönderici, Teknik Talimatların gerektirdiği\nbilgileri içeren tehlikeli maddeler taşıma evrakını doldurur, imzalar ve işleticiye sunar.\n\n(2) Taşıma evrakı, tehlikeli maddeleri taşımaya sunan gönderici tarafından imzalanmış;\ntehlikeli maddelerin uygun sevkiyat adlarıyla tam ve doğru olarak tanımlandığını ve ilgili\ndüzenlemelere uygun olarak sınıflandırıldığını, paketlendiğini, işaretlendiğini, etiketlendiğini ve\nhava yoluyla taşınmaya uygun durumda olduğunu belirten bir gönderici beyan formu içerir.\n(3) Gönderici Ek-1’de belirtilen ilgili tehlikeli maddeler için yetkili mercilerden ilgili\nmevzuatında belirtilmiş olan gerekli izinleri alır."
+    },
+    {
+      "ref": "Madde 29",
+      "heading": "Yüzey taşımacılığı",
+      "body": "MADDE 29- (1) Gönderici, hava taşımacılığına yönelik olarak Teknik Talimatlara\nuygun şekilde hazırlanan tehlikeli maddeler gönderilerinin, Teknik Talimatlar devlet\nvaryasyonlarında belirtilen ve havaalanlarına ve/veya havaalanlarından son kullanıcıya\ntaşınmasında kullanılan kara, deniz ve demiryolu gibi diğer taşıma modları için geçerli olan\ntehlikeli maddelere ilişkin düzenlemelere uymakla yükümlüdür."
+    },
+    {
+      "ref": "Madde 30",
+      "heading": "Evrak dili",
+      "body": "MADDE 30- (1) Tehlikeli maddeler taşıma evrakı için aksine bir düzenleme\nbulunmadıkça asgari olarak İngilizce dili kullanılır."
+    },
+    {
+      "ref": "Madde 31",
+      "heading": "Taşıma için kabul",
+      "body": "MADDE 31- (1) İşletici, Teknik Talimatlarda aksi belirtilmedikçe, beraberinde uygun\nşekilde doldurulmuş tehlikeli maddeler taşıma evrakı bulunmayan ve Teknik Talimatlarda\nbelirtilen kabul şartlarına uygun şekilde kontrol edilmeyen kap, overpack ve yük konteynerlerini\ntaşımayı kabul etmez."
+    },
+    {
+      "ref": "Madde 32",
+      "heading": "Kabul kontrol listesi",
+      "body": "MADDE 32- (1) İşletici, Bu Talimatın 31’nci maddesinin uygulanmasına yönelik olarak\nTeknik Talimatlarda belirtilen şartlara göre tehlikeli maddeler kabul kontrol listesi oluşturur ve\nkullanır."
+    },
+    {
+      "ref": "Madde 33",
+      "heading": "Yükleme ve istifleme",
+      "body": "MADDE 33- (1) Tehlikeli maddeler içeren paketler ve overpack’ler ile radyoaktif\nmaddeler içeren yük konteynerleri, Teknik Talimatların hükümlerine uygun olarak hava aracına\nyüklenir ve istiflenir.\n(2) İşletici; tehlikeli maddeler içeren gönderinin, iş fonksiyonuna uygun eğitimleri almış\nve gerekli belgelere sahip personel kontrolünde ve uçuş esnasında hasar görmeyecek şekilde\nemniyetli olarak yüklenmesinden sorumludur."
+    },
+    {
+      "ref": "Madde 34",
+      "heading": "Hasar veya sızıntı kontrolü",
+      "body": "MADDE 34- (1) Tehlikeli maddeler içeren paketler ve overpack’ler ile radyoaktif\nmaddeler içeren yük konteynerleri, hava aracına veya birim yükleme ünitesine yüklenmeden\nönce sızıntı veya hasar olup olmadığı yönünden incelenir. Sızıntı yapan veya hasarlı paketler,\noverpack’ler veya yük konteynerleri hava aracına yüklenmez.\n(2) Birim yükleme ünitesi, kontrol edilmedikçe ve içinde bulunan tehlikeli maddelerden\nherhangi bir sızıntı veya hasar bulunmadığından emin olunmadıkça hava aracına yüklenmez.\n(3) Hava aracına yüklenen herhangi bir tehlikeli maddeler paketinde hasar veya sızıntı\nolması halinde, işletici bu paketi hava aracından çıkarır veya uygun bir otorite veya kuruluş\ntarafından çıkarılmasını sağlar ve daha sonra sevkiyatın geri kalanının hava yoluyla taşınmaya\nuygun durumda olduğundan ve başka hiçbir paketin kirlenmediğinden emin olur.\n(4) Tehlikeli maddeler içeren paketler veya overpack’ler ve radyoaktif maddeler içeren\nyük konteynerleri, hava aracından veya birim yükleme ünitesinden boşaltıldıktan sonra hasar\nveya sızıntı belirtilerine karşı kontrol edilir. Hasar veya sızıntı kanıtı bulunması halinde, tehlikeli\nmaddelerin veya birim yükleme ünitesinin hava aracında istiflendiği alan hasar veya kirlilik\naçısından kontrol edilir."
+    },
+    {
+      "ref": "Madde 35",
+      "heading": "Yolcu kabininde veya kokpitte yükleme kısıtlamaları",
+      "body": "MADDE 35- (1) Tehlikeli maddeler, Teknik Talimat hükümlerinin izin verdiği durumlar\nharicinde, yolcuların bulunduğu hava aracı kabininde veya kokpitte taşınamaz."
+    },
+    {
+      "ref": "Madde 36",
+      "heading": "Kirliliğinin giderilmesi",
+      "body": "MADDE 36- (1) Tehlikeli maddelerin sızması veya hasar görmesi sonucu hava aracında\nbulunan her türlü tehlikeli kirlilik gecikmeksizin giderilir.\n(2) Radyoaktif maddelerle kirlenmiş hava aracı, gecikmeksizin hizmet dışı bırakılır ve\nerişilebilir yüzeylerdeki radyasyon seviyesi ve geçici kirlilik, Teknik Talimatlarda belirtilen\ndeğerlerin altına çekilene kadar hizmete geri verilmez."
+    },
+    {
+      "ref": "Madde 37",
+      "heading": "Ayrıştırma ve ayrım",
+      "body": "MADDE 37- (1) Birbirleriyle tehlikeli bir şekilde reaksiyona girebilecek tehlikeli\nmaddeler içeren paketler, hava aracında yan yana veya sızıntı durumunda aralarında etkileşime\nizin verecek bir konumda istiflenmez.\n(2) Zehirli ve bulaşıcı madde paketleri, Teknik Talimat hükümlerine uygun olarak hava\naracında istiflenir.\n(3) Radyoaktif madde paketleri, Teknik Talimatlardaki hükümlere uygun olarak\ninsanlardan, canlı hayvanlardan ve banyo edilmemiş filmlerden ayrı olacak şekilde hava aracında\nistiflenir."
+    },
+    {
+      "ref": "Madde 38",
+      "heading": "Tehlikeli maddeler kargo yüklerinin emniyete alınması",
+      "body": "MADDE 38- (1) İşletici, tehlikeli maddeler hava aracına yüklendiğinde, bu maddelerin\nhasar görmesini önleyecek tedbirleri alır ve uçuş sırasında kapların yön değiştirmesini veya\nhareket etmesini engelleyecek şekilde hava aracında emniyete alınmasını sağlar. Radyoaktif\nmaddeler içeren paketlerin emniyete alınması, bu Talimatın 37’nci maddesinin üçüncü\n\nfıkrasında ve Teknik Talimatlarda belirtilen ayırma gerekliliklerini sürekli sağlayacak şekilde\nyapılır."
+    },
+    {
+      "ref": "Madde 39",
+      "heading": "Kargo hava aracına yükleme",
+      "body": "MADDE 39- (1) “Cargo Aircraft Only” etiketi taşıyan tehlikeli maddeler paketi, Teknik\nTalimatlarda yer alan hükümlere uygun olarak yüklenir."
+    },
+    {
+      "ref": "Madde 40",
+      "heading": "Alt yüklenici",
+      "body": "MADDE 40- (1) İşletici, tehlikeli maddelerin hava yoluyla taşınması faaliyetlerinde, yer\nhizmetleri kuruluşu da dahil olmak üzere sözleşme kapsamında alt yüklenici kullanılması\nhalinde, alt yükleniciye ilgili dokümanlarını sunar ve alt yüklenicinin; bu Talimat, Teknik\nTalimatlar ve sözleşmede belirtilen hükümlere uygun olarak faaliyet gösterdiğinden emin olur."
+    },
+    {
+      "ref": "Madde 41",
+      "heading": "Yer hizmetleri kuruluşunun sorumlulukları",
+      "body": "MADDE 41- (1) Yer hizmetleri kuruluşu;\na) Teknik Talimatlarda aksi belirtilmedikçe, beraberinde uygun şekilde doldurulmuş\ntehlikeli maddeler taşıma evrakı bulunmayan ve Teknik Talimatlarda belirtilen kabul şartlarına\nuygun şekilde kontrol edilmeyen kap, overpack ve yük konteynerlerinin taşımaya kabul\nedilmemesinden,\nb) Bu Talimatın 32’nci maddesi ile uyumlu olacak şekilde, Teknik Talimatlarda belirtilen\nşartlara uyulduğunu teyit eden bir tehlikeli maddeler kabul kontrol listesinin kullanılmasından,\nc) Kabul esnasında doğru ve hatasız olan tehlikeli maddeler içeren kapların etiket ve\nişaretlerinin kabul sonrasında hasarlanması ya da kaybolması durumunda bunların\nyenilenmesinin sağlanmasından,\nç) Tehlikeli maddeler içeren kapların Teknik Talimatlara uygun olarak göndericiden\nteslim alınmasının ve hava aracına yükletilmesinin sağlanmasından,\nd) Hava aracında taşınacak tehlikeli maddelerle ilgili olarak, işletici adına, hava aracının\nkalkışından önce mümkün olduğunca erken bir zamanda sorumlu kaptan pilota Teknik\nTalimatlarda belirtilen bilgileri yazılı olarak sunmaktan,\ne) Radyasyon güvenliği mevzuatıyla, radyasyonla çalışanlar için belirlenen yıllık\nradyasyon doz sınırları dikkate alınarak radyasyonla çalışanların ve dozimetre kullanması\ngerekenlerin tespit edilmesinden, maruz kaldıkları radyasyon seviyelerinin düzenli olarak\nkontrol edilmesinden ve sınır aşımı yaşanmaması için gerekli önlemlerin alınmasından ve\nradyasyonla çalışan tüm çalışanlarının radyasyondan korunma yöntemleri konusunda\nbilgilendirilmesinden,\nf) İşletici ile yaptığı standart yer hizmetleri anlaşması kapsamında işletici adına\nyürütülen faaliyetlerin bu Talimat, Teknik Talimatlar ve söz konusu anlaşmaya uygun olarak\nyerine getirilmesinden,\n\nsorumludur."
+    },
+    {
+      "ref": "Madde 42",
+      "heading": "Yetkili acentenin sorumlulukları",
+      "body": "MADDE 42- (1) Yetkili acenteler;\na) Teknik Talimatlarda aksi belirtilmedikçe, beraberinde uygun şekilde doldurulmuş\ntehlikeli maddeler taşıma evrakı bulunmayan ve Teknik Talimatlarda belirtilen kabul şartlarına\nuygun şekilde kontrol edilmeyen kap, overpack ve yük konteynerlerinin kabul edilmemesinden,\nb) Bu Talimatın 32’nci maddesi ile uyumlu olacak şekilde, Teknik Talimatlarda belirtilen\nşartlara uyulduğunu teyit eden bir tehlikeli maddeler kabul kontrol listesinin kullanılmasından,\nc) Tehlikeli maddeler içeren kapların etiket ve işaretlerinin hasarlanması ya da\nkaybolması durumunda bunların yenilenmesinin sağlanmasından\nsorumludur."
+    },
+    {
+      "ref": "Madde 43",
+      "heading": "Gümrüklü geçici depolama ve antrepo hizmetleri işletmelerinin sorumlulukları",
+      "body": "MADDE 43- (1) Tehlikeli maddelerin hava yoluyla taşınması faaliyetleri kapsamında\ngeçici depolama alanı veya antrepo hizmeti sunan işletme;\na) Araçlardan depolama alanlarına ve depolama alanlarından araçlara tehlikeli\nmaddelerin kolaylıkla ve emniyetle yüklenmesini sağlayan gerekli teknik tesisatın kurulması ve\nişletilmesinden,\nb) Antrepodan dışarıya kontrolsüz olarak tehlikeli maddeler çıkarılmasına imkân\nvermeyecek gerekli fiziki düzenlemelerin yapılmasından,\nc) Teknik Talimatlarda aksi belirtilmedikçe, beraberinde uygun şekilde doldurulmuş\ntehlikeli maddeler taşıma evrakı bulunmayan ve Teknik Talimatlarda belirtilen kabul şartlarına\nuygun şekilde kontrol edilmeyen kap, overpack ve yük konteynerlerinin taşımaya kabul\nedilmemesinden,\nç) Bu Talimatın 32’nci maddesi ile uyumlu olacak şekilde, Teknik Talimatlarda belirtilen\nşartlara uyulduğunu teyit eden bir tehlikeli maddeler kabul kontrol listesinin kullanılmasından,\nd) Tehlikeli maddelerin Teknik Talimatlarda belirtilen ayrıştırma ve ayrım kurallarına\nuygun olarak depolanmasından,\ne) Herhangi bir sızıntı veya kirlenme durumunda kullanılmak üzere sızıntı ve kirlenme\nmüdahale setinin bulundurulmasından,\nf) İşletici ile yaptığı sözleşme kapsamında işletici adına yürütülen faaliyetlerin bu\nTalimat, Teknik Talimatlar ve söz konusu sözleşmeye uygun olarak yerine getirilmesinden,\nsorumludur."
+    },
+    {
+      "ref": "Madde 44",
+      "heading": "Sorumlu kaptan pilotun bilgilendirilmesi",
+      "body": "MADDE 44- (1) Tehlikeli maddelerin taşınacağı hava aracının işleticisi, hava aracının\nkalkışından önce, mümkün olan en erken zamanda, sorumlu kaptan pilota Teknik Talimatlarda\nbelirtilen yazılı bilgileri sağlar."
+    },
+    {
+      "ref": "Madde 45",
+      "heading": "Uçuş ekibinin bilgilendirilmesi ve talimatlar",
+      "body": "MADDE 45- (1) İşletici, uçuş ekibinin tehlikeli maddelerin taşınmasına ilişkin\nsorumluluklarını yerine getirmesini sağlayacak bilgilere işletme el kitabında yer verir ve uçuş\nekibine tehlikeli maddelerle ilgili acil durumların ortaya çıkması halinde yapılması gereken\nişlemlere ilişkin talimatları sağlar."
+    },
+    {
+      "ref": "Madde 46",
+      "heading": "Yolcuların bilgilendirilmesi",
+      "body": "MADDE 46- (1) İşletici ve yer hizmetleri kuruluşu, yolcuların Teknik Talimatlarda\nbelirtildiği şekilde hava aracında taşınması yasak olan tehlikeli maddeler türleri konusunda\nuyarılmalarını sağlayacak şekilde bilgilerin yayınlanmasını sağlar."
+    },
+    {
+      "ref": "Madde 47",
+      "heading": "Diğer kişilerin bilgilendirilmesi",
+      "body": "MADDE 47- (1) Tehlikeli maddelerin hava yoluyla taşınmasında yer alan işletici,\ngönderici ve diğer ilgili taraflar, çalışanlarına tehlikeli maddelerin taşınmasına ilişkin\nsorumluluklarını yerine getirmesini sağlayacak bilgileri ve tehlikeli maddelerle ilgili acil\ndurumlarda uygulanacak talimatları sağlar."
+    },
+    {
+      "ref": "Madde 48",
+      "heading": "Sorumlu kaptan pilotun havaalanı yetkililerini bilgilendirmesi",
+      "body": "MADDE 48- (1) Uçuş sırasında acil durum meydana gelmesi halinde, sorumlu kaptan\npilot, şartların el verdiği en kısa sürede, Teknik Talimatlarda belirtilen usullere uygun olarak,\nhava aracında bulunan tehlikeli maddeler hakkında havaalanı yetkililerinin bilgilendirilmesini\nsağlamak amacıyla ilgili hava trafik hizmetleri birimini bilgilendirir."
+    },
+    {
+      "ref": "Madde 49",
+      "heading": "Hava aracı kazası veya olayı durumunda bilgilendirme",
+      "body": "MADDE 49- (1) Hava aracı kazası veya kargo olarak taşınan tehlikeli maddelerin dâhil\nolduğu ciddi olay meydana gelmesi halinde, tehlikeli maddeleri kargo olarak taşıyan hava\naracının işleticisi, kazaya veya ciddi olaya müdahale eden acil durum hizmetlerine, sorumlu\nkaptan pilota verilen yazılı bilgide belirtilen şekilde, hava aracında bulunan tehlikeli maddeler\nhakkında gecikmeksizin bilgi verir. İşletici, gecikmeksizin, söz konusu bilgileri işletici\ndevletinin ve vuku devletinin ilgili otoritelerine de sağlar.\n(2) Hava aracı olayı meydana gelmesi halinde, kargo olarak tehlikeli maddeler taşıyan\nhava aracının işleticisi, talep edilmesi durumunda, olaya müdahale eden acil durum hizmetlerine\nve vuku devletinin ilgili otoritesine, sorumlu kaptan pilota verilen yazılı bilgide belirtildiği\nşekilde, hava aracında bulunan tehlikeli maddeler hakkında gecikmeksizin bilgi verir."
+    },
+    {
+      "ref": "Madde 50",
+      "heading": "Denetim",
+      "body": "MADDE 50- (1) Bu Talimat kapsamında yer alan işletmelerin, tehlikeli maddelerin hava\nyoluyla taşınmasına ilişkin faaliyetleri Genel Müdürlük denetimine tabidir."
+    },
+    {
+      "ref": "Madde 51",
+      "heading": "İdari yaptırım",
+      "body": "MADDE 51 - (1) Bu Talimata aykırı iş ve işlem yapan gerçek veya tüzel kişilere 2920\nsayılı Kanunun 143 üncü maddesine veya 29/1/2013 tarihli ve 28543 sayılı Resmî Gazete’de\nyayımlanan Sivil Havacılık Genel Müdürlüğü Tarafından Verilecek İdari Para Cezaları\nHakkında Yönetmelik hükümlerine göre işlem yapılır.\n(2) Bu Talimat kapsamında işleticiye verilen tehlikeli maddeler taşıma özel onayı; bu\nTalimat veya uluslararası düzenlemeler ile belirlenen asgari yeterliliklerin tamamının veya bir\nkısmının karşılanmadığının veya kaybedildiğinin tespit edilmesi halinde; uygunsuzluklar\ngiderilinceye kadar en fazla 6 (altı) ay süreyle askıya alınır, askı süresi içerisinde asgari\nyeterlilikler yerine getirilmediği takdirde özel onayı iptal edilir."
+    },
+    {
+      "ref": "Madde 52",
+      "heading": "Hüküm bulunmayan haller",
+      "body": "MADDE 52- (1) Bu Talimatta hüküm bulunmayan hallerde ulusal mevzuat ve tehlikeli\nmaddelerin havayoluyla taşınması hususunda taraf olduğumuz uluslararası anlaşma hükümleri\nuygulanır.\n(2) Tehlikeli maddelerin taşınmasına ilişkin ihtilaf veya belirsizlik durumlarında Genel\nMüdürlük karar vermeye yetkilidir."
+    },
+    {
+      "ref": "Geçici Madde 1",
+      "heading": "Uyum süreci",
+      "body": "GEÇİCİ MADDE 1 – (1) Bu Talimatın 13’üncü maddesinde belirtilen hükümlere uygun\ntehlikeli maddeler eğitim programı oluşturmamış olan ve tehlikeli maddeler eğitimini hizmet içi\nolarak sağlayan işletme, bu Talimatın yayım tarihinden itibaren, tehlikeli maddeler eğitim\nprogramını en geç 6 (altı) ay içerisinde Genel Müdürlüğe sunar. Bu süre içinde eğitim programını\nGenel Müdürlüğe sunmayan işletmenin hizmet içi olarak verdiği tehlikeli maddeler eğitimi\nuyum sürecinin tamamlanmasını müteakip geçersiz sayılır."
+    },
+    {
+      "ref": "Madde 53",
+      "heading": "Yürürlük",
+      "body": "MADDE 53- (1) Bu Talimat yayım tarihinde yürürlüğe girer."
+    },
+    {
+      "ref": "Madde 54",
+      "heading": "Yürütme",
+      "body": "MADDE 54- (1) Bu Talimat hükümlerini Sivil Havacılık Genel Müdürü yürütür."
+    },
+    {
+      "ref": "Ek-1",
+      "heading": "İZNE TABİ TEHLİKELİ MADDE SINIFLARI",
+      "body": "TEHLİKELİ MADDELER NİTELİĞİNE\nGÖRE İZİN ALINMASI GEREKEN\nİLGİLİ / YETKİLİ MERCİ(LER)\n\nÖZEL İZİNE TABİ TEHLİKELİ\nMADDELER SINIFLARI\nTeknik Talimatlar gereğince izin alınması\ngereken Sınıf 1 (Patlayıcılar)’deki maddeler\nTeknik Talimatlar gereğince izin alınması\ngereken Sınıf 6 (Zehirli ve bulaşıcı\nmaddeler)’daki maddeler\nTeknik Talimatlar gereğince izin alınması\ngereken Sınıf 7 (Radyoaktif maddeler)’deki\nmaddeler\n\nMillî Savunma Bakanlığı,\nDışişleri Bakanlığı,\nİçişleri Bakanlığı.\nSağlık Bakanlığı,\nTarım ve Orman Bakanlığı,\nÇevre, Şehircilik ve İklim Değişikliği\nBakanlığı\nEnerji ve Tabii Kaynaklar Bakanlığı\n(Nükleer Düzenleme Kurumu)"
+    }
+  ]
+}

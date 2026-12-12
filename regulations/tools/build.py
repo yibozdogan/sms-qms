@@ -62,12 +62,12 @@ def sht_olay(lines):
     intro_end = next(i for i, l in enumerate(rest) if l.strip() == '4. HAVA SEYRÜSEFER CİHAZLARI, SERVİSLERİ VE YER HİZMETLERİ') + 1
     return reqs + split_list_annex(rest, 'Ek-1', 'Rapor edilmesi zorunlu olaylar', intro_end)
 
-def strip_tail(reqs, ref, lines, keep_last):
+def strip_tail(reqs, ref, lines, keep_last=None):
     # Gövdenin sonunda, iki satırlık bir sonraki madde başlığının önüne karışmış BÖLÜM satırlarını atar.
     r = [x for x in reqs if x['ref'] == ref or x.get('parent_ref') == ref][-1]
-    tail = '\n' + '\n'.join(lines) + '\n' + keep_last
+    tail = '\n' + '\n'.join(lines) + ('\n' + keep_last if keep_last else '')
     assert r['body'].endswith(tail), r['body'][-200:]
-    r['body'] = r['body'][:-len(tail)] + '\n' + keep_last
+    r['body'] = r['body'][:-len(tail)].rstrip() + ('\n' + keep_last if keep_last else '')
     return reqs
 
 docs = {
@@ -174,6 +174,15 @@ docs = {
     auth={"code": "UAB", "name": "Ulaştırma ve Altyapı Bakanlığı"}, out_dir='uab',
     # Madde 20 başlığı iki satır ve önünde BÖLÜM başlığı var: ikisi de Madde 19'un gövdesine karışır.
     post=lambda reqs: fix_two_line_heading(strip_tail(reqs, 'Madde 19', ['DÖRDÜNCÜ BÖLÜM', 'Kaza veya Ciddi Olay Araştırma ve İncelemesi'], 'Türk Hava Sahasında meydana gelen yabancı ülke sivil hava araçlarının kaza veya ciddi'), 'Madde 19', 'Madde 20', 'Türk Hava Sahasında meydana gelen yabancı ülke sivil hava araçlarının kaza veya ciddi')),
+  'sht-18': dict(
+    # SHGM SHT-18_20250604.pdf ile metin olarak aynı. Ek-1 iki sütunlu bir tablodur; metinde önce sol sütun, sonra sağ sütun gelir.
+    lines=lambda: clean_pages(open(f'{R}/sht-18.txt').read(), footer_start='SHT-18', footer_fields=[r'Yayım Tarihi', r'04/06/2025', r'Değişiklik No', r'-', r'Değişiklik Tarihi', r'Sayfa', r'\d+ / 17']),
+    reg={"code": "SHT-18", "title": "Tehlikeli Maddelerin Hava Yoluyla Emniyetli Taşınması Talimatı", "kind": "talimat", "phase": "faz_1a"},
+    rev={"label": "04.06.2025", "published_on": "2025-06-04", "effective_on": "2025-06-04",
+         "source_path": BASE + "10.2_Talimatlar/10.2.2_Operasyon/SHT-18 Tehlikeli Maddelerin Hava Yoluyla Emniyetli Taşınması/SHT-18.pdf"},
+    kw={},
+    # YEDİNCİ BÖLÜM'ün adı iki satır olduğundan BÖLÜM başlığı Madde 40'ın gövdesine karışır.
+    post=lambda reqs: strip_tail(reqs, 'Madde 40', ['YEDİNCİ BÖLÜM', 'Tehlikeli Maddelerin Hava Yoluyla Taşınmasında Yer Alan Diğer Tarafların', 'Sorumlulukları'])),
 }
 
 for code, d in docs.items():

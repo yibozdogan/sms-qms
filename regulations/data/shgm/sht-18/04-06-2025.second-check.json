@@ -1,0 +1,41 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-18",
+  "revision_label": "04.06.2025",
+  "content_sha256": "2e577d33ff344a9e90eb353dfacfe34f77a7d79aee1d6764921f1fbccb63c3f9",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "Madde 49",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 48",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 38",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 41",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 39",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 40",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 43",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 42",
+      "result": "match"
+    }
+  ]
+}
