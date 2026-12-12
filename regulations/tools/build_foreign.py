@@ -7,7 +7,7 @@ import argparse, json, os, re, sys
 from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from parse_foreign import clean_eurlex, parse_eurlex, clean_legislation_gov_uk, parse_legislation_gov_uk, parse_ecfr
+from parse_foreign import clean_eurlex, parse_eurlex, clean_legislation_gov_uk, parse_legislation_gov_uk, parse_ecfr, parse_ear_amc_gm
 
 _ap = argparse.ArgumentParser(description='Yabancı otorite mevzuatı JSON dosyalarını üretir.')
 _ap.add_argument('--raw', default=os.environ.get('MEVZUAT_RAW', '/tmp/mevzuat-kaynak/raw'), help='pdftotext çıktılarının klasörü')
@@ -40,6 +40,15 @@ docs = {
     reg={"code": "EU 452/2014", "title": "Commission Regulation (EU) No 452/2014 — Third Country Operators (Part-TCO)", "kind": "diger", "phase": "faz_1a"},
     rev={"label": "Konsolide 11.04.2023", "published_on": "2023-04-11", "effective_on": "2023-04-11",
          "source_path": BASE + "EASA/EU 452-2014 Konsolide (11.04.2023).pdf"}),
+  'ear-tco': dict(
+    # EASA Easy Access Rules (Temmuz 2026) Annex 1 altındaki AMC/GM blokları; kural metinleri eu-452-2014'te, Part-ART alınmaz.
+    # Yayım tarihi: basımda yalnız "July 2026" yazar, gün belli değil (01.07.2026 varsayımı). Yürürlük: AMC/GM'lerin son
+    # değişikliği ED Decision 2023/006/R, uygulanma 21.04.2023.
+    parse=lambda: parse_ear_amc_gm(raw('ear-tco.layout.txt')),
+    auth=EASA, out_dir='easa',
+    reg={"code": "EAR TCO AMC/GM", "title": "Easy Access Rules for Third Country Operators — AMC/GM to Part-TCO", "kind": "diger", "phase": "faz_1a"},
+    rev={"label": "Temmuz 2026", "published_on": "2026-07-01", "effective_on": "2023-04-21",
+         "source_path": BASE + "EASA/EAR TCO (Rev Temmuz 2026).pdf"}),
   'uk-452-2014': dict(
     # legislation.gov.uk sayfasının Chrome PDF çıktısı; -layout metni (dipnot blokları ayrı girintili) kullanılır.
     parse=lambda: parse_legislation_gov_uk(clean_legislation_gov_uk(raw('uk-452-2014.layout.txt'))),

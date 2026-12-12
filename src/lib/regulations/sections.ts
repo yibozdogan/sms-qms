@@ -3,6 +3,9 @@ export const MAIN_TEXT_SECTION = "Ana metin (maddeler)";
 
 export function sectionOf(ref: string): string {
   const r = ref.trim();
+  // EASA AMC/GM blokları ("AMC1 TCO.200(b)", "GM1 TCO.100"): önek atılmış ref'in bölümünün "AMC/GM" karşılığı.
+  const amcGm = /^(?:AMC|GM)\d+\s+(\S.*)$/.exec(r);
+  if (amcGm) return `AMC/GM ${sectionOf(amcGm[1])}`;
   // İngilizce tüzüklerin maddeleri ("Article 4(1)") de ana metindir.
   if (/^((Ek\s+|Geçici\s+)?Madde|Article)(\s|$|\()/i.test(r)) return MAIN_TEXT_SECTION;
   const annex = /^(Ek-[^\s(.]+)/i.exec(r);

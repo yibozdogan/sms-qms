@@ -251,3 +251,51 @@ def parse_ecfr(text):
             kept = [{'ref': ref, 'heading': heading, 'body': tidy(body)}]
         reqs += kept
     return reqs
+
+
+# --- EASA Easy Access Rules (Part-TCO AMC/GM) ---
+EAR_HEAD = re.compile(r'^((?:AMC|GM)\d+)\s+(TCO\.\d+(?:\([a-z0-9]+\))*)\s+(.+)$')
+EAR_RULE = re.compile(r'^(?:TCO|ART)\.\d+\s+\S')
+EAR_END = re.compile(r'^(?:SECTION\b|ANNEX\b)')
+EAR_SOURCE = re.compile(r'^(?:ED Decision|Regulation \(EU\)|Commission (?:Implementing )?Regulation)(?:\s|$)')
+EAR_FOOT = re.compile(r'^Powered by EASA eRules Page \d+ of \d+\|')
+EAR_HEADER = 'Easy Access Rules for Third Country ANNEX'
+
+
+def parse_ear_amc_gm(text):
+    """EASA Easy Access Rules (pdftotext -layout): yalnız Annex 1 (Part-TCO) altındaki AMC/GM blokları.
+    Kural metinleri, Annex 2 (Part-ART) ve başlıkların altındaki kaynak satırı ("ED Decision …") alınmaz;
+    sayfa künyeleri (üst bilgi: 2 satır + "Section …" 1-2 satır, alt bilgi: "Powered by … Page N of 41") atılır,
+    metin olduğu gibi kalır. -layout seçildi: liste işaretleri "(a) metin" satır içinde kalır, okuma sırası bozulmaz.
+    Kayıt: {ref: "AMC1 TCO.200(b)", heading, body}."""
+    rows = squash(text)
+    start = rows.index('SECTION I — GENERAL REQUIREMENTS')
+    lines, i = [], start
+    while i < len(rows):
+        l = rows[i]
+        if l.startswith(EAR_HEADER):
+            if l.startswith(EAR_HEADER + ' 2 '):
+                break
+            i += 3  # "Easy Access … ANNEX 1 …", "Operators OPERATORS (Part-TCO)", "Section … —"
+            if rows[i] == 'country operators':
+                i += 1
+            continue
+        if not EAR_FOOT.match(l):
+            lines.append(l)
+        i += 1
+    out, cur = [], None
+    for i, l in enumerate(lines):
+        m = EAR_HEAD.match(l)
+        # Kural başlığı ("TCO.100 Scope") hemen ardından kaynak satırı gelir; satır başına düşen "TCO.100 and …"
+        # gibi metin içi atıflar başlık sayılmaz.
+        is_rule = EAR_RULE.match(l) and i + 1 < len(lines) and EAR_SOURCE.match(lines[i + 1])
+        if m:
+            cur = {'ref': f'{m.group(1)} {m.group(2)}', 'heading': m.group(3), 'lines': []}
+            out.append(cur)
+        elif is_rule or EAR_END.match(l):
+            cur = None
+        elif cur is not None:
+            if not cur['lines'] and EAR_SOURCE.match(l):
+                continue
+            cur['lines'].append(l)
+    return [{'ref': c['ref'], 'heading': c['heading'], 'body': tidy(c['lines'])} for c in out]

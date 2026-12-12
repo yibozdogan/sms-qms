@@ -1,0 +1,80 @@
+{
+  "authority_code": "EASA",
+  "regulation_code": "EAR TCO AMC/GM",
+  "revision_label": "Temmuz 2026",
+  "content_sha256": "60f5ac559edd4474ccfcc6ec98b7c0a71092ada43a455d33cbc43a5598d82203",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "GM1 TCO.100",
+      "suggestion": "applicable",
+      "note": "TCO.100 kapsam açıklaması (teknik iniş, yedek meydan vb.); AB'ye CAT uçuşu planlandığından blok bütün olarak uygulanır."
+    },
+    {
+      "ref": "GM1 TCO.200(a)",
+      "suggestion": "applicable",
+      "note": "TCO.200(a) ICAO farklılıkları için muafiyet rehberi; Türkiye bildirilmiş farkları TCO başvurusunda dikkate alınır."
+    },
+    {
+      "ref": "AMC1 TCO.200(b)",
+      "suggestion": "applicable",
+      "note": "TCO.200(b) uyum yöntemi: ops specs ile TCO yetkisinden kısıtlayıcı olan uygulanır; AOC sonrası TCO başvurusunda."
+    },
+    {
+      "ref": "GM1 TCO.200(b)",
+      "suggestion": "applicable",
+      "note": "TCO.200(b) açıklaması; RVSM/EDTO gibi SHGM onayları TCO'da geçerli olur (LVO/DG/RNP AR/EFB onayı bugün yok)."
+    },
+    {
+      "ref": "AMC1 TCO.210",
+      "suggestion": "applicable",
+      "note": "TCO.210 uyum yöntemi; uçakta taşınan belgelerin elektronik formda erişilebilir/güvenilir olması TC-KZU için uygulanır."
+    },
+    {
+      "ref": "GM1 TCO.210",
+      "suggestion": "applicable",
+      "note": "TCO.210 açıklaması; TCO yetki belgesinin uçakta taşınması gerekmez, AB uçuşlarında uygulanır."
+    },
+    {
+      "ref": "GM1 TCO.300(a)",
+      "suggestion": "applicable",
+      "note": "TCO.300(a) rehberi; tarifesiz hava taksi için niyet, uçak mevcudiyeti/yönetim beyanıyla AOC sonrası TCO başvurusunda gösterilir."
+    },
+    {
+      "ref": "GM1 TCO.300(b)",
+      "suggestion": "applicable",
+      "note": "TCO.300(b) başvuru süreci açıklaması (ART.200, TCO.300(c) eksiksiz dosya); AOC sonrası TCO başvurusunda uygulanır."
+    },
+    {
+      "ref": "GM1 TCO.300(d)",
+      "suggestion": "applicable",
+      "note": "TCO.300(d) rehberi; Türkçe belgeler için İngilizce nezaket tercümesi istenebilir, TCO başvurusunda uygulanır."
+    },
+    {
+      "ref": "GM1 TCO.300(e)(1)",
+      "suggestion": "not_applicable",
+      "note": "TCO.300(e) kiralanan yabancı tescilli uçak; TC-KZU Türk tescilli, kiralama yok; kiralık uçak eklenirse yeniden değerlendirilir."
+    },
+    {
+      "ref": "GM1 TCO.300(e)(2)",
+      "suggestion": "not_applicable",
+      "note": "TCO.300(e) işletme devleti dışında tescilli uçak (83bis devri); TC-KZU Türk tescilli olduğundan uygulanmaz."
+    },
+    {
+      "ref": "AMC1 TCO.305",
+      "suggestion": "applicable",
+      "note": "TCO.305 bildirim uçuşu belgeleri; teyit gerekli: ambulans/acil tek seferlik uçuş planlanırsa kullanılır."
+    },
+    {
+      "ref": "GM1 TCO.315",
+      "suggestion": "applicable",
+      "note": "TCO.315 onay/bildirim gerektiren değişiklik örnekleri (yeni tip, ad, AOC no); TCO yetkisi alındıktan sonra uygulanır."
+    },
+    {
+      "ref": "AMC1 TCO.325",
+      "suggestion": "applicable",
+      "note": "TCO.325 uyum yöntemi; EASA bulgularında kök neden analizi ve düzeltici faaliyet planı uygulanır."
+    }
+  ]
+}

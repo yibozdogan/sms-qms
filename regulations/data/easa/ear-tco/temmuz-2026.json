@@ -1,0 +1,90 @@
+{
+  "authority": {
+    "code": "EASA",
+    "name": "European Union Aviation Safety Agency"
+  },
+  "regulation": {
+    "code": "EAR TCO AMC/GM",
+    "title": "Easy Access Rules for Third Country Operators — AMC/GM to Part-TCO",
+    "kind": "diger",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "Temmuz 2026",
+    "published_on": "2026-07-01",
+    "effective_on": "2023-04-21",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.4_Yabancı Otoriteler/EASA/EAR TCO (Rev Temmuz 2026).pdf"
+  },
+  "requirements": [
+    {
+      "ref": "GM1 TCO.100",
+      "heading": "Scope",
+      "body": "TECHNICAL LANDING\nThe intended use of an aerodrome located in the territory subject to the provisions of the Treaties as\na technical stop (e.g. for the purpose of refueling or crew change) as part of a CAT operation falls\nwithin the scope of TCO.100 and requires a TCO authorisation.\nALTERNATE AERODROMES\nThe selection and use of an aerodrome located in the territory subject to the provisions of the Treaties\nas an alternate aerodrome for the case of an in-flight diversion does not fall within the scope of\nTCO.100 and does not require a TCO authorisation.\nCODE-SHARE AGREEMENTS\nAn aircraft used by a third country operator under a so-called code-share agreement with a Member\nState operator only falls within the scope of TCO.100 and is required to hold a TCO authorisation if the\naircraft is used to perform commercial air transport to the territory subject to the provisions of the\nTreaties.\nWET-LEASE AGREEMENTS\nA third country operator that leases out aircraft under a wet-lease agreement falls within the scope\nof TCO.100 and is required to hold a TCO authorisation for aircraft under its air operator certificate\n(AOC) that are used to fly to the territory subject to the provisions of the Treaties.\nThird country operators currently not holding a valid TCO authorisation may wet-lease-in aircraft from\nother authorised third country operators or from Member State operators for the purpose of flights\nto the territory subject to the provisions of the Treaties.\nDRY-LEASE AGREEMENTS\nA third country operator that leases out aircraft under a dry-lease agreement does not fall within the\nscope of TCO.100 and does not need a TCO authorisation. The requirement to hold a TCO\nauthorisation for aircraft used to fly to the territory subject to the provisions of the Treaties rests with\nthe operator that has dry-leased-in the aircraft and is responsible for the operation and airworthiness\nunder its AOC.\n\nOTHER TYPES OF OPERATION\nThe following types of operations do not fall within the scope of TCO.100 and do not require a TCO\nauthorisation:\n— Operations conducted by third country operators that are excluded from the scope of\nRegulation (EU) 2018/1139, such as flights referred to in Article 2(3)(a) of that Regulation (e.g.\nmilitary, customs, police, search and rescue, firefighting),\n— General Aviation operations,\n— Flights arranged by means of diplomatic clearances,\n— Any other type of operations that do not fall under the definition of commercial air transport\n(e.g. ferry flights to a maintenance basis or delivery flights).\nSpecialised operations (e.g. hoist, photographic or surveillance operations) do not fall within the scope\nof TCO.100 and do not require a TCO authorisation but may require an approval from the Member\nState(s) concerned."
+    },
+    {
+      "ref": "GM1 TCO.200(a)",
+      "heading": "General requirements",
+      "body": "When the State of the operator or the State of registry have notified differences to ICAO standards,\nthe exemptions referred to in Article 76(4) of Regulation (EU) 2018/1139 (the EASA Basic Regulation)\nmay be used to grant an authorisation, provided that the conditions and criteria established therein\nare met."
+    },
+    {
+      "ref": "AMC1 TCO.200(b)",
+      "heading": "General requirements",
+      "body": "DIFFERENCE BETWEEN OPERATIONS SPECIFICATIONS AND TCO AUTHORISATION\nWhenever there is a difference between the operations specifications associated with the air operator\ncertificate (AOC) and the scope and privileges granted in the TCO authorisation, the more limiting one\nshould apply."
+    },
+    {
+      "ref": "GM1 TCO.200(b)",
+      "heading": "General requirements",
+      "body": "The scope and the privileges contained in the TCO authorisation include the list of aircraft that can be\nused under the TCO authorisation as well as any limitation to the TCO authorisation.\nSPECIAL AUTHORISATION\nThe operator may benefit from all approvals granted by its competent authority unless the Agency\nhas imposed a limitation.\nThose approvals may include, but are not limited to, the carriage of dangerous goods, low-visibility\noperations (LVO), reduced vertical separation minima (RVSM), extended diversion time operations\n(EDTO), AR navigation specifications for performance-based navigation (e.g. RNP-AR), and use of\nelectronic flight bag (EFB)."
+    },
+    {
+      "ref": "AMC1 TCO.210",
+      "heading": "Documents, manuals and records to be carried",
+      "body": "GENERAL\nThe documents, manuals and information may be available in a form other than on printed paper.\nAccessibility, usability and reliability should be assured."
+    },
+    {
+      "ref": "GM1 TCO.210",
+      "heading": "Documents, manuals and records to be carried",
+      "body": "GENERAL\nThe third country operator is not required to carry the TCO authorisation on board its aircraft."
+    },
+    {
+      "ref": "GM1 TCO.300(a)",
+      "heading": "Application for an authorisation",
+      "body": "DEMONSTRATION OF INTENTION TO OPERATE\nThe intention to operate is sufficiently substantiated when an operator can demonstrate a credible\nintention to conduct commercial operations into, within or out of the territory subject to the\nprovisions of the Treaties. The operator may substantiate its intention by submitting its planned\nschedule for commercial air transport operations where this is possible or, by having aircraft available\nfor intended flights in the case of unscheduled commercial air transport operations, or Europe being\na geographical part of the operations specifications, or a statement from senior management that\noperations to the European Union are planned. However, other means of demonstrating a credible\nintention may be used."
+    },
+    {
+      "ref": "GM1 TCO.300(b)",
+      "heading": "Application for an authorisation",
+      "body": "SUBMISSION OF APPLICATION FOR AN AUTHORISATION\nWhen the third country operator submits an application for an authorisation, the Agency will follow\nthe process established in ART.200 to ART.210. The first step of the process is for EASA to evaluate the\neligibility of the operator and verify the completeness of the information received. The operator\nshould be aware that, in accordance with ART.200(b), the application is only considered to be\nsubmitted, and the timeframe for EASA’s assessment will only start, once the complete set of\ninformation required under TCO.300(c) has been received.\nOnce the application is considered submitted, EASA will register the operator in its dedicated TCO\nweb-application and will request the operator to fill in an electronic questionnaire. EASA will complete\nits assessment within the timeframes stipulated in ART.200(b)."
+    },
+    {
+      "ref": "GM1 TCO.300(d)",
+      "heading": "Application for an authorisation",
+      "body": "TRANSLATION OF DOCUMENTS\nThe Agency may request a courtesy translation of certain (parts of) documents that are written in a\nlanguage other than English.\nOperators should preferably submit documents in a format that is electronically searchable and\ntranslatable by use of online tools."
+    },
+    {
+      "ref": "GM1 TCO.300(e)(1)",
+      "heading": "Application for an authorisation",
+      "body": "LEASE-IN OF AIRCRAFT NOT REGISTERED IN THE STATE OF THE OPERATOR\n(a) In the case of aircraft not registered in the State of the operator, the Agency may request the\nfollowing information on the lease agreement:\n(1) the aircraft type, registration markings and serial number;\n(2) the name and address of the registered owner;\n(3) a copy of the valid certificate of airworthiness;\n(4) a copy of the lease agreement or description of the lease provisions, except financial\narrangements; and\n(5) duration of the lease."
+    },
+    {
+      "ref": "GM1 TCO.300(e)(2)",
+      "heading": "Application for an authorisation",
+      "body": "DOCUMENTS FOR AIRCRAFT NOT REGISTERED IN THE STATE OF THE OPERATOR\nAny agreement on the transfer of certain functions and duties between the State of registry and the\nState of operator that relieves the State of registry of responsibility in respect of the functions and\nduties transferred, should be made available upon request."
+    },
+    {
+      "ref": "AMC1 TCO.305",
+      "heading": "One-off notification flights",
+      "body": "DOCUMENTS TO BE PROVIDED WHEN NOTIFYING EASA OF THE INTENTION TO PERFORM FLIGHTS IN\nACCORDANCE WITH TCO.305\nThe application for a one-off notification flight should include:\n(a) a valid AOC and the associated operations specifications;\n(b) a valid CofA for the aircraft intended to be operated;\n(c) information about the character and purpose of the operation; and\n(d) information about planned destinations."
+    },
+    {
+      "ref": "GM1 TCO.315",
+      "heading": "Changes",
+      "body": "CHANGES REQUIRING PRIOR APPROVAL\nTypical examples of changes that require a prior approval by the Agency pursuant to TCO.315(b) are:\n(a) the addition of a new type of aircraft (defined as an aircraft with different ICAO type designator)\nto the TCO authorisation, unless agreed otherwise under ART.210(c);\n(b) the operator’s principal place of business, when the operator relocates to a different State; and\n(c) any takeover, merger, consolidation or other structural change to the operator’s organisation\nthat could result in a change to the conditions and approvals as defined in the AOC or\nequivalent.\nCHANGES NOT REQUIRING PRIOR APPROVAL\nTypical examples of changes that do not require a prior approval, but which have to be notified to the\nAgency pursuant to TCO.315(c) are:\n(a) temporary or permanent cessation of operations;\n(b) the name of the operator;\n(c) the operator’s principal place of business within the same State;\n(d) the number of the AOC or that of the equivalent document;\n(e) enforcement measures imposed by a civil aviation authority, including limitations and\nsuspension; and\n(f) the operator’s scope of activities, e.g. extensions of privileges granted or restrictions imposed\nin the operations specifications to the AOC."
+    },
+    {
+      "ref": "AMC1 TCO.325",
+      "heading": "Findings",
+      "body": "GENERAL\nOperators should identify and review the root cause(s) of the non-compliances for each confirmed\nfinding and should ensure that the corrective action(s) taken are adequate to correct the non-\ncompliance and to prevent re-occurrence. A corrective action plan lists the action(s) to eliminate or\nmitigate the root cause(s) and to prevent recurrence of an existing detected non-compliance or other\nundesirable condition or situation. Proper determination of the root cause is crucial for defining\neffective corrective actions to prevent reoccurrence."
+    }
+  ]
+}

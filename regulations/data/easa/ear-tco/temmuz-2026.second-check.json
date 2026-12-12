@@ -1,0 +1,21 @@
+{
+  "authority_code": "EASA",
+  "regulation_code": "EAR TCO AMC/GM",
+  "revision_label": "Temmuz 2026",
+  "content_sha256": "60f5ac559edd4474ccfcc6ec98b7c0a71092ada43a455d33cbc43a5598d82203",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "AMC1 TCO.200(b)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 TCO.100",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 TCO.325",
+      "result": "match"
+    }
+  ]
+}
