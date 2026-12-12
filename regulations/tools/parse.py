@@ -1,11 +1,14 @@
 import re, json, sys
 
-ART = re.compile(r'^(EK MADDE|GEÇİCİ MADDE|MADDE)\s+(\d+(?:/[A-Z])?)\s*[–-]')
-PREFIX = r'^(?:EK MADDE|GEÇİCİ MADDE|MADDE)\s+\d+(?:/[A-Z])?\s*[–-]\s*'
-REFNAME = {'MADDE': 'Madde', 'EK MADDE': 'Ek Madde', 'GEÇİCİ MADDE': 'Geçici Madde'}
+# İngilizce genelgelerde (UED-2017/1, UED-2023/6) maddeler "ARTICLE N-" ile başlar; ref yine "Madde N" olur.
+ART = re.compile(r'^(EK MADDE|GEÇİCİ MADDE|MADDE|ARTICLE)\s+(\d+(?:/[A-Z])?)\s*[–-]')
+PREFIX = r'^(?:EK MADDE|GEÇİCİ MADDE|MADDE|ARTICLE)\s+\d+(?:/[A-Z])?\s*[–-]\s*'
+REFNAME = {'MADDE': 'Madde', 'EK MADDE': 'Ek Madde', 'GEÇİCİ MADDE': 'Geçici Madde', 'ARTICLE': 'Madde'}
 EK = re.compile(r'^EK ?[–-] ?(\d+)\s*$')
 FIKRA = re.compile(r'^\((\d+)\)')
-BOLUM = re.compile(r'^(\S+\s+)?(BÖLÜM|KISIM)\s*$')
+NOTE = re.compile(r'^\((?:Değişik|Ek|Mülga)[^)]*\)\s*')
+# Sıra sözcüğü bitişik yazılmış BÖLÜM satırları ("İKİNCİBÖLÜM") ve İngilizce genelgelerin "PART-2" / "PART 4" satırları da bölüm başlığıdır.
+BOLUM = re.compile(r'^(\S+\s*)?(BÖLÜM|KISIM)\s*$|^PART[- ]\d+\s*$')
 LIMIT = 1500
 
 def clean_pages(text, footer_start=None, header_end=None, drop=(), footer_fields=()):
@@ -42,25 +45,36 @@ def split_fikra(ref, heading, body, order):
     lines = body.split('\n')
     starts, expect = [], 1
     for i, l in enumerate(lines):
-        m = FIKRA.match(re.sub(PREFIX, '', l) if i == 0 else l)
+        m = FIKRA.match(re.sub(NOTE, '', re.sub(PREFIX, '', l)) if i == 0 else l)
         if m and int(m.group(1)) == expect:
             starts.append(i); expect += 1
     if len(body) <= LIMIT or len(starts) < 2:
         return None
-    items = [{'ref': ref, 'heading': heading, 'body': heading}]
+    first = lines[0]
+    note = NOTE.match(re.sub(PREFIX, '', first)) if starts[0] == 0 else None
+    # Başlıksız maddede ya da ilk satırda "(Değişik: …) (1)" varsa üst kaydın gövdesi madde ibaresi ve değişiklik notudur
+    # (ör. "MADDE 8- (Değişik: 03.04.2024-75527)"); 1. fıkra "(1)" ile başlar.
+    top = (first[:len(first) - len(re.sub(PREFIX, '', first))] + (note.group(0) if note else '')).strip()
+    items = [{'ref': ref, 'body': top}] if heading is None else [{'ref': ref, 'heading': heading, 'body': top if note else heading}]
     for k, s in enumerate(starts):
         e = starts[k + 1] if k + 1 < len(starts) else len(lines)
         chunk = lines[s:e]
         if k == 0 and s == 0:
-            chunk = [re.sub(PREFIX, '', chunk[0])] + chunk[1:]
+            rest = re.sub(PREFIX, '', chunk[0])
+            if note:
+                rest = rest[note.end():]
+            chunk = [rest] + chunk[1:]
         items.append({'ref': f'{ref}({k+1})', 'parent_ref': ref, 'body': tidy(chunk)})
     if starts[0] > 0:
         # Fıkra öncesi metin (örn. değişiklik notu) üst maddenin gövdesine eklenir.
         items[0]['body'] = tidy(lines[:starts[0]])
     return items
 
-def parse(lines, end_marker=None, ek_titles=True, skip_eks=(), split_eks=True):
+def parse(lines, end_marker=None, ek_titles=True, skip_eks=(), split_eks=True, no_heading=()):
+    # no_heading: kaynakta başlığı olmayan maddelerin ref'leri (ör. ('Madde 9',)). Bu maddelerde önceki satır başlık
+    # sayılmaz, önceki maddenin gövdesinde kalır; kayıtta heading alanı yer almaz ve madde fıkralara bölünmez.
     arts = [i for i, l in enumerate(lines) if ART.match(l.strip())]
+    refs = [f'{REFNAME[ART.match(lines[a].strip()).group(1)]} {ART.match(lines[a].strip()).group(2)}' for a in arts]
     eks = [i for i, l in enumerate(lines) if EK.match(l.strip())]
     eks = [i for i in eks if i > arts[-1]]
     stop = len(lines)
@@ -74,9 +88,9 @@ def parse(lines, end_marker=None, ek_titles=True, skip_eks=(), split_eks=True):
         am = ART.match(lines[a].strip())
         num = am.group(2)
         h = prev_nonblank(lines, a)
-        heading = lines[h].strip()
+        heading = None if refs[k] in no_heading else lines[h].strip()
         if k + 1 < len(arts):
-            nh = prev_nonblank(lines, arts[k + 1])
+            nh = arts[k + 1] if refs[k + 1] in no_heading else prev_nonblank(lines, arts[k + 1])
             end = nh
             p = prev_nonblank(lines, nh)
             pp = prev_nonblank(lines, p)
@@ -89,7 +103,12 @@ def parse(lines, end_marker=None, ek_titles=True, skip_eks=(), split_eks=True):
         body = tidy([l.strip() for l in lines[a:end]])
         ref = f'{REFNAME[am.group(1)]} {num}'
         sp = split_fikra(ref, heading, body, len(reqs))
-        reqs.extend(sp if sp else [{'ref': ref, 'heading': heading, 'body': body}])
+        if sp:
+            reqs.extend(sp)
+        elif heading is None:
+            reqs.append({'ref': ref, 'body': body})
+        else:
+            reqs.append({'ref': ref, 'heading': heading, 'body': body})
     for k, e in enumerate(eks):
         num = EK.match(lines[e].strip()).group(1)
         if num in skip_eks: continue

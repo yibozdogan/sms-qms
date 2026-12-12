@@ -1,0 +1,135 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "UED-2017/1",
+    "title": "Memorandum on Maintenance Release of Turkish Registered Aircraft (SHT-145 Approval of Foreign AMOs)",
+    "kind": "genelge",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "Rev.06 (29.12.2023)",
+    "published_on": "2023-12-29",
+    "effective_on": "2023-12-29",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.3_Genelgeler/10.3.2_CAMO/UED-2017-1 Yabancı Bakım Kuruluşları SHT-145 Onayı/UED-2017-1 Rev06 (29.12.2023).pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Objective",
+      "body": "ARTICLE 1- (1) The objective of this memorandum is to establish the requirements for issuance\nof maintenance release by the EASA Part-145 approved maintenance organisations for the Turkish\nregistered aircraft and approval of foreign maintenance organisation holding EASA Part-145\napproval."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Scope",
+      "body": "ARTICLE 2- (1) This Regulation shall apply to EASA Part-145 approved maintenance\norganisations which apply for the SHT-145 maintenance organisation approval and/or provide\ncontinuous or one-off maintenance service to Turkish registered aircraft."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Basis",
+      "body": "ARTICLE 3- (1) This memorandum has been issued in accordance with the provisions of the by-law SHY-CA article 21(2).\n(2) The by-law SHY-CA and its instruction SHT-145 are issued to be technically identical to\nEASA Part-145 AMC & GMs. Thus, there is no need to make additional evaluation and\npreparation for the compliance of technical requirements."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Definitions and abbreviations",
+      "body": "ARTICLE 4- (1) Definitions and abbreviations are mentioned at this memorandum;\na) EASA : European Union Aviation Safety Agency\nb) DGCA : Directorate General of Civil Aviation\nc) NAA : National Aviation Authority\nd) AMO : Approved Maintenance Organisation\ne) AMC : Acceptable Means of Compliance\nf) GM : Guidance Material\ng) EU : European Union\nh) MOE : Maintenance Organisation Exposition"
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "Continuous maintenance service",
+      "body": "ARTICLE 5- (1) EASA Part-145 maintenance organisation approval is accepted as technically\nequivalent to the SHT-145 maintenance organisation approval according to the Turkish DGCA\ncontinuing airworthiness requirements as defined in SHT-CAM regulation.\n(2) Maintenance releases issued by EASA Part-145 approved maintenance organisations\nby fulfilling the AMC 145.A.50 (b) of Part-145 are accepted. Any other practices shall not be\naccepted such as modification of the release statement in AMC 145.A.50 (b).\n(3) Organisations that are not in a position to issue maintenance release by fulfilling the\nAMC 145.A.50 (b) of Part-145 shall obtain SHT-145 maintenance organisation approval to\nprovide continuous maintenance service for Turkish registered aircraft."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "One-off maintenance service",
+      "body": "ARTICLE 6- (1) One-off maintenance service approval may be granted to the foreign EASA\nPart-145 approved organisations as a result of a need analysis to be performed by the DGCA.\n(2) The organisation applies to obtain one-off maintenance service approval shall provide\nan application package in accordance with the SHGM Form 2Y (Attachment-1)."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "Eligibility",
+      "body": "ARTICLE 7 - (1) SHT-145 approvals shall be granted based on the organisation’s EASA Part\n145 approval. Therefore, the applications for the aircraft types, maintenance facilities and\nlocations that are not in the scope of the applicant’s EASA approval will not be accepted.\n(2) In exceptional cases, the local authority approved aircraft types, maintenance facilities\nand locations that are not in the scope of the applicant’s EASA approval may be accepted when\nthe continuous direct oversight of the station by the DGCA is deemed practicable. In this case\narticle 10 paragraph 3 shall apply.\n(3) A need analysis shall be performed by the DGCA and only the applications from the\norganisations which have a maintenance contract with a Turkish Operator/CAMO shall be taken\ninto consideration. A letter from the Turkish Operator/CAMO confirming the intention of having\nmaintenance service from the applicant is also acceptable.\n(4) Since EASA Form 1 is accepted as a document equivalent to SHGM Form 1 in\naccordance with SHT-CAM and SHT-145 regulations, the EASA Part-145 organisation shall not\nbe approved for the maintenance of engines, components and NDT activities."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "Application",
+      "body": "ARTICLE 8 - (1) The organisation apply to obtain SHT-145 approval or request change of an\nexisting SHT-145 approval shall provide an application package in accordance with the SHGM\nForm 2Y (Attachment-1).\n(2) The application package should be sent to following DGCA e-mail address.\nE-mail address:\nforeign145@shgm.gov.tr"
+    },
+    {
+      "ref": "Madde 9",
+      "heading": "Approval fee",
+      "body": "ARTICLE 9 - (1) The fee shall be determined according to DGCA Service Tariff published in\nDGCA website and paid in US Dollars to below bank account:\nTürkiye Halk Bankası - Emek Şubesi\nIBAN: TR59 0001 2009 4010 0005 0000 09 or SWIFT CODE: TRHBTR2A"
+    },
+    {
+      "ref": "Madde 10",
+      "heading": "Personnel requirements",
+      "body": "ARTICLE 10 - (1) The organisation’s EASA Part-145 management organisation chart shall be\naccepted as SHT-145 management organisation chart.\n(2) The organisation’s EASA Part-145 certifying staff list shall be accepted as SHT-145\ncertifying staff list.\n(3) In an exceptional case where a local authority approved aircraft type, maintenance\nfacility and/or location that is not in the scope of the applicant’s EASA approval is accepted since\nthe continuous direct oversight of the station by the DGCA is deemed practicable the organisation\nshall prepare an additional certifying staff list for the exceptional SHT-145 approval. This list\nshall be approved by the DGCA."
+    },
+    {
+      "ref": "Madde 11",
+      "heading": "Certifying staff and support staff",
+      "body": "ARTICLE 11- (1) The organisation shall ensure that the certifying staff have up to date\nknowledge on release to service procedures of Turkish registered aircraft before releasing the\naircraft."
+    },
+    {
+      "ref": "Madde 12",
+      "heading": "Use of components",
+      "body": "ARTICLE 12- (1) The organisation’s EASA Part-145 component acceptance procedures shall be\naccepted as SHT-145 component acceptance procedures.\n(2) Component acceptance procedures under SHT-145 approval may be different than the\norganisation’s EASA Part-145 component acceptance procedures, if the organisation define a\nprocedure in the supplement document based on the documents equivalent to SHGM Form 1\naccording to the article IR.M.A.501 of SHT-CAM Regulation."
+    },
+    {
+      "ref": "Madde 13",
+      "heading": "Certification of maintenance",
+      "body": "ARTICLE 13 - (1) A specific CRS shall be used for the maintenance work to be carried out for\nthe Turkish registered aircraft. This CRS shall include following statement:\n“Certifies that the work specified except as otherwise specified was carried out in accordance\nwith SHT-145 and in recognition of the EASA Part-145 approval (Organisations approval\nnumber) and in respect to that work the aircraft is considered ready for release to service.”\n(2) This statement or the CRS format containing the statement shall be specified in the\nMOE Supplement document.\n(3) Serviceable aircraft components removed from a Turkish registered aircraft may be\nissued with an SHGM Form 1 by the organisation, if appropriately rated subject to compliance\nwith the technical requirements of its EASA component removal procedures.\n(4) In order to issue SHGM Form 1 for removal of serviceable component, the AMO shall\nspecify a procedure and add a sample of SHGM Form 1 to the MOE Supplement document."
+    },
+    {
+      "ref": "Madde 14",
+      "heading": "Occurrence reporting",
+      "body": "ARTICLE 14 - (1) The DGCA occurrence report form (Attachment-3) shall be sent to e-mail\naddresses;\nTO: reporting@shgm.gov.tr, CC: foreign145@shgm.gov.tr"
+    },
+    {
+      "ref": "Madde 15",
+      "heading": "Maintenance organisation exposition",
+      "body": "Maintenance organisation exposition"
+    },
+    {
+      "ref": "Madde 15(1)",
+      "parent_ref": "Madde 15",
+      "body": "(1) A supplement to EU member state NAA or EASA approved MOE, which\nspecifies the differences between EASA Part-145 and SHT-145 maintenance activities such as\nscope of approval, applicability etc. including a specific commitment to the Turkish DGCA\nsigned by the accountable manager confirming below:\nMOE approved by the EU member state NAA or EASA and any associated referenced manuals\ndefining the organisation and procedures upon which SHT-145 approval is based as required by\nSHT-145.\nMOE procedures must be complied with at all time and when work/orders are being progressed\nunder the terms of the SHT-145 approval.\nIt is accepted that MOE procedures do not override the necessity of complying with any new or\namended regulations published by EASA/Turkish DGCA from time to time where these new or\namended regulations are in conflict with these procedures.\nIt is understood that Turkish DGCA will approve this organisation whilst the DGCA is satisfied\nthat the procedures are being followed and work standards maintained. It is further understood\nthat Turkish DGCA reserves the right to suspend, limit or revoke the SHT-145 approval of the\norganisation if the DGCA has evidence that procedures are not followed or standards not upheld.\nAccess to organisation will be granted to the Turkish DGCA in terms of conduct audit to\ndetermine continued compliance with SHT-145 approval.\nSHT-145 approval will not be used beyond the limitations and Turkish DGCA will be informed as\nsoon as possible, if the EASA Part-145 approval is suspended, revoked or limited."
+    },
+    {
+      "ref": "Madde 15(2)",
+      "parent_ref": "Madde 15",
+      "body": "(2) The attached sample supplement (Attachment-2) can be used as a guidance. This does\nnot mean it will be automatically accepted."
+    },
+    {
+      "ref": "Madde 16",
+      "heading": "Changes to the organisation",
+      "body": "ARTICLE 16 - (1) Following changes to the organisation shall be notified to the Turkish DGCA\nwith an application package in accordance with the application paragraph of this memorandum.\na. The name of the organisation;\nb. The main location of the organisation;\nc. Additional locations of the organisation;\nd. The accountable manager;\ne. Any of the management personnel under 145.A.30(b);\nf. The facilities, equipment, tools, material, procedures, work scope or certifying staff that could\naffect the approval."
+    },
+    {
+      "ref": "Madde 17",
+      "heading": "Continued validity",
+      "body": "ARTICLE 17 - (1) The approval certificate shall be issued for an unlimited duration. The\ncertificate shall remain valid subject to the conditions in Part 145.A.90 and the DGCA or EASA\nPart-145 approval certificate not being surrendered or revoked.\n(2) However, a surveillance period of 24 months will be followed and continuation of the\napproval shall be subject to the continuation confirmation by the DGCA.\n(3) Before the end of each surveillance period, the DGCA shall provide an official letter to\nthe AMO containing the information of the fee to be paid and the requirements to be met for the\ncontinuation of the approval for the next surveillance period. In case the organisation fails to meet\nthe requirements in the DGCA’s official letter the approval shall subject to an evaluation for\nsuspension or revocation.\n(4) Continuation of the approval for the new 24 months surveillance period shall be\nconfirmed with an official letter by the DGCA following the payment of the continuation fee is\npaid and continuation of Turkish operators/CAMO’s intention to have maintenance service is\nconfirmed."
+    },
+    {
+      "ref": "Madde 18",
+      "heading": "Enforcement on EASA Part-145 approval",
+      "body": "ARTICLE 18 - (1) In case of any enforcement action taken to the EASA Part-145 approval\nand/or local authority approval which is mentioned on Article 7 paragraph (2) such as suspension,\nrevocation or limitation, Turkish DGCA shall be informed immediately and SHT-145 approval\nshall not be used beyond the limitation."
+    },
+    {
+      "ref": "Madde 19",
+      "heading": "On the job trainings",
+      "body": "ARTICLE 19 - (1) On the job training requirements defined in SHT-66 regulation are differ from\nthe requirements in EASA Part-66.\n(2) The organisation shall have a dedicated on the job training procedure prepared in\naccordance with SHT-66 Appendix 4 and approved by the DGCA to provide on the job training\nfor HBL-66 license processes.\n(3) On the job trainings provided before the approval of the on the job training procedure\nby the DGCA shall not be accepted."
+    },
+    {
+      "ref": "Madde 20",
+      "heading": "DGCA point of contact",
+      "body": "ARTICLE 20 – (1) For any inquiry regarding the maintenance organisation approvals,\ncorrespondences shall be sent to email address foreign145@shgm.gov.tr, person in charge about\nthe inquiry will reply."
+    },
+    {
+      "ref": "Madde 21",
+      "heading": "Entry into force",
+      "body": "ARTICLE 21 - (1) This Memorandum shall enter into force on the day following that of its\npublication in the Official DGCA website.\n(2) Following Turkish DGCA memorandum has been superseded by this memorandum:\n• 30/03/2021 dated & E-38224465-215.01-5504 referenced."
+    }
+  ]
+}

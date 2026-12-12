@@ -1,0 +1,21 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-BPU",
+  "revision_label": "Rev02 (03.04.2024)",
+  "content_sha256": "7daa1e546c4ecc0d0a941d75c1dec3f1814265b09fe926ff83125316d19c7043",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "Madde 8",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6",
+      "result": "match"
+    }
+  ]
+}

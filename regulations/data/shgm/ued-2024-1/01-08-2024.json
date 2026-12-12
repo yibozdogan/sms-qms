@@ -1,0 +1,259 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "UED-2024/1",
+    "title": "Uçuşa Elverişlilik Gözden Geçirme Personeli Yetkilendirme Genelgesi",
+    "kind": "genelge",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "01.08.2024",
+    "published_on": "2024-08-01",
+    "effective_on": "2024-08-01",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.3_Genelgeler/10.3.2_CAMO/UED-2024-1 Uçuşa Elverişlilik Gözden Geçirme Personeli/UED-2024-1 (01.08.2024).pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Amaç",
+      "body": "MADDE 1- (1) Bu Genelgenin amacı, sürekli uçuşa elverişlilik yönetimi kuruluşu veya birleşik\nuçuşa elverişlilik yönetimi kuruluşu bünyesinde uçuşa elverişlilik gözden geçirme personeli olarak\ngörev yapacak kişilerin yetkilendirilmesi, görevlerinin ve sorumluluklarının belirlenmesi ve bu\nhususlara ait usul ve esasları düzenlemektir."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Kapsam",
+      "body": "MADDE 2- (1) Bu Genelge, Ticari Hava Taşıma İşletmeleri Yönetmeliği ve Genel Havacılık\nYönetmeliği kapsamında faaliyet yürüten ve Sürekli Uçuşa Elverişlilik Yönetmeliğine göre\nonaylanmış sürekli uçuşa elverişlilik yönetimi kuruluşlarını, birleşik uçuşa elverişlilik yönetimi\nkuruluşlarını ve bu kuruluşlarda çalışan uçuşa elverişlilik gözden geçirme personelini kapsar."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Dayanak",
+      "body": "MADDE 3- (1) Bu Genelge, 15/07/2018 tarihli ve 30479 sayılı Resmi Gazete'de yayımlanarak\nyürürlüğe giren 4 sayılı Bakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar ile Diğer Kurum ve\nKuruluşların Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi'ne ve 05/11/2022 tarih ve 32004\nsayılı Resmi Gazete'de yayımlanan Sürekli Uçuşa Elverişlilik Yönetmeliği'ne ve Sürekli Uçuşa\nElverişlilik Yönetimi Talimatına dayanılarak hazırlanmıştır."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Tanımlar ve Kısaltmalar",
+      "body": "Tanımlar ve Kısaltmalar"
+    },
+    {
+      "ref": "Madde 4(1)",
+      "parent_ref": "Madde 4",
+      "body": "(1) Bu Genelgede geçen terimler;\na.) ARC (Airworthiness Review Certificate): Uçuşa elverişlilik gözden geçirme sertifikasını,\nb.) ARS (Airworthiness Review Staff): Uçuşa elverişlilik gözden geçirme personelini,\nc.) AWC (Airworthiness Certificate): Uçuşa elverişlilik sertifikasını,\nd.) Bakım kuruluşu: SHT-CAM Talimatına veya SHT-145 Talimatına göre onaylanmış hava\naracı veya komponenti üzerinde bakım yapmak üzere yetkilendirilen kamu veya özel, gerçek veya\ntüzel kişiye ait işletmeyi,\ne.) CAMO (Continuing Airworthiness Management Organisation): SHT-CAM Talimatına\ngöre onaylanmış sürekli uçuşa elverişlilik yönetimi kuruluşunı,\nf.) CAO (Combined Airworthiness Organisation): SHT-CAM Talimatına göre onaylanmış\nbirleşik uçuşa elverişlilik yönetimi kuruluşunu,\ng.) ELA1 (Hafif Hava Aracı 1): Aşağıdaki özelliklere sahip hafif hava aracını;\n1) Azami kalkış ağırlığı 1200 Kg veya altında olan, karmaşık motorlu hava aracı olarak\nsınıflandırılmayan uçak, planör veya motorlu planör,\n2) Azami tasarım kaldırma gazı veya sıcak hava hacmi, sıcak hava balonları için 3400 m3'ün,\ngaz balonları için 1050 m3'ün, bağlı gaz balonları için 300 m3'ün üzerinde olmayan balon,\n3) Azami 4 kişi alacak şekilde tasarlanmış, azami tasarım kaldırma gazı veya sıcak hava hacmi,\nsıcak hava gemisi için 3400 m3'ün ve gaz hava gemisi için 1000 m3'ün üzerinde olmayan hava gemisi.\nh.) ELA2 (Hafif Hava Aracı 2): Aşağıdaki özelliklere sahip hafif hava aracını;\n1) Azami kalkış ağırlığı 1200 Kg üzerinde ve 2000 Kg veya altında olan, karmaşık motorlu\nhava aracı olarak sınıflandırılmayan uçak, planör veya motorlu planör,\n2) Balon,\n3) Sıcak hava gemisi,\n4) %3 azami statik ağırlık, vektörel olmayan itki (geri itki hariç), yapısı, kontrol sistemi ve\nbalon bölme sistemi geleneksel ve basit tasarımlı, güç destekli olmayan kontroller gibi karakteristik\nözelliklere sahip gaz hava gemisi,\n5) Döner kanatlı çok hafif hava aracı.\ni.) Grup 1 hava aracı: Karmaşıks motorlu uçaklar, çok motorlu helikopterler, maksimum\nonaylı uçuş irtifa seviyesi FL290 değerini aşan uçaklar, elektromekanik uçuş kumanda (fly-by-wire)\nsistemlerine sahip hava araçları, ELA2 harici gazlı hava gemileri veya Genel Müdürlük tarafından\nfarklı bir hava aracı tipi olduğu kabul edilen hava araçlarını,\nj.) Grup 2 hava aracı: Aşağıdaki alt gruplara ait ve Grup 1’den farklı olan hava araçları ile\nGenel Müdürlük tarafından düşük komplekslikleri sebebi ile bu gruba dahil edilen hava araçlarını;\n1) Alt grup 2a: Tek turbo-prop motorlu uçaklar,\n2) Alt grup 2b: Tek türbin motorlu helikopterler,\n3) Alt grup 2c: Tek piston motorlu helikopterler.\nk.) Grup 3 hava aracı: Grup 1 hava araçları haricinde kalan piston motorlu uçakları,\n(Basınçlandırılmayan ve MTOW 2000 Kg altındaki piston motorlu uçaklar, ELA1 piston motorlu\nuçaklar),\nl.) Grup 4 hava aracı: Grup 1 ’de yer almayan planörler, motorlu planörler, balonlar ve hava\ngemilerini,\nm.) Hava aracı bakım personeli: SHT-66 Talimatına göre lisanslandırılmış belirli tipte hava\naracına ve/veya komponentine belirlenen kapsamda bakım yapmak üzere yetkilendirilen personeli,\nn.) HBL-66 lisansı: SHY-CA Yönetmeliği gereklerine uygun olarak düzenlenmiş olan hava\naracı bakım personeli lisansını,\no.) İşletici: Uçuş operasyonu gerçekleştirmek amacıyla Genel Müdürlükten işletme ruhsatını\nya da onayı almış kişi veya kuruluşu,\np.) Karmaşık motorlu hava aracı: Aşağıda listelenen özelliklerden herhangi birini sağlayan\nhava aracını;\n1) Sertifikalandırılmış kalkış ağırlığı 5700 Kg ve üzerinde veya yolcu koltuk kapasitesi 19'dan\nfazla veya uçuş için asgari iki pilota sertifikalandırılmış olan veya turbo jet motor(lar)a ya da birden\nfazla turbo prop motora sahip olan uçak,\n2) Sertifikalandırılmış kalkış ağırlığı 3175 Kg ve üzerinde veya yolcu koltuk kapasitesi 9'dan\nfazla veya asgari iki pilota sertifiye edilmiş olan helikopter,\n3) Tilt rotor hava araçları.\nq.) Kuruluş: Bir gerçek kişi, tüzel kişi veya tüzel kişiliğin bir parçasını,\nr.) LSA (Light Sport Aeroplane): Aşağıdaki özellikleri taşıyan hafif sportif hava aracını;\n1) Azami kalkış ağırlığı 600 Kg'ın üzerinde olmayan,\n2) İniş konfigürasyonundaki azami havada tutunabilme hızı, hava aracının belgelendirilmiş\nazami kalkış ağırlığında ve en kritik kütle merkezinde kalibre edilmiş hava hızı cinsinden 45 knot'ın\nüzerinde olmayan,\n3) Pilot dâhil olmak üzere, en fazla iki kişilik azami koltuk kapasitesine sahip,\n4) Pervaneli, tek piston motorlu, basınçlandırılmamış kabine sahip hava aracı.\ns.) MTOW (Maximum Take-off Weight): Azami kalkış ağırlığı\nt.) Onaylayıcı personel: Bir hava aracının veya komponentin bakım çıkışından sorumlu olan\npersoneli,\nu.) Risk değerlendirme: Mevcut veya algılanan riskin kabul edilebilir veya tolere edilebilir\nolup olmadığını belirlemek için mühendislik ve operasyonel yargı veya analiz metotlarına dayalı\ndeğerlendirmeyi,\nv.) Sürekli uçuşa elverişlilik: Hava aracının, işletim ömründeki herhangi bir zamanda\nyürürlükteki uçuşa elverişlilik gerekliliklerine uygun ve emniyetli işletim için elverişli bir durumda\nolmasını sağlayan süreçleri,\nw.) Tip sertifikası: Hava aracı, motor veya pervane için tasarım kriterlerine ve uçuşa\nelverişlilik kurallarına uygunluğu belirleyen, tip tasarımını, teknik özellikleri ile işletme limitlerini\niçeren ve tasarımın gerçekleştirildiği ülke otoritesi tarafından verilen belgeyi,\nx.) Uçuş öncesi kontrol: Hava aracının amaçlanan uçuşa uygun olduğundan emin olmak\namacı ile uçuş öncesinde yerine getirilen ve arıza giderimini kapsamayan kontrolleri,\ny.) Uçuşa elverişlilik gözden geçirme incelemesi: Hava aracına özgü yapılan işlemlerin\nöngörülen zaman çerçevesinde teferruatlı şekilde incelenerek hava aracının tip sertifikası veri\nsayfasına, onaylı tasarıma, emniyetli kullanıma, teknik düzenlemelere ve uluslararası standartlara\nuygun olduğunun doğrulanmasını,\nz.) VLA (Very Light Aircraft): Aşağıdaki özelliklerden birine sahip çok hafif hava aracını;\n1) Döner kanat çok hafif hava aracı (Gyroplane): Havanın büyük ölçüde dikey eksenler\nüzerinde serbestçe dönen bir veya daha fazla rotor üzerindeki reaksiyonlarıyla uçuş sırasında\ndesteklenen MTOW 600 Kg veya altında olan havadan ağır hava aracı,\n2) Esnek kanat çok hafif hava aracı (Microlight): Motor teçhizatına sahip, hareketli ağırlık\nmerkezi ile iki eksende kumanda edilebilen MTOW 500 Kg veya altında olan esnek kanatlı havadan\nağır hava aracı,\n3) Sabit kanat çok hafif hava aracı (Ultralight): Motor teçhizatına sahip, MTOW 750 Kg veya\naltında olan sabit kanatlı havadan ağır hava aracı.\naa.) Yetkinlik: Bireysel becerilerin, pratik ve teorik bilgilerin, tutumların, eğitimin ve\ndeneyimin birleşimini,\nbb.) Yönetici personel: Genel Müdürlüğün uygunluğunu ilgili mevzuat kapsamında\ngerçekleştirilen değerlendirme sonrası kabul ettiği ve bu Talimat gerekliliklerini yerine getirmekten\nsorumlu olan yöneticiyi,\nifade eder."
+    },
+    {
+      "ref": "Madde 4(2)",
+      "parent_ref": "Madde 4",
+      "body": "(2) Bu Talimatta belirtilmeyen tanımlar ve kısaltmalar için ülkemizin üyesi bulunduğu ICAO\nve EASA tarafından yayımlanan dokümanlarda ve ayrıca Genel Müdürlük tarafından yayımlanan\nsivil havacılık mevzuatında belirtilen tanımlar ve kısaltmalar esas alınır."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "Uçuşa elverişlilik gözden geçirme yetki talebi",
+      "body": "MADDE 5- (1) ARC yayınlamak veya ARC, AWC, ihraç AWC için gerekli olan tavsiye raporu\nyayınlamak amaçlarıyla uçuşa elverişlilik gözden geçirme incelemesi yapmak ve uygulanabilir\nolduğunda özel uçuş izni yayınlamak ve bu kapsamda uçuş koşullarını tayin etmek üzere\nCAMO/CAO, yönetimindeki hava aracı tiplerinde uçuşa elverişlilik gözden geçirme yetkisi ve özel\nuçuş izni yayımlama yetkisi talep edebilir. Bu işlemleri CAMO/CAO adına yapacak ARS istihdam\nedebilir.\n(2) CAMO/CAO yönetimindeki hava aracı tiplerinde uçuşa elverişlilik gözden geçirme yetki\nve uygulanabilecekse özel uçuş izni yayımlama yetki talebinin dikkate alınabilmesi için kuruluşun\nson iki yıla ait emniyet risk değerlendirme puanının %75’in altına düşmemesi gerekir. (Bakınız, Ek-\n1: SYK Emniyet Risk Değerlendirme Anketi)"
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "Uçuşa elverişlilik gözden geçirme personelini görevlendirme süreci",
+      "body": "MADDE 6- (1) CAMO/CAO, uçuşa elverişlilik gözden geçirme yetkisi ve uygulanabilecekse\nözel uçuş izni yayımlama yetkisi için ARS’nin görevlerini ve sorumluluklarını ve ayrıca ilgili\nprosedürleri ve süreçleri tanımlayarak kuruluş el kitabını güncelleyip değerlendirilmesi ve SHT-\nCAM Talimatına uygun ise onaylanması amacıyla Genel Müdürlüğe sunar.\n(2) CAMO/CAO, aday ARS yetkinliğinin değerlendirilebilmesi amacıyla kanıt dokümanları\nekleyerek ARS’nin yetkilendirilebilmesi için Genel Müdürlüğe başvuruda bulunur. (Bakınız Ek-2:\nUçuşa Elverişlilik Gözden Geçirme Personeli Başvuru Kontrol Formu)\n(3) ARS’nin İngilizce dil yeterliliği, teorik bilgi yeterliliği, havacılık sektöründeki tecrübesi ve\nuygulama performansı yetkilendirme için esastır.\n(4) Genel Müdürlük tarafından yetkilendirme, kişiye ait belgenin yayımlanmasıdır. (Bakınız\nEk-4: Uçuşa Elverişlilik Gözden Geçirme Personeli Yetkilendirme Belgesi)\n(5) Genel Müdürlük kuruluş el kitabını onayladıktan ve söz konusu kişiyi ARS olarak\nyetkilendirdikten sonra, kuruluş bu kişilerin isimlerini, yetkilendirme referansını belirterek ve verilen\nyetki kapsamını da göstererek CAMO/CAO el kitabında listeleyip tanımlayarak ARS’yi\ngörevlendirir."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "El kitabında tanımlama",
+      "body": "MADDE 7- (1) Uçuşa elverişlilik gözden geçirme işlemini yapmak veya bu içerikte tavsiye\nraporu yayınlamak ve uygulanabilir ise özel uçuş izni tanzim etmek için görevlendirilecek ARS’nin\nniteliklerinin, pozisyonunun, görev kapsamının ve sorumluluklarının belirtilmesi ve ayrıca uçuşa\nelverişlilik gözden geçirme ve uygulanabilecekse özel uçuş izni yayımlama süreçleri ve prosedürleri\nCAMO/CAO el kitabında açıklanır.\n(2) Yetkilendirilen ARS’nin kuruluş el kitabında 6. Madde 5. Fıkraya göre tanımlanarak\ngörevlendirilmesi küçük (minor) değişiklik olarak kabul edilir.\n(3) Kuruluş yönettiği hava araçlarının uçuşa elverişlilik gözden geçirme incelemelerini uzun\ndönemli adam.saat planı ile takip ettiğini ve ARS’nin iş yükünün analiz edilebileceğini gösterir bir\nkontrol sistemi kurmalıdır."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "Uçuşa elverişlilik gözden geçirme personeli kayıtları",
+      "body": "MADDE 8- (1) CAMO/CAO, ARS’nin yetkilendirmeyle ilişkili kalifikasyonları\nkanıtlayabildiğinden emin olmalıdır.\n(2) CAMO/CAO, ARS’nin, sürekli uçuşa elverişlilik yönetimi deneyimini ve sorumluluk\nalanıyla ilgili eğitimleri ve sahip olduğu yetkilendirmeyle ilişkili nitelikleri gösteren detayları da\niçeren kayıtları muhafaza eder.\n(3) Bahse konu dokümanlar, gerekli güvenlik tedbirleri alınarak bilgisayar ortamında da\nsaklanabilir. Sisteme erişim hakkına sahip olan kişi sayısı, söz konusu kayıtların yetkisiz bir şekilde\ndeğiştirilmemesi veya yetkisiz kişilerce gizli kayıtlara erişilmemesi için asgari sayıda tutulmalıdır.\n(4) Genel Müdürlük, talep etmesi halinde söz konusu kayıtlara erişim hakkına sahiptir.\n(5) Bu kayıtlar ARS’nin kuruluştan ayrılmasından sonra, üç yıl boyunca da muhafaza edilir."
+    },
+    {
+      "ref": "Madde 9",
+      "heading": "Uçuşa elverişlilik gözden geçirme personeli kayıtlarının içeriği",
+      "body": "MADDE 9- (1) Her bir ARS hakkında asgari aşağıdaki bilgiler kayıt altına alınır:\na.) Adı, soyadı ve doğum tarihi\nb.) Yetkilendirmenin yapıldığı tarih ve yetkilendirme kapsamı,\nc.) Sürekli uçuşa elverişlilik yönetimindeki ve kuruluş bünyesindeki tecrübesi,\nd.) SHT-CAM Talimatının ilgili bölümleri ve kuruluşun uçuşa elverişlilik gözden geçirme ve\nuygulanabilir ise özel uçuş izni tanzim etme prosedürleri hakkındaki bilgisi,\ne.) Gözetim altında yapılan uçuşa elverişlilik gözden geçirme işleminin kayıtları (Bakınız, Ek-\n3: Uçuşa Elverişlilik Gözden Geçirme Personeli Değerlendirme Formu),\nf.) Lisans/Önlisans diploması veya HBL-66 lisansı veya Genel Müdürlük tarafından kabul\nedilen kalifikasyon,\ng.) HBL-66 lisanslı hava aracı bakım personeli ise tamamlanan tip eğitimi, ilgili hava aracının\nlisansına işlendiği tarih, lisansına kayıtlı hava aracı tipleri ve bunlardaki tecrübesi,\nh.) Tamamlanan başlangıç ve tekrar/tazeleme eğitimleri,\ni.) CAMO/CAO veya bakım kuruluşunda bulunduğu konumun sorumlulukları,\nj.) Yetki belgesinin asıl nüshası."
+    },
+    {
+      "ref": "Madde 10",
+      "heading": "Uçuşa elverişlilik gözden geçirme personeli pozisyonu",
+      "body": "Uçuşa elverişlilik gözden geçirme personeli pozisyonu"
+    },
+    {
+      "ref": "Madde 10(1)",
+      "parent_ref": "Madde 10",
+      "body": "(1) ARS’nin, kuruluş bünyesinde uçuşa elverişlilik yönetimi sürecinden bağımsız\nveya hava aracının uçuşa elverişlilik yönetimi sürecine ilişkin tam yetkiye sahip olması gerekir."
+    },
+    {
+      "ref": "Madde 10(2)",
+      "parent_ref": "Madde 10",
+      "body": "(2) Uçuşa elverişlilik yönetimi sürecinden bağımsızlık, Genel Müdürlük tarafından kabul\nedilebilecek diğer yöntemlerin yanı sıra aşağıdakiler aracılığıyla sağlanabilir:\na.) Kişinin uçuşa elverişlilik yönetiminde çalışmadığı hava aracında uçuşa elverişlilik gözden\ngeçirme işlemleri yapmak üzere görevlendirerek. Örneğin; bir hava aracı tipinde uçuşa elverişlilik\nyönetimine dahil olurken, bir başka hava aracı tipinde uçuşa elverişlilik gözden geçirme işlemlerini\nyapmak.\nb.) Hava aracı bakım yetkisine sahip kuruluş, uçuşa elverişlilik yönetim sürecine dahil\nolmadıkları sürece, kadrosundaki HBL-66 lisanslı hava aracı bakım personelini ARS olarak\ngörevlendirerek. Olası hatalı uygulamayı, menfaat çelişkisini önlemek için hava aracının fiziki\nincelemesi veya fiziki inceleme sırasında tespit edilen bulgunun düzeltilmesi için yapılan bakım işleri\ndışında bu personel, ilgili hava aracının bakım çıkışı işlem süreçlerine dahil olamaz.\nc.) CAMO/CAO veya bakım kuruluşunun kalite ve/veya uyumluluk izleme ve/veya emniyet\nyönetimi bölümündeki teknik personeli ARS olarak görevlendirerek."
+    },
+    {
+      "ref": "Madde 10(3)",
+      "parent_ref": "Madde 10",
+      "body": "(3) Hava aracının tamamında sürekli uçuşa elverişlilik yönetimi sürecinde tam yetkiye sahip\nolmak Genel Müdürlük tarafından kabul edilebilecek diğer yöntemlerin yanı sıra aşağıdaki usüllerle\nsağlanabilir:\na.) ARS olarak bakım yönetiminden sorumlu Form-4 sahibi yöneticiyi görevlendirerek.\nb.) Sürekli uçuşa elverişlilik yönetimi sürecinin tamamından yalnızca bir kişinin sorumlu\nolduğu belirli bir tip hava aracında çalışan personeli, uçuşa elverişlilik gözden geçirme işlemi yapmak\nüzere görevlendirerek.\nc.) Tek kişilik kuruluşlarda, söz konusu kişi tam yetkiye sahip olacağından ARS olarak\ngörevlendirerek."
+    },
+    {
+      "ref": "Madde 10(4)",
+      "parent_ref": "Madde 10",
+      "body": "(4) Uçuşa elverişlilik gözden geçirme yetkisine ve uygulanabilirse özel uçuş izni yayınlama\nyetkisine sahip CAMO/CAO tarafından bakım yönetimi yapılan hava aracı tiplerinde yetkilendirilen\nARS, yetkisini kullanabilir."
+    },
+    {
+      "ref": "Madde 10(5)",
+      "parent_ref": "Madde 10",
+      "body": "(5) CAMO/CAO bünyesindeki ARS ’yi, yetkilendirildiği hava aracı tiplerinde, bir başka\nCAMO/CAO yönetimindeki hava aracının uçuşa elverişlilik gözden geçirme denetimine Genel\nMüdürlük geçici görevlendirebilir. Bu durumda Genel Müdürlüğün Hizmet Tarifesine göre uçuşa\nelverişlilik gözden geçirme denetimi ücreti ARS’nin mensubu olduğu CAMO/CAO’ya ödenir.\nCAMO/CAO uçuşa elverişlilik gözden geçirme yetkisine sahip olmadığı için Genel Müdürlükçe\ngeçici görevlendirilen ARS, ilgili sertifikaların yayınlanması için Genel Müdürlüğe tavsiye raporu\ngönderir."
+    },
+    {
+      "ref": "Madde 11",
+      "heading": "Uçuşa elverişlilik gözden geçirme personelinin ilk defa yetkilendirilmesi",
+      "body": "Uçuşa elverişlilik gözden geçirme personelinin ilk defa yetkilendirilmesi"
+    },
+    {
+      "ref": "Madde 11(1)",
+      "parent_ref": "Madde 11",
+      "body": "(1) Her ARS adayının teorik bilgi yeterliliği, “U 01 E UE 007 - Hava Aracı Uçuşa\nElverişlilik Denetimi” eğitim içeriğinden Genel Müdürlük tarafından yapılacak sınavla\ndeğerlendirilir ve 100 tam puan üzerinden 75 ve üzeri notlar kabul edilir."
+    },
+    {
+      "ref": "Madde 11(2)",
+      "parent_ref": "Madde 11",
+      "body": "(2) Her ARS adayı, 13.09.2023 tarihli E-41466435-200.01-61300 sayılı UED sınavlarının\ngerçekleştirilmesi konulu Genel Müdürlük yazısına göre Sektörel Düzenleme ve Eğitim Daire\nBaşkanlığı tarafından yapılan dil yeterliliği (İngilizce) sınavından 100 tam puan üzerinden asgari 75\nalır. ÖSYM tarafından yapılan İngilizce YDS sınavından veya ÖSYM’nin YDS eşdeğeri olarak kabul\nettiği sınavlardan en az 70 ve üzeri puan alan ARS adayı, bu fıkra kapsamındaki yeterliliği sağlamış\nkabul edilir."
+    },
+    {
+      "ref": "Madde 11(3)",
+      "parent_ref": "Madde 11",
+      "body": "(3) Bu sınavlardan alınan başarı notu, sınav tarihi itibariyle 10 yıl süreyle geçerli kabul edilir."
+    },
+    {
+      "ref": "Madde 11(4)",
+      "parent_ref": "Madde 11",
+      "body": "(4) Aday ARS ilk sınavlarda kabul edilebilir başarı puanı elde edemediği durumda azami bir ay\niçerisinde Genel Müdürlük tarafından belirlenen tarihte ikinci sınava alınır. İkinci sınavda da başarısız\nolunması durumunda en az bir yıl sonra yeni başvuru yapılabilir."
+    },
+    {
+      "ref": "Madde 11(5)",
+      "parent_ref": "Madde 11",
+      "body": "(5) Her ARS adayı, uygulama performansı için Genel Müdürlük gözetiminde veya kuruluşun\nel kitabının bir parçası olarak onaylanmış prosedür doğrultusunda (diğer) kuruluş bünyesindeki\nARS’nin gözetiminde uçuşa elverişlilik gözden geçirme incelemesi gerçekleştirir (Bakınız, Ek-3:\nUçuşa Elverişlilik Gözden Geçirme Personeli Değerlendirme Formu). ARS performans\ndeğerlendirmesinin Genel Müdürlük veya kuruluş tarafından yapılıp yapılmadığına bakılmaksızın\ngözetim altında icra edilen bu işlem hakkında gözlemcinin izlenimlerini yansıtan sonuç raporu ile\nbirlikte Genel Müdürlük, ARS’nin yeterliliğiyle ilgili sunulan kanıtları da inceleyerek kararını verir."
+    },
+    {
+      "ref": "Madde 11(6)",
+      "parent_ref": "Madde 11",
+      "body": "(6) SHT-66 Talimatına göre HBL-66 lisansına sahip fiilen çalışan hava aracı bakım teknisyeni,\nlisansında kayıtlı hava aracı tiplerinin ilişkili olduğu tip sertifikalarına bağlı hava aracı tiplerinde ARS\nolarak yetkilendirilebilir."
+    },
+    {
+      "ref": "Madde 11(7)",
+      "parent_ref": "Madde 11",
+      "body": "(7) HBL-66 lisanslı hava aracı bakım teknisyeni olmayan ve ilk defa yetkilendirilecek aday\nARS, yetkilendirilmeden önce Genel Müdürlük veya SHT-147 Hava Aracı Bakım Eğitimi\nKuruluşları Talimatına göre onaylanmış kuruluş tarafından yapılan ve talep edilen yetki kapsamına\nuygun grupta, aşağıdaki modül sınavlarından SHT-66 Talimatı kapsamında en az A Kategori\nseviyesinde 100 tam puan üzerinden asgari 60 almalıdır:\ni.) Türbin motorlu uçaklar\nU 01 E UE 132 - Türbin Motorlu Uçak Aerodinamiği, Yapı ve Sistemleri (Modül 11)\nU 01 E UE 138 - Gaz Türbin Motorlar (Modül 15)\nii.) Piston motorlu uçaklar\nU 01 E UE 132 - Piston Motorlu Uçak Aerodinamiği, Yapı ve Sistemleri (Modül 11)\nU 01 E UE 139 - Piston Motorlar (Modül 16)\niii.) Türbin motorlu helikopterler\nU 01 E UE 135 - Helikopter Aerodinamiği, Yapı ve Sistemleri (Modül 12)\nU 01 E UE 138 - Gaz Türbin Motorlar (Modül 15)\niv.) Piston motorlu helikopterler\nU 01 E UE 135 - Helikopter Aerodinamiği, Yapı ve Sistemleri (Modül 12)\nU 01 E UE 139 - Piston Motorlar (Modül 16)\nv.) Diğer (ELA1 ve ELA2) hava araçları\nU 01 E UE 156 - Genel Gövde Yapısı (Modül 7L)\nU 01 E UE 161 - Radyo Com / ELT / Transponder / Ekipmanlar (Modül 12L)\nYetkilendirilmek istenen hava aracı yapısına göre;\nU 01 E UE 153 - Gövde Yapısı: Ahşap, Metal Boru ve Kumaş (Modül 4L)\nveya U 01 E UE 154 - Gövde Yapısı: Kompozit (Modül 5L)\nveya U 01 E UE 155 - Gövde Yapısı: Metal (Modül 6L)\nveya U 01 E UE 157 - Güç Sistemleri (Modül 8L)\nveya U 01 E UE 158 - Sıcak Hava Balonu / Hava Gemisi (Modül 9L)\nveya U 01 E UE 159 - Serbest veya Bağlı Gaz Balonu / Hava Gemisi (Modül 10L)\nveya U 01 E UE 160 - Sıcak Havalı / Gazlı Hava Gemisi (Modül 11L)\nveya U 01 E UE 162 - Döner Kanat Aerodinamiği, Yapı ve Sistemleri (Modül 13L)"
+    },
+    {
+      "ref": "Madde 11(8)",
+      "parent_ref": "Madde 11",
+      "body": "(8) HBL-66 lisansında kayıtlı hava aracı tiplerinin ilişkili olduğu tip sertifikalarına bağlı hava\naracı tipleri dışındaki bir tipte ARS olarak yetkilendirilecek teknisyenden veya diğer personelden,\nSHT-147/EASA Part-147 Bakım Eğitimi Kuruluşu veya SHT-145/EASA Part-145 Bakım Kuruluşu,\nimalatçı veya Genel Müdürlükçe kabul edilen kuruluş tarafından SHT-66/EASA Part-66 Seviye 1\nGenel Tanıtıma eşdeğer düzeyde, ARS olarak yetkilendirilecek hava aracı tipinde eğitim aranır.\nSeviye 1 Genel Tanıtım eğitimi alınan hava aracı tiplerinin ilişkili olduğu tip sertifikalarına bağlı hava\naracı tiplerinde ARS olarak yetkilendirme yapılır."
+    },
+    {
+      "ref": "Madde 12",
+      "heading": "Uçuşa elverişlilik gözden geçirme personelinin yetki devamı",
+      "body": "MADDE 12- (1) ARS, yetki geçerliliğini muhafaza etmek için aşağıdaki alternatiflerden birini\nkarşılamalıdır:\na.) Son 2 yıllık periyodik süre içerisinde en az 6 ay sürekli uçuşa elverişlilik yönetimi\nfaaliyetlerine katılmış veya\nb.) Son 12 aylık dönem içerisinde en az bir uçuşa elverişlilik gözden geçirme işlemi\ngerçekleştirmiş olmalıdır.\n(2) ARS yetkisi yukarıdaki kriterler karşılanması koşuluyla süresizdir. Ancak her 5 yılda bir\nsürekli uçuşa elverişlilik yönetimi mevzuatına ve CAMO/CAO el kitabı içeriğine ve prosedürlerine\nyönelik, kuruluş içinden/dışından aldığı havacılık eğitimi ile ARS’nin bilgilerini güncellediği, kalite\nve/veya uyumluluk izleme ve/veya emniyet yönetimi yöneticisi tarafından Genel Müdürlüğe resmi\nyazıyla bildirilir. Aksi halde ARS yetkisi askıya alınır.\n(3) Yetkilendirildiği 10. yıldan sonra CAMO/CAO değiştiren ARS’lerden, 13. Madde gerekleri\naranır.\n(4) Görevlendirildiği CAMO/CAO’dan ayrıldıktan sonra azami 6 ay içerisinde uçuşa\nelverişlilik gözden geçirme yetkisi bulunan bir diğer kuruluşa geçen ARS’nin yeni CAMO/CAO\nbünyesinde görevlendirilmesi, Uçuşa Elverişlilik Gözden Geçirme Personeli Onay Formunun\nyeniden yayımlanması ve 7. Madde kriterlerine uygun şekilde hazırlanmış kuruluş el kitabının Genel\nMüdürlükçe onaylanması ile yapılır. Sürecin 6 aydan daha uzun sürmesi halinde ARS’yi yeniden\nyetkilendirebilmek için 13. Madde gerekleri aranır."
+    },
+    {
+      "ref": "Madde 13",
+      "heading": "Uçuşa elverişlilik gözden geçirme personelinin yetkisinin yeniden kazanılması",
+      "body": "MADDE 13- (1) Yetki geçerliliğini koruyamamış ARS’nin yetkisini yeniden kazanmak\namacıyla veya ARS olarak yetkilendirildiği 10. yıldan sonraki CAMO/CAO değişikliklerinde ARS,\nGenel Müdürlük gözetiminde veya Genel Müdürlük tarafından kabul edilmesi koşuluyla ilgili\nCAMO/CAO ‘nun onaylanmış prosedürü uyarınca (başka bir) kuruluştaki ARS’nin gözetiminde\ntatmin edici düzeyde başarılı bir uçuşa elverişlilik gözden geçirme incelemesi gerçekleştirir (Bakınız,\nEk-3: Uçuşa Elverişlilik Gözden Geçirme Personeli Değerlendirme Formu).\n(2) Gözetim altında yapılan uçuşa elverişlilik gözden geçirme işlemine ilişkin kanıtlar ve ayrıca\nsürekli uçuşa elverişlilik yönetimi mevzuatına ve CAMO/CAO el kitabı içeriğine ve prosedürlere\nyönelik kuruluş içinden/dışından aldığı havacılık eğitimiyle bilgilerini güncellediği doğrulanabilecek\nmuhteviyatta dokümanlar Genel Müdürlüğe gönderilir. Sunulan kanıt mahiyetindeki bu dokümanlar\ndeğerlendirilerek yeterli kabul edilirse ve ayrıca 11. Madde, 1. ve 2. Fıkralardaki gereklilikler\nkarşılanırsa Genel Müdürlük, bu kişiyi ARS olarak yeniden yetkilendirir."
+    },
+    {
+      "ref": "Madde 14",
+      "heading": "Uçuşa elverişlilik gözden geçirme personeli nitelikleri",
+      "body": "Uçuşa elverişlilik gözden geçirme personeli nitelikleri"
+    },
+    {
+      "ref": "Madde 14(1)",
+      "parent_ref": "Madde 14",
+      "body": "(1) MTOW 5700 Kg ve üzeri olan hava araçlarında uçuşa elverişlilik gözden\ngeçirme işlemi yapacak personel aşağıdaki nitelikleri taşır:\na.) Sürekli uçuşa elverişlilik konusunda en az 5 yıllık deneyim,\nb.) SHT-66 Talimatına göre HBL-66 hava aracı bakım personeli lisansı veya havacılıkla ilgili\nönlisans/lisans diploması (Bu kriteri karşılayamayan personel için bu gereklilik yerine (a)\nparagrafında istenen tecrübeye ilaveten hava aracının ve komponentlerinin bakımı veya sürekli uçuşa\nelverişlilik yönetimi faaliyetleri veya bunlarla ilişkili iş ve işlemlerdeki tecrübenin kombinasyonu\nşeklinde 5 yıllık deneyim kabul edilir.),\nc.) Havacılık eğitimi,\nd.) CAMO/CAO veya bakım kuruluşu bünyesinde uygun sorumluluklara sahip bir pozisyon."
+    },
+    {
+      "ref": "Madde 14(2)",
+      "parent_ref": "Madde 14",
+      "body": "(2) MTOW 2730 Kg üzeri olan hava araçlarında görev yapacak ARS aşağıdaki nitelikleri taşır:\na.) Sürekli uçuşa elverişlilik konusunda en az 4 yıllık deneyim,\nb.) HBL-66 hava aracı bakım personeli lisansı veya havacılık ile ilgili önlisans/lisans diploması\n(Bu kıstası karşılayamayan personel için bu gereklilik yerine, (a) paragrafında istenen tecrübeye\nilaveten hava aracının ve komponentlerinin bakımı veya sürekli uçuşa elverişlilik yönetimi\nfaaliyetleri veya bunlarla ilişkili iş ve işlemlerdeki tecrübenin kombinasyonu şeklinde 4 yıllık\ndeneyim kabul edilir.),\nc.) Havacılık eğitimi,\nd.) CAMO/CAO veya bakım kuruluşu bünyesinde uygun sorumluluklara sahip bir pozisyon."
+    },
+    {
+      "ref": "Madde 14(3)",
+      "parent_ref": "Madde 14",
+      "body": "(3) MTOW 2730 kg ve altı piston motorlu uçaklar ile Grup 3 ve Grup 4 hava araçlarında işlem\nyapacak ARS aşağıdaki nitelikleri taşır:\na.) Sürekli uçuşa elverişlilik konusunda en az 3 yıllık tecrübe,\nb.) SHT-66 Talimatına göre HBL-66 hava aracı bakım lisansı veya havacılıkla ilgili\nönlisans/lisans diploması (Bu kıstasa uymayan personel için bu gereklilik yerine, (a) paragrafında\nistenen tecrübeye ilaveten hava aracının ve komponentlerinin bakımı veya sürekli uçuşa elverişlilik\nyönetimi faaliyetleri veya bunlarla ilişkili iş ve işlemlerdeki tecrübenin kombinasyonu şeklinde 3\nyıllık deneyim aranır. Ticari amaçlı kullanılmayan LSA, ELA1, ELA2, Grup 3 ve Grup 4 hava\naraçlarının bakımı veya bakım yönetimi konusundaki mesleki tecrübe, profesyonel veya gönüllülük\nesasına göre yarı zamanlı olabilir. Bu durumda 5 yıllık tecrübe istenir.),\nc.) Havacılık eğitimi,\nd.) CAMO/CAO veya bakım kuruluşu bünyesinde uygun sorumluluklara sahip bir pozisyon,"
+    },
+    {
+      "ref": "Madde 15",
+      "heading": "Havacılık eğitimi",
+      "body": "Havacılık eğitimi"
+    },
+    {
+      "ref": "Madde 15(1)",
+      "parent_ref": "Madde 15",
+      "body": "(1) Havacılık eğitiminin eksiksiz yapıldığı, Genel Müdürlük tarafından veya\nonaylı prosedürler doğrultusunda kuruluş bünyesindeki kalite ve/veya uyumluluk izleme ve/veya\nemniyet yönetimi yöneticisi tarafından yapılan değerlendirme ile doğrulanır. Bu değerlendirme ve\nkanıtları kayıt altına alınır."
+    },
+    {
+      "ref": "Madde 15(2)",
+      "parent_ref": "Madde 15",
+      "body": "(2) Havacılık eğitimi, aşağıdaki konularda kuruluş içinden (veya dışından) eğitim yoluyla\nkazanılan ve/veya güncellenmesi gereken bilgi anlamına gelir:\na.) Sürekli uçuşa elverişlilik yönetimi, uçuşa elverişlilik, uçuşa elverişlilik gözden geçirme, özel\nuçuş izni ve gürültü işlemleri konularını içeren uçuşa elverişlilik alanındaki düzenlemeler,\nb.) Operasyonel gerekliliklerin ve kuruluşun işletme ruhsatında yer alan özel operasyon\nyetkileri hakkındaki prosedürlerin ilgili kısımları (Asgari Ekipman Listesi (MEL), Özel operasyon\nyetkileri: PBN (RNAV/RNP), RNP AR APCH, RNP 0.3, MNPS, NAT-HLA, RVSM, LVO, ETOPS,\nDGR, EFB, NVIS, HHO, HEMS, HOFO, SET-IMC, PINS-VFR),\nc.) CAMO/CAO el kitabı ile sürekli uçuşa elverişlilik, uçuşa elverişlilik gözden geçirme, özel\nuçuş izni işlem prosedürleri,\nd.) En azından Optimizasyon tekniği, Güvenilirlik programı, Periyodik kontrollere dayalı hava\naracı bakım programı; Trent takibi, Durum izlemeye dayalı ömür sınırlı parçalar ve/veya süre\nkontrollü komponentler; Planlı ve plansız bakımlar gibi konuları içeren bakım programı esasları,\ne.) Emniyet yönetim sistemi (SMS), insan faktörleri (HF), yakıt tankı emniyeti (FTS), elektrik\ntesisatı bağlantı sistemi (EWIS)."
+    },
+    {
+      "ref": "Madde 16",
+      "heading": "Havacılıkla ilgili lisans/önlisans diploması",
+      "body": "MADDE 16- (1) ARS olarak yetkilendirilecek personel, Genel Müdürlük nezdinde kabul\nedilebilir eğitimi tamamlamış uygun mühendislik derecesine veya havacılık alanında önlisans/lisans\ndiplomasına sahip olmalıdır.\n“Uygun mühendislik derecesi” uçak, uzay, makine, elektrik, elektronik, aviyonik, mekatronik,\nhavacılık, endüstri, bilgisayar (donanım), haberleşme (telekominikasyon), malzeme ve metalürji\nmühendisliği alanında kazanılan diploma anlamına gelmektedir.\n“Havacılık alanında önlisans/lisans diploması” hava araçlarının veya hava aracı\nkomponentlerinin bakımı ile ilgili alanlardaki eğitim öğretim programlarından mezun olan\ntekniker/teknisyen anlamına gelmektedir."
+    },
+    {
+      "ref": "Madde 17",
+      "heading": "Bakım kuruluşundaki teknisyenin ARS olarak yetkilendirilmesi",
+      "body": "MADDE 17- (1) SHT-145 Talimatına veya SHT-CAM Talimatına göre hava aracı bakım\nyetkisine sahip bir kuruluşta, HBL-66 lisanslı hava aracı bakım teknisyeni, lisansında herhangi bir\nkısıtlama, sınırlama olmadığında lisansına işlenmiş hava aracı tiplerinin bağlı olduğu TCDS’de\nlistelenen tiplerde ARS olarak yetkilendirilebilir.\n(2) ARS olarak yetkilendirilecek hava aracı bakım teknisyeni için SHT-66 Talimatına göre\ndüzenlenmiş lisans sınıfları aşağıdakilerden herhangi biridir:\na.) Grup 1 hava araçları için alt kategoriler dahil A, B1, B2 veya C lisans,\nb.) ELA2 harici hava gemileri için kategori B2 veya L5 lisans,\nc.) Grup 2 hava araçları için alt kategoriler dahil A, B1, B2, B2L veya C lisans,\nd.) Grup 3 hava araçları için alt kategoriler dahil A, B1, B2, B2L, B3, C, L2 veya L2C lisans,\ne.) Grup 4 hava araçları için kategori B2, B2L, L2, L2C, L1, L1C, L3H, L3G, L4H, L4G veya\nL5 lisans,\n(3) ARS yetkisi almış HBL-66 lisanslı teknik personel, uçuşa elverişlilik gözden geçirme\nincelemesi yaptığı dönemde uçuşa elverişlilik gözden geçirme işlemi yapılan hava aracı için\nonaylayıcı personel gerekliliklerini veya SHT-66 Talimatının deneyim gerekliliklerini karşılaması\naranmaz.\n(4) Belirli bir tipteki hava aracı için HBL-66 lisansının geçerli olmadığı durumlarda o hava\naracı için geçerli ulusal hava aracı bakım personeli lisansı ve dolayısıyla ulusal onaylayıcı personel\nkalifikasyonu aranır."
+    },
+    {
+      "ref": "Madde 18",
+      "heading": "Uçuşa elverişlilik gözden geçirme incelemelerinin kayıtları",
+      "body": "MADDE 18- (1) CAMO/CAO veya bakım kuruluşu, bünyesinde çalışan ARS’nin yürüttüğü\ntüm uçuşa elverişlilik gözden geçirme işlemlerinin kayıtlarını asgari 3 yıl boyunca saklar ve talep\nedildiğinde Genel Müdürlüğe ve hava aracının sahibine veya işleticisine eksiksiz sunar."
+    },
+    {
+      "ref": "Madde 19",
+      "heading": "Uçuşa elverişlilik gözden geçirme personelinin yetki iptali",
+      "body": "Uçuşa elverişlilik gözden geçirme personelinin yetki iptali"
+    },
+    {
+      "ref": "Madde 19(1)",
+      "parent_ref": "Madde 19",
+      "body": "(1) ARS olarak yetkilendirilmezden önce havacılık sektöründe yaptığı iş ve\nişlemler nedeniyle Genel Müdürlük tarafından herhangi bir idari ve mali yaptırım uygulanmış veya\nsorgulamada adli sicil arşiv kaydı tespit edilen kişi, ARS olarak yetkilendirilmez."
+    },
+    {
+      "ref": "Madde 19(2)",
+      "parent_ref": "Madde 19",
+      "body": "(2) ARS olarak yetkilendirildikten sonra yaptığı iş ve işlemler nedeniyle Genel Müdürlük\ntarafından herhangi bir idari ve mali yaptırım uygulanmış ARS’nin yetkisi iptal edilir."
+    },
+    {
+      "ref": "Madde 19(3)",
+      "parent_ref": "Madde 19",
+      "body": "(3) Kronik sağlık sorunları, madde bağımlılığı veya sanık sıfatıyla yargıya intikal eden davası\nbulunma gibi nedenlere ARS’nin fiziksel ve zihinsel odaklanması havacılık emniyeti açısından\npotansiyel risk yaratabileceği öngörülen durumlarda yapılacak inceleme ve değerlendirmeye bağlı\nolarak yetkilendirme Genel Müdürlükçe 2 yıl süreyle askıya alınır. Bu kişi ARS olarak tekrar\nyetkilendirilmek istenirse 13. Madde gerekleri aranır."
+    },
+    {
+      "ref": "Madde 19(4)",
+      "parent_ref": "Madde 19",
+      "body": "(4) Yapılacak denetimlerde sivil havacılık mevzuatı kurallarına aykırı hareket ettiği veya\ngörevinin sağladığı nüfuz ve yetkileri kötüye kullandığı tespit edilmesi halinde ARS’nin yetkisi Genel\nMüdürlük tarafından sonlandırılır."
+    },
+    {
+      "ref": "Madde 19(5)",
+      "parent_ref": "Madde 19",
+      "body": "(5) ARS’nin yetkisi iptal olduğunda, sonlandırıldığında, askıya alındığında veya ARS\nkuruluştan ayrıldığında, CAMO/CAO’da başka bir ARS yok ise bu kuruluşun uçuşa elverişlilik\ngözden geçirme ve varsa özel uçuş izni yayımlama yetkileri askıya alınır."
+    },
+    {
+      "ref": "Madde 19(6)",
+      "parent_ref": "Madde 19",
+      "body": "(6) ARS’nin bağımsız çalışması engellendiğinde, karar almasına baskı yapıldığında, gerekli\nevrak ve dokümanlar paylaşılmadığında, yürüttüğü uçuşa elverişlilik gözden geçirme işlemine\nmüdahale edildiğinde; Genel Müdürlüğün yapacağı incelemeye bağlı olarak, bu davranışı sergileyen\npersonelin tüm yetkileri, onayları 2 yıl süreyle askıya alınır ve ayrıca CAMO/CAO’nun uçuşa\nelverişlilik gözden geçirme ve varsa özel uçuş izni yayımlama yetkileri de 2 yıl süreyle askıya alınınır."
+    },
+    {
+      "ref": "Geçici Madde 1",
+      "body": "GEÇİCİ MADDE 1 – (1) Bu Genelgenin 5. Maddesi 2. Fıkrasına göre işlem yapılabilmesi için\nilk iki dönem uçuşa elverişlilik gözden geçirme yetkisi ve uygulanabilecekse özel uçuş izni\nyayımlama yetki müracatları, 19.08.2024 ve 25.11.2024 tarihlerinde kabul edilecek olup talepler\ntoplu şekilde dikkate alınacak ve işletmeler arasında emniyet risk değerlendirme puan sıralaması\nyapılarak en yüksek %50 dilime giren kuruluşların müracaatları kabul edilerek aday ARS’ler\nhakkında yetkilendirme için değerlendirme süreci yürütülecektir.\n(2) Sürekli uçuşa elverişlilik yönetimi kuruluşu bünyesinde bu Genelge yayınlanmadan önce\nyetkilendirilip hali hazırda çalışan ARS’lerin kazanılmış hakları kabul edilir. Ancak yetki\ngeçerliliğini koruyamayan veya yetkilendirildiği 10. yıldan sonra CAMO/CAO değiştiren ARS’ler,\n13. Madde gereklerine göre değerlendirmeye alınır."
+    },
+    {
+      "ref": "Madde 20",
+      "heading": "Yürürlük",
+      "body": "MADDE 20- (1) Bu Genelge yayımı tarihinde yürürlüğe girer."
+    },
+    {
+      "ref": "Madde 21",
+      "heading": "Yürütme",
+      "body": "MADDE 21- (1) Bu Genelge hükümlerini Sivil Havacılık Genel Müdürü yürütür."
+    }
+  ]
+}

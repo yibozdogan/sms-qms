@@ -1,0 +1,120 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-BPU",
+  "revision_label": "Rev02 (03.04.2024)",
+  "content_sha256": "7daa1e546c4ecc0d0a941d75c1dec3f1814265b09fe926ff83125316d19c7043",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Amaç hükmü; SHY-6A kapsamında ruhsatlanacak işletmenin bakım periyotlarına uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Kapsam hükmü; SHY-6A işleticisi Aeroglobe kapsamdadır."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4(1)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4(2)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "CAMO (SYK) CL650 bakım programını TC sahibi verisi ve SHT-CAM'e göre hazırlar."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "applicable",
+      "note": "SHY-6A işletmesi olarak bakım programı aralıkları ve zaman sınırlamaları CAMO tarafından oluşturulur."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "applicable",
+      "note": "CL650 büyük hava aracı; MSG esaslı programda güvenilirlik programı ve periyot değişikliği SHGM onayı uygulanır."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "CAMO'nun (SYK) kısa süreli bakım uzatma hükümleri Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "Madde 8(1)",
+      "suggestion": "applicable",
+      "note": "Kısa süreli uzatma kriterleri (olağandışı durum, planlama aracı olmaması) CAMO için uygulanır."
+    },
+    {
+      "ref": "Madde 8(2)",
+      "suggestion": "applicable",
+      "note": "İlk uzatma SYK Teknik/Kalite Müdürü onayı ve 72 saatte SHGM bildirimi; SHY-6A kriterleri uygulanır."
+    },
+    {
+      "ref": "Madde 8(3)",
+      "suggestion": "applicable",
+      "note": "HIL/aynı işte ikinci erteleme için SHGM'ye yazılı müracaat CAMO tarafından yapılır."
+    },
+    {
+      "ref": "Madde 8(4)",
+      "suggestion": "not_applicable",
+      "note": "CAMO yönetiminde olmayan SHY-6C/6A-ÇH/6B B1 hava araçlarına özgü; TC-KZU SYK yönetiminde."
+    },
+    {
+      "ref": "Madde 8(5)",
+      "suggestion": "applicable",
+      "note": "Uçuş saati/takvim/iniş bazlı azami uzatma sınırları CAMO uzatma kararlarında uygulanır."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "not_applicable",
+      "note": "SHY-6B B1/SHY-6C pistonlu motor-pervane yenileme uzatması; CL650 turbofan, CAT işletmesi."
+    },
+    {
+      "ref": "Madde 9(1)",
+      "suggestion": "not_applicable",
+      "note": "SHY-6B B1 ve SHY-6C hava araçlarına özgü pistonlu motor/pervane hükmü; CL650 turbofan."
+    },
+    {
+      "ref": "Madde 9(2)",
+      "suggestion": "not_applicable",
+      "note": "Bağımsız bakım teknisyeninin pistonlu motor/pervane uzatma yetkisine özgü; Aeroglobe'u bağlamaz."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "applicable",
+      "note": "Ömürlü parça, ALI/AWL, AD, CMR, ETOPS vb. için uzatma yasağı CAMO uzatma kararlarında uygulanır."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "applicable",
+      "note": "Yürürlükten kaldırma; genel hüküm, kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 13",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    }
+  ]
+}

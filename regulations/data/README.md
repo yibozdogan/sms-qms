@@ -55,7 +55,13 @@ Ara temiz metinler (`<kod>.txt`) ham klasörün bir üstüne yazılır.
 | UOD-2021/1 | 30.04.2021 | 14 | 14 | 0 | 3 | 3 |
 | UOD-2011/1 | Rev. 06.01.2022 | 11 | 11 | 0 | 3 | 3 |
 | SHY-7 | Konsolide 03.07.2026 | 30 | 30 | 0 | 3 | 3 |
-| **Toplam** | | **2428** | **2428** | **0** | **260** | **260** |
+| SHT-BPU | Rev02 (03.04.2024) | 22 | 22 | 0 | 3 | 3 |
+| UED-2024/1 | 01.08.2024 | 48 | 48 | 0 | 5 | 5 |
+| UED-2023/2 | Rev.04 (27.07.2026) | 34 | 34 | 0 | 4 | 4 |
+| UED-2026/1 | 15.09.2026 | 35 | 35 | 0 | 4 | 4 |
+| UED-2017/1 | Rev.06 (29.12.2023) | 23 | 23 | 0 | 3 | 3 |
+| UED-2023/6 | Rev.00 (29.12.2023) | 20 | 20 | 0 | 3 | 3 |
+| **Toplam** | | **2610** | **2610** | **0** | **282** | **282** |
 
 İlk turda ajanlar iki gerçek ayrıştırma hatası buldu; ikisi de düzeltilip yeni bir ajanla yeniden doğrulandı:
 - SHY-6A: `EK MADDE 1` ve `GEÇİCİ MADDE 1–4` tanınmamış, Madde 50'nin içine karışmıştı (8 uyumsuz, 5 eksik madde).
@@ -148,3 +154,16 @@ Ara temiz metinler (`<kod>.txt`) ham klasörün bir üstüne yazılır.
   - UOD-2021/1 14/14 ve UOD-2011/1 11/11 uygulanır.
   - SHT-KİRALAMA 70 uygulanır, 17 uygulanmaz. Kiralama operasyonu hükümleri "teyit gerekli: kiralama operasyonu yapılırsa" notuyla uygulanır. Uygulanmazlar: kabin ekibi (md. 9–10, kabin ekibi bulundurulmuyor), 100+ koltuk/kargo, otoriteler arası 83 Bis usulleri, geçiş hükmü.
   - SHY-7 18 uygulanır, 12 uygulanmaz. Uygulanmazlar: İHA, hafif hava aracı ve hava gemisine özgü hükümler, Genel Müdürlüğün işaret tahsis usulleri ve geçici maddeler.
+
+### SHT-BPU ve UED genelgeleri (bakım ve uçuşa elverişlilik)
+
+- Kaynaklar: UED-2023/2 Rev.04 ve UED-2026/1 Dropbox'tan; SHT-BPU Rev02, UED-2024/1, UED-2017/1 Rev06 ve UED-2023/6 SHGM sitesinden (`source_path` Dropbox'taki hedef konumu gösterir). UED-2015/11 (yabancı bakım kuruluşlarıyla işbirliği) Aeroglobe'a yükümlülük getirmediği için Yusuf'un kararıyla yüklenmedi; envanterde Ref.
+- `parse.py`: İngilizce genelgeler için `ARTICLE N-` (ref yine "Madde N"); bitişik "İKİNCİBÖLÜM" ve "PART-N" satırları; kaynakta başlığı olmayan maddeler için `no_heading`; ilk satırı "(Değişik: …) (1)" olan uzun maddeler fıkralara bölünür ve üst kaydın gövdesi "MADDE N- (Değişik: …)" olur. Mevcut çıktılar değişmedi.
+- UED-2023/2 ve UED-2024/1 `-layout` metninden alındı (varsayılan çıktıda okuma sırası karışık). UED-2023/2'deki filigran rakamları atıldı; kaynakta iki kez geçen "MADDE 10"un ikincisi `Madde 10 (mükerrer)`.
+- UED-2026/1: yalnız genelgenin Madde 1–14'ü alındı. 592 sayfalık Ek-1 (Part-21 AMC/GM), Ek-2 (Part-M/ML/CAMO/CAO AMC/GM) ve Ek-3 (Form 201) kabul edilebilir uyum yöntemi/rehber niteliğindedir ve gereklilik olarak yüklenmedi. UED-2024/1'in ekleri (SHGM formları) da alınmadı.
+- Uygulanabilirlik önerisi (profil 2.2): 182 kaydın 134'ü uygulanır, 48'i uygulanmaz.
+  - SHT-BPU: bağımsız teknisyen ve CAMO dışı hava araçları hükümleri uygulanmaz.
+  - UED-2024/1: 5.700 kg altı nitelikler ve geçiş hükmü uygulanmaz.
+  - UED-2023/2: tasarım/üretim, bakım kuruluşu, bireysel lisans süreçleri ve ithalat (ikinci uçakta uygulanır) uygulanmaz.
+  - UED-2026/1: SHT-21 ve İHA sertifikasyon şartnameleri uygulanmaz; AltMoC hükümleri "teyit gerekli: başvuru yapılırsa".
+  - UED-2017/1 ve UED-2023/6: MRO'nun iç süreçleri uygulanmaz. CRS, olay bildirimi ve onay geçerliliği gibi hükümler "CAMO, sözleşmeli yurt dışı MRO'da doğrular" notuyla uygulanır.
