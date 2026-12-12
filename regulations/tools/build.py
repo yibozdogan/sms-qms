@@ -28,6 +28,48 @@ def fix_two_line_heading(reqs, prev_ref, ref, first_line):
     cur['heading'] = first_line + ' ' + cur['heading']
     return reqs
 
+def split_list_annex(lines, ref, heading, intro_end, section=r'^\d\.\d+\)\s|^3\.1\.\s'):
+    # Uzun olay listesi eki: giriş notları üst kayıt, her "N.M)" alt bölümü ayrı kayıt.
+    # Alt bölüm başlığı olmayan bölüm (3. Bakım) tek kayıt olarak "N" ile adlandırılır.
+    # Bir alt bölümün önündeki bölüm başlığı satırları ("1. HAVA ARACI ...") o alt bölümün gövdesine girer.
+    body_lines = [l.strip() for l in lines]
+    starts = [i for i, l in enumerate(body_lines) if re.match(section, l) and i >= intro_end]
+    top = re.compile(r'^\d\. [A-ZÇĞİÖŞÜ ,]{5,}$')
+    # bölüm başlığı (ve hemen ardından gelen değişiklik notu) bir sonraki alt bölümle birlikte başlar
+    adj = []
+    for st in starts:
+        j = st
+        while j - 1 >= intro_end and (top.match(body_lines[j - 1]) or body_lines[j - 1].startswith('(Ek:')) and (j - 1) not in starts:
+            j -= 1
+        while j - 1 >= intro_end and not body_lines[j - 1]:
+            j -= 1
+        adj.append(j)
+    from parse import tidy
+    out = [{'ref': ref, 'heading': heading, 'body': tidy(body_lines[:adj[0]])}]
+    for k, (a, st) in enumerate(zip(adj, starts)):
+        e = adj[k + 1] if k + 1 < len(adj) else len(body_lines)
+        m = re.match(r'^(\d\.\d+)\)\s*(.*)$', body_lines[st])
+        sub = m.group(1) if m else body_lines[st].split('.')[0]
+        h = m.group(2).rstrip(',') if m else next(l for l in body_lines[a:st + 1] if top.match(l))
+        out.append({'ref': f'{ref} {sub}', 'parent_ref': ref, 'heading': h, 'body': tidy(body_lines[a:e])})
+    return out
+
+def sht_olay(lines):
+    ek = next(i for i, l in enumerate(lines) if l.strip() == 'Ek-1')
+    reqs = parse(lines[:ek])
+    # Ek-1 başlığı satırı "RAPOR EDİLMESİ ZORUNLU OLAYLAR"; içindekiler (İÇERİK) listesi giriş kaydında kalır.
+    rest = lines[ek + 1:]
+    intro_end = next(i for i, l in enumerate(rest) if l.strip() == '4. HAVA SEYRÜSEFER CİHAZLARI, SERVİSLERİ VE YER HİZMETLERİ') + 1
+    return reqs + split_list_annex(rest, 'Ek-1', 'Rapor edilmesi zorunlu olaylar', intro_end)
+
+def strip_tail(reqs, ref, lines, keep_last):
+    # Gövdenin sonunda, iki satırlık bir sonraki madde başlığının önüne karışmış BÖLÜM satırlarını atar.
+    r = [x for x in reqs if x['ref'] == ref or x.get('parent_ref') == ref][-1]
+    tail = '\n' + '\n'.join(lines) + '\n' + keep_last
+    assert r['body'].endswith(tail), r['body'][-200:]
+    r['body'] = r['body'][:-len(tail)] + '\n' + keep_last
+    return reqs
+
 docs = {
   'shy-sms': dict(
     lines=lambda: clean_pages(open(f'{R}/shy-sms.txt').read(), header_end='YÖNETMELİK', drop=[r'Sayfa \d+ / \d+']),
@@ -106,6 +148,32 @@ docs = {
     rev={"label": "08.08.2017", "published_on": "2017-08-08", "effective_on": "2017-08-08",
          "source_path": BASE + "10.3_Genelgeler/10.3.1_Lisanslandırma/UOD-2017-6 Mali İşlerden Sorumlu Yönetici Personel/UOD-2017-6 (08.08.2017).pdf"},
     kw={}),
+  'shy-olay': dict(
+    # Kaynak .docx Resmî Gazete tablosu içinde; python-docx ile paragraflar sırayla çıkarılır (boş satırlar atılır).
+    lines=lambda: [l.replace('\u00a0', ' ').rstrip() for l in open(f'{R}/shy-olay.txt').read().split('\n')],
+    reg={"code": "SHY-OLAY", "title": "Sivil Havacılık Emniyet Olayları Yönetmeliği", "kind": "yonetmelik", "phase": "faz_1a"},
+    rev={"label": "RG 18.09.2026 / 33374", "published_on": "2026-09-18", "effective_on": "2027-03-18",
+         "source_path": BASE + "10.1_Yönetmelikler/10.1.6_Olay/SHY OLAY.docx"},
+    kw={}),
+  'sht-olay': dict(
+    # Kaynak SHGM talimatlar sayfasındaki SHT-OLAY_2.pdf; Dropbox'a bu adla konur.
+    lines=lambda: clean_pages(open(f'{R}/sht-olay.txt').read(), footer_start='SHT – OLAY', footer_fields=[r'Yayım Tarihi', r'31/12/201[23]', r'Değişiklik No', r'02', r'Değişiklik Tarihi', r'02/09/2015', r'Sayfa \d+ / 16']),
+    parser=sht_olay,
+    reg={"code": "SHT-OLAY", "title": "Sivil Havacılık Emniyet Olaylarının Raporlanmasına Dair Talimat", "kind": "talimat", "phase": "faz_1a"},
+    rev={"label": "Değ. 02 (02.09.2015)", "published_on": "2015-09-02", "effective_on": "2015-09-02",
+         "source_path": BASE + "10.2_Talimatlar/10.2.6_Emniyet (SMS)/SHT-OLAY Olay Raporlama/SHT-OLAY Değ.02 (02.09.2015).pdf"},
+    kw={}),
+  'hky-13': dict(
+    # mevzuat.gov.tr PDF'i (MevzuatNo 39820); sayfa künyesi yok. Ekler PDF'te yer almıyor ("Ekleri için tıklayınız").
+    lines=lambda: [l.rstrip() for l in open(f'{R}/hky-13.txt').read().replace('\f', '\n').split('\n')],
+    reg={"code": "HKY-13", "title": "Sivil Hava Aracı Kaza veya Ciddi Olaylarını Araştırma ve İnceleme Yönetmeliği", "kind": "yonetmelik", "phase": "faz_1a"},
+    rev={"label": "RG 08.11.2022 / 32007", "published_on": "2022-11-08", "effective_on": "2022-11-08",
+         "source_path": BASE + "10.1_Yönetmelikler/10.1.6_Olay/HKY-13_Sivil_Hava_Araci_Kaza_veya_Ciddi_Olaylarini_Arastirma_ve_Inceleme_Yonetmeligi.pdf"},
+    kw={'end_marker': r'^Ekleri için tıklayınız'},
+    # Bakanlık yönetmeliği (Ulaştırma Emniyeti İnceleme Başkanlığı): SHGM klasörünün yanındaki uab/ klasörüne yazılır.
+    auth={"code": "UAB", "name": "Ulaştırma ve Altyapı Bakanlığı"}, out_dir='uab',
+    # Madde 20 başlığı iki satır ve önünde BÖLÜM başlığı var: ikisi de Madde 19'un gövdesine karışır.
+    post=lambda reqs: fix_two_line_heading(strip_tail(reqs, 'Madde 19', ['DÖRDÜNCÜ BÖLÜM', 'Kaza veya Ciddi Olay Araştırma ve İncelemesi'], 'Türk Hava Sahasında meydana gelen yabancı ülke sivil hava araçlarının kaza veya ciddi'), 'Madde 19', 'Madde 20', 'Türk Hava Sahasında meydana gelen yabancı ülke sivil hava araçlarının kaza veya ciddi')),
 }
 
 for code, d in docs.items():
@@ -116,9 +184,10 @@ for code, d in docs.items():
     if 'post' in d: reqs = d['post'](reqs)
     label = d['rev']['label']
     slug = re.sub(r'[^a-z0-9]+', '-', label.lower().replace('ğ','g').replace('ü','u').replace('ş','s').replace('ı','i').replace('ö','o').replace('ç','c')).strip('-')
-    os.makedirs(f'{OUT}/{code}', exist_ok=True)
-    doc = {"authority": AUTH, "regulation": d['reg'], "revision": d['rev'], "requirements": reqs}
-    path = f'{OUT}/{code}/{slug}.json'
+    out = str(Path(OUT).parent / d['out_dir']) if 'out_dir' in d else OUT
+    os.makedirs(f'{out}/{code}', exist_ok=True)
+    doc = {"authority": d.get('auth', AUTH), "regulation": d['reg'], "revision": d['rev'], "requirements": reqs}
+    path = f'{out}/{code}/{slug}.json'
     with open(path, 'w') as f:
         json.dump(doc, f, ensure_ascii=False, indent=2); f.write('\n')
     print(code, path, len(reqs), 'items', [r['ref'] for r in reqs if 'parent_ref' not in r][-3:], 'max', max(len(r['body']) for r in reqs))

@@ -1,0 +1,205 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-OLAY",
+  "revision_label": "Değ. 02 (02.09.2015)",
+  "content_sha256": "3635decc865b52a1df543b232cba759ed7ab10f57dd1148c3fcb821e9fe8b733",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Amaç maddesi; olay raporlama usulü CAT işletmesi Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Kapsam (a) ve (f) Türk hava taşımacılık işletmesi olaylarını kapsar; Aeroglobe kapsamda."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4(1)",
+      "suggestion": "applicable",
+      "note": "Tanımlar; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4(2)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; zorunlu raporlama işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5(1)",
+      "suggestion": "applicable",
+      "note": "Kaptan/işletici (a) ve bakım/CRS personeli (b,c) zorunlu raporlayıcıdır; Aeroglobe ve ekibi kapsamda."
+    },
+    {
+      "ref": "Madde 5(2)",
+      "suggestion": "applicable",
+      "note": "Ek-1 konuları SHGM Operasyon/Teknik Olay Bildirim Formlarıyla raporlanmalı; işletme prosedürüne alınmalı."
+    },
+    {
+      "ref": "Madde 5(3)",
+      "suggestion": "not_applicable",
+      "note": "ORDB'nin rapor sınıflandırma/inceleme iç usulü; SHGM yükümlülüğü, işletmeye doğrudan yükümlülük getirmez."
+    },
+    {
+      "ref": "Madde 5(4)",
+      "suggestion": "applicable",
+      "note": "Güvenlik (security) olayları MSHGP esaslarına göre raporlanır; yasadışı müdahale vb. işletmenin karşılaşabileceği olaylar."
+    },
+    {
+      "ref": "Madde 5(5)",
+      "suggestion": "applicable",
+      "note": "İşletmenin karşılaştığı ATS bağlantılı olaylar SHY 65-02'ye göre raporlanır; ATS sağlayıcı kalemleri işletmeye ait değil."
+    },
+    {
+      "ref": "Madde 5(6)",
+      "suggestion": "applicable",
+      "note": "Raporlayan korunması; işletme adil kültür/raporlama politikasında yansıtmalı."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "not_applicable",
+      "note": "SHGM veri bankasında saklama ve ADREP arşivleme; otorite iç usulü."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "not_applicable",
+      "note": "SHGM veri bankası verilerinin korunması; otorite iç usulü."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "Gönüllü raporlama: (2) tüm personelin teşviki işletmeye uygulanır; (1),(3) SHGM iç usulüdür."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "not_applicable",
+      "note": "Değerlendirme, tavsiye ve izleme kurulunun teşkili; SHGM iç usulü."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "not_applicable",
+      "note": "Kurulun yapısı; SHGM iç usulü, Aeroglobe'a yükümlülük getirmez."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "not_applicable",
+      "note": "Kurulun görevleri; SHGM iç usulü (bildirilen tedbirlere işletme uyum sağlar)."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "Yürürlük; SHY-OLAY ve yeni SHT-OLAY 18.03.2027'de yürürlüğe girince yerini alacak."
+    },
+    {
+      "ref": "Madde 13",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Ek-1",
+      "suggestion": "applicable",
+      "note": "Zorunlu raporlanacak olaylar listesi; Not 5 uyarınca RVSM/EDTO/RNAV onaylarına özgü raporlama da dikkate alınmalı."
+    },
+    {
+      "ref": "Ek-1 1.1",
+      "suggestion": "applicable",
+      "note": "Hava aracı operasyon olayları; CL650 CAT işletmesi ve uçuş ekibi raporlar."
+    },
+    {
+      "ref": "Ek-1 1.2",
+      "suggestion": "applicable",
+      "note": "Acil durum olayları (yangın, tazyik kaybı, Mayday/Pan) işletme ve uçuş ekibince raporlanır."
+    },
+    {
+      "ref": "Ek-1 1.3",
+      "suggestion": "applicable",
+      "note": "Uçuş ekibi iş göremezliği raporlanır; 1.3.2 kabin ekibi kalemi teyit gerekli: kabin ekibi bulundurulursa."
+    },
+    {
+      "ref": "Ek-1 1.4",
+      "suggestion": "applicable",
+      "note": "Ekip/yolcu yaralanmaları; yolcu taşıyan işletmeye uygulanır."
+    },
+    {
+      "ref": "Ek-1 1.5",
+      "suggestion": "applicable",
+      "note": "Yıldırım, dolu, türbülans vb. meteorolojik olaylar işletmece raporlanır."
+    },
+    {
+      "ref": "Ek-1 1.6",
+      "suggestion": "applicable",
+      "note": "Yasadışı müdahale, kuraldışı yolcu, kaçak yolcu olayları yolcu taşıyan işletmeye uygulanır."
+    },
+    {
+      "ref": "Ek-1 1.7",
+      "suggestion": "applicable",
+      "note": "Tekrarlı ve diğer operasyonel olaylar işletmece raporlanır."
+    },
+    {
+      "ref": "Ek-1 2.1",
+      "suggestion": "applicable",
+      "note": "Yapısal hasarlar; işletme/CAMO mühendislik değerlendirmesiyle raporlar."
+    },
+    {
+      "ref": "Ek-1 2.2",
+      "suggestion": "applicable",
+      "note": "Sistem arızaları; CL650 sistemleri için işletme/CAMO raporlar."
+    },
+    {
+      "ref": "Ek-1 2.3",
+      "suggestion": "applicable",
+      "note": "Turbofan motor ve APU olayları uygulanır; pervane ve helikopter rotor kalemleri CL650 için geçerli değil."
+    },
+    {
+      "ref": "Ek-1 2.4",
+      "suggestion": "applicable",
+      "note": "Dizayn kaynaklı insan faktörü hataları işletme/CAMO tarafından raporlanır."
+    },
+    {
+      "ref": "Ek-1 2.5",
+      "suggestion": "applicable",
+      "note": "Diğer teknik olaylar işletme ve CAMO tarafından raporlanır."
+    },
+    {
+      "ref": "Ek-1 3",
+      "suggestion": "applicable",
+      "note": "İşletme bakım kuruluşu değil; CAMO (SYK) ve SHT-145/Part-145 sözleşmeleri üzerinden raporlanır."
+    },
+    {
+      "ref": "Ek-1 4.1",
+      "suggestion": "applicable",
+      "note": "ATS sağlayıcı kalemleri ağırlıkta; işletmenin uçuşlarında karşılaştığı olaylar için uygulanır."
+    },
+    {
+      "ref": "Ek-1 4.2",
+      "suggestion": "applicable",
+      "note": "Yakıt kaçağı/yanlış yakıt miktarı; işletmenin kendi uçuşlarında karşılaştığı olaylar için."
+    },
+    {
+      "ref": "Ek-1 4.3",
+      "suggestion": "applicable",
+      "note": "Yolcu/bagaj yükleme olayları uygulanır; kargo kabul edilmediğinden (profil 2.2) kargo kalemleri fiilen gündeme gelmez."
+    },
+    {
+      "ref": "Ek-1 4.4",
+      "suggestion": "applicable",
+      "note": "Yer hizmeti dışarıdan alınır; yanlış/kirli yakıt ve servis olayları işletmenin uçuşları için raporlanır."
+    }
+  ]
+}

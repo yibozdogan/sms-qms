@@ -1,0 +1,435 @@
+{
+  "authority_code": "UAB",
+  "regulation_code": "HKY-13",
+  "revision_label": "RG 08.11.2022 / 32007",
+  "content_sha256": "b02032c490d8bd7667b8586fb61965b7150cb527a601857e3fd33b981f175303",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Amaç maddesi; genel hüküm, kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Kapsam: Türk tescilli sivil hava aracının sahibi/işletmecisi kapsamda; TC-KZU işletmecisi olarak uygulanır."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Dayanak maddesi; genel hüküm, kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Kaza/ciddi olay/ciddi yaralanma tanımları ERP ve SMM olay sınıflandırması için gerekli; uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "Genel uygulama hükmü; olay nerede olursa olsun TC-KZU kaza/ciddi olaylarına uygulanır."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "applicable",
+      "note": "Türk hava sahasındaki kaza/ciddi olaylara uygulanır; Aeroglobe yurt içi uçuş yapıyor."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "applicable",
+      "note": "Yurt dışı uçuşlarda (AB, UK, ABD, NAT) Türk tescilli uçağın olaylarına uygulanacak hükümleri belirler."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "İnceleme amacı/suçlamama ilkesi; genel hüküm, SMS adil kültür politikasıyla bağlantılı."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "applicable",
+      "note": "Bildirim görevleri başlığı; alt fıkralar işletmeci ve pilota bildirim yükümlülüğü verir."
+    },
+    {
+      "ref": "Madde 9(1)",
+      "suggestion": "applicable",
+      "note": "Kaza/ciddi olay bilgilerinin gecikmeksizin Başkanlığa bildirimi; işletmeci ERP bildirim usulüne girer."
+    },
+    {
+      "ref": "Madde 9(2)",
+      "suggestion": "applicable",
+      "note": "Bildirimden sorumlu pilot, uçuş ekibi ve işletmeci sayılmış; Aeroglobe ve pilotlarına doğrudan yükümlülük."
+    },
+    {
+      "ref": "Madde 9(3)",
+      "suggestion": "applicable",
+      "note": "İlk bildirimde verilecek bilgiler (ACCID/SINCID, tescil, ekip, yolcu vb.); ERP bildirim formuna yansır."
+    },
+    {
+      "ref": "Madde 9(4)",
+      "suggestion": "applicable",
+      "note": "Pilot/işletmeci EK-1 Kaza/Olay Bildirimini 48 saat içinde Başkanlığa gönderir; doğrudan yükümlülük."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "not_applicable",
+      "note": "Başkanlığın ICAO ve ilgili devletlere bildirim görevi; otorite iç usulü, işletmeciye yükümlülük vermez."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "not_applicable",
+      "note": "Tescil/işletmeci/tasarım/üretici devletin devletler arası sorumlulukları; işletmeciye yükümlülük vermez."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "Hava aracı sahibi/işletmecisinin görevleri başlığı; Aeroglobe doğrudan muhataptır."
+    },
+    {
+      "ref": "Madde 12(1)",
+      "suggestion": "applicable",
+      "note": "Bildirim, ERP plan/yetkili kişi, delil koruma, işbirliği, kurtarma protokolü, masraf ve kayıt; doğrudan işletmeci yükü."
+    },
+    {
+      "ref": "Madde 12(2)",
+      "suggestion": "applicable",
+      "note": "İşletmecinin parça/test masraf yükümlülüğünün istisnasını düzenler; işletmeci mali sorumluluğuyla bağlantılı."
+    },
+    {
+      "ref": "Madde 13",
+      "suggestion": "not_applicable",
+      "note": "Havaalanı işletmecisinin görevleri; Aeroglobe havaalanı işletmecisi değildir."
+    },
+    {
+      "ref": "Madde 14",
+      "suggestion": "applicable",
+      "note": "Kazaya karışan pilotun tahliye, delil koruma, bildirim, alkol/psikoaktif test görevleri; Aeroglobe pilotlarına uygulanır."
+    },
+    {
+      "ref": "Madde 15",
+      "suggestion": "applicable",
+      "note": "Grubun yetkileri başlığı; işbirliği ve kayıt erişimi fıkraları işletmeciyi ilgilendirir."
+    },
+    {
+      "ref": "Madde 15(1)",
+      "suggestion": "not_applicable",
+      "note": "Grubun bağımsız inceleme yapması; Grubun iç görevi, işletmeciye yükümlülük vermez."
+    },
+    {
+      "ref": "Madde 15(2)",
+      "suggestion": "not_applicable",
+      "note": "İncelemenin adli/idari soruşturmadan ayrılığı; Grubun iç usulü, işletmeciye yükümlülük vermez."
+    },
+    {
+      "ref": "Madde 15(3)",
+      "suggestion": "applicable",
+      "note": "Grubun çalışmalarına tüm yetkililer kolaylık ve yardım sağlamakla yükümlü; işletmecinin işbirliği yükümlülüğü."
+    },
+    {
+      "ref": "Madde 15(4)",
+      "suggestion": "not_applicable",
+      "note": "Grubun olay yerine ulaşma planlaması; Grubun iç görevi."
+    },
+    {
+      "ref": "Madde 15(5)",
+      "suggestion": "not_applicable",
+      "note": "Kayıt cihazı çözümlemesinde yabancı tesisten yararlanma; Grubun yetkisi."
+    },
+    {
+      "ref": "Madde 15(6)",
+      "suggestion": "applicable",
+      "note": "Grubun enkaz ve uçuş kayıt cihazlarına kısıtlamasız erişimi; işletmeci FDR/CVR ve kayıtlara erişim sağlamalı."
+    },
+    {
+      "ref": "Madde 15(7)",
+      "suggestion": "not_applicable",
+      "note": "Enkaz, delil ve görüntülerin incelenmesi; Grubun iç görevi."
+    },
+    {
+      "ref": "Madde 15(8)",
+      "suggestion": "applicable",
+      "note": "Grup her türlü kayıt, doküman ve uçuş kayıt cihazını inceleyebilir; işletmeci kayıtları korumalı ve vermeli."
+    },
+    {
+      "ref": "Madde 15(9)",
+      "suggestion": "not_applicable",
+      "note": "Ölümlü kazada otopsi koordinasyonu; Grubun ilgili mercilerle iç görevi."
+    },
+    {
+      "ref": "Madde 15(10)",
+      "suggestion": "not_applicable",
+      "note": "Personelin sağlık muayenesi yenilenmesi için SHGM'nin bilgilendirilmesi; Grubun görevi."
+    },
+    {
+      "ref": "Madde 15(11)",
+      "suggestion": "not_applicable",
+      "note": "Kanun dışı müdahale şüphesinde yetkili mercilerin bilgilendirilmesi; Grubun görevi."
+    },
+    {
+      "ref": "Madde 15(12)",
+      "suggestion": "not_applicable",
+      "note": "Görgü tanıklarının bilgisine başvurma; Grubun yetkisi."
+    },
+    {
+      "ref": "Madde 15(13)",
+      "suggestion": "not_applicable",
+      "note": "Üçüncü şahıs zarar ziyanının tespiti; Grubun yetkisi."
+    },
+    {
+      "ref": "Madde 15(14)",
+      "suggestion": "not_applicable",
+      "note": "Hava aracı hasar durumunun belirlenmesi; Grubun görevi."
+    },
+    {
+      "ref": "Madde 15(15)",
+      "suggestion": "not_applicable",
+      "note": "Olay yeri güvenliği tavsiyelerinin mülki amirlere bildirimi; Grubun görevi."
+    },
+    {
+      "ref": "Madde 15(16)",
+      "suggestion": "not_applicable",
+      "note": "Muhtemel nedenlerin belirlenmesi; Grubun görevi."
+    },
+    {
+      "ref": "Madde 15(17)",
+      "suggestion": "not_applicable",
+      "note": "İnceleme raporunun Başkanlığa sunulması; Grubun görevi."
+    },
+    {
+      "ref": "Madde 16",
+      "suggestion": "not_applicable",
+      "note": "Akredite temsilcinin Başkanlıkça görevlendirilmesi; otorite iç usulü."
+    },
+    {
+      "ref": "Madde 17",
+      "suggestion": "not_applicable",
+      "note": "Akredite temsilcinin görevleri; işletmeciye yükümlülük vermez."
+    },
+    {
+      "ref": "Madde 18",
+      "suggestion": "not_applicable",
+      "note": "Danışmanın Başkanlıkça görevlendirilmesi; otorite iç usulü."
+    },
+    {
+      "ref": "Madde 19",
+      "suggestion": "not_applicable",
+      "note": "Danışmanın görevleri; işletmeciye doğrudan yükümlülük vermez."
+    },
+    {
+      "ref": "Madde 20",
+      "suggestion": "not_applicable",
+      "note": "Türk hava sahasındaki yabancı tescilli uçak olayları; TC-KZU Türk tescilli, Başkanlık/ICAO usulü."
+    },
+    {
+      "ref": "Madde 21",
+      "suggestion": "not_applicable",
+      "note": "Türk tescilli uçağın yurt dışı olayında incelemeyi yürütecek devletin belirlenmesi; devletler arası usul."
+    },
+    {
+      "ref": "Madde 22",
+      "suggestion": "not_applicable",
+      "note": "Uluslararası sahadaki olayda Başkanlığın inceleme başlatması/devri; devletler arası usul."
+    },
+    {
+      "ref": "Madde 23",
+      "suggestion": "not_applicable",
+      "note": "Yabancı tescilli uçakların uluslararası sahadaki olayları; Aeroglobe kapsamı dışında."
+    },
+    {
+      "ref": "Madde 24",
+      "suggestion": "applicable",
+      "note": "Açıklama yetkisi ve açıklanamayacak bilgiler (CVR, ifadeler); işletmecinin ERP basın/iletişim usulüne yansır."
+    },
+    {
+      "ref": "Madde 25",
+      "suggestion": "not_applicable",
+      "note": "Grubun elektronik yazışma yetkisi; Grubun iç usulü."
+    },
+    {
+      "ref": "Madde 26",
+      "suggestion": "not_applicable",
+      "note": "Devlet akredite temsilcisinin talebine vuku devletinin yanıtı; devletler arası usul."
+    },
+    {
+      "ref": "Madde 27",
+      "suggestion": "not_applicable",
+      "note": "Enkaz/delil korunması mülki amir, kolluk, havaalanı ve Grup görevi; işletmeci yükü 12(1)(ç) ile karşılanır."
+    },
+    {
+      "ref": "Madde 28",
+      "suggestion": "applicable",
+      "note": "Olay yerine ilk gelenlerin kurtarma ve delil koruma görevleri; olay yerindeki uçuş ekibini de kapsayabilir."
+    },
+    {
+      "ref": "Madde 29",
+      "suggestion": "not_applicable",
+      "note": "Mülki amir ve kolluk kuvvetlerinin faaliyetleri; Aeroglobe'a yükümlülük vermez."
+    },
+    {
+      "ref": "Madde 30",
+      "suggestion": "applicable",
+      "note": "Grubun enkaz tetkikinde işletmeciden bilgi ve manifesto alması; işletmeci bu bilgileri sağlamalı."
+    },
+    {
+      "ref": "Madde 31",
+      "suggestion": "not_applicable",
+      "note": "Grubun enkaz inceleme usulü (kroki, fotoğraf, tespitler); Grubun iç görevi."
+    },
+    {
+      "ref": "Madde 32",
+      "suggestion": "not_applicable",
+      "note": "Su içindeki enkazın tespit ve çıkarılması; Grup ve ilgili kurumların görevi."
+    },
+    {
+      "ref": "Madde 33",
+      "suggestion": "applicable",
+      "note": "Enkazın işletmeci/sahibi tarafından taşınması ve arama-kurtarma masraflarının işletmecice karşılanması."
+    },
+    {
+      "ref": "Madde 34",
+      "suggestion": "applicable",
+      "note": "Enkazın terk edilmesine işletmeciyle mutabakat ve imhanın işletmecice yapılması; doğrudan yükümlülük."
+    },
+    {
+      "ref": "Madde 35",
+      "suggestion": "applicable",
+      "note": "Hasar derecelendirmesi; ERP ve SMM olay sınıflandırması için gerekli, uygulanır."
+    },
+    {
+      "ref": "Madde 36",
+      "suggestion": "applicable",
+      "note": "Tam hasar tanımı; ERP ve SMM olay sınıflandırması için gerekli, uygulanır."
+    },
+    {
+      "ref": "Madde 37",
+      "suggestion": "applicable",
+      "note": "Ağır hasar tanımı; ERP ve SMM olay sınıflandırması için gerekli (helikopter rotor bendi hariç)."
+    },
+    {
+      "ref": "Madde 38",
+      "suggestion": "applicable",
+      "note": "Hafif hasar tanımı; ERP ve SMM olay sınıflandırması için gerekli, uygulanır."
+    },
+    {
+      "ref": "Madde 39",
+      "suggestion": "applicable",
+      "note": "Hasarsız tanımı; ERP ve SMM olay sınıflandırması için gerekli, uygulanır."
+    },
+    {
+      "ref": "Madde 40",
+      "suggestion": "not_applicable",
+      "note": "Ön raporun kapsamı; Başkanlık/Grup raporlama usulü, işletmeciye yükümlülük vermez."
+    },
+    {
+      "ref": "Madde 41",
+      "suggestion": "not_applicable",
+      "note": "Ön raporun hazırlanması ve dağıtımı; Başkanlık görevi."
+    },
+    {
+      "ref": "Madde 42",
+      "suggestion": "not_applicable",
+      "note": "ICAO'ya veri raporu gönderimi; Başkanlık görevi."
+    },
+    {
+      "ref": "Madde 43",
+      "suggestion": "not_applicable",
+      "note": "Nihai rapor sorumluluğu başlığı; tüm fıkralar Başkanlık/Grup görevi."
+    },
+    {
+      "ref": "Madde 43(1)",
+      "suggestion": "not_applicable",
+      "note": "Nihai raporun hazırlanması ve formatı; Grup/Başkanlık görevi."
+    },
+    {
+      "ref": "Madde 43(2)",
+      "suggestion": "not_applicable",
+      "note": "Nihai rapor için kurumlardan görüş alınması; Başkanlık usulü."
+    },
+    {
+      "ref": "Madde 43(3)",
+      "suggestion": "not_applicable",
+      "note": "Heyete uzman personel eklenmesi; Bakanlık/Başkanlık usulü."
+    },
+    {
+      "ref": "Madde 43(4)",
+      "suggestion": "not_applicable",
+      "note": "Taslak raporun akredite temsilciye gönderimi; devletler arası usul."
+    },
+    {
+      "ref": "Madde 43(5)",
+      "suggestion": "not_applicable",
+      "note": "Akredite temsilci yanıt süresi; devletler arası usul."
+    },
+    {
+      "ref": "Madde 43(6)",
+      "suggestion": "not_applicable",
+      "note": "Nihai raporun devletlere dağıtımı; Başkanlık görevi."
+    },
+    {
+      "ref": "Madde 43(7)",
+      "suggestion": "not_applicable",
+      "note": "Nihai raporun ICAO'ya gönderimi; Başkanlık görevi."
+    },
+    {
+      "ref": "Madde 43(8)",
+      "suggestion": "not_applicable",
+      "note": "Nihai raporun Başkanlık sitesinde yayımı; Başkanlık görevi."
+    },
+    {
+      "ref": "Madde 44",
+      "suggestion": "applicable",
+      "note": "İnceleme bilgileri ve taslak rapor içeriği izinsiz açıklanamaz; işletmeci ve personeli için gizlilik yükümlülüğü."
+    },
+    {
+      "ref": "Madde 45",
+      "suggestion": "not_applicable",
+      "note": "İncelemenin yeniden başlatılması; Başkanlık/devletler arası usul."
+    },
+    {
+      "ref": "Madde 46",
+      "suggestion": "applicable",
+      "note": "Emniyet tavsiyesi alan şirketler gecikmeksizin çalışma başlatıp Başkanlığa bilgi verir; işletmeci yükümlülüğü."
+    },
+    {
+      "ref": "Madde 47",
+      "suggestion": "not_applicable",
+      "note": "Kaza veri tabanı ve önleme faaliyetleri; Başkanlık görevi."
+    },
+    {
+      "ref": "Madde 48",
+      "suggestion": "not_applicable",
+      "note": "Olayların kıyasen incelenmesi Başkanlık yetkisi; işletmeci olay raporlaması SHY/SHT olay mevzuatında."
+    },
+    {
+      "ref": "Madde 49",
+      "suggestion": "not_applicable",
+      "note": "Kaza istatistiklerinin TÜİK ile paylaşılması; otorite görevi."
+    },
+    {
+      "ref": "Madde 50",
+      "suggestion": "applicable",
+      "note": "Hüküm bulunmayan hallerde ICAO Ek-13 uygulanır; genel hüküm, kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 51",
+      "suggestion": "not_applicable",
+      "note": "ICAO Ek-13 değişikliklerinin iç mevzuata aktarılması; devlet/otorite görevi."
+    },
+    {
+      "ref": "Madde 52",
+      "suggestion": "applicable",
+      "note": "Yürürlükten kaldırma hükmü (SHY-13); genel hüküm, kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 53",
+      "suggestion": "applicable",
+      "note": "Yürürlük maddesi; genel hüküm, kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 54",
+      "suggestion": "applicable",
+      "note": "Yürütme maddesi; genel hüküm, kapsamdaki işletmeye uygulanır."
+    }
+  ]
+}
