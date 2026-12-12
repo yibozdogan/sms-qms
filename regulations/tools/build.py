@@ -309,7 +309,7 @@ docs = {
     lines=lambda: fix_hyphen_joins(clean_pages(open(f'{R}/sht-bpu.txt').read(), drop=UED_PAGE + [r'\d\|7']), ['SHT-CAM', 'SHT-OLAY']),
     reg={"code": "SHT-BPU", "title": "Hava Aracı Bakım Programı Periyotlarının Belirlenmesi ve Kısa Süreli Uzatılması Talimatı", "kind": "talimat", "phase": "faz_1a"},
     rev={"label": "Rev02 (03.04.2024)", "published_on": "2024-04-03", "effective_on": "2024-04-03",
-         "source_path": BASE + "10.2_Talimatlar/10.2.5_CAMO/SHT-BPU Bakım Programı Periyotları/SHT-BPU Rev02 (03.04.2024).pdf"},
+         "source_path": BASE + "10.2_Talimatlar/10.2.5_CAMO/SHT-BPU Bakım Programı Periyotları/SHT-BPU_Rev02 (03.04.2024).pdf"},
     kw={'no_heading': ('Madde 9',)}),
   'ued-2024-1': dict(
     # -layout çıktısı kullanılır: varsayılan çıktıda tanım bentlerinin harfi ("a.)") metinden ayrı satıra düşüyor ve Madde 8'in
@@ -353,13 +353,13 @@ docs = {
     lines=lambda: [l.replace('bylaw', 'by-law').replace('\uf0d8', '•') for l in clean_pages(open(f'{R}/ued-2017-1.txt').read(), drop=UED_EN_PAGE)],
     reg={"code": "UED-2017/1", "title": "Memorandum on Maintenance Release of Turkish Registered Aircraft (SHT-145 Approval of Foreign AMOs)", "kind": "genelge", "phase": "faz_1a"},
     rev={"label": "Rev.06 (29.12.2023)", "published_on": "2023-12-29", "effective_on": "2023-12-29",
-         "source_path": BASE + "10.3_Genelgeler/10.3.2_CAMO/UED-2017-1 Yabancı Bakım Kuruluşları SHT-145 Onayı/UED-2017-1 Rev06 (29.12.2023).pdf"},
+         "source_path": BASE + "10.3_Genelgeler/10.3.2_CAMO/UED-2017-1 Yabancı Bakım Kuruluşları SHT-145 Onayı/UED-2017-1_Rev06 (29.12.2023).pdf"},
     kw={'end_marker': r'^Sincerely,$'}),
   'ued-2023-6': dict(
     lines=lambda: [l.replace('bylaw', 'by-law') for l in clean_pages(open(f'{R}/ued-2023-6.txt').read(), drop=UED_EN_PAGE)],
     reg={"code": "UED-2023/6", "title": "Memorandum on SHT-145 Approval of Foreign Maintenance Organisations Holding NAA Approval", "kind": "genelge", "phase": "faz_1a"},
     rev={"label": "Rev.00 (29.12.2023)", "published_on": "2023-12-29", "effective_on": "2023-12-29",
-         "source_path": BASE + "10.3_Genelgeler/10.3.2_CAMO/UED-2023-6 Yabancı Bakım Kuruluşları NAA Onaylı/UED-2023-6 Rev00 (29.12.2023).pdf"},
+         "source_path": BASE + "10.3_Genelgeler/10.3.2_CAMO/UED-2023-6 Yabancı Bakım Kuruluşları NAA Onaylı/UED-2023-6 (29.12.2023).pdf"},
     kw={'end_marker': r'^Sincerely,$'}),
 }
 
