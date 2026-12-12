@@ -1,0 +1,385 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-18",
+  "revision_label": "04.06.2025",
+  "content_sha256": "2e577d33ff344a9e90eb353dfacfe34f77a7d79aee1d6764921f1fbccb63c3f9",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4(1)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4(2)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "İşletici DG faaliyetlerini SMS'e dahil etmeli; yolcu bagajı/COMAT kaynaklı DG riskleri için uygulanır."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "not_applicable",
+      "note": "DG taşıma özel onayı yok, kargo kabul edilmez (profil 2.2); teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "applicable",
+      "note": "Teknik Talimatlar yolcu/ekip DG hükümleri ve eğitim için işletmeye de uygulanır."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "not_applicable",
+      "note": "Onay/izne tabi DG gönderilerine ilişkin; işletme DG kargo taşımaz; teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "not_applicable",
+      "note": "Genel Müdürlüğün özel izin yetkisi; otorite hükmü, işletmeye yükümlülük yüklemez."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "not_applicable",
+      "note": "Genel Müdürlüğün muafiyet yetkisi; otorite hükmü, işletmeye doğrudan yükümlülük yüklemez."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "applicable",
+      "note": "Operasyonel ekipman, COMAT ve yolcu/ekip istisnaları işletmeyi doğrudan ilgilendirir."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "İşletici varyasyonu uygulanacaksa SHGM'ye bildirim yükümlülüğü işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 13",
+      "suggestion": "applicable",
+      "note": "DG eğitim programı DG onayından bağımsız tüm işleticiler için zorunlu (md.13(3))."
+    },
+    {
+      "ref": "Madde 14",
+      "suggestion": "applicable",
+      "note": "DG güvenlik önlemleri işletmeye uygulanır; tarama hizmeti dışarıdan alındığından gözetim gerekir."
+    },
+    {
+      "ref": "Madde 15",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 15(1)",
+      "suggestion": "applicable",
+      "note": "DG kaza/olay ve beyan edilmemiş DG tespiti raporlaması işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 15(2)",
+      "suggestion": "applicable",
+      "note": "DG olayı ve beyan edilmemiş DG raporu SHGM sistemine yapılır; işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 15(3)",
+      "suggestion": "applicable",
+      "note": "DG kazası/ciddi olay 48 saatte UEİM'e HKY-13'e göre raporlanır; işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 15(4)",
+      "suggestion": "applicable",
+      "note": "İşleticinin raporlama yükümlülüğü açıkça belirtilmiş; uygulanır."
+    },
+    {
+      "ref": "Madde 15(5)",
+      "suggestion": "applicable",
+      "note": "Raporların asgari içerik şartı işletme raporlarına uygulanır."
+    },
+    {
+      "ref": "Madde 15(6)",
+      "suggestion": "applicable",
+      "note": "İşletici raporlanan DG olaylarının derlenmesi/incelenmesi prosedürü oluşturmalı."
+    },
+    {
+      "ref": "Madde 15(7)",
+      "suggestion": "applicable",
+      "note": "DG olayı tanımı genişletmesi; yolcu/ekip kaynaklı serbest kalma vb. için uygulanır."
+    },
+    {
+      "ref": "Madde 15(8)",
+      "suggestion": "applicable",
+      "note": "İşleticinin DG olay raporlamasını teşvik yükümlülüğü uygulanır."
+    },
+    {
+      "ref": "Madde 16",
+      "suggestion": "not_applicable",
+      "note": "Belirlenmiş posta işleticisine ait hüküm; işletme posta kabul etmez (profil 2.2)."
+    },
+    {
+      "ref": "Madde 17",
+      "suggestion": "applicable",
+      "note": "DG eğitim kayıtları (36 ay) ve varsa DG belgelerinin saklanması işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 18",
+      "suggestion": "applicable",
+      "note": "Sınıflandırma genel hükmü; yolcu bagajı ve COMAT DG'lerinin tanınması için uygulanır."
+    },
+    {
+      "ref": "Madde 19",
+      "suggestion": "applicable",
+      "note": "DG'nin yalnız Talimat ve TI'ya uygun taşınması genel kuralı; yolcu/ekip eşyası dahil uygulanır."
+    },
+    {
+      "ref": "Madde 20",
+      "suggestion": "applicable",
+      "note": "Yasak DG ve hastalıklı hayvan taşıma yasağı genel olarak uygulanır."
+    },
+    {
+      "ref": "Madde 21",
+      "suggestion": "applicable",
+      "note": "Her koşulda yasak DG'lerin uçakta taşınmaması (yolcu bagajı dahil) işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 22",
+      "suggestion": "not_applicable",
+      "note": "Gönderici yükümlülüğü; işletme kargo/posta kabul etmez, gönderici değildir; teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 23",
+      "suggestion": "not_applicable",
+      "note": "Gönderici yükümlülüğü; işletme kargo/posta kabul etmez, gönderici değildir; teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 23(1)",
+      "suggestion": "not_applicable",
+      "note": "Gönderici yükümlülüğü; işletme kargo/posta kabul etmez, gönderici değildir; teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 23(2)",
+      "suggestion": "not_applicable",
+      "note": "Gönderici yükümlülüğü; işletme kargo/posta kabul etmez, gönderici değildir; teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 23(3)",
+      "suggestion": "not_applicable",
+      "note": "Gönderici yükümlülüğü; işletme kargo/posta kabul etmez, gönderici değildir; teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 23(4)",
+      "suggestion": "not_applicable",
+      "note": "Gönderici yükümlülüğü; işletme kargo/posta kabul etmez, gönderici değildir; teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 23(5)",
+      "suggestion": "not_applicable",
+      "note": "Gönderici yükümlülüğü; işletme kargo/posta kabul etmez, gönderici değildir; teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 23(6)",
+      "suggestion": "not_applicable",
+      "note": "Gönderici yükümlülüğü; işletme kargo/posta kabul etmez, gönderici değildir; teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 23(7)",
+      "suggestion": "not_applicable",
+      "note": "Gönderici yükümlülüğü; işletme kargo/posta kabul etmez, gönderici değildir; teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 23(8)",
+      "suggestion": "not_applicable",
+      "note": "Gönderici yükümlülüğü; işletme kargo/posta kabul etmez, gönderici değildir; teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 23(9)",
+      "suggestion": "not_applicable",
+      "note": "Gönderici yükümlülüğü; işletme kargo/posta kabul etmez, gönderici değildir; teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 24",
+      "suggestion": "not_applicable",
+      "note": "Gönderici yükümlülüğü; işletme kargo/posta kabul etmez, gönderici değildir; teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 25",
+      "suggestion": "not_applicable",
+      "note": "Gönderici yükümlülüğü; işletme kargo/posta kabul etmez, gönderici değildir; teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 26",
+      "suggestion": "not_applicable",
+      "note": "Gönderici yükümlülüğü; işletme kargo/posta kabul etmez, gönderici değildir; teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 27",
+      "suggestion": "not_applicable",
+      "note": "Gönderici yükümlülüğü; işletme kargo/posta kabul etmez, gönderici değildir; teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 28",
+      "suggestion": "not_applicable",
+      "note": "Gönderici yükümlülüğü; işletme kargo/posta kabul etmez, gönderici değildir; teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 29",
+      "suggestion": "not_applicable",
+      "note": "Gönderici yükümlülüğü; işletme kargo/posta kabul etmez, gönderici değildir; teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 30",
+      "suggestion": "not_applicable",
+      "note": "DG taşıma evrakı dili; işletme DG kargo kabul etmez; teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 31",
+      "suggestion": "not_applicable",
+      "note": "DG kargo kabulüne ilişkin; işletme kargo kabul etmez; teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 32",
+      "suggestion": "not_applicable",
+      "note": "DG kabul kontrol listesi kargo kabul eden işleticiye özgü; teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 33",
+      "suggestion": "not_applicable",
+      "note": "DG paketlerinin yükleme-istiflemesi kargo taşıyana özgü; teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 34",
+      "suggestion": "not_applicable",
+      "note": "DG paketi hasar/sızıntı kontrolü kargo yüklemeye özgü; teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 35",
+      "suggestion": "applicable",
+      "note": "Kabin/kokpitte DG kısıtı yolcu ve ekip eşyası için işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 36",
+      "suggestion": "applicable",
+      "note": "DG sızıntısı kaynaklı uçak kirliliğinin giderilmesi yolcu bagajı kaynaklı olaylarda da uygulanır."
+    },
+    {
+      "ref": "Madde 37",
+      "suggestion": "not_applicable",
+      "note": "DG paketlerinin ayrıştırılması kargo taşıyana özgü; teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 38",
+      "suggestion": "not_applicable",
+      "note": "DG kargo yüklerinin emniyete alınması kargo taşıyana özgü; teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 39",
+      "suggestion": "not_applicable",
+      "note": "Kargo uçağına yükleme; işletme yalnız yolcu taşır; teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 40",
+      "suggestion": "applicable",
+      "note": "Yer hizmetleri dahil alt yüklenicilerin DG yönünden gözetimi işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 41",
+      "suggestion": "not_applicable",
+      "note": "Yer hizmetleri kuruluşunun kendi sorumlulukları; işletme yer hizmeti yürütmez (gözetim md.40'ta)."
+    },
+    {
+      "ref": "Madde 42",
+      "suggestion": "not_applicable",
+      "note": "Yetkili acentenin kendi sorumlulukları; işletme acente faaliyeti yürütmez."
+    },
+    {
+      "ref": "Madde 43",
+      "suggestion": "not_applicable",
+      "note": "Antrepo/geçici depolama işletmecisinin sorumlulukları; işletme bu hizmeti yürütmez."
+    },
+    {
+      "ref": "Madde 44",
+      "suggestion": "not_applicable",
+      "note": "Kaptana DG yazılı bilgisi (NOTOC) DG yük taşınmasına özgü; teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 45",
+      "suggestion": "applicable",
+      "note": "İşletme el kitabında uçuş ekibi DG bilgisi ve acil durum talimatları işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 46",
+      "suggestion": "applicable",
+      "note": "Yolcuların yasak DG konusunda bilgilendirilmesi işleticiye uygulanır."
+    },
+    {
+      "ref": "Madde 47",
+      "suggestion": "applicable",
+      "note": "İşleticinin çalışanlarına DG sorumluluk bilgisi ve acil durum talimatı sağlaması uygulanır."
+    },
+    {
+      "ref": "Madde 48",
+      "suggestion": "applicable",
+      "note": "Acil durumda kaptan pilotun DG hakkında ATS/havaalanını bilgilendirmesi işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 49",
+      "suggestion": "not_applicable",
+      "note": "Kargo olarak DG taşıyan işleticiye özgü kaza/olay bilgilendirmesi; teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    },
+    {
+      "ref": "Madde 50",
+      "suggestion": "applicable",
+      "note": "İşletmenin DG faaliyetleri SHGM denetimine tabidir; uygulanır."
+    },
+    {
+      "ref": "Madde 51",
+      "suggestion": "applicable",
+      "note": "İdari yaptırım hükmü işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 52",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Geçici Madde 1",
+      "suggestion": "applicable",
+      "note": "DG eğitim programının SHGM'ye sunulması uyum süreci işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 53",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 54",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Ek-1",
+      "suggestion": "not_applicable",
+      "note": "İzne tabi DG sınıfları gönderici/kargo izinlerine ilişkin; teyit gerekli: DG kargo taşıma onayı alınırsa uygulanır."
+    }
+  ]
+}
