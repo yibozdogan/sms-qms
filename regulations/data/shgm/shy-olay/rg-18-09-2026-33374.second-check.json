@@ -1,0 +1,25 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHY-OLAY",
+  "revision_label": "RG 18.09.2026 / 33374",
+  "content_sha256": "659e0eba61b7e2f82c57210a7ccd70d6c7e3309646b62383414b97939fa9f09b",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "Geçici Madde 1",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 4(2)",
+      "result": "match"
+    }
+  ]
+}

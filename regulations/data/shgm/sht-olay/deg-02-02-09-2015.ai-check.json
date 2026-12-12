@@ -1,0 +1,166 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-OLAY",
+  "revision_label": "Değ. 02 (02.09.2015)",
+  "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı",
+  "content_sha256": "3635decc865b52a1df543b232cba759ed7ab10f57dd1148c3fcb821e9fe8b733",
+  "missing_refs": [],
+  "results": [
+    {
+      "ref": "Madde 1",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 2",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 3",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 4",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 4(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 4(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5(6)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 12",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 13",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1 1.1",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1 1.2",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1 1.3",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1 1.4",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1 1.5",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1 1.6",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1 1.7",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1 2.1",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1 2.2",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1 2.3",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1 2.4",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1 2.5",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1 3",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1 4.1",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1 4.2",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1 4.3",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-1 4.4",
+      "result": "match"
+    }
+  ]
+}

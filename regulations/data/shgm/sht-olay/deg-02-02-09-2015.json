@@ -1,0 +1,232 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "SHT-OLAY",
+    "title": "Sivil Havacılık Emniyet Olaylarının Raporlanmasına Dair Talimat",
+    "kind": "talimat",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "Değ. 02 (02.09.2015)",
+    "published_on": "2015-09-02",
+    "effective_on": "2015-09-02",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.2_Talimatlar/10.2.6_Emniyet (SMS)/SHT-OLAY Olay Raporlama/SHT-OLAY Değ.02 (02.09.2015).pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Amaç",
+      "body": "MADDE 1 – (1) (Değişik: 02/09/2015 - 52217814-010.07/357) Bu Talimatın amacı;\nhavacılık olaylarının raporlanması, toplanması, incelenmesi ve muhafaza edilmesi ile kaza ve ciddi\nolayların raporlanmasına ilişkin usul ve esasları belirlemektir."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Kapsam",
+      "body": "MADDE 2 – (1) Bu Talimat,\na) Türk Hava Sahasında meydana gelen ve Türk veya yabancı hava taşımacılık işletmeleri\nolaylarını,\nb) Hava aracı ve hava aracı parçası bakım, tamir ve üretimi ile ilgili işletmelerin olaylarını,\nc) Hava seyrüsefer hizmetleri olaylarını,\nç) Yer hizmetleri kuruluşlarının olaylarını,\nd) Meteoroloji hizmetleri olaylarını,\ne) Türk hava alanlarında meydana gelen,\nmuhtemel diğer olayları,\n\nuçuş emniyetini etkileyen veya etkilemesi\n\nf) Türk hava taşımacılık işletmelerinin diğer ülke hava sahalarında veya meydanlarında\nmeydana gelen olaylarını kapsar."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Dayanak",
+      "body": "MADDE 3 – (1) (Değişik: 02/09/2015 - 52217814-010.07/357) Bu Talimat, 18/11/2005 tarih\nve 5431 sayılı Sivil Havacılık Genel Müdürlüğü Teşkilat ve Görevleri Hakkındaki Kanuna,\n01/11/2011 tarih ve 28102 sayılı Resmi Gazete’de yayımlanan 655 sayılı Ulaştırma, Denizcilik ve\nHaberleşme Bakanlığının Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararnameye dayanılarak\nve Avrupa Parlamentosu ve Avrupa Birliği Konseyi’nin sivil havacılık olaylarının raporlanması\ndirektifi 2003/42 EC direktifine, ICAO’nun Sivil hava aracı kaza, olay araştırma ve incelenmesine\nilişkin Annex 13’e paralel olarak hazırlanmıştır."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Tanımlar ve kısaltmalar",
+      "body": "Tanımlar ve kısaltmalar"
+    },
+    {
+      "ref": "Madde 4(1)",
+      "parent_ref": "Madde 4",
+      "body": "(1) Bu Talimatta yer alan;\na) ACAS: Havada çarpışmayı önleyici, ikincil gözetim radarı transponder sinyallerine\ndayanan ve hava aracında yer alan bir sistemi,\nb) ATC: Hava trafik kontrol hizmetini,\nc) ATM: Hava trafik yönetimini,\nç) ATS: Hava trafik hizmetlerini,\nd) Ciddi olay: Eldeki mevcut bilgi ve belgelerle kaza riski taşıdığı tespit edilen olayları,\ne) EASA: Avrupa Sivil Havacılık Emniyet Ajansı’nı,\nf) EC: Avrupa Komisyonunu,\ng) GPWS: Yere yakınlık uyarı sistemini,\nğ) Genel Müdür: Sivil Havacılık Genel Müdürünü,\nh) Hava aracı: Havalanabilen ve havada seyredebilme kabiliyetine sahip her türlü hava\naracını,\nı) ICAO: Uluslararası Sivil Havacılık Organizasyonu’nu,\ni) (Değişik: 02/09/2015 - 52217814-010.07/357) KAİK: Ulaştırma, Denizcilik ve\nHaberleşme Bakanlığı Kaza Araştırma ve İnceleme Kurulu’nu,\nj) MSHGP: Ülkemizde sivil havacılık güvenliği sağlamaya yönelik alınacak tedbirlerin\nstandartlarını belirleyen, İçişleri ve Ulaştırma, Denizcilik ve Haberleşme Bakanlıklarınca ortaklaşa\nyayınlanmış olan Milli Sivil Havacılık Güvenlik Programı’nı,\nk) Olay: Uçuş emniyetini etkileyen veya etkileme ihtimali olan ve bir kaza veya ciddi olayla\nsonuçlanmamış durumları,\nl) ORDB: Olay Raporu Değerlendirme Birimini,\nm) Raportör: Kaza, ciddi olay ve olayları bağlı olduğu kurum ve kuruluşlar adına veya kendi\nadına rapor eden şahsını,\nn) SHGM: Sivil Havacılık Genel Müdürlüğünü,\no) SSR: İkincil gözetleme radarını,\nö) TAWS: Arazi farkındalık uyarı sistemini\nifade eder."
+    },
+    {
+      "ref": "Madde 4(2)",
+      "parent_ref": "Madde 4",
+      "body": "(2) (Değişik: 02/09/2015 - 52217814-010.07/357) Bu Talimatta yer almayan tanımlar için,\n2920 sayılı Türk Sivil Havacılık Kanunu ile 5431 sayılı Sivil Havacılık Genel\nMüdürlüğü\nTeşkilat ve Görevleri Hakkında Kanun ve ülkemizin üyesi bulunduğu ICAO ile EASA\ntarafından yayımlanan belgelerde belirtilen tanımlar esas alınır."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "Zorunlu raporlama",
+      "body": "Zorunlu raporlama"
+    },
+    {
+      "ref": "Madde 5(1)",
+      "parent_ref": "Madde 5",
+      "body": "(1) (Değişik: 02/09/2015 - 52217814-010.07/357) Olaylar için zorunlu\nraporlama aşağıdaki kişi ya da kurumlarca SHGM’e yapılır. Kaza ve ciddi olaylar SHGM’e\nbilgilendirme amaçlı raporlanır.\na) Operasyonun emniyet ve gözetimini sağlamaktan sorumlu Kaptan ya da işletici,\nb) Hava aracının herhangi bir ekipmanının ya da parçasının dizaynı, üretimi, bakımı veya\nmodifikasyonu işinde çalışan kişiler,\nc) Hava aracının herhangi bir ekipmanının ya da parçasının servis çıkış formunu imzalayan\nkişiler,\nç) Hava trafik kontrolörü veya uçuş bilgilendirme memuru olarak yetkilendirilmiş kişiler,\nd) Hava alanı Baş Müdürleri / Meydan Müdürleri,\ne) Hava seyrüsefer cihazlarının takılması, modifikasyonu, bakımı, tamiri, yenilenmesi, uçuş\nkontrolü veya denetlenmesinden sorumlu kişiler,\nf) Yakıt alımı, servis, ağırlık ve denge formu hazırlanması, yükleme, buzlanmayı giderme ve\nhava aracının itilmesi faaliyetlerinin içeren yer hizmetlerinde görevli kişiler."
+    },
+    {
+      "ref": "Madde 5(2)",
+      "parent_ref": "Madde 5",
+      "body": "(2) (Değişik: 02/09/2015 - 52217814-010.07/357) Zorunlu raporlama yapılacak konular bu\nTalimat’ın Ek-1’inde yer almaktadır. Zorunlu raporlama Genel Müdürlük internet sayfasında yer\nalan Operasyon ve Teknik Olay Bildirim Formlarıyla yapılır. Zorunlu raporlama yapılırken,\nraporlanan konunun numarası, bu Talimatın Ek-1’inde yer aldığı şekilde belirtilir."
+    },
+    {
+      "ref": "Madde 5(3)",
+      "parent_ref": "Madde 5",
+      "body": "(3) (Değişik: 02/09/2015 - 52217814-010.07/357) Zorunlu raporlama yoluyla alınan raporlar,\nORDB tarafından sınıflandırılır. Kaza veya ciddi olaya ilişkin raporlar ise, ORDB tarafından\narşivlenir. Kaza ve ciddi olay dışındaki olaylar ORDB tarafından değerlendirilir ve incelenmesi\ngerektiğine karar verilenler, SHGM’nin ilgili Daire Başkanlıklarına gönderilir. Daire Başkanlıkları\ntarafından raporlar incelenir, gerekli düzeltici faaliyetler yerine getirilir ve ORDB’ye olay sonuç\nraporu bildirilir. Olay sonuç raporu ORDB tarafından değerlendirilir ve yeterli görülürse Olay raporu\nkapatılır. Olay sonuç raporu yeterli görülmez ise olay raporu kapatılmaz ve SHGM’nin ilgili Daire\nBaşkanlığı tarafından tekrar incelenerek sonuçlandırılması istenir."
+    },
+    {
+      "ref": "Madde 5(4)",
+      "parent_ref": "Madde 5",
+      "body": "(4) Güvenlik konuları ile ilgili olaylar MSHGP usul ve esaslarına göre raporlanır."
+    },
+    {
+      "ref": "Madde 5(5)",
+      "parent_ref": "Madde 5",
+      "body": "(5) (Değişik: 02/09/2015 - 52217814-010.07/357) Hava trafik hizmetleri ile ilgili olaylar\n18/06/2014 tarih ve 29034 sayılı Resmi Gazete’de yayınlanan Hava Trafik Hizmetleri ile Bağlantılı\nEmniyet Olaylarının Rapor Edilmesi ve Değerlendirilmesine dair Yönetmeliğe (SHY 65-02) göre\nraporlanır, incelenir, analiz edilir ve gerekli önleyici faaliyetler yerine getirilir."
+    },
+    {
+      "ref": "Madde 5(6)",
+      "parent_ref": "Madde 5",
+      "body": "(6) SHGM’ye olay raporlayan kişiler, sadece 12/10/2004 tarih ve 5237 sayılı Türk Ceza\nKanunu ve ilgili diğer mevzuatta belirlenen koşullarda, rapor ettiği olay ve kişilerle ilgili olarak\nsorumlu tutulamaz."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "Olay raporlarının depolanması ve saklanması",
+      "body": "MADDE 6 - (1) SHGM kendisine gönderilen olay raporlarını, oluşturacağı bir veri\nbankasında saklar.\n(2) SHGM’nin bu veri bankasında kazalar ve ciddi olaylar da saklanır.\n(3) (Ek: 02/09/2015 - 52217814-010.07/357) Olay raporları ICAO’nun ADREP\nsınıflandırması içinde yer alan, olay sınıfları ve kategorileri belirtilerek arşivlenir."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "Verilerin korunması",
+      "body": "MADDE 7 - SHGM veri bankasındaki verilerin korunmasını sağlar."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "Gönüllü raporlama",
+      "body": "MADDE 8 - (1) (Değişik: 02/09/2015 - 52217814-010.07/357) Gönüllü raporlama yoluyla\nalınan raporlar, zorunlu raporlamada olduğu gibi ORDB birimi tarafından değerlendirilir.\nİncelenmesi gerektiğine karar verilen gönüllü raporlar SHGM’nin ilgili Daire Başkanlıklarına\ngönderilir. Daire Başkanlıkları tarafından bu raporlar incelenir, gerekli düzeltici faaliyetler yerine\ngetirilir ve olay sonuç raporu ORDB’ye gönderilir. Olay sonuç raporu ORDB tarafından\ndeğerlendirilir ve yeterli görülürse Olay raporu kapatılır. Olay sonuç raporu yeterli görülmez ise olay\nraporu kapatılmaz ve ilgili Daire Başkanlığı tarafından tekrar incelenerek sonuçlandırılması istenir.\n(2) Sivil havacılık sektöründe çalışan tüm personel, hava aracını, yolcuları veya herhangi\nbir kişiyi tehlikeye sokabilecek durumlarda gönüllü raporlama yapılmasının sağlanması amacıyla\nteşvik edilir.\n(3) Raporlama yapan kişinin bilgileri SHGM tarafından gizli tutulur.\n(4) SHGM’ ye gönüllü raporlama yapan kişiler, sadece 12/10/2004 tarih ve 5237 sayılı Türk\nCeza Kanunu ve ilgili diğer mevzuatta belirlenen koşullarda, rapor ettiği olay ve kişilerle ilgili\nolarak sorumlu tutulamaz."
+    },
+    {
+      "ref": "Madde 9",
+      "heading": "Değerlendirme, tavsiye ve izleme kurulunun teşkili",
+      "body": "MADDE 9 – (1) İncelenmesi tamamlanmış ve kapatılmış olaylarla ilgili olarak, kaza ve\nciddi olaylar hariç, gerçekleşen olayın tekrarının önlenmesi, olayların sınıflandırılması, istatistiki\nverilerin hazırlanması, analizlerin değerlendirilmesi ve emniyet kültürünün üst düzeyde tutulması\niçin uygulamaların tespiti amacıyla havacılık sektöründe yer alan kuruluşların katılımıyla SHGM\nbünyesinde Değerlendirme, tavsiye ve izleme kurulu oluşturulur.\n(2) SHGM, bu maddenin 1 inci fıkrasında anılan kurulun bir yıllık sürelerde toplanmasını\nsağlar. Kurul kararlarını oy çokluğuyla alır."
+    },
+    {
+      "ref": "Madde 10",
+      "heading": "Değerlendirme, tavsiye ve izleme kurulunun yapısı",
+      "body": "MADDE 10 – (1) Değerlendirme, tavsiye ve izleme kurulu Genel Müdürlük temsilcisinin\nbaşkanlığında aşağıda yer alan temsilcilerden oluşur:\na) SHGM ilgili Daire Başkanlıklarının temsilcileri,\nb) (Değişik: 02/09/2015 - 52217814-010.07/357) KAİK temsilcisi,\nc) Sivil hava trafik yönetim hizmet sağlayıcı temsilcisi,\nç) Askeri hava trafik yönetim hizmet sağlayıcı temsilcisi (Gerektiğinde ilgili Kuvvet\nKomutanlıkları temsilcisi),\nd) Hava trafik yönetim eğitimi veren üniversite temsilcisi,\ne) Meteoroloji Genel Müdürlüğü temsilcisi,\nf) Gerektiğinde pilot, hava trafik kontrolörleri, hava enformasyon görevlisi, hava aracı bakımı\nve işletmesi havayolları ve hava trafik emniyetiyle ilgili dernek ve sivil toplum kuruluşu\ntemsilcileri.\n(2) Birinci fıkranın (b), (c), (ç),(d) ve (e) bentlerinde yer alan kurum ve kuruluşlar, SHGM’ye\nbir asil ve iki yedek üye ismi bildirir. Kurum ve kuruluşlar, kurulun çalışmalarına isimleri\nonaylanan en fazla iki temsilci ile katılabilirler. Kurul sekretaryası SHGM tarafından yürütülür.\n(3) SHGM gerekli görmesi halinde, birinci fıkrada yer alanlar dışında, konusunda uzman kişi\nya da kuruluş temsilcilerini de gözlemci olarak kurul çalışmalarına davet edebilir."
+    },
+    {
+      "ref": "Madde 11",
+      "heading": "Değerlendirme, tavsiye ve izleme kurulunun görevleri",
+      "body": "MADDE 11 – (1) Kurul, inceleme ve değerlendirmeleri tamamlanmış olayların sonuçlarını\ndeğerlendirir ve tekrarının önlenmesine yönelik alınması gereken önleyici faaliyetleri belirler.\n(2) Kurul tarafından tespit edilip SHGM tarafından ilgili kurum ve kuruluşlara bildirilen\nalınması gerekli tedbirler ve uygulanması gerekli yaptırımlar, ivedilikle yerine getirilerek sonucu\nSHGM’ye bildirilir. SHGM düzeltici uygulamaların da izlenmesinden sorumludur.\n(3) SHGM tarafından hazırlanan yıllık özet raporlar Değerlendirme, tavsiye ve izleme\nkurulunun görüşüne sunulur."
+    },
+    {
+      "ref": "Madde 12",
+      "heading": "Yürürlük",
+      "body": "MADDE 12 - (1) Bu Talimat yayımı tarihinde yürürlüğe girer.\n(2) Bu Talimat’ın yayımlanması ile birlikte 31/12/2012 tarihli Sivil Havacılık Emniyet\nOlaylarının Raporlanmasına Dair Talimat (SHT-OLAY) yürürlükten kalkar."
+    },
+    {
+      "ref": "Madde 13",
+      "heading": "Yürütme",
+      "body": "MADDE 13 - (1) Bu Talimat hükümlerini Sivil Havacılık Genel Müdürü yürütür."
+    },
+    {
+      "ref": "Ek-1",
+      "heading": "Rapor edilmesi zorunlu olaylar",
+      "body": "Not 1. Bu ek raporlanabilir olayların çoğunu listelese bile tamamen kapsamayabilir.\nNot 2. Bu ek kazaları içermez. Kazaların bildirimini içeren diğer gerekliliklere ek olarak bu Talimatın 5nci\nMaddesinde belirtilen veri bankasına kayıtlı olmaları gerekir.\nNot 3. Bu ek hava aracı operasyonu, bakım, tamir ve üretimi kapsayan raporlama gerekliliği örneklerini\niçerir.\nNot 4. Raporlanacak olaylar operasyonun güvenliğinin tehlikeye girdiği veya gireceği veya güvensiz bir\ndurum oluşabileceği olaylardır. Eğer raporlayanın görüşüne göre bir olay operasyonun güvenliğini tehlikeye\nsokmuyorsa fakat başka bir şekilde tekrarı tehlike yaratacaksa bir raporlama yapılmalıdır.\nNot 5. Özel operasyon onayları RVSM, ETOPS, RNAV veya bir dizayn ya da bakım programı, söz konusu\nonaya veya programa göre arızalarla ilgili özel raporlama gereklilikleri içerebilir.\nRAPOR EDİLMESİ ZORUNLU OLAYLAR\n(Ek: 02/09/2015 - 52217814-010.07/357) İÇERİK\n1. HAVA ARACI UÇUŞ OPERASYONU\n2. HAVA ARACI TEKNİK\n3. HAVA ARACI BAKIM VE TAMİRİ\n4. HAVA SEYRÜSEFER CİHAZLARI, SERVİSLERİ VE YER HİZMETLERİ"
+    },
+    {
+      "ref": "Ek-1 1.1",
+      "parent_ref": "Ek-1",
+      "heading": "Hava aracı operasyonu",
+      "body": "1. HAVA ARACI UÇUŞ OPERASYONU\n1.1) Hava aracı operasyonu\n1.1.1.Kaçınma manevraları;\n1.1.1.1. Bir hava aracının diğer bir hava aracı, arazi ya da başka bir cisim ile çarpışma riski dolayısıyla\nkaçınmasını gerektirebilecek emniyetsiz durum,\n1.1.1.2. (Değişik: 02/09/2015 - 52217814-010.07/357) Bir hava aracının diğer bir hava aracı, arazi ya da\nbaşka bir cisim ile çarpışmayı önlemek için yapılan kaçınma manevrası,\n1.1.1.3. Diğer emniyetsiz durumları önlemek için yapılan kaçınma manevrası.\n1.1.2. Kalkış ve iniş olayları, bununla birlikte ihtiyati ve zorunlu inişler. Pist evveline oturma, pist sonundan\nveya yanlarından çıkma gibi olaylar. Kapalı, meşgul veya yanlış pistte kalkış, kalkıştan vazgeçme, iniş veya iniş\nteşebbüsü. Pist ihlali.\n1.1.3. Kalkışta veya ilk tırmanmada hesaplanan performansa ulaşamama durumu,\n1.1.4. Yakıt kritiği, yakıt transferi yapamama veya bütün kullanılabilir yakıtı bitirme durumu,\n1.1.5. Herhangi bir nedenle kontrol kaybı (kısmi ya da geçici kontrol kaybı da dahil),\n1.1.6. Tehlikeli veya potansiyel olarak tehlikeli bir duruma yol açan ya da bu durumdan kaynaklanan V1\nsüratine yakın veya üstünde meydana gelen olaylar. (Kalkıştan vazgeçme, kuyruk sürtme veya motor güç kaybı\ngibi.),\n\n1.1.7. Pas geçmelerin yarattığı tehlike veya potansiyel tehlike,\n1.1.8. Herhangi bir nedenle hava hızından, rotadan veya irtifadan ( 300 ft den fazla ) istemsiz biçimde önemli\nderecede sapma durumu,\n1.1.9. Gerekli görsel referans olmaksızın karar verme yüksekliğinin / irtifasının ya da minimum alçalma\nyüksekliğinin / irtifasının altına inmek,\n1.1.10. Gerçek pozisyona veya diğer bir hava aracının pozisyonuna göre durum muhakemesinin kaybı,\n1.1.11. Uçuş ekibi veya uçuş ekibiyle diğer personel arasında iletişim kaybı ( Kabin ekibi, ATC, Teknik),\n1.1.12. Kontrol gerektiren azami iniş ağırlığı üzeri inişler,\n1.1.13. Yakıt denge limitlerinin aşılması durumu,\n1.1.14. Transponder kodunun veya altimetrenin yanlış bağlanması,\n1.1.15. Seyrüsefer veya performans hesaplamalarında kullanılan cihazların yanlış programlanması veya bu\ncihazlara hatalı veri girişi ya da hatalı veri kullanımı,\n1.1.16. Telsiz mesajlarının yanlış alınması veya yanlış anlaşılması,\n1.1.17. Yakıt beslemesi veya dağıtımına etkisi olan yakıt sistem arızaları,\n1.1.18. Hava aracının park sahası, taksi yolları veya pistten istem dışı çıkışı,\n1.1.19. Bir hava aracının yerdeki diğer bir hava aracı ile ya da bir yer aracı veya nesne ile çarpışması,\n1.1.20. Herhangi bir kumandanın yanlış ve/veya hatalı operasyonu,\n1.1.21. Herhangi bir uçuş safhasında hava aracının istenilen konfigürasyonunun sağlanamaması (iniş takımı,\nkapaklar, flaplar, stabilizerlar, slatlar v.b.),\n1.1.22. Eğitim veya sistem kontrolü amacıyla, herhangi bir arızanın simülasyonu sonucunda oluşan tehlike\nveya olası tehlike,\n1.1.23. Anormal vibrasyon,\n1.1.24. Hava aracının manevrasıyla bağlantılı olarak herhangi bir ana ikaz sisteminin (configuration\nwarning, stall warning, over speed warning v.b.) aşağıdaki haller dışında devreye girmesi,\n1.1.24.1 Uçuş ekibinin ikazın yanlış olduğuna karar verdiği ve söz konusu ikaza ekibin cevabı sonucu\nherhangi bir sorun ya da tehlike oluşmadığı durumlarda,\n1.1.24.2 Eğitim veya test amaçlı çalıştırmalarda,\n1.1.25. GPWS/TAWS ikazları aşağıdaki hallerde,\n1.1.25.1 Hava aracının araziye planlanan yükseklikten daha fazla yakınlaşması,\n1.1.25.2 Aletli meteorolojik şartlarda (IMC) veya gece uçuşunda, yüksek oranlı alçalma yüzünden ikaz\nalınması (Mod 1),\n1.1.25.3 Yaklaşma esnasında iniş takımı veya iniş flabını uygun zamanda seçememe hatasından doğan\nikazlar (Mod 4),\n1.1.25.4 Ekibin ikaza yetersiz cevabı sonucu oluşan veya oluşması muhtemel bir tehdit veya tehlike (Diğer\ntrafiklerden ayırımın yetersiz olması ve benzeri ).\n1.1.26. Ekibin GPWS/TAWS tavsiye alarmına yetersiz cevabı sonucu oluşan veya oluşması muhtemel bir\ntehdit veya tehlike durumu,\n1.1.27. ACAS RAs (Airborne Collision Avoidance System - Resolution Advisories) ikazı alındığında,\n1.1.28. Jet veya pervaneli motorlardan çıkan hava tazyiki sebebiyle oluşan bariz hasar veya ciddi\nyaralanmaya yol açan olaylar."
+    },
+    {
+      "ref": "Ek-1 1.2",
+      "parent_ref": "Ek-1",
+      "heading": "Acil durumlar",
+      "body": "1.2) Acil durumlar\n1.2.1. Yangın söndürülmüş olsa bile yangın, patlama, duman veya zehirli gazlarla karşılaşılması\n1.2.2. Uçuş ve Kabin ekibinin bir acil durumla baş edebilmek için aşağıda belirtilen maddeleri kapsayan\nstandart dışı prosedür kullanması;\n\n1.2.2.1. Prosedür mevcut fakat kullanılmıyor,\n1.2.2.2. Prosedür mevcut değil,\n1.2.2.3. Prosedür mevcut fakat eksik ya da uygunsuz,\n1.2.2.4. Prosedür yanlış,\n1.2.2.5. Yanlış prosedür kullanılmış,\n1.2.3. Acil durumda kullanılacak herhangi bir prosedürün, bakım, eğitim ve test amaçlı kullanımı da dahil\nyetersizliği,\n1.2.4. Acil durum tahliyesine yol açan bir olay ile karşılaşılması,\n1.2.5. Tazyik kaybı problemi yaşanması,\n1.2.6. Herhangi bir acil durumda, acil durum teçhizatının veya acil durum prosedürünün kullanılması,\n1.2.7. Acil durum bildirimine yol açan bir olay (Mayday veya Pan) ile karşılaşılması,\n1.2.8. Herhangi bir acil durum sistemi ya da teçhizatının arızası veya bakım, eğitim veya test amaçlı\nkullanımında arıza vermesi (Tüm acil çıkış kapılarını ve ışıklandırmaları içerecek şekilde)\n1.2.9. Herhangi bir ekip üyesinin acil durum oksijeni kullanmasını gerektiren olaylar ile karşılaşılması."
+    },
+    {
+      "ref": "Ek-1 1.3",
+      "parent_ref": "Ek-1",
+      "heading": "Ekibin iş görememesi",
+      "body": "1.3) Ekibin iş görememesi\n1.3.1. Uçuş ekibinden birinin iş göremez duruma gelmesi ile karşılaşılması, kalkış sonrasında iş göremez hale\ngelmesine sebep olacak kalkış öncesi durumlarda dahil,\n1.3.2. Kabin ekibinden birinin gerekli acil durum görevlerini yerine getirememesine yol açacak iş görememe\ndurumu ile karşılaşılması,"
+    },
+    {
+      "ref": "Ek-1 1.4",
+      "parent_ref": "Ek-1",
+      "heading": "Yaralanma",
+      "body": "1.4) Yaralanma\nBir kaza bildirimi olarak nitelendirilemeyen fakat ekibin veya yolcunun bariz yaralanmasına yol açmış ya da\naçabilecek olaylar ile karşılaşılması,"
+    },
+    {
+      "ref": "Ek-1 1.5",
+      "parent_ref": "Ek-1",
+      "heading": "Meteoroloji",
+      "body": "1.5) Meteoroloji\n1.5.1. Hava aracında hasar yaratan ya da hava aracının temel fonksiyonlarında kayıp veya hataya\nsebebiyet veren yıldırım çapması ile karşılaşılması,\n1.5.2. Hava aracında hasar yaratan ya da hava aracının temel fonksiyonlarında kayıp veya hataya\nsebebiyet veren dolu çarpması ile karşılaşılması,\n1.5.3. Ciddi türbülansla karşılaşılması, hava aracının türbülans sonrası kontrolünü gerektiren veya içindekilerin\nyaralanmasına yol açan durumlar,\n1.5.4. Rüzgar kırılması (windshear) ile karşılaşılması,\n1.5.5. Hava aracında hasar yaratan ya da hava aracının temel fonksiyonlarında kayıp veya hataya\nsebebiyet veren ve hava aracının kontrolünde zorluk yaratan buzlanma durumu ile karşılaşılması,"
+    },
+    {
+      "ref": "Ek-1 1.6",
+      "parent_ref": "Ek-1",
+      "heading": "Güvenlik",
+      "body": "1.6) Güvenlik\n1.6.1. Hava aracına bomba tehdidi ve kaçırma da dahil olmak üzere yasadışı müdahalede bulunulması,\n1.6.2. Alkollü, saldırgan veya kuraldışı yolcunun kontrolünde zorluk yaşanması,\n1.6.3. Kaçak yolcu tespit edilmesi,"
+    },
+    {
+      "ref": "Ek-1 1.7",
+      "parent_ref": "Ek-1",
+      "heading": "Diğer olaylar",
+      "body": "1.7) Diğer olaylar\n1.7.1. Tek başına düşünüldüğünde raporlanmasına gerek duyulmayan, fakat tekrar etme sıklığı bakımından\npotansiyel bir tehlike yaratan tekrarlı olayların meydana gelmesi,\n1.7.2. Hava aracında hasar yaratan ya da hava aracının temel fonksiyonlarında kayıp veya hataya\nsebebiyet veren kuş çarpması ile karşılaşılması,\n\n1.7.3. Kuyruk türbülansına maruz kalınması,\n1.7.4. Hava aracını, içerisindekileri veya yerdeki kişileri tehlikeye atan veya atabileceği düşünülen diğer\nherhangi bir olayın meydana gelmesi."
+    },
+    {
+      "ref": "Ek-1 2.1",
+      "parent_ref": "Ek-1",
+      "heading": "Yapısal",
+      "body": "2. HAVA ARACI TEKNİK\n2.1) Yapısal\nBütün yapısal hasarlar raporlamaya tabii değildir. Yapısal hasarların hangilerinin raporlanacağına mühendislik\ndeğerlendirmesi yaparak karar verilmelidir. Raporlamayı gerektiren örnekler şunlardır;\n2.1.1. Hasar toleransı olmayan, temel yapısal elemanda meydana gelen hasarlar, (ömürlü element) ,TYE uçuş,\nyer ve basınç yüklerini taşımaya yardımcı olan ve kaybı hava aracının kaybına neden olan elemanlardır.\n2.1.2. Kabul edilebilir hasar toleranslı elemanların limit dışı hasarlanması\n2.1.3. Yapısal elemanda izin verilmiş toleransları aşan, yapısal dayanıklılığı azaltan, gerekli salınım, sapma\nve ters hareket marjini limitlerini aşan arızalar,\n2.1.4. Hava aracı yolcularını yaralayabilecek kadar bir kütlenin serbest kalmasını sağlayacak yapısal hasar,\n2.1.5. Sistemlerin düzgün çalışmasını tehlikeye atan yapısal hasarlar ( 2 inci maddeye bakınız)\n2.1.6. Hava aracının yapısal herhangi bir parçasının uçuşta kopup ayrılması."
+    },
+    {
+      "ref": "Ek-1 2.2",
+      "parent_ref": "Ek-1",
+      "heading": "Sistemler",
+      "body": "2.2) Sistemler\nAşağıda yer alan genel kriterler belirtilen tüm sistemlere uygulanabilir:\n2.2.1. Standart operasyon prosedürlerinin uygun olarak yerine getirilememesi sebebiyle sistem, alt sistem veya\nekipman grubunun kaybı, ciddi derecede arızası veya kusuru;\n2.2.2. Ekibin sistemi kontrol edememesi örneğin:\n2.2.2.1. Komutsuz hareket,\n2.2.2.2. Hareket kısıtlamasını da içeren sistemin yanlış veya eksik cevabı,\n2.2.2.3. Sistemin ani bir sapmayla beklenmeyen yöne hareketi,\n2.2.2.4. Mekanik ayrılma veya arıza,\n2.2.3. Sistemin esas fonksiyonu veya fonksiyonlarında oluşan hata ya da arıza (bir sistemin birden fazla işlevi\nolabilir)\n2.2.4. Sistem içi veya sistemler arası normal çalışmayı bozan etkileşim,\n2.2.5. Sistem koruma cihazının veya acil durum sisteminin arızası,\n2.2.6. Sistem yedeği arızası,\n2.2.7. Sistemin hesaplanmayan davranışı sebebiyle oluşan olay,\n2.2.8. Ana sistemi, alt sistemi veya ekipman seti tekli olan hava aracı tipleri için: Ana sistem, alt sistem veya\nekipman setinin devre dışı kalması, ciddi arıza veya kusuru,\n2.2.9. Çoklu bağımsız ana sistem, alt sistem veya ekipman setine sahip hava aracı tipleri için: Birden fazla\nana sistem, alt sistem veya ekipman setinin devre dışı kalması, ciddi arıza veya kusuru,\n2.2.10. Ekip ikazın yanlış olduğuna karar vermedikçe hava aracı sistemi veya ekipmanlarıyla ilgili ( ekibin\nyanlış ikaza cevabının tehlikeli bir durum yaratmaması şartıyla ) bir ana ikaz sisteminin çalışması,\n2.2.11. Hava aracı, sistemlerine veya ekipmanına zarar veren veya hava aracındakiler için risk yaratan\nhidrolik, yakıt, yağ ya da diğer bir sıvı kaçağı ve birikintisi,\n2.2.12. Ekibi yanlış yönlendirebilecek gösterge sistemi arızası,\n2.2.13. Uçuşun kritik safhasında meydana gelen ve sistemin çalışmasıyla ilgili herhangi bir arıza, hata veya\nkayıp,\n\n2.2.14. Frenleme ve yakıt tüketimi de dahil olmak üzere, onaylı performansa göre gerçek performanstaki\nbelirgin düşüş ( performans hesaplama metodunun doğruluğu dikkate alınarak),\n2.2.15. Uçuş kumandalarındaki asimetri; örneğin, flap, slat, spoiler vb.\nAşağıdaki maddeler raporlanabilir sistem olaylarıdır;\n2.2.16. Havalandırma/ventilasyon,\n2.2.16.1. Aviyonik soğutmanın tamamen kaybı,\n2.2.16.2. (Değişik: 02/09/2015 - 52217814-010.07/357) Basınç kaybı,\n2.2.17. Otomatik uçuş sistemi,\n2.2.17.1. Otomatik uçuş sistemi devredeyken istenilen biçimde çalışmaması,\n2.2.17.2. Uçuş ekibinin hava aracının otomatik uçuş sistemi işleyişiyle bağlantılı olarak güçlükle kontrol\nedilmesiyle ilgili önemli derecedeki raporu,\n2.2.17.3. Otomatik uçuş sisteminin devre dışı bırakılamaması,\n2.2.17.4. Komutsuz otomatik uçuş modu değişimi,\n2.2.18. İletişim,\n2.2.18.1. Yolcu anons sisteminin arızası,\n2.2.18.2. Uçuşta tüm iletişimin kaybı,\n2.2.19. Elektrik sistemi,\n2.2.19.1. Bir elektrik dağıtım sistemi kaybı (AC veya DC),\n2.2.19.2. (Değişik: 02/09/2015 - 52217814-010.07/357) Tüm elektrik üretim sisteminin veya birden fazla\nelektrik üretim sisteminin kaybı,\n2.2.19.3. (Değişik: 02/09/2015 - 52217814-010.07/357) Yedek (acil) elektrik üretim sistemin arızası,\n2.2.20. Kokpit/Kabin/Kargo\n2.2.20.1. Uçuş esnasında pilot koltuğu kontrolünün kaybı,\n2.2.20.2. Acil durum tahliye sinyal sistemi dahil olmak üzere acil durum sistem ve teçhizatlarının arızası\n(çıkış kapıları, acil durum aydınlatması dahil),\n2.2.20.3. Kargo yükleme sistemi kabiliyetinin kaybı,\n2.2.21. Yangın Koruma sistemi,\n2.2.21.1. Yangın ikazları, anında yanlış olarak değerlendirilenler hariç,\n2.2.21.2. Yangın/duman ikaz sistemindeki belirlenemeyen arızalar sonucunda yangın/duman ikaz sisteminde\nişlev azalması veya kaybı,\n2.2.21.3. Gerçek bir yangın veya duman durumunda ikaz alınmaması,\n2.2.22. Uçuş Kontrolleri,\n2.2.22.1. Flap, slat ve spoiler asimetrisi,\n2.2.22.2. Temel uçuş kontrol sistemleri veya ilgili sitemlerin çalışmasında hareket güçlüğü veya geciken\ntepki,\n2.2.22.3. Uçuş kontrol yüzeyinin limit dışında hareket etmesi, kontrol dışı kalması,\n2.2.22.4. Ekip tarafından hissedilen uçuş kontrol yüzeyi titreşimi,\n2.2.22.5. Mekanik uçuş kontrol bağlantısının ayrılması veya arızası\n2.2.22.6. Kumanda kontrol kalitesinde düşüş veya hava aracının normal kontrolünde belirgin bir güçlük.\n2.2.23. Yakıt sistemi,\n2.2.23.1.Yakıt miktarı gösterge sisteminin hava aracındaki yakıt miktarı bilgisinin tamamen kaybı ya da hatalı\ngösterecek şekilde arızalanması,\n\n2.2.23.2. Sızıntı sonucunda yakıtta ciddi kayıp, yakıtta belirgin kirlenme ve yangın riskinin oluşması,\n2.2.23.3. Acil durum yakıt atma sisteminin hatalı çalışması veya arızasından kaynaklanan önemli miktarda\nistenmeyen yakıt kaybı, yangın tehlikesi, hava aracı ekipmanlarının tehlikeli şekilde kirlenmesi veya atılması\ngereken yakıtın atılamaması,\n2.2.23.4. Yakıt beslemesini, dağıtımını ve ikmalini etkileyen hasarlar,\n2.2.23.5. Toplam kullanılabilir yakıt miktarının aktarma veya kullanılmasında güçlük,\n2.2.24. Hidrolik,\n2.2.24.1. Bir hidrolik sistemin kaybı (ETOPS ta),\n2.2.24.2. İzolasyon sistemi arızası,\n2.2.24.3. Birden fazla hidrolik devresinin kaybı,\n2.2.24.4. Yedek hidrolik sisteminin arızası,\n2.2.24.5. Yanlışlıkla RAT ( ram air turbine ) açılması,\n2.2.25. Buzlanma tespit/engelleme sistemi\n2.2.25.1. Buzlanma önleme/giderme sisteminin düşük performansı veya belirlenemeyen kaybı,\n2.2.25.2 . Birden fazla algılayıcı (prob) ısıtma sisteminin kaybı,\n2.2.25.3. Kanatta buzlanma gidermenin simetrik yapılamaması,\n2.2.25.4. Performansı, kumanda kontrol kalitesini önemli ölçüde etkileyecek kadar anormal buz birikmesi,\n2.2.25.5. Uçuş ekibi görüş kabiliyetinin önemli ölçüde etkilenmesi,\n2.2.26. Gösterge / Uyarı / Kayıt Sistemleri,\n2.2.26.1. Ekibin gerekli bir sistemde yanlış müdahalesine yol açacak indikasyon sistemi arızası,\n2.2.26.2. Sistemde kırmızı ikaz işlev kaybı,\n2.2.26.3. Arıza ikazı fonksiyonu içeren gösterge sisteminin birden fazla monitörünün ya da işlemcisinin\narızası,\n2.2.27. İniş takımı /frenler/lastikler,\n2.2.27.1. Fren yangını,\n2.2.27.1. Frenlemede belirgin kayıp,\n2.2.27.3. İstikametten sapmaya yol açan asimetrik frenleme,\n2.2.27.4. İniş takımı serbest düşüş açılma sisteminde arıza (testler dahil),\n2.2.27.5. İstenmeyen iniş takımı veya iniş takımı kapağı açılması/kapanması\n2.2.27.6. Birden fazla lastiğin patlaması,\n2.2.28. Seyrüsefer / Hava veri sistemleri,\n2.2.28.1. Birden fazla veya tüm seyrüsefer cihazları arızası veya kaybı,\n2.2.28.2. Birden fazla veya tüm hava veri sistemi (ADR) ekipmanının arızası,\n2.2.28.3. Ciddi olarak yanıltıcı gösterge,\n2.2.28.4. Yanlış veri veya veri tabanı kod hatasına bağlı ciddi seyrüsefer sapması,\n2.2.28.5. Pilottan kaynaklanmayan yatay ve dikey yönde beklenmedik sapmalar,\n2.2.28.6. (Değişik: 02/09/2015 - 52217814-010.07/357) Önemli seyrüsefer hatalarına yol açan yerdeki\nseyrüsefer yardımcılarındaki sorunlar (Inertial navigasyon modundan, radyo navigasyon moduna geçişlerle\nilişkili değildir).\n2.2.29. Basınçlı hava aracında oksijen,\n2.2.29.1. Kokpite oksijen sağlayamama,\n2.2.29.2. Bakım, eğitim ve test amaçlı çalışmalar dahil önemli miktarda yolcuya (%10 dan fazla) oksijen\nsağlanamaması,\n2.2.30. Hava Tahliye Sistemi,\n2.2.30.1. Yangın ikazı veya yapısal hasarla sonuçlanan sıcak hava kaçağı,\n2.2.30.2. Bütün hava tahliye sisteminin kaybı,\n\n2.2.30.3. Hava tahliye sistemi kaçak tespitinde arıza."
+    },
+    {
+      "ref": "Ek-1 2.3",
+      "parent_ref": "Ek-1",
+      "heading": "Tahrik sistemleri ve APU ( Motor, pervane ve helikopter pervanesi dahil )",
+      "body": "2.3) Tahrik sistemleri ve APU ( Motor, pervane ve helikopter pervanesi dahil )\n2.3.1. Alev sönmesi, motor durması veya arızası,\n2.3.2. Yüksek hızda dönen herhangi bir sistemin aşırı hızlanması veya hız kontrolünde kayıp (APU, hava\nstarteri, air cycle machine, hava türbin motoru, pervane veya helikopter pervanesi),\n2.3.3. Motor veya güç sistemlerinin herhangi bir parçasındaki arızanın aşağıdakilerden bir veya daha\nfazlasıyla sonuçlanması:\n2.3.3.1. Motor iç parçalarının ayrılıp serbest kalması,\n2.3.3.2. Kontrolsüz iç veya dış yangın, sıcak gaz çıkışı,\n2.3.3.3. Pilot tarafından verilen kumandadan farklı yöndeki itki,\n2.3.3.4. Ters itki (Thrust reverser) sisteminin çalışmaması veya istemsiz çalışması,\n2.3.3.5. Gücün, itkinin veya dakikadaki dönüş sayısının (rpm) kontrol edilememesi,\n2.3.3.6. Motorun monte edildiği ana yapı bağlantı noktalarında yapısal hasar oluşması,\n2.3.3.7. Güç sistemindeki ana parçalardan birinin kısmen ya da tamamen kaybı,\n2.3.3.8. Ekibi ya da yolcuları ciddi etkileyecek düzeyde yoğun duman ya da zehirli madde oluşumu,\n2.3.3.9. Motorun normal prosedürlerle durdurulamaması,\n2.3.3.10. Faal bir motorun tekrar çalıştırılamaması,\n2.3.4. İtki veya güç kontrol kaybı olarak (LOTC) sınıflandırılan ve kumanda verilmeden meydana gelen itki/güç\nkaybının, değişiminin veya salınımının:\n2.3.4.1. Tek motorlu bir hava aracında meydana gelmesi,\n2.3.4.2. Uygulamada aşırı olduğu değerlendirilmesi,\n2.3.4.3. Çok motorlu hava araçlarında - özellikle çift motorlu hava araçlarında - birden fazla motorun\netkilenmesi,\n2.3.4.4. Çok motorlu hava araçlarında benzer tehlikeli veya kritik durumların oluşması,\n2.3.5. Ömürlü bir parçanın ömrünü tamamlamadan gayri faal hale gelmesine sebep olan her türlü kusur.\n2.3.6. Aynı uçuşta birden fazla motorun durması ihtimalini ortaya çıkaracak, yüksek motor durması\n(inflight shutdown) oranına neden olabilecek ortak kökenli kusurlar,\n2.3.7. Bir motor limitleme veya kontrol cihazının gerektiğinde çalışmaması veya istemeden çalışması,\n2.3.8. Motor parametrelerinin aşımı,\n2.3.9. Yabancı madde hasarı,\nPervaneler ve Transmisyon\n2.3.10. Pervanenin veya güç ünitesinin aşağıdakilerden birine veya fazlasına yol açan arızası,\n2.3.10.1. Pervane hız aşımı,\n2.3.10.2. Aşırı hava direnci (drag) oluşması,\n2.3.10.3. Pilotun verdiği komutun tersi yönünde itki,\n2.3.10.4. Pervanenin veya ana parçalarından birinin ayrılması,\n2.3.10.5. Aşırı dengesizliğe yol açan arıza,\n2.3.10.6. Pervane pallerinin, belirlenen uçuş minimum düşük-hatve pozisyonunun altında istenmeden hareketi,\n2.3.10.7. Pervanenin hatve açısının verilememesi,\n2.3.10.8. Pervane hatvesini değiştirme kumandasının verilememesi,\n2.3.10.9. Pervane hatvesinin kumanda verilmeden değişmesi,\n2.3.10.10. Kontrolsuz tork veya hız dalgalanması,\n\n2.3.10.11. Az hareketli ve sabit parçaların ayrılması,\nHelikopter Pervanesi ve Transmisyon\n2.3.11. Uçuşta pervane kontrol arızasına ve / veya pervane takımının ayrılmasına neden olabilecek ana\npervane dişli kutusu / bağlantı hasar veya kusuru,\n2.3.12. Kuyruk pervanesi, aktarım ve eşdeğer sistem hasarları,\nAPU\n2.3.13. (Değişik: 02/09/2015 - 52217814-010.07/357) Operasyonel gerekliliklerde ihtiyaç durumunda APU nun\nkapanması veya arızası. (Örneğin ETOPS, MEL)\n2.3.14. APU yu kapatamama,\n2.3.15. Aşırı hızlanma,\n2.3.16. Operasyonel nedenlerle APU’nun gerektiğinde çalıştırılamaması,"
+    },
+    {
+      "ref": "Ek-1 2.4",
+      "parent_ref": "Ek-1",
+      "heading": "İnsan faktörleri",
+      "body": "2.4) İnsan faktörleri\nTehlikeli veya yıkıcı etkisi olan kullanım hatasına yol açabilecek hava aracı dizaynındaki herhangi bir hata\nveya uyuşmazlık."
+    },
+    {
+      "ref": "Ek-1 2.5",
+      "parent_ref": "Ek-1",
+      "heading": "Diğer olaylar",
+      "body": "2.5) Diğer olaylar\nNormalde raporlanabilir olarak değerlendirilmeyen, sonucunda hava aracı veya içindekileri tehlikeye\natılabileceği bir olay."
+    },
+    {
+      "ref": "Ek-1 3",
+      "parent_ref": "Ek-1",
+      "heading": "3. HAVA ARACI BAKIM VE TAMİRİ",
+      "body": "3. HAVA ARACI BAKIM VE TAMİRİ\n3.1. Bu amaçla yapılmasa da bir kontrol veya test sırasında hava aracı ünite ya da parçalarının yanlış\ntakıldığının tespiti,\n3.2. Yapısal hasarla sonuçlanan sıcak hava kaçağı,\n3.3. Ömürlü bir parçanın ömründen önce değiştirilmesini gerektiren bir hasar,\n3.4. Herhangi bir sebepten (sallantı, yapısal hasar, gevşeme) aşağıdakiler üzerinde oluşan herhangi bir hasar\nveya bozulma (örneğin kırılma, çatlak, korozyon, katmanlara ayrılma, ayrılma v.b.)\n3.4.1. Birincil veya ana yapısal elemanlarda (Üreticinin el kitaplarında izin verilen limitleri aşması\ndurumunda tamirini veya hasarlı parçanın tamamen veya kısmen değiştirilmesini gerektiren durumlar),\n3.4.2. Hava aracını tehlikeye atan veya atabilen İkincil yapısal elemanlarda,\n3.4.3. Motor, pervane ve helikopter rotor sisteminde.\n3.5. Uçuşa Elverişlilik Direktifi (AD) veya otorite tarafından verilen zorunlu direktiflerin uygulanması\nsonucunda tespit edilen herhangi bir arıza, hasar veya kusurun;\n3.5.1. İlgili direktifleri uygulayarak raporlama yapan kurum tarafından ilk defa tespit edilmesi durumunda,\n3.5.2.Tamir prosedürlerinde veya talimatlarda izin verilen limitleri aşması ve tamir ya da düzeltici faaliyeti\nyerine getirmek üzere kullanılacak referans dokümanın bulunamaması,\n3.6. Bütün çıkış kapıları ve ışıklandırmalar dahil herhangi bir acil durum sistemi veya ekipmanının arızası,\n3.7. Gerekli bakım prosedürlerinin uygulanmasında belirgin hatalar veya uyuşmazlıklar olması,\n3.8. Nerede üretildiği belli olmayan veya kaynağı şüpheli olan ürünlere veya parçalara rastlanması,\n3.9. Bakım hatalarına yol açacak yanlış, yanıltıcı veya yetersiz bakım verisi,\n3.10. Hava aracını test etmekte kullanılan ekipmanda veya rutin kontrol ve test prosedürleri için kullanılan\ncihazlarda bulunan hata, arıza veya kusurdan dolayı hava aracında meydana gelen problemin tespit\nedilememesi ve tehlikeli sonuçların ortaya çıkması."
+    },
+    {
+      "ref": "Ek-1 4.1",
+      "parent_ref": "Ek-1",
+      "heading": "Hava seyrüsefer servisleri",
+      "body": "4. HAVA SEYRÜSEFER CİHAZLARI, SERVİSLERİ VE YER HİZMETLERİ\n(Ek: 02/09/2015 - 52217814-010.07/357) (SHY 65-02 Yönetmeliği Ek-A’da yer alan olaylar)\n4.1) Hava seyrüsefer servisleri\n4.1.1. Çarpışmaya yakın olaylar ( bir uçağın diğer bir hava aracı veya yerle, araçla veya kişiyle çok yakın\nolma durumu)\n4.1.1.1 Asgari ayırma değerinin ihlali\n4.1.1.2. Yetersiz ayırma\n4.1.1.3. Manialara yakın geçme\n4.1.1.4. Kaçındırma gerektiren pist ihlalleri\n4.1.2. Potansiyel Çarpışma veya yakın geçme, herhangi bir çarpışma veya yakın geçme ile sonuçlanmayan\nancak potansiyel olarak bir çarpışma veya yakın geçmeye neden olabilecek olaylar,\n4.1.2.1. Kaçınma işleminin gerekli olmadığı pist ihlali\n4.1.2.2. Pistten sapma\n4.1.2.3. Hava aracının ATC müsaadesi dışına çıkması\n4.1.2.4. Hava aracının uygulanması gereken ATM usul ve düzenlemelerine uymaması\n4.1.2.4.1. Hava aracının yayımlanmış usul ve düzenlemeler ile ATM prosedürlerine uymaması,\n4.1.2.4.2. Hava sahası ihlali,\n4.1.2.4.3. Taşınması ve çalıştırılması zorunlu hava aracı ekipman ve uygulamalarına riayet edilmemesi.\n4.1.3. ATM’ le ilişkili olaylar; Güvenli bir ATM servisi sağlamanın etkilendiği olaylar, (uçağın güvenli\noperasyonu etkilenmemiş olsa bile)\n4.1.3.1. ATM hizmetlerinin sağlanamaması,\n4.1.3.1.1. Hava trafik hizmetlerinin sağlanamaması,\n4.1.3.1.2. Hava sahası yönetim hizmetlerinin sağlanamaması,\n4.1.3.1.3. Hava trafik akış idaresi hizmetlerinin sağlanamaması.\n4.1.3.2. ATS Muhabere kaybı,\n4.1.3.3.Radar hizmetlerinin kaybı,\n4.1.3.4. Bilgi işleme ve dağıtım hizmetlerinin kaybı,\n4.1.3.5. Seyrüsefer yardımcı cihazlarının fonksiyon kaybı,\n4.1.3.6. ATM sistem güvenliğinin kaybı,\nATM bağlantılı diğer olaylar ile ilgili örnekler aşağıda belirtilmiştir:\n4.1.3.7. Hava trafik kontrol, ATIS, meteoroloji hizmetleri seyrüsefer veritabanı, haritalar, grafikler, çartlar ve\nel kitaplarında yanlış, yetersiz ya da yanıltıcı bilgi verilmesi,\n4.1.3.8. Belirlenen mania müsaadelerinin daha altında bir ayırma sağlanması,\n4.1.3.9. Basınç referans bilgisinin yanlış verilmesi,\n4.1.3.10. Önemli mesajların yanlış gönderilmesi, alınması veya açıklanması,\n4.1.3.11. Asgari ayırma değerlerinin ihlali,\n4.1.3.12. Hava sahasının izinsiz ihlali,\n4.1.3.13. Radyo haberleşmesine kanunsuz girişte bulunulması,\n4.1.3.14. Hava seyrüsefer hizmetlerinin yer ve uydu sistemlerinde yaşanan arızalar,\n4.1.3.15. Önemli ATC/ATM aksaklıkları veya meydan altyapısındaki önemli eksiklikler,\n4.1.3.16. Meydan hareket sahasının hava aracı, araç, hayvan veya yabancı maddeler tarafından tehlike yaratacak\nşekilde ihlal edilmesi,\n\n4.1.3.17. Meydan hareket sahası üzerindeki maniaların tehlike yaratacak şekilde yanlış veya yetersiz\nişaretlenmesi,\n4.1.3.18. Meydan ışıklandırmasının arızalanması, bozulması veya olmaması."
+    },
+    {
+      "ref": "Ek-1 4.2",
+      "parent_ref": "Ek-1",
+      "heading": "Hava alanı ve hava alanı tesisleri",
+      "body": "4.2) Hava alanı ve hava alanı tesisleri,\n4.2.1. Yakıt alma sırasında belirgin kaçak tespit edilmesi,\n4.2.2. Hava aracı dayanıklılık, performans, denge ve yapısal güçte belirgin etkisi olan yanlış yakıt miktarı\nyüklemesi."
+    },
+    {
+      "ref": "Ek-1 4.3",
+      "parent_ref": "Ek-1",
+      "heading": "Yolcu, bagaj ve kargo yükleme",
+      "body": "4.3) Yolcu, bagaj ve kargo yükleme\n4.3.1. Bagaj veya kargonun taşınması sonucu hava aracı yapı, sistem ve ekipmanlarının belirgin kirliliği,\n4.3.2. Ağırlık ve dengeye belirgin etkisi olan yanlış yolcu bagaj ve kargo yüklemesi,\n4.3.3. Acil durum tahliyesini engelleyecek şekilde hava aracını, ekipmanlarını ve içindekileri tehlikeye sokan\nyanlış bagaj ve kargo yüklemesi,\n4.3.4. Kargo konteynırlarının uygunsuz yüklenmesi,\n4.3.5. Yönetmeliklere aykırı olarak tehlikeli maddelerin yanlış etiketlenmesi ve yüklenmesi veya yükleme\nteşebbüsünde bulunulması."
+    },
+    {
+      "ref": "Ek-1 4.4",
+      "parent_ref": "Ek-1",
+      "heading": "Hava aracı yer hizmetleri ve servisi",
+      "body": "4.4) Hava aracı yer hizmetleri ve servisi,\n4.4.1. Hava aracı sistemleri ve ekipmanlarının kontrolü ve testinde kullanılan yer ekipmanlarının arızası,\nçalışmaması veya yanlış sonuç vermesinin tehlikeli bir durum yaratması ve rutin kontroller ve test\nprosedürlerinin problemi açıkça tanımlayamaması,\n4.4.2. Gerekli servis prosedürlerine uygun hareket edilmemesi,\n4.4.3. Kirli veya yanlış tipte yakıt veya diğer akışkan yüklenmesi (oksijen ve su dahil)"
+    }
+  ]
+}

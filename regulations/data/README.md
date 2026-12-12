@@ -47,7 +47,9 @@ Ara temiz metinler (`<kod>.txt`) ham klasörün bir üstüne yazılır.
 | SHT-6AF | 16.10.2026 | 21 | 21 | 0 | 3 | 3 |
 | UOD-2015/9 | Rev.01 (17.03.2017) | 10 | 10 | 0 | 3 | 3 |
 | UOD-2017/6 | 08.08.2017 | 10 | 10 | 0 | 3 | 3 |
-| **Toplam** | | **2048** | **2048** | **0** | **217** | **217** |
+| SHY-OLAY | RG 18.09.2026 / 33374 | 39 | 39 | 0 | 4 | 4 |
+| SHT-OLAY | Değ. 02 (02.09.2015) | 39 | 39 | 0 | 4 | 4 |
+| **Toplam** | | **2126** | **2126** | **0** | **225** | **225** |
 
 İlk turda ajanlar iki gerçek ayrıştırma hatası buldu; ikisi de düzeltilip yeni bir ajanla yeniden doğrulandı:
 - SHY-6A: `EK MADDE 1` ve `GEÇİCİ MADDE 1–4` tanınmamış, Madde 50'nin içine karışmıştı (8 uyumsuz, 5 eksik madde).
@@ -102,3 +104,17 @@ Ara temiz metinler (`<kod>.txt`) ham klasörün bir üstüne yazılır.
 - UOD-2017/6: 2. sayfanın sonunda tek başına bir "b." satırı vardır, bent 3. sayfada yeniden başlar; yinelenen satır atıldı.
 - UOD-2015/9: yazı tarihi 17.03.2017, alt künyedeki revizyon tarihi 15.03.2017. Etikette yazı tarihi kullanıldı.
 - Uygulanabilirlik profil 2.2 ile üretildi (kargo/posta kabul edilmez; güvenlik taraması hizmet alınır). SHY-GÜVENLİK ve SHT-17.3 önerileri de 2.2'ye göre güncellendi: kargo/posta (Md. 36–40) ve tarama/cihaz (Md. 47(5), 48(2), 48(3), 48(6)) maddeleri uygulanmaz.
+
+### SHY-OLAY
+
+- Kaynak: `10.1_Yönetmelikler/10.1.6_Olay/SHY OLAY.docx` (RG 18.09.2026 / 33374). Metin bir Resmî Gazete tablosunun içinde olduğundan pandoc yerine python-docx ile paragraf paragraf çıkarıldı (boş satırlar atıldı); `parse.py` ile ayrıştırıldı. 39 kayıt.
+- Yürürlük yayımdan altı ay sonra (18.03.2027); revizyonun `effective_on` alanı buna göre. Geçici Madde 1: hizmet sağlayıcının raporlama sistemini yürürlükten itibaren 18 ay içinde (18.09.2028) kurması gerekir.
+- Uygulanabilirlik önerisi (profil 2.2): 35 uygulanır, 4 uygulanmaz (md. 13 askeri taraflar, md. 15 SHGM komisyonu, md. 17 SHGM veri sistemi, md. 27 hava trafik yönetmeliğinin kaldırılması).
+- Bu yönetmelik yürürlüğe girene kadar zorunlu raporlama esası mevcut SHT-OLAY'dır (aşağıda).
+
+### SHT-OLAY
+
+- Kaynak: SHGM talimatlar sayfasındaki `SHT-OLAY_2.pdf` (31.12.2012 yayım, Değişiklik No 02, 02.09.2015). Dropbox'a `10.2_Talimatlar/10.2.6_Emniyet (SMS)/SHT-OLAY Olay Raporlama/SHT-OLAY Değ.02 (02.09.2015).pdf` olarak konuldu. Aynı sitedeki `pdf/raporlama/sht-olay.pdf` eski Rev1 (2013), `kurumsal/SHT-OLAY.pdf` ise SHY-OLAY'a dayalı yeni talimatın sektör görüşüne açılan taslağıdır; ikisi de yüklenmedi. Yeni talimat yayımlanınca yeni revizyon olarak yüklenecek.
+- Ek-1 (rapor edilmesi zorunlu olaylar) tek kayıt olamayacak kadar uzun olduğundan `build.py` içindeki `split_list_annex` ile alt bölümlere bölündü: `Ek-1` (notlar ve içerik), `Ek-1 1.1`…`1.7`, `2.1`…`2.5`, `3` (bakım ve tamir, alt bölümsüz), `4.1`…`4.4`. Bölüm başlık satırı ilk alt bölümün gövdesindedir.
+- Uygulanabilirlik önerisi (profil 2.2): 33 uygulanır, 6 uygulanmaz (SHGM veri bankası ve kurul maddeleri, md. 5(3), 6, 7, 9, 10, 11).
+- HKY-13 (Bakanlık yönetmeliği) kaynağı bu ortamdan erişilemeyen resmigazete.gov.tr / mevzuat.gov.tr'de; kaynak gelince yüklenecek.
