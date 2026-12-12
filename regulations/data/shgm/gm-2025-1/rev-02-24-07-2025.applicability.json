@@ -1,0 +1,70 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "GM-2025/1",
+  "revision_label": "Rev.02 (24.07.2025)",
+  "content_sha256": "7cf0970eab5d522fdb11b414c9b7098dd633b689a978a13c6b0fcfa03bbf9537",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Genelge SHGM yetkili tüm işletmelerin yetkili yöneticilerini kapsar; AOC başvurusundaki Aeroglobe dahil."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "Yetkili yönetici eğitim/sınav ve süreç takibi işletmeye ait; 5. fıkradaki 100 personel eşiği bugün aşılmıyor (izlenmeli)."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "applicable",
+      "note": "Yetkili yönetici başvurusu işletmece KDM-ERP üzerinden yapılır ve 45 günde tamamlanır; AOC başvurusunda uygulanır."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "applicable",
+      "note": "Yetki belgesi KDM-ERP üzerinden düzenlenir; işletme QR kodlu dijital belgeleri alır."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "Yöneticinin ayrılması/pozisyon değişikliğinde SHGM'ye bildirim işletmenin sorumluluğundadır."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "applicable",
+      "note": "Genelgeye aykırılıkta SHY-İPC idari yaptırımları işletmeye uygulanabilir."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    }
+  ]
+}

@@ -1,12 +1,13 @@
 # Aeroglobe operasyon profili
 
-**Sürüm:** 2.1 (12.12.2026) — Yusuf teyitleri: işletme adı, kabin görevlisi, dış hat bölgeleri, MRO.
+**Sürüm:** 2.2 (12.12.2026) — Yusuf teyitleri: kargo/posta kabul edilmez; güvenlik taraması işletme tarafından yapılmaz, hizmet alınır. (2.1: işletme adı, kabin görevlisi, dış hat bölgeleri, MRO.)
 **Kaynak:** Dropbox `/A000_Aeroglobe` (AOC_WBS_Calisma_v5.md, Filo/TC-KZU belgeleri). "Varsayım" işaretli satırlar Yusuf tarafından teyit edilmelidir; teyit sonrası sürüm artırılır ve ilgili bölümlerin önerileri yeniden üretilir.
 
 ## İşletme
 - Ruhsat başvurusundaki unvan: **MMA HAVACILIK A.Ş.** (Aeroglobe proje/marka adı).
 - Ticari hava taşımacılığı (CAT), hava taksi / business jet, SHY-6A kapsamında AOC başvurusu (hedef AOC 31.03.2027).
-- Tek uçak; yalnızca yolcu taşımacılığı (kargo-only operasyon yok).
+- Tek uçak; yalnızca yolcu taşımacılığı (kargo-only operasyon yok). Kargo ve posta kabul edilmez (Yusuf teyidi 12.12.2026).
+- Güvenlik taraması ve güvenlik cihazı kullanımı işletme tarafından yapılmaz; tarama hizmeti onaylı kuruluştan satın alınır (Yusuf teyidi 12.12.2026).
 - Yurt içi ve uluslararası uçuşlar (Eurocontrol/CRCO), Kuzey Atlantik dahil. İlk dış hat ticari uçuşları AB, Birleşik Krallık ve ABD'ye (EASA Part-TCO, UK TCO ve ABD FAA Part 129 izinleri gerekir) — teyitli.
 
 ## Uçak

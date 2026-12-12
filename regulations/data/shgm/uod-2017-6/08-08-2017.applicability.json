@@ -1,0 +1,60 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "UOD-2017/6",
+  "revision_label": "08.08.2017",
+  "content_sha256": "6588f8908ca9e9e5e65572ac5941453e68751422cfbf3c2b13c06684c8a2fbe7",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Mali işler yöneticisi gerekliliklerinin amacı; Mali İşler Direktörü atanacak; teyit gerekli: hava taksi için SHGM uygulaması."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Kapsam havayolu işletmeleri diyor; Aeroglobe Mali İşler Direktörü atayacak; teyit gerekli: hava taksi için SHGM uygulaması."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Mali işler yöneticisi SHT-6AF bildirimlerinden sorumlu; (a),(b),(d) hava yoluna özgü; teyit gerekli: hava taksi için SHGM uygulaması."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Mali İşler Direktörü için asgari nitelikler (5 yıl mali, 2 yıl havacılık tecrübesi); teyit gerekli: hava taksi için SHGM uygulaması."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "İşletme mali işler yöneticisi başvurusunu SH-BYS üzerinden yapar; teyit gerekli: hava taksi için SHGM uygulaması."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "applicable",
+      "note": "Eksiklik/ret kararları işletmeye SH-BYS ile iletilir, işletme için sonuç doğurur; teyit gerekli: hava taksi için SHGM uygulaması."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "applicable",
+      "note": "Yetki belgesi işletmeye resmi yazıyla gönderilir; teyit gerekli: hava taksi için SHGM uygulaması."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "Ayrılmada 15 gün içinde bildirim ve 45 gün içinde yeni atama; teyit gerekli: hava taksi için SHGM uygulaması."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "applicable",
+      "note": "Yanlış/eksik mali bilgide yetki belgesi iptali ve 2 yıl yasak; teyit gerekli: hava taksi için SHGM uygulaması."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "not_applicable",
+      "note": "2017 yayımı sonrası 30 günlük geçiş başvurusu; Aeroglobe yeni işletme, uygulanmaz."
+    }
+  ]
+}

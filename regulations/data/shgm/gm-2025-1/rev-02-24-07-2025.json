@@ -1,0 +1,80 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "GM-2025/1",
+    "title": "Yetkili Yönetici Personel Yetki Belgesi Onay İşlemleri Genelgesi",
+    "kind": "genelge",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "Rev.02 (24.07.2025)",
+    "published_on": "2025-07-24",
+    "effective_on": "2025-07-24",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.3_Genelgeler/10.3.1_Lisanslandırma/GM-2025-1 Yetkili Yönetici Personel (Form-4)/GM-2025-1 Rev.02 (24.07.2025).pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Amaç",
+      "body": "MADDE 1–(1) Bu Genelgenin amacı; Genel Müdürlük tarafından yetkilendirilen\nHavacılık İşletmesi veya Kuruluşlarında görev yapacak Yetkili Yönetici Personel Yetki\nBelgesinin onay işlemlerinin standart bir hale getirilmesine yönelik olarak; adayın yeterliliğinin\nilgili ulusal ve uluslararası mevzuat kapsamında incelenmesi, görevin ve mevzuatın gereği ilgili\neğitimlerin tanımlanarak sınavlarının yapılması konularının düzenlenmesidir."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Kapsam",
+      "body": "MADDE 2–(1) Bu Genelge Genel Müdürlük mevzuatları kapsamında yetkilendirilmiş\nişletmeler ve kuruluşlarda görev alan veya görev alacak yetkili yönetici personeli ve bu personel\ngörev alacağı işletmeleri ve kuruluşları kapsamaktadır."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Dayanak",
+      "body": "MADDE 3–(1) Bu Genelge, 15.07.2018 tarihli ve 30479 sayılı Resmi Gazete’de\nyayımlanan Bakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar ile Diğer Kurum ve\nKuruluşların Teşkilatı Hakkında 4 Sayılı Cumhurbaşkanlığı Kararnamesi'nin 437 ve 441 inci\nmaddelerine dayanılarak hazırlanmıştır."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Tanımlamalar ve kısaltmalar",
+      "body": "MADDE 4–(1) Bu Genelgede geçen;\na) EASA: Avrupa Birliği Havacılık Emniyeti Ajansını,\nb) Genel Müdür: Sivil Havacılık Genel Müdürünü,\nc) Genel Müdürlük: Sivil Havacılık Genel Müdürlüğü’nü,\nç) ICAO: Uluslararası Sivil Havacılık Teşkilatını,\nd) KDM-ERP: Genel Müdürlük tarafından oluşturulan otomasyon yazılım sistemini,\ne) KDM-ORG: Kurumsal Dönüşüm Modelinin yürütüldüğü yazılım sistemini,\nf) Kurumsal Dönüşüm Modeli: Genel Müdürlükçe oluşturulan görev, ünvan, sınav,\neğitim ve organizasyon yapısını barındıran modeli,\ng) Yetkili Yönetici: İşletme veya kuruluşlar tarafından önerilip Genel Müdürlükçe\nuygunluğu bu Genelge kapsamında değerlendirilen yetkili yönetici personeli,\nifade eder."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "Genel esaslar ve uygulamalar",
+      "body": "MADDE 5– (1) İlgili yetkili yöneticinin alacağı eğitim gereklilikleri ve eğitimi\noluşturan ders veya derslerin yenileme süreleri Kurumsal Dönüşüm Modelinde belirlenir.\n(2) Her bir Yetkili Yönetici Ünvanı için gereklilikler ve başarı kriterleri Genel\nMüdürlükçe belirlenerek KDM-ORG sistemi üzerinden takip edilir.\n(3) Yetkilendirme talep edilecek ünvana atanacak kişilerin Genel Müdürlük tarafından\nilgili ünvanı için KDM-ORG ’da belirlenen eğitimleri tamamlamaları ve tarihleri Genel\nMüdürlükçe belirlenecek sınavlardan başarılı olmaları gerekmektedir.\n(4) Yetkilendirme sürecinin takibi ve devamlılığının temini yetki belgesi başvurusunda\nbulunan personelin çalıştığı işletme veya kuruluşlara aittir.\n(5) (Değişik: 25.06.2025- E-53475534-175.04-103459)\nKuruluş veya işletme\nbünyesinde yer alan her bir organizasyon onayı kapsamında 100’den fazla personel istihdam\nedilmesi halinde, söz konusu organizasyonda bir kişi yalnızca bir yetkili yönetici personel yetki\nonay belgesi için başvuruda bulunabilir. Bu durumda söz konusu kişi, aynı onaylı organizasyon\nbünyesinde ikinci bir yetki onay belgesi başvurusunda bulunamaz.\n(6) Farklı bir ünvan veya pozisyonda istihdam edilmek istenen yetkili yönetici personel\nadayı, söz konusu ünvan veya pozisyon ile mevcut ünvanı veya pozisyonu arasındaki fark\neğitimlerini tamamlayarak, kuruluş tarafından yetkili yönetici personel olarak aday\ngösterilebilir."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "Yetki belgesi müracaat usulü ve değerlendirme süreci",
+      "body": "MADDE 6 - (1) (Değişik: 24.07.2025 - E-53475534 -175.04 -105707) İşletme veya\nkuruluşlar, yetkili yönetici personel yetki onay talebi başvurusunu Genel Müdürlüğe KDM-ERP\nüzerinden gerçekleştirir. Söz konusu başvuruya ilişkin tüm gereklilikler, işletme veya kuruluşlar\ntarafından azami 45 (kırk beş) gün içerisinde tamamlanır. Bu süre içerisinde tamamlanmaması\ndurumunda, başvuru geçersiz sayılır ve Genel Müdürlük tarafından iade edilir.\n(2) (Değişik: 24.07.2025 - E-53475534 -175.04 -105707) İlgili Daire Başkanlığı tarafından,\nyetkili yönetici personele ilişkin gerekliliklerin sağlanıp sağlanmadığına ilişkin incelemeler, azami\n15 (on beş) içerisinde KDM-ERP üzerinden gerçekleştirilir.”\n(3) İlgili ünvanın eğitim ve sınav uygulamaları Genel Müdürlük tarafından yayınlanan\nilgili mevzuat kapsamında yürütülür."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "Yetki belgesi düzenlenmesi",
+      "body": "MADDE 7 – (1) İşletme veya kuruluş tarafından başvuru yapılan ünvan için; Adayın,\nGenel Müdürlük tarafından belirlenen eğitim ve sınavları tamamlayarak lisans almaya hak\nkazanması ve şayet varsa ICAO veya EASA’nın ön koşullarını sağlaması gereklidir. Yetki\nbelgesi Genel Müdürlük ilgili birimleri tarafından KDM-ERP üzerinden düzenlenir.\n(2) İşletme veya kuruluşlar KDM-ERP sistemindeki işlemlerin tamamlanmasından sonra\nilgili sistemden QR kodlu dijital belgeleri alırlar."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "Yetki belgesinin sonlanması",
+      "body": "MADDE 8 - (1) Genel Müdürlük tarafından KDM-ERP üzerinden verilen yetki\nbelgelerinin geçerliliği; söz konusu personelin kuruluştan veya işletmeden ayrılmasıyla veya\nilgili kuruluşta veya işletmede pozisyon değişikliği sebebiyle sonlanması durumunda Genel\nMüdürlüğe yapılması gereken bildirim ilgili işletme veya kuruluşun sorumluluğundadır.\n(2) Sivil havacılık mevzuatı kurallarına aykırı hareket eden personelin yetki belgesi,\nGenel Müdürlük tarafından oluşturulacak komisyon marifeti ile iptal edilir."
+    },
+    {
+      "ref": "Madde 9",
+      "heading": "İdari yaptırımlar",
+      "body": "MADDE 9 - (1) Bu Genelge hükümlerine aykırı davranışlarda bulunan gerçek ve tüzel\nkişiler hakkında 2920 Sayılı Kanun'un 143'üncü maddesi ile 07.03.2017 tarih ve 3000 sayılı\nResmi Gazete’de yayımlanan Sivil Havacılık Genel Müdürlüğü Tarafından Verilecek İdari Para\nCezaları Hakkında Yönetmeliğe (SHY-İPC) gereğince gerekli idari yaptırımlar uygulanır"
+    },
+    {
+      "ref": "Madde 10",
+      "heading": "Yürürlükten kaldırılan mevzuat",
+      "body": "MADDE 10 - (1) 02.09.2019 tarihli Form-4 Belgesi Onay İşlemleri Genelgesi (GM2015/1) yürürlükten kaldırılmıştır."
+    },
+    {
+      "ref": "Madde 11",
+      "heading": "Yürürlük",
+      "body": "MADDE 11–(1) Bu Genelge yayımlandığı tarihte yürürlüğe girer."
+    },
+    {
+      "ref": "Madde 12",
+      "heading": "Yürütme",
+      "body": "MADDE 12 –(1) Bu Genelge hükümlerini Genel Müdür yürütür."
+    }
+  ]
+}
