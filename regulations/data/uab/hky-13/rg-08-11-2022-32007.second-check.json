@@ -1,0 +1,45 @@
+{
+  "authority_code": "UAB",
+  "regulation_code": "HKY-13",
+  "revision_label": "RG 08.11.2022 / 32007",
+  "content_sha256": "b02032c490d8bd7667b8586fb61965b7150cb527a601857e3fd33b981f175303",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "Madde 9(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 15(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 15",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 14",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 17",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 16",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 15(5)",
+      "result": "match"
+    }
+  ]
+}

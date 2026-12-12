@@ -62,6 +62,14 @@ def sht_olay(lines):
     intro_end = next(i for i, l in enumerate(rest) if l.strip() == '4. HAVA SEYRÜSEFER CİHAZLARI, SERVİSLERİ VE YER HİZMETLERİ') + 1
     return reqs + split_list_annex(rest, 'Ek-1', 'Rapor edilmesi zorunlu olaylar', intro_end)
 
+def strip_tail(reqs, ref, lines, keep_last):
+    # Gövdenin sonunda, iki satırlık bir sonraki madde başlığının önüne karışmış BÖLÜM satırlarını atar.
+    r = [x for x in reqs if x['ref'] == ref or x.get('parent_ref') == ref][-1]
+    tail = '\n' + '\n'.join(lines) + '\n' + keep_last
+    assert r['body'].endswith(tail), r['body'][-200:]
+    r['body'] = r['body'][:-len(tail)] + '\n' + keep_last
+    return reqs
+
 docs = {
   'shy-sms': dict(
     lines=lambda: clean_pages(open(f'{R}/shy-sms.txt').read(), header_end='YÖNETMELİK', drop=[r'Sayfa \d+ / \d+']),
@@ -155,6 +163,17 @@ docs = {
     rev={"label": "Değ. 02 (02.09.2015)", "published_on": "2015-09-02", "effective_on": "2015-09-02",
          "source_path": BASE + "10.2_Talimatlar/10.2.6_Emniyet (SMS)/SHT-OLAY Olay Raporlama/SHT-OLAY Değ.02 (02.09.2015).pdf"},
     kw={}),
+  'hky-13': dict(
+    # mevzuat.gov.tr PDF'i (MevzuatNo 39820); sayfa künyesi yok. Ekler PDF'te yer almıyor ("Ekleri için tıklayınız").
+    lines=lambda: [l.rstrip() for l in open(f'{R}/hky-13.txt').read().replace('\f', '\n').split('\n')],
+    reg={"code": "HKY-13", "title": "Sivil Hava Aracı Kaza veya Ciddi Olaylarını Araştırma ve İnceleme Yönetmeliği", "kind": "yonetmelik", "phase": "faz_1a"},
+    rev={"label": "RG 08.11.2022 / 32007", "published_on": "2022-11-08", "effective_on": "2022-11-08",
+         "source_path": BASE + "10.1_Yönetmelikler/10.1.6_Olay/HKY-13_Sivil_Hava_Araci_Kaza_veya_Ciddi_Olaylarini_Arastirma_ve_Inceleme_Yonetmeligi.pdf"},
+    kw={'end_marker': r'^Ekleri için tıklayınız'},
+    # Bakanlık yönetmeliği (Ulaştırma Emniyeti İnceleme Başkanlığı): SHGM klasörünün yanındaki uab/ klasörüne yazılır.
+    auth={"code": "UAB", "name": "Ulaştırma ve Altyapı Bakanlığı"}, out_dir='uab',
+    # Madde 20 başlığı iki satır ve önünde BÖLÜM başlığı var: ikisi de Madde 19'un gövdesine karışır.
+    post=lambda reqs: fix_two_line_heading(strip_tail(reqs, 'Madde 19', ['DÖRDÜNCÜ BÖLÜM', 'Kaza veya Ciddi Olay Araştırma ve İncelemesi'], 'Türk Hava Sahasında meydana gelen yabancı ülke sivil hava araçlarının kaza veya ciddi'), 'Madde 19', 'Madde 20', 'Türk Hava Sahasında meydana gelen yabancı ülke sivil hava araçlarının kaza veya ciddi')),
 }
 
 for code, d in docs.items():
@@ -165,9 +184,10 @@ for code, d in docs.items():
     if 'post' in d: reqs = d['post'](reqs)
     label = d['rev']['label']
     slug = re.sub(r'[^a-z0-9]+', '-', label.lower().replace('ğ','g').replace('ü','u').replace('ş','s').replace('ı','i').replace('ö','o').replace('ç','c')).strip('-')
-    os.makedirs(f'{OUT}/{code}', exist_ok=True)
-    doc = {"authority": AUTH, "regulation": d['reg'], "revision": d['rev'], "requirements": reqs}
-    path = f'{OUT}/{code}/{slug}.json'
+    out = str(Path(OUT).parent / d['out_dir']) if 'out_dir' in d else OUT
+    os.makedirs(f'{out}/{code}', exist_ok=True)
+    doc = {"authority": d.get('auth', AUTH), "regulation": d['reg'], "revision": d['rev'], "requirements": reqs}
+    path = f'{out}/{code}/{slug}.json'
     with open(path, 'w') as f:
         json.dump(doc, f, ensure_ascii=False, indent=2); f.write('\n')
     print(code, path, len(reqs), 'items', [r['ref'] for r in reqs if 'parent_ref' not in r][-3:], 'max', max(len(r['body']) for r in reqs))

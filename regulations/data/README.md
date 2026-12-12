@@ -49,7 +49,8 @@ Ara temiz metinler (`<kod>.txt`) ham klasörün bir üstüne yazılır.
 | UOD-2017/6 | 08.08.2017 | 10 | 10 | 0 | 3 | 3 |
 | SHY-OLAY | RG 18.09.2026 / 33374 | 39 | 39 | 0 | 4 | 4 |
 | SHT-OLAY | Değ. 02 (02.09.2015) | 39 | 39 | 0 | 4 | 4 |
-| **Toplam** | | **2126** | **2126** | **0** | **225** | **225** |
+| HKY-13 (UAB) | RG 08.11.2022 / 32007 | 85 | 85 | 0 | 9 | 9 |
+| **Toplam** | | **2211** | **2211** | **0** | **234** | **234** |
 
 İlk turda ajanlar iki gerçek ayrıştırma hatası buldu; ikisi de düzeltilip yeni bir ajanla yeniden doğrulandı:
 - SHY-6A: `EK MADDE 1` ve `GEÇİCİ MADDE 1–4` tanınmamış, Madde 50'nin içine karışmıştı (8 uyumsuz, 5 eksik madde).
@@ -117,4 +118,11 @@ Ara temiz metinler (`<kod>.txt`) ham klasörün bir üstüne yazılır.
 - Kaynak: SHGM talimatlar sayfasındaki `SHT-OLAY_2.pdf` (31.12.2012 yayım, Değişiklik No 02, 02.09.2015). Dropbox'a `10.2_Talimatlar/10.2.6_Emniyet (SMS)/SHT-OLAY Olay Raporlama/SHT-OLAY Değ.02 (02.09.2015).pdf` olarak konuldu. Aynı sitedeki `pdf/raporlama/sht-olay.pdf` eski Rev1 (2013), `kurumsal/SHT-OLAY.pdf` ise SHY-OLAY'a dayalı yeni talimatın sektör görüşüne açılan taslağıdır; ikisi de yüklenmedi. Yeni talimat yayımlanınca yeni revizyon olarak yüklenecek.
 - Ek-1 (rapor edilmesi zorunlu olaylar) tek kayıt olamayacak kadar uzun olduğundan `build.py` içindeki `split_list_annex` ile alt bölümlere bölündü: `Ek-1` (notlar ve içerik), `Ek-1 1.1`…`1.7`, `2.1`…`2.5`, `3` (bakım ve tamir, alt bölümsüz), `4.1`…`4.4`. Bölüm başlık satırı ilk alt bölümün gövdesindedir.
 - Uygulanabilirlik önerisi (profil 2.2): 33 uygulanır, 6 uygulanmaz (SHGM veri bankası ve kurul maddeleri, md. 5(3), 6, 7, 9, 10, 11).
-- HKY-13 (Bakanlık yönetmeliği) kaynağı bu ortamdan erişilemeyen resmigazete.gov.tr / mevzuat.gov.tr'de; kaynak gelince yüklenecek.
+- Dropbox'taki `SHT-OLAY_Sivil_Havacilik_Emniyet_Olaylari_Talimati.pdf` yeni talimatın taslağıdır (SHGM `kurumsal/SHT-OLAY.pdf` ile bayt bayt aynı); yüklenmedi.
+
+### HKY-13
+
+- Bakanlık yönetmeliği olduğundan otorite `UAB` (Ulaştırma ve Altyapı Bakanlığı) ve dosya `regulations/data/uab/` altında; `build.py` belge bazında `auth` ve `out_dir` alır.
+- Kaynak: Dropbox `10.1.6_Olay/HKY-13_...pdf` (mevzuat.gov.tr, MevzuatNo 39820; RG 08.11.2022 / 32007). Metinde değişiklik işareti yok. Ekler PDF'te yer almadığından yüklenmedi.
+- Madde 20'nin iki satırlık başlığı ve önündeki DÖRDÜNCÜ BÖLÜM satırları Madde 19'un gövdesine karışıyordu; `strip_tail` ve `fix_two_line_heading` ile düzeltildi.
+- Uygulanabilirlik önerisi (profil 2.2): 37 uygulanır, 48 uygulanmaz. Uygulanmazlar Başkanlığın, inceleme grubunun, akredite temsilci/danışmanın, mülki amir/kolluğun ve havaalanı işletmecisinin görevleri ile devletler arası usuller.
