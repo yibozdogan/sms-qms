@@ -1,0 +1,29 @@
+{
+ "authority_code": "SHGM",
+ "regulation_code": "SHUO4208",
+ "revision_label": "e-Devlet listesi 07.11.2026",
+ "content_sha256": "fbc332927c6a20d1c1f2660f628ab8a077bb791b240df108bd62c05f9a8ecc71",
+ "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+ "results": [
+  {
+   "ref": "Gereklilik 18",
+   "result": "match"
+  },
+  {
+   "ref": "Gereklilik 19",
+   "result": "match"
+  },
+  {
+   "ref": "Gereklilik 10",
+   "result": "match"
+  },
+  {
+   "ref": "Gereklilik 11",
+   "result": "match"
+  },
+  {
+   "ref": "Gereklilik 12",
+   "result": "match"
+  }
+ ]
+}

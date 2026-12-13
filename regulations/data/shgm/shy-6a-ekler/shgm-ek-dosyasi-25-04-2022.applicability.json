@@ -1,0 +1,240 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHY-6A EKLER",
+  "revision_label": "SHGM Ek dosyası 25.04.2022",
+  "content_sha256": "c5ae9ee75dcf82ddc33974332acdcb76cb0deb763fcb4784f18eeb021164f0a8",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Ek-2",
+      "suggestion": "applicable",
+      "note": "Ön izin talep dosyası başlığı; SHY-6A m.28 gereği hava taksi başvurusu Ek-2 ile yapılır."
+    },
+    {
+      "ref": "Ek-2 Madde 1",
+      "suggestion": "applicable",
+      "note": "Başvuru dosyasında ticaret unvanı (MMA HAVACILIK A.Ş.) ve adres bilgisi sunulmalı."
+    },
+    {
+      "ref": "Ek-2 Madde 2",
+      "suggestion": "applicable",
+      "note": "Başvuru dosyasında işletmecinin ana harekât üssü belirtilmeli."
+    },
+    {
+      "ref": "Ek-2 Madde 3",
+      "suggestion": "applicable",
+      "note": "Başvuru dosyasında şirket ana sözleşmesinin sureti sunulmalı."
+    },
+    {
+      "ref": "Ek-2 Madde 4",
+      "suggestion": "applicable",
+      "note": "Kuruluştan itibaren yayımlanmış tüm Ticaret Sicili Gazeteleri veya suretleri sunulmalı."
+    },
+    {
+      "ref": "Ek-2 Madde 5",
+      "suggestion": "applicable",
+      "note": "Kurucu üyelerin kimlik, özgeçmiş bilgileri ve m.13(1)(ç) aykırılık olmadığı taahhüdü sunulmalı."
+    },
+    {
+      "ref": "Ek-2 Madde 6",
+      "suggestion": "applicable",
+      "note": "Sermaye ve paydaşlar (dolaylı paydaşlar dahil) bilgisi ile m.13(1)(ç) taahhüdü sunulmalı."
+    },
+    {
+      "ref": "Ek-2 Madde 7",
+      "suggestion": "applicable",
+      "note": "Paydaşların noter tasdikli tebligat adresleri sunulmalı; değişiklikte bildirim işletmenindir."
+    },
+    {
+      "ref": "Ek-2 Madde 8",
+      "suggestion": "applicable",
+      "note": "İstenen sermayenin tamamen ödendiğine dair Yeminli Mali Müşavir raporu sunulmalı."
+    },
+    {
+      "ref": "Ek-2 Madde 9",
+      "suggestion": "applicable",
+      "note": "Yönetim/ortaklar kurulu üyelerinin kimlik, özgeçmiş bilgileri ve m.13(1)(ç) taahhüdü sunulmalı."
+    },
+    {
+      "ref": "Ek-2 Madde 10",
+      "suggestion": "applicable",
+      "note": "Temsil/ilzam yetkililerinin listesi, imza sirküleri ve m.13(1)(ç) taahhüdü sunulmalı."
+    },
+    {
+      "ref": "Ek-2 Madde 11",
+      "suggestion": "applicable",
+      "note": "İşletme, paydaşlar ve bağlı şirketlerin vergi borcu olmadığına dair taahhütname sunulmalı."
+    },
+    {
+      "ref": "Ek-2 Madde 12",
+      "suggestion": "applicable",
+      "note": "İşletme ve paydaşların bağlı şirketlerinin SGK prim borcu olmadığına dair taahhütname sunulmalı."
+    },
+    {
+      "ref": "Ek-2 Madde 13",
+      "suggestion": "not_applicable",
+      "note": "CL650 MOPSC ≤ 19; 20+ koltuk şartı uygulanmaz (profil 2.2)."
+    },
+    {
+      "ref": "Ek-2 Madde 14",
+      "suggestion": "not_applicable",
+      "note": "CL650 MOPSC ≤ 19; 20+ koltuk şartı uygulanmaz (profil 2.2)."
+    },
+    {
+      "ref": "Ek-2 Madde 15",
+      "suggestion": "applicable",
+      "note": "Başvuru dosyasında tasarlanan işletme teşkilat şeması sunulmalı."
+    },
+    {
+      "ref": "Ek-2 Madde 16",
+      "suggestion": "applicable",
+      "note": "Sorumlu yönetici personel bilgileri, m.13(1)(ç) taahhüdü ve eksik eğitim planı/taahhüdü sunulmalı."
+    },
+    {
+      "ref": "Ek-2 Madde 17",
+      "suggestion": "applicable",
+      "note": "Başvuruda işletme cinsi seçilmeli; Aeroglobe için (ç) hava taksi."
+    },
+    {
+      "ref": "Ek-2 Madde 18",
+      "suggestion": "applicable",
+      "note": "Planlanan hatlar beyan edilmeli; Aeroglobe iç ve dış hat (AB, UK, ABD) planlıyor."
+    },
+    {
+      "ref": "Ek-2 Madde 19",
+      "suggestion": "applicable",
+      "note": "Uçak temin planı (CL650 TC-KZU tipi/adedi, temin ülkesi/firma, temin şekli, fiyat) sunulmalı."
+    },
+    {
+      "ref": "Ek-2 Madde 20",
+      "suggestion": "applicable",
+      "note": "Başvuru dosyasında uçak bakım planı sunulmalı (dış MRO anlaşmalarıyla)."
+    },
+    {
+      "ref": "Ek-2 Madde 21",
+      "suggestion": "applicable",
+      "note": "Başvuru dosyasında uçuş ekibi temin ve eğitim planı sunulmalı."
+    },
+    {
+      "ref": "Ek-2 Madde 22",
+      "suggestion": "applicable",
+      "note": "Bakım personeli temin ve eğitim planı sunulmalı; bakım dışarıdan olsa da CAMO personeli kapsanır."
+    },
+    {
+      "ref": "Ek-2 Madde 23",
+      "suggestion": "applicable",
+      "note": "Üç yıllık gelir-gider-yatırım fizibilite raporu ve hat bazlı nakit akış tabloları sunulmalı."
+    },
+    {
+      "ref": "Ek-2 Madde 24",
+      "suggestion": "not_applicable",
+      "note": "CL650 MOPSC ≤ 19; 20+ koltuk şartı uygulanmaz (profil 2.2)."
+    },
+    {
+      "ref": "Ek-2 Açıklamalar",
+      "suggestion": "applicable",
+      "note": "Taahhüt formlarında sorumlu müdür imzası şartı ve aykırılıkta ön izin iptali; başvuruya uygulanır."
+    },
+    {
+      "ref": "Ek-3",
+      "suggestion": "applicable",
+      "note": "İşletme ruhsatı talep dosyası başlığı; SHY-6A m.33 gereği asıl ruhsat aşamasında sunulur."
+    },
+    {
+      "ref": "Ek-3 Madde 1",
+      "suggestion": "applicable",
+      "note": "Ruhsat dosyasında ticari unvan/adres ve değişiklik varsa ana sözleşme tadil metni sunulmalı."
+    },
+    {
+      "ref": "Ek-3 Madde 2",
+      "suggestion": "applicable",
+      "note": "Paydaş/yönetim kurulu değişikliği varsa kimlik, özgeçmiş, m.13(1)(ç) taahhüdü ve YK kararı sunulmalı."
+    },
+    {
+      "ref": "Ek-3 Madde 3",
+      "suggestion": "applicable",
+      "note": "Teşkilatın son hali ve sorumlu yönetici personel değişikliği/eksik eğitim bilgisi sunulmalı."
+    },
+    {
+      "ref": "Ek-3 Madde 4",
+      "suggestion": "applicable",
+      "note": "Taahhüt edilen ve ödenmiş sermaye ile hisse senetleri ve sahipleri bilgisi sunulmalı."
+    },
+    {
+      "ref": "Ek-3 Madde 5",
+      "suggestion": "applicable",
+      "note": "Talep edilen hatlarda değişiklik varsa son durum ruhsat dosyasında bildirilmeli."
+    },
+    {
+      "ref": "Ek-3 Madde 6",
+      "suggestion": "applicable",
+      "note": "Uçak temininde değişiklik varsa son durum (TC-KZU) ruhsat dosyasında bildirilmeli."
+    },
+    {
+      "ref": "Ek-3 Madde 7",
+      "suggestion": "applicable",
+      "note": "TC-KZU için uçak, yolcu ve üçüncü şahıs sigorta belgeleri sunulmalı."
+    },
+    {
+      "ref": "Ek-3 Madde 8",
+      "suggestion": "applicable",
+      "note": "TC-KZU tescil ve uçuşa elverişlilik durumu belgeleri sunulmalı."
+    },
+    {
+      "ref": "Ek-3 Madde 9",
+      "suggestion": "applicable",
+      "note": "Pilot isimleri, lisans suretleri, hizmet sözleşmeleri, SGK bildirimleri ve eğitim raporu sunulmalı."
+    },
+    {
+      "ref": "Ek-3 Madde 10",
+      "suggestion": "applicable",
+      "note": "Bakım personeli lisans, sözleşme, SGK ve eğitim raporu sunulmalı; teyit gerekli: dış MRO'da hangi personel kapsanır."
+    },
+    {
+      "ref": "Ek-3 Madde 11",
+      "suggestion": "applicable",
+      "note": "Kabin personeli/yükleme uzmanı belgeleri; teyit gerekli: kabin hizmet elemanı/yükleme personeli bu kaleme girer mi."
+    },
+    {
+      "ref": "Ek-3 Madde 12",
+      "suggestion": "applicable",
+      "note": "Uçuş harekât uzmanlarının lisans, sözleşme, SGK ve eğitim raporu sunulmalı (dispatch dış hizmet dahil)."
+    },
+    {
+      "ref": "Ek-3 Madde 13",
+      "suggestion": "applicable",
+      "note": "Doküman uyum aşamasında onaylanan tüm dokümanların onay sayfası suretleri sunulmalı."
+    },
+    {
+      "ref": "Ek-3 Madde 14",
+      "suggestion": "applicable",
+      "note": "Bakım anlaşması (MRO sözleşmeleri) sureti ruhsat dosyasında sunulmalı."
+    },
+    {
+      "ref": "Ek-3 Madde 15",
+      "suggestion": "applicable",
+      "note": "Yer hizmetleri dışarıdan alındığından yer hizmetleri kuruluşu ile anlaşma sureti sunulmalı."
+    },
+    {
+      "ref": "Ek-3 Madde 16",
+      "suggestion": "applicable",
+      "note": "Revize üç yıllık fizibilite raporu ve hat bazlı nakit akış tabloları sunulmalı."
+    },
+    {
+      "ref": "Ek-3 Madde 17",
+      "suggestion": "applicable",
+      "note": "Emniyet ve kalite birimince tüm birimlere yapılan kalite denetleme raporu sunulmalı."
+    },
+    {
+      "ref": "Ek-3 Madde 18",
+      "suggestion": "applicable",
+      "note": "Faaliyet takvimindeki tüm faaliyetlerin tamamlandığına dair taahhütname sunulmalı."
+    },
+    {
+      "ref": "Ek-3 Açıklamalar",
+      "suggestion": "applicable",
+      "note": "Taahhüt formlarında sorumlu müdür imzası şartı ve aykırılıkta iptal; ruhsat dosyasına uygulanır."
+    }
+  ]
+}

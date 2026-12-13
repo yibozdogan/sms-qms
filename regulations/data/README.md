@@ -93,7 +93,9 @@ npm run record:applicability -- <revizyon>.applicability.json
 | SHT-DENETİM | Değ. 06 (28.08.2024) | 50 | 50 | 0 | 5 | 5 |
 | SHT-OPS UOD/EB | Değ. 13.12.2019 | 9 | 9 | 0 | 3 | 3 |
 | UOD-2018/3 | Rev. 02.06.2020 | 10 | 10 | 0 | 3 | 3 |
-| **Toplam** | | **3492** | **3492** | **0** | **385** | **385** |
+| SHY-6A EKLER | SHGM Ek dosyası 25.04.2022 | 46 | 46 | 0 | 5 | 5 |
+| SHUO4208 | e-Devlet listesi 07.11.2026 | 45 | 45 | 0 | 5 | 5 |
+| **Toplam** | | **3583** | **3583** | **0** | **395** | **395** |
 
 İlk turda ajanlar iki gerçek ayrıştırma hatası buldu; ikisi de düzeltilip yeni bir ajanla yeniden doğrulandı:
 - SHY-6A: `EK MADDE 1` ve `GEÇİCİ MADDE 1–4` tanınmamış, Madde 50'nin içine karışmıştı (8 uyumsuz, 5 eksik madde).
@@ -103,7 +105,7 @@ npm run record:applicability -- <revizyon>.applicability.json
 ## Notlar ve açık konular
 
 - **SHT-SMS Ek-4** (SMS GAP Analizi Geliştirme Rehberi) şablon/kontrol listesi niteliğinde olduğu için eklenmedi.
-- **SHY-6A ekleri** (Ek-1…Ek-3) kaynak DOCX'te yok ("Yönetmeliğin eklerini görmek için tıklayınız" bağlantısı). Gerekirse ayrıca eklenmeli.
+- **SHY-6A ekleri** (Ek-1…Ek-3) kaynak DOCX'te yok ("Yönetmeliğin eklerini görmek için tıklayınız" bağlantısı). Ek-2 ve Ek-3 grup 13'te ayrı belge olarak (`SHY-6A EKLER`) eklendi; bkz. aşağıda.
 - **SHT-UYUMLULUK İZLEME** belgesinde yayım/revizyon tarihi boş ("../../.."). Yürürlük tarihi 06.04.2018 olarak işletme tarafından teyit edildi (önceden PDF oluşturma tarihi 29.03.2018 kullanılıyordu).
 - **SHY-SMS** dosyası 22.01.2015 ve 15.11.2016 değişikliklerini içeren konsolide metindir; etiket ve tarih son değişikliğe göre verildi.
 - PDF tablolarından (ör. SHT-SMS Ek-3, Ek-8) çıkarılan metin hücre sırasıyla gelir; okunabilirliği kaynağa göre zayıf olabilir.
@@ -248,3 +250,10 @@ npm run record:applicability -- <revizyon>.applicability.json
 - UOD-2018/3: 02.06.2020 revizyonu ve Ek-1 (Onay ve Değerlendirme İşlemine Tabi El Kitapları; envanterdeki "Onaya Tabi El Kitapları Listesi" budur) SHGM sitesinden indirildi; Dropbox'a `10.3_Genelgeler/10.3.3_Operasyon/UOD-2018-3 El Kitabı İnceleme ve Onay İşlemleri/` altına konuldu. Madde 1'in ilk satırı PDF'te harfleri boşluklu basıldığından düz yazıyla düzeltildi. Madde 1–9 ve Ek-1, 10 kayıt.
 - İlk ajanlar şablon ekleri `missing_refs`e yazmıştı; ekler bilerek alınmadığı için liste boşaltıldı (SHT-APAM'daki gibi).
 - Uygulanabilirlik önerisi (profil 2.2): 69 kaydın 69'u uygulanır. SHGM iç usulleri "SHGM usulü; işletme bilgi ve hazırlık amacıyla izler" notuyla uygulanır. SHT-DENETİM Madde 11(6) (bulgu kapatma süresinden 15 gün önce kök neden ve düzeltici/önleyici faaliyet raporu): SHY-M, SHY-CA Madde 24(1)(b) ile yürürlükten kaldırıldığından (RG 05.11.2022/32004) Yusuf'un kararıyla SHY-M yerine SHY-CA okunur ve CAMO denetimlerine uygulanır; SHY-21 (tasarım/üretim), SHY-145 ve SHY-147 (bakım eğitimi) işletmeyle ilgili değildir (13.12.2026). UOD-2018/3 Ek-1'de Aeroglobe için onaya tabi olanlar OM-A, OM-B (CL650), OM-C, OM-D ve MEL; 20 ve üstü koltuk için olan CCM/CCTM/SMM/CMM/MSM ile ATO ve diğer organizasyon el kitapları uygulanmaz.
+
+### SHY-6A Ekleri ve SHUO4208 (AOC başvuru kontrol listeleri, grup 13)
+
+- Kapsam (Yusuf'un kararı, 13.12.2026): AOC kontrol listesi olarak SHGM'nin yayımladığı kaynaklar kullanılır. EASA ARO/AOC/Ops Specs kuralları EASA'yı bağlar ve EASA başvurusu yapılmadıkça Aeroglobe için kullanılmaz; SHT-OPS Ek-2 ARO da kaynakta boştur ("Bu kısım ayrıca düzenlenmektedir.").
+- SHY-6A EKLER: SHGM sitesindeki `yonetmelikler/2022/SHY-6A-Ek1.doc` (25.04.2022; Ek-1, Ek-2, Ek-3 aynı dosyada; Dropbox'taki `SHY-6A_Ekler (Ek-1 Başvuru Formu, Ek-2 Ön İzin, Ek-3 Ruhsat Dosyası).doc` ile aynı metin). LibreOffice ile UTF-8 metne çevrildi. Yalnız Ek-2 (Ön İzin Talep Dosyası, 24 kalem ve Açıklamalar) ve Ek-3 (İşletme Ruhsatı Talep Dosyası, 18 kalem ve Açıklamalar) alındı; Ek-1 başvuru formu şablonudur ve SHY-6A Madde 28(1) gereği yalnız 20+ koltuk ve kargo işletmeleri içindir (hava taksi doğrudan Ek-2 ile başvurur). Kayıtlar "Ek-2 Madde N", "Ek-2 Açıklamalar" biçimindedir; 46 kayıt.
+- SHUO4208: SHGM'nin e-Devlet "hava taksi ön izin" hizmetinin gereklilik listesi (`Hizmet_Gereklilikleri_SHUO4208_990_20261107_1322.xlsx`, 07.11.2026). Metin Dropbox'tan okunup sekmeyle ayrılmış metin olarak kaydedildi; Mevzuat sütunundaki sondaki ", " atıldı. Kayıtlar "Gereklilik N"; gövde gereklilik metni, birim, mevzuat, istek türü ve tahmini cevaplama süresidir. 45 kayıt. Kütüphane kaynak kuralı gereği `source_path` 10_Mevzuat altındaki kopyayı gösterir (`10.1_Yönetmelikler/10.1.1_Lisanslandırma/SHY-6A Ticari Hava Taşıma İşletmeleri/SHUO4208 Hizmet Gereklilikleri (07.11.2026).xlsx`).
+- Uygulanabilirlik önerisi (profil 2.2): 91 kaydın 88'i uygulanır. Ek-2 Madde 13, 14 ve 24 yalnız 20 ve daha fazla koltuklu uçakla taşımacılık için olduğundan uygulanmaz (CL650 MOPSC ≤ 19). e-Devlet listesi ise bunların karşılığını (Gereklilik 21–24, 41) hava taksiden de istediği için orada uygulanır ve "teyit gerekli" notu taşır. Ek-3 Madde 10 (dış MRO'daki bakım personeli) ve Madde 11 (kabin hizmet elemanı/yükleme personeli) ile Gereklilik 12 (bağlı holding) da teyit notludur.

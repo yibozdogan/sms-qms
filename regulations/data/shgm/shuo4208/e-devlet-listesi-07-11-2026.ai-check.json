@@ -1,0 +1,190 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHUO4208",
+  "revision_label": "e-Devlet listesi 07.11.2026",
+  "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı",
+  "content_sha256": "fbc332927c6a20d1c1f2660f628ab8a077bb791b240df108bd62c05f9a8ecc71",
+  "missing_refs": [],
+  "results": [
+    {
+      "ref": "Gereklilik 1",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 2",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 3",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 4",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 5",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 6",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 7",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 8",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 9",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 10",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 11",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 12",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 13",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 14",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 15",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 16",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 17",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 18",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 19",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 20",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 21",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 22",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 23",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 24",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 25",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 26",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 27",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 28",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 29",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 30",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 31",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 32",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 33",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 34",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 35",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 36",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 37",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 38",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 39",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 40",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 41",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 42",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 43",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 44",
+      "result": "match"
+    },
+    {
+      "ref": "Gereklilik 45",
+      "result": "match"
+    }
+  ]
+}

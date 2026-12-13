@@ -1,0 +1,194 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHY-6A EKLER",
+  "revision_label": "SHGM Ek dosyası 25.04.2022",
+  "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı",
+  "content_sha256": "c5ae9ee75dcf82ddc33974332acdcb76cb0deb763fcb4784f18eeb021164f0a8",
+  "missing_refs": [],
+  "results": [
+    {
+      "ref": "Ek-2",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-2 Madde 1",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-2 Madde 2",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-2 Madde 3",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-2 Madde 4",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-2 Madde 5",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-2 Madde 6",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-2 Madde 7",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-2 Madde 8",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-2 Madde 9",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-2 Madde 10",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-2 Madde 11",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-2 Madde 12",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-2 Madde 13",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-2 Madde 14",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-2 Madde 15",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-2 Madde 16",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-2 Madde 17",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-2 Madde 18",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-2 Madde 19",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-2 Madde 20",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-2 Madde 21",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-2 Madde 22",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-2 Madde 23",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-2 Madde 24",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-2 Açıklamalar",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-3",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-3 Madde 1",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-3 Madde 2",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-3 Madde 3",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-3 Madde 4",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-3 Madde 5",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-3 Madde 6",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-3 Madde 7",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-3 Madde 8",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-3 Madde 9",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-3 Madde 10",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-3 Madde 11",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-3 Madde 12",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-3 Madde 13",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-3 Madde 14",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-3 Madde 15",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-3 Madde 16",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-3 Madde 17",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-3 Madde 18",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-3 Açıklamalar",
+      "result": "match"
+    }
+  ]
+}
