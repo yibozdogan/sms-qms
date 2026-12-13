@@ -1,0 +1,21 @@
+{
+  "authority_code": "HMB",
+  "regulation_code": "SİGORTA-YOLCU",
+  "revision_label": "RG 27.07.2017 / 30136",
+  "content_sha256": "c2952d5600f69c924dfcd1af36761db90ddc410c50b8905c48cfe921bdb0cadd",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "Madde 10",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 12",
+      "result": "match"
+    }
+  ]
+}

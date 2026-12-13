@@ -1,0 +1,90 @@
+{
+  "authority": {
+    "code": "HMB",
+    "name": "Hazine ve Maliye Bakanlığı"
+  },
+  "regulation": {
+    "code": "SİGORTA-3Ş",
+    "title": "Sivil Hava Araçları Üçüncü Şahıs Mali Sorumluluk Sigortası Hakkında Yönetmelik",
+    "kind": "yonetmelik",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "RG 27.07.2017 / 30136",
+    "published_on": "2017-07-27",
+    "effective_on": "2017-07-27",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.1_Yönetmelikler/10.1.8_Sigorta/Üçüncü Şahıs Mali Sorumluluk Sigortası/Üçüncü Şahıs Mali Sorumluluk Sigortası Yönetmeliği (RG 27.07.2017).pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Amaç",
+      "body": "MADDE 1 – (1) Bu Yönetmeliğin amacı, Türk hava sahasında uçuş gerçekleştiren, 14/10/1983 tarihli ve 2920\nsayılı Türk Sivil Havacılık Kanununun 50 nci ve 55 inci maddesinde belirtilen sicile kayıtlı hava araçları ve insansız\nhava araçları ile yabancı sivil hava araçlarını işletenlerin, üçüncü şahıslara verebilecekleri zararlara karşı yaptırmaları\ngereken sigortanın usul ve esaslarını belirlemektir."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Kapsam",
+      "body": "MADDE 2 – (1) Bu Yönetmelik, Türk hava sahasını kullanan yerli ve yabancı sivil hava araçları ile insansız\nhava araçlarının üçüncü şahıslara vereceği zararları teminat altına alan malî sorumluluk sigortasını yaptıracak kişileri,\nteminat altına alınacak riskleri, azami kalkış ağırlığı itibarıyla hava araçlarının sahip olması gereken asgari teminat\ntutarını ve sigortanın yaptırılmaması ya da yaptırılıp geçersiz hale gelmiş olması durumlarında uygulanacak\nyaptırımları kapsar."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Dayanak",
+      "body": "MADDE 3 – (1) Bu Yönetmelik, 9/12/1994 tarihli ve 4059 sayılı Hazine Müsteşarlığının Teşkilat ve Görevleri\nHakkında Kanunun 8 inci maddesi, 14/10/1983 tarihli ve 2920 sayılı Türk Sivil Havacılık Kanununun 138, 139 ve 140\nıncı maddeleri ile 10/11/2005 tarihli ve 5431 sayılı Sivil Havacılık Genel Müdürlüğü Teşkilat ve Görevleri Hakkında\nKanunun 4 üncü maddesine dayanılarak hazırlanmıştır."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Tanımlar ve kısaltmalar",
+      "body": "MADDE 4 – (1) Bu Yönetmelikte geçen;\na) Azami kalkış ağırlığı: Hava aracının işletme el kitabında ve tip sertifikasında kalkmasına yetki verilen yakıt\nve her türlü yükü ihtiva eden azami kalkış ağırlığını,\nb) Bakanlık: Ulaştırma, Denizcilik ve Haberleşme Bakanlığını,\nc) Hava aracı: Havalanabilen ve havada seyredebilme kabiliyetine sahip her türlü aracı,\nç) İHA: İnsansız hava aracını,\nd) İşleten: 14/10/1983 tarihli ve 2920 sayılı Türk Sivil Havacılık Kanunu ile buna bağlı mevzuat çerçevesinde,\nfaaliyet göstermesi için Bakanlık tarafından ruhsata sahip gerçek veya tüzel kişileri, İHA kayıt sistemine veya İHA\nsiciline kaydını yaptırmış gerçek veya tüzel kişiler ile yabancı tescilli hava araçlarını geçerli işletme ruhsatında\nbulunduran veya işleten gerçek veya tüzel kişileri,\ne) Kanun: 14/10/1983 tarihli ve 2920 sayılı Türk Sivil Havacılık Kanununu,\nf) Müsteşarlık: Hazine Müsteşarlığını,\ng) SHGM: Sivil Havacılık Genel Müdürlüğünü,\nğ) Sicil: Kanunun 49 uncu maddesinde belirtilen şartları taşıyan Türk hava araçlarının kayıtlı olduğu ve\nBakanlıkça Kanunun 50 nci ve 55 inci maddesine göre tutulan sicili,\nh) Sigorta: Sivil hava aracının işletilmesi nedeniyle, üçüncü şahısların ölümüne, yaralanmasına veya mal veya\neşyalarının zarar görmesine sebebiyet vermesi hallerini teminat altına alan üçüncü şahıs mali sorumluluk sigortasını,\nı) Türk hava sahası: Türkiye Cumhuriyetinin egemenliği altındaki ülke ile Türk karasuları üzerindeki sahayı,\ni) Üçüncü şahıs: Hava aracının dışında bulunan gerçek ve tüzel kişileri,\nifade eder."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "Sorumluluk",
+      "body": "MADDE 5 – (1) Bir hava aracının havada veya yerde, hareket halinde veya hareketsiz olması fark etmeksizin,\nbir uçuşun doğrudan amaçlarına yönelik olarak faaliyete geçirilmesi, hava aracının işletilmesi şeklinde kabul edilir.\n(2) Sicile kayıtlı tüm hava araçları ve işletenleri ile Türk havaalanlarını veya hava sahasını kullanan yabancı\ntescilli tüm hava araçları ve işletenleriyle İHA kayıt sistemine veya İHA siciline kayıtlı İHA’lara bu Yönetmelik\nhükümleri uygulanır.\n(3) Ancak bu Yönetmelik hükümleri;\na) 5/6/1945 tarihli ve 4749 sayılı Kanunla onaylanmış olan 7/12/1944 tarihli Milletlerarası Sivil Havacılık\nAnlaşmasının 3 üncü maddesinin (b) bendinde ve Kanunun 3 üncü maddesinin (c) bendinde tanımlanan Devlet hava\naraçları,\nb) Ayak gücü ile iniş ve kalkış yapabilen hava araçları (motorlu ve motorsuz yelken kanat ve yamaç paraşütü),\nc) Savaş ve terör rizikolarına ilişkin sigorta yükümlülükleri bakımından; ticari olmayan amaçlarla ve\nuluslararası sınırlar ihlâl edilmemek kaydıyla yetkili kişilerce uçuş eğitimi vermek amacıyla ülke içinde\ngerçekleştirilen uçuşlarda kullanılan, planörler de dâhil olmak üzere azami kalkış ağırlığı 500 kilogramın altında olan\nhava araçları,\nhakkında uygulanmaz."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "Sigortanın kapsamı ve sigorta yaptırma yükümlülüğü",
+      "body": "MADDE 6 – (1) İşletenler, faaliyetleri dolayısıyla üçüncü şahıslara verebilecekleri zararlardan kaynaklanan\nsorumluluklarına karşı; savaş, terör, uçak kaçırma, sabotaj, kanun dışı müsadere ve halk hareketleri risklerini de\nteminat altına alacak şekilde sigorta yaptırmak zorundadır.\n(2) Üçüncü şahısların maruz kalacağı kâr kaybı ve kira kaybı dâhil tüm dolaylı zararlar sigorta kapsamı\ndışındadır.\n(3) İşletenler, gerçekleştirdikleri her bir uçuşta sigortanın sürekliliğini sağlamakla yükümlüdür."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "Sigortanın ispatı",
+      "body": "MADDE 7 – (1) Sigorta yükümlülüğü yerine getirilmeyen hava araçları ile uçuş yapılması yasaktır. Uçuş\nyapılırken sigorta poliçesinin hava aracında bulundurulması esastır. İHA kullanımlarında pilot, sigorta poliçesini\nberaberinde bulundurur. İşleten sigorta poliçesinin bir örneğini ya da sigorta sözleşmesinin varlığını gösteren ve\nyetkililerce imzalanmış bir belgeyi (sigorta sertifikası vb.) SHGM’ye ibraz etmek zorundadır.\n(2) SHGM gerekli gördüğü takdirde, işleten veya ilgili sigorta şirketinden, sigorta poliçesinin geçerliliğine dair\nilave belge isteyebilir.\n(3) Türkiye’de yerleşik sigorta şirketleri, bu Yönetmelik kapsamında yaptırılan sigortanın herhangi bir nedenle\nsonlanması halinde durumu derhal SHGM’ye bildirir."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "Asgari teminat tutarları",
+      "body": "Asgari teminat tutarları"
+    },
+    {
+      "ref": "Madde 8(1)",
+      "parent_ref": "Madde 8",
+      "body": "(1) Sigorta teminatı, her bir hava aracı itibarıyla olay başına aşağıda belirtilen tutarlardan az\nolamaz.\n\nKategori | Azami Kalkış Ağırlığı | Asgari Teminat Tutarı (Özel Çekme Hakkı – SDR)\n1 | 500 kg’a kadar | 750.000\n2 | 500 kg (dâhil) – 1000 kg | 1.500.000\n3 | 1.000 kg (dâhil) – 2.700 kg | 3.000.000\n4 | 2.700 kg (dâhil) – 6.000 kg | 7.000.000\n5 | 6.000 kg (dâhil) – 12.000 kg | 18.000.000\n6 | 12.000 kg (dâhil) – 25.000 kg | 80.000.000\n7 | 25.000 kg (dâhil) – 50.000 kg | 150.000.000\n8 | 50.000 kg (dâhil) – 200.000 kg | 300.000.000\n9 | 200.000 kg (dâhil) – 500.000 kg | 500.000.000\n10 | 500.000 kg ve üstü | 700.000.000\n* Özel Çekme Hakkı (SDR), Uluslar Arası Para Fonu tarafından kullanılan kaydi para birimini ifade eder. Özel Çekme Hakkının diğer para birimlerine dönüştürülmesinde Türkiye Cumhuriyet Merkez Bankası tarafından Resmî Gazete’de ilan edilen kurlar esas alınır."
+    },
+    {
+      "ref": "Madde 8(2)",
+      "parent_ref": "Madde 8",
+      "body": "(2) Asgari sigorta teminatı, yukarıda yer alan tabloda belirtilen teminat tutarlarının;\na) Münhasıran bu bentte yer alan amaçlarla kullanıldığı süre kapsamında; orman yangınları ile mücadele\namaçlı uçuşlarda kullanılan hava araçları ve ticari faaliyette bulunan şirket statüsünde olmayan kurumlar tarafından\neğitim ve gerçek/tüzel kişilerce ticari olmayan amaçla kullanılan hava araçları için %20, zirai mücadele amaçlı\nuçuşlarda kullanılan hava araçları için 200.000 SDR’yi geçmemek üzere %5,\nb) Ticari amaçlı kullanılan İHA’lar için 1 inci kategoride belirlenen asgari teminat tutarı üzerinden;\n1) İHA0: 0,5-4 kg için %8,\n2) İHA1: 4-25 kg için %20,\n3) İHA2: 25-150 kg için %40,\n4) İHA3: 150-500 kg için %80 oranında uygulanır.\nc) Ticari amaçlı kullanılmayan İHA’lar için 1 inci kategoride belirlenen asgari teminat tutarı üzerinden;\n1) 25 kg’a kadar olan İHA0 ve İHA1’ler için %0,\n2) İHA2: 25-150 kg için %10,\n3) İHA3: 150-500 kg için %20 oranında uygulanır.\nç) Türkiye içinde bir noktadan Türkiye içinde aynı veya bir başka noktaya uçuş yapacak sicile kayıtlı hava\naraçları için %60,\nd) Türkiye içindeki bir noktadan Türkiye içinde bir başka noktaya uçacak Kanun kapsamında işletme ruhsatına\nsahip ticarî hava taşıma işletmeleri adına işletilen ya da bunların işlettiği hava araçları için %100,\ne) Türkiye içinde bir noktadan Türkiye dışında bir noktaya uçuş yapacak sicile kayıtlı hava araçları için %100,\nf) Türkiye’ye uçuş gerçekleştirecek yabancı tescilli hava araçları için %100\noranında uygulanır."
+    },
+    {
+      "ref": "Madde 9",
+      "heading": "Yaptırımlar",
+      "body": "MADDE 9 – (1) Türk havaalanlarını veya hava sahasını kullanacak işletenin, bu Yönetmelikte belirtilen\nyükümlülüklere riayet etmeden uçuş yapması yasaktır. Bu Yönetmelikte belirtilen sigorta yükümlülüğü yerine\ngetirilmediği tespit edilen hava aracının Türk hava sahasını kullanmasına, havaalanlarına inişine ve uçuş halinde\nbulunmayan hava aracının kalkışına izin verilmez ve mevzuatın öngördüğü diğer yaptırımlar uygulanır."
+    },
+    {
+      "ref": "Madde 10",
+      "heading": "Yürürlükten kaldırılan yönetmelik",
+      "body": "MADDE 10 – (1) 15/11/2005 tarihli ve 25994 sayılı Resmî Gazete’de yayımlanan Türk Hava Sahasında Uçuş\nYapan Türk ve Yabancı Sivil Hava Araçlarının Yaptırması Gereken Üçüncü Şahıs Mali Mesuliyet Sigortası\nYönetmeliği yürürlükten kaldırılmıştır."
+    },
+    {
+      "ref": "Madde 11",
+      "heading": "Yürürlük",
+      "body": "MADDE 11 – (1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer."
+    },
+    {
+      "ref": "Madde 12",
+      "heading": "Yürütme",
+      "body": "MADDE 12 – (1) Bu Yönetmelik hükümlerini Hazine Müsteşarlığının bağlı olduğu Bakan ile Ulaştırma,\nDenizcilik ve Haberleşme Bakanı müştereken yürütür."
+    }
+  ]
+}

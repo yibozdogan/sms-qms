@@ -1,0 +1,80 @@
+{
+  "authority_code": "HMB",
+  "regulation_code": "SİGORTA-3Ş",
+  "revision_label": "RG 27.07.2017 / 30136",
+  "content_sha256": "8fe9f10318149eac5ee16456a8cef3f5d4d9b794a3051933cbcb88a2600840cf",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Amaç maddesi; Türk sicilli TC-KZU'yu işleten Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Kapsam maddesi; Türk hava sahasını kullanan sicile kayıtlı TC-KZU kapsamdadır."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Dayanak maddesi; genel hüküm, kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "Sicile kayıtlı TC-KZU ve işleteni kapsamda; istisnalar (devlet, ayak gücü, <500 kg) uygulanmaz."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "applicable",
+      "note": "İşletme üçüncü şahıs sigortasını savaş/terör riskleriyle yaptırır ve her uçuşta sürekliliğini sağlar."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "applicable",
+      "note": "Poliçe uçakta bulundurulur, örneği/sertifikası SHGM'ye ibraz edilir; sigorta şirketi bildirimi bilgi amaçlı."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "Başlık/genel hüküm; asgari teminat alt fıkraları işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 8(1)",
+      "suggestion": "applicable",
+      "note": "CL650 TC-KZU kategori 6 (12.000–25.000 kg): olay başına asgari 80.000.000 SDR teminat."
+    },
+    {
+      "ref": "Madde 8(2)",
+      "suggestion": "applicable",
+      "note": "Ticari iç hat d) ve dış hat e) bentleri gereği %100 oran uygulanır; diğer bentler (İHA, zirai vb.) ilgisiz."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "applicable",
+      "note": "Sigortasız uçuş yasağı ve yaptırımlar Türk sicilli TC-KZU işletenine uygulanır."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "applicable",
+      "note": "Genel hüküm (yürürlük/yürütme/kaldırma); diğer mevzuattaki uygulamayla tutarlı olarak uygulanır."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "applicable",
+      "note": "Genel hüküm (yürürlük/yürütme/kaldırma); diğer mevzuattaki uygulamayla tutarlı olarak uygulanır."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "Genel hüküm (yürürlük/yürütme/kaldırma); diğer mevzuattaki uygulamayla tutarlı olarak uygulanır."
+    }
+  ]
+}
