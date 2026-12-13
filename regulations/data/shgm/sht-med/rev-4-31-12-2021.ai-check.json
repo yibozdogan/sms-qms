@@ -1,0 +1,338 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-MED",
+  "revision_label": "Rev.4 (31.12.2021)",
+  "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı",
+  "content_sha256": "240ab2debda888c20e5338bc9ded6139e1c17967ada2c77abbb900b549242c97",
+  "missing_refs": [],
+  "results": [
+    {
+      "ref": "Madde 1",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 2",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 3",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 4",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10(6)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10(7)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11(6)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11(7)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11(8)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11(9)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11(10)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11(11)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 12",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 13",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 14",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 15",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 15(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 15(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 15(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 15(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 16",
+      "result": "match"
+    },
+    {
+      "ref": "Geçici Madde 1",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 17",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 18",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 19",
+      "result": "match"
+    },
+    {
+      "ref": "Ek",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.015",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.020",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.020(a)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.020(b)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.020(c)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.020(d)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.020(e)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.025",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.025(a)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.025(b)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.025(c)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.025(d)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.025(e)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.030",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.030(a)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.030(b)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.030(c)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.030(d)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.030(e)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.030(f)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.030(g)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.030(h)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.030(ı)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.030(i)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.035",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.040",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.040(a)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.040(b)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.040(c)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.040(d)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.040(e)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.040(f)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.045",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.045(a)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.045(b)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.045(c)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.045(ç)",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.046",
+      "result": "match"
+    },
+    {
+      "ref": "MED.A.050",
+      "result": "match"
+    }
+  ]
+}

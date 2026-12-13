@@ -361,6 +361,34 @@ docs = {
     rev={"label": "Rev.00 (29.12.2023)", "published_on": "2023-12-29", "effective_on": "2023-12-29",
          "source_path": BASE + "10.3_Genelgeler/10.3.2_CAMO/UED-2023-6 Yabancı Bakım Kuruluşları NAA Onaylı/UED-2023-6 (29.12.2023).pdf"},
     kw={'end_marker': r'^Sincerely,$'}),
+  'sht-apam': dict(
+    # Varsayılan pdftotext çıktısı kullanılır. Madde 4'ün kaynakta "MADDE 4 (1)" biçimindeki (tiresiz) başlığı ayrıştırıcının
+    # tanıması için "MADDE 4 - (1)" yapılır. Madde 17-19, Geçici Madde 1-3'ten sonra gelir (kaynak sırası korunur); Geçici Madde 2 ve 3'ün
+    # başlığı yoktur. EK-1 ve EK-2 (form şablonları) alınmaz.
+    # Varsayılan pdftotext satır sonu tiresini silerek birleştirdiği iki yer ("9654-/AN/945", "5-/10 dakika") -layout çıktısına göre düzeltilir.
+    lines=lambda: [re.sub(r'^MADDE 4 \(1\)', 'MADDE 4 - (1)', l).replace('9654AN/945', '9654-AN/945').replace('Test 510 dakika', 'Test 5-10 dakika') for l in clean_pages(open(f'{R}/sht-apam.txt').read(), footer_start='SHT–APAM', footer_fields=[r'Yayım Tarihi', r'16/04/2019', r'Değişiklik No', r'00', r'Değişiklik Tarihi', r'00/00/0000', r'Sayfa', r'\d+ / 17'])],
+    reg={"code": "SHT-APAM", "title": "Kontrole Tabi Havacılık Personelinin Alkol ve Psikoaktif Madde Kontrollerine İlişkin Talimat", "kind": "talimat", "phase": "faz_1a"},
+    rev={"label": "Değ. 00 (16.04.2019)", "published_on": "2019-04-16", "effective_on": "2019-04-16",
+         "source_path": BASE + "10.2_Talimatlar/10.2.6_Emniyet (SMS)/SHT-APAM Alkol ve Psikoaktif Madde Kontrolleri/SHT-APAM.pdf"},
+    kw={'no_heading': ('Geçici Madde 2', 'Geçici Madde 3'), 'skip_eks': ('1', '2'), 'end_marker': r'^T\.C\.$'}),  # EK-1 sayfasının T.C. başlığı Madde 19'a karışmasın
+  'sht-ops-n-o': dict(
+    # Künyede tarih yok; envanterdeki 24.12.2021 kullanılır. Sondaki "EKLER:" listesi (Ek-1 ayrı PDF, alınmaz) kesilir.
+    lines=lambda: clean_pages(open(f'{R}/sht-ops-n-o.txt').read(), drop=[r'\d+ / 10']),
+    reg={"code": "SHT-OPS-N-O", "title": "Ticari Hava Taşıma ve Genel Havacılık İşletmelerinde Görevli Eğitim ve Kontrol Yapacak Personele İlişkin Asgari Gereklilikler Talimatı", "kind": "talimat", "phase": "faz_1a"},
+    rev={"label": "24.12.2021", "published_on": "2021-12-24", "effective_on": "2021-12-24",
+         "source_path": BASE + "10.2_Talimatlar/10.2.3_Eğitim/SHT-OPS N-O Eğitim ve Kontrol Personeli/SHT-OPS-N-O.pdf"},
+    kw={'end_marker': r'^EKLER:'},
+    # Madde 11 başlığı iki satırdır.
+    post=lambda reqs: fix_two_line_heading(reqs, 'Madde 10', 'Madde 11', 'Yol eğitim ve kontrolleri ile işletici yeterlilik kontrollerini (OPC) yapacak kaptan')),
+  'shy-1': dict(
+    # mevzuat.gov.tr konsolide PDF'i (7.5.23622; RG 02.06.2017/30084, son değişiklik RG 19.11.2026/33435); sayfa künyesi yok.
+    # Sondaki RG künye tablosu ("Yönetmeliğin Yayımlandığı Resmî Gazete'nin ...") alınmaz. Ek yok. Geçici Madde 1 mülgadır, kayıt olarak alınır.
+    # Varsayılan pdftotext satır sonu tiresini silerek birleştirdiği iki yer ("Ek1'ine", "RG1/7/2022-31883") -layout çıktısına göre düzeltilir.
+    lines=lambda: [l.replace('Ek1’ine', 'Ek-1’ine').replace('ibare:RG1/7/2022', 'ibare:RG-1/7/2022') for l in clean_pages(open(f'{R}/shy-1.txt').read())],
+    reg={"code": "SHY-1", "title": "Pilot Lisans Yönetmeliği", "kind": "yonetmelik", "phase": "faz_1a"},
+    rev={"label": "Konsolide 19.11.2026", "published_on": "2026-11-19", "effective_on": "2026-11-19",
+         "source_path": BASE + "10.1_Yönetmelikler/10.1.3_Uçuş Ekibi Lisanslama (FCL)/SHY-1 Pilot Lisans/SHY-1_Konsolide (son değ. RG 19.11.2026-33435).pdf"},
+    kw={'end_marker': r'^Yönetmeliğin Yayımlandığı'}),
 }
 
 for code, d in docs.items():

@@ -1,0 +1,240 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-OPS-N-O",
+  "revision_label": "24.12.2021",
+  "content_sha256": "e02e1ae1588e82dae9872e7238ee10f098c25f90446f7f8074474c3c50626445",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4(1)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4(2)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "İşletici uçuş ekibi eğitim ve kontrol programlarını OM-D'de hazırlayıp uygulamakla sorumludur."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "applicable",
+      "note": "Yer eğitimi ve LIFUS/LC yapacak personel OM-D'de belirlenir; alıştırma uçuşu kabin ekibine özgüdür."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 7(1)",
+      "suggestion": "applicable",
+      "note": "Uçuş ekibi yer dersi eğitmeni asgari yetkinlikleri OM-D eğitmen atamasında uygulanır."
+    },
+    {
+      "ref": "Madde 7(2)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2); kabin ekibi eğitmen/kontrolör hükmü uygulanmaz."
+    },
+    {
+      "ref": "Madde 7(3)",
+      "suggestion": "applicable",
+      "note": "Yer eğitmenlerinin güncel kalma ve tazeleme sorumluluğu işletme eğitmenleri için izlenir."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "Uçuş ekibi ESET eğitmen şartları (1. fıkra) uygulanır; kabin ekibi eğitmen fıkraları uygulanmaz."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 9(1)",
+      "suggestion": "applicable",
+      "note": "Uçuş ekibi CRM eğitmeni AMC3 ORO.FC.115 şartlarını sağlamalı."
+    },
+    {
+      "ref": "Madde 9(2)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2); kabin ekibi eğitmen/kontrolör hükmü uygulanmaz."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "applicable",
+      "note": "DG eğitimi ve güvenlik eğitmeni şartları işletme eğitimlerinde uygulanır."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 11(1)",
+      "suggestion": "applicable",
+      "note": "LIFUS/LC yapacak kaptan pilot şartları OM-D atamasında uygulanır."
+    },
+    {
+      "ref": "Madde 11(2)",
+      "suggestion": "applicable",
+      "note": "İlk AOC sürecinde GM onayıyla (b) ve (ç) bentleri aranmayabilir; Aeroglobe ilk AOC sürecinde."
+    },
+    {
+      "ref": "Madde 11(3)",
+      "suggestion": "applicable",
+      "note": "Hava taksi işletmesi olarak (b), (ç), (g) bentleri muafiyeti Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "Madde 11(4)",
+      "suggestion": "applicable",
+      "note": "Hava taksi sabit kanat: LIFUS/LC kaptanı için CL650'de 100 saat şartı uygulanır."
+    },
+    {
+      "ref": "Madde 11(5)",
+      "suggestion": "applicable",
+      "note": "CL650 TRI imtiyazlı pilot için (b), (c) ve 4. fıkra şartları aranmaz; atamada uygulanır."
+    },
+    {
+      "ref": "Madde 11(6)",
+      "suggestion": "applicable",
+      "note": "CL650 SFI imtiyazlı personel gözlemci koltuğunda LC için görevlendirilebilir."
+    },
+    {
+      "ref": "Madde 11(7)",
+      "suggestion": "applicable",
+      "note": "OPC yapacak TRE'nin tip kontrol pilotu yetkisi ve OM bilgilendirmesi şartı uygulanır."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2); kabin ekibi eğitmen/kontrolör hükmü uygulanmaz."
+    },
+    {
+      "ref": "Madde 12(1)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2); kabin ekibi eğitmen/kontrolör hükmü uygulanmaz."
+    },
+    {
+      "ref": "Madde 12(2)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2); kabin ekibi eğitmen/kontrolör hükmü uygulanmaz."
+    },
+    {
+      "ref": "Madde 12(3)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2); kabin ekibi eğitmen/kontrolör hükmü uygulanmaz."
+    },
+    {
+      "ref": "Madde 12(4)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2); kabin ekibi eğitmen/kontrolör hükmü uygulanmaz."
+    },
+    {
+      "ref": "Madde 12(5)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2); kabin ekibi eğitmen/kontrolör hükmü uygulanmaz."
+    },
+    {
+      "ref": "Madde 12(6)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2); kabin ekibi eğitmen/kontrolör hükmü uygulanmaz."
+    },
+    {
+      "ref": "Madde 13",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 13(1)",
+      "suggestion": "applicable",
+      "note": "Uçuş ekibi yer eğitmenleri en geç 3 yılda bir değerlendirilir; kabin ekibi bendi uygulanmaz."
+    },
+    {
+      "ref": "Madde 13(2)",
+      "suggestion": "applicable",
+      "note": "Yer eğitmeni atanmadan önce eğitimden sorumlu yönetici gözetiminde değerlendirilir."
+    },
+    {
+      "ref": "Madde 13(3)",
+      "suggestion": "applicable",
+      "note": "Eğitim/kontrol personeli asgari gereklilikleri OM-D'de tanımlanır."
+    },
+    {
+      "ref": "Madde 13(4)",
+      "suggestion": "applicable",
+      "note": "Her eğitmen/kontrolör (TRI/TRE dahil) için yönetici ve uyumluluk onaylı atama formu düzenlenir."
+    },
+    {
+      "ref": "Madde 13(5)",
+      "suggestion": "applicable",
+      "note": "Hava taksi olarak dış eğitmen/kontrolör görevlendirilebilir; OM-D saat/sektör sınırı uygulanır."
+    },
+    {
+      "ref": "Madde 13(6)",
+      "suggestion": "applicable",
+      "note": "Yer dersleri için uzaktan/sanal eğitim GM onayıyla kullanılabilir; seçilirse onay alınır."
+    },
+    {
+      "ref": "Madde 13(7)",
+      "suggestion": "applicable",
+      "note": "Md.7–10 eğitmenlerinin tazeleme sayılma hükmü işletme eğitmenlerine uygulanır."
+    },
+    {
+      "ref": "Madde 13(8)",
+      "suggestion": "applicable",
+      "note": "İSG vb. eğitimlerin eğitmenleri ilgili mevzuatına göre yetkilendirilir."
+    },
+    {
+      "ref": "Madde 13(9)",
+      "suggestion": "applicable",
+      "note": "İlkyardım eğitimi Sağlık Bakanlığı yetkili eğitmenlerince verilmelidir."
+    },
+    {
+      "ref": "Madde 14",
+      "suggestion": "applicable",
+      "note": "Talimata aykırılıkta işletmeye idari para cezası uygulanabilir."
+    },
+    {
+      "ref": "Madde 15",
+      "suggestion": "applicable",
+      "note": "Genel hüküm (yürürlük/yürütme/kaldırma); diğer mevzuattaki uygulamayla tutarlı olarak uygulanır."
+    },
+    {
+      "ref": "Madde 16",
+      "suggestion": "applicable",
+      "note": "Genel hüküm (yürürlük/yürütme/kaldırma); diğer mevzuattaki uygulamayla tutarlı olarak uygulanır."
+    },
+    {
+      "ref": "Madde 17",
+      "suggestion": "applicable",
+      "note": "Genel hüküm (yürürlük/yürütme/kaldırma); diğer mevzuattaki uygulamayla tutarlı olarak uygulanır."
+    }
+  ]
+}

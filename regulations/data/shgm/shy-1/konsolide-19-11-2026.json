@@ -1,0 +1,280 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "SHY-1",
+    "title": "Pilot Lisans Yönetmeliği",
+    "kind": "yonetmelik",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "Konsolide 19.11.2026",
+    "published_on": "2026-11-19",
+    "effective_on": "2026-11-19",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.1_Yönetmelikler/10.1.3_Uçuş Ekibi Lisanslama (FCL)/SHY-1 Pilot Lisans/SHY-1_Konsolide (son değ. RG 19.11.2026-33435).pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Amaç",
+      "body": "MADDE 1 – (1) Bu Yönetmeliğin amacı; uçak, helikopter, planör, balon, hava gemisi ve\nçok hafif hava aracı kategorilerindeki hava araçlarında pilot olarak faaliyette bulunacak kişilerin\nlisans, yetki, yetkilendirme ve sertifika almalarına ilişkin usul ve esasları düzenlemektir."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Kapsam",
+      "body": "MADDE 2 – (1) Bu Yönetmelik; Sivil Havacılık Genel Müdürlüğünden sivil havacılık\nalanında uçak, helikopter, planör, balon, hava gemisi ve çok hafif hava aracı kategorilerindeki\nhava aracı pilotluğu için gerekli lisans, yetki, yetkilendirme ve sertifika almış, alacak, temdit\nedecek veya yenileyecek kişileri ve bunlara eğitim veren veya bünyelerinde bulunduran kamu\nkurum ve kuruluşları ile gerçek ve tüzel kişileri kapsar."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Dayanak",
+      "body": "MADDE 3 – (1) Bu Yönetmelik;\na) 14/10/1983 tarihli ve 2920 sayılı Türk Sivil Havacılık Kanununa,\nb) (Değişik:RG-15/1/2019-30656 Mükerrer) 15/7/2018 tarihli ve 30479 sayılı Resmî\nGazete’de yayımlanan 4 sayılı Bakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar ile Diğer\nKurum ve Kuruluşların Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin 441 inci\nmaddesinin birinci fıkrasının (b) bendine,\nc) 5/6/1945 tarihli ve 4749 sayılı Şikago’da 7 Aralık 1944 Tarihinde Akit ve İmza Edilmiş\nOlan Uluslararası Sivil Havacılık Antlaşması ve Sivil Havacılık Geçici Sözleşmesi ve Bunların\nEklerinin Onanması Hakkında Kanuna,\ndayanılarak hazırlanmıştır.\n(2) Bu Yönetmelik, Avrupa Komisyonu tarafından uçuş ekibi lisanslandırılması hususunda\nyayımlanan 1178/2011 sayılı uluslararası regülasyona uyumlu olarak hazırlanmıştır."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Tanımlar ve kısaltmalar",
+      "body": "Tanımlar ve kısaltmalar"
+    },
+    {
+      "ref": "Madde 4(1)",
+      "parent_ref": "Madde 4",
+      "body": "(1) Bu Yönetmelikte geçen;\na) Çok pilotlu hava aracı: Operasyonu için en az iki pilotlu uçuş ekibi gerektirecek şekilde\nsertifikalandırılmış uçaklar ile uçuş el kitabına, işletme ruhsatına veya muadili bir dokümana\ngöre ikinci pilot ile birlikte uçurulması gereken helikopterler, hava gemileri ve dikey kalkışlı hava\naraçları gibi hava araçlarını,\nb) Devlet hava aracı: 2920 sayılı Kanunun 3 üncü maddesinin birinci fıkrasının (c)\nbendinde tanımlanan araçları,\nc) Gece: Akşam alacakaranlığın sonu (günbatımı+30 dk.) ve sabah alacakaranlığın\nbaşlangıcı (gündoğumu-30 dk.) arasındaki veya güneş yuvarlağının ufuk hattının akşam 6 derece\naltındaki battığı zamanla, sabah 6 derece altında doğduğu zaman arasındaki süreyi,\nç) Genel Müdür: Sivil Havacılık Genel Müdürünü,\nd) Genel Müdürlük: Sivil Havacılık Genel Müdürlüğünü,\ne) Hava aracı: Havalanabilen ve havada seyredebilme kabiliyetine sahip her türlü aracı,\nf) Hava aracı kategorisi: Uçak, helikopter, hava gemisi, planör, serbest balon ve çok hafif\nhava araçları gibi belirli temel özelliklere göre hava aracının sınıflandırılmasını,\ng) İkinci pilot: Hava aracında lisans veya yetki için uçuş eğitimi almak amacıyla bulunan\npilotlar haricinde, birden çok pilotu gerektiren bir hava aracında, sorumlu pilot olarak görev\nyapan pilot dışında görev yapan pilotu,\nğ) Kontrol pilotu yetkisi: Pilot adaylarının, pilotların, uçuş öğretmenlerinin ve diğer\nkontrol pilotlarının yeterlilik kontrolü/yetenek testlerini yapmak üzere Genel Müdürlük\ntarafından yetki kategorileri onaylanarak atanan ve isimleri yayımlanan öğretmen pilotlara\nverilen yetkiyi,\nh) (Değişik:RG-1/7/2022-31883) Lisansın çevrilmesi: Yabancı ülkelerce tanzim edilmiş\n\nlisansların Türk lisansına çevrilmesini,\nı) Onaylı eğitim: Genel Müdürlük tarafından onaylı, özel bir müfredat ve gözetim altında\nyürütülen eğitimi,\ni) Operasyonel seviye: Telsiz haberleşmesi için gerekli olan asgari seviyeyi,\nj) Organizasyon: Bu Yönetmeliğin ilgili maddelerine uygun olarak yetkilendirilmiş kamu\nkurum ve kuruluşları ile gerçek ve tüzel kişilere ait işletmeleri,\nk) Otorite: ICAO üyesi ülkelerin sivil havacılık organizasyonlarından sorumlu\nkurumu/kuruluşu,\nl) Sertifika: Belgelendirme işlemleri sonucunda yayımlanan her türlü onay veya diğer\ndokümanı,\nm) Sorumlu pilot: Uçuş sorumlusu olarak görevlendirilen ve uçuşun emniyetli bir şekilde\ngerçekleştirilmesiyle yükümlü pilotu,\nn) Tek pilotlu hava aracı: Operasyonu bir pilot tarafından yürütülecek şekilde\nsertifikalandırılmış hava aracını,\no) Temdit: Bir yetkinin veya onayın, geçerlilik süresi bitmeden gereksinimlerin yerine\ngetirilmesi koşuluyla, sahibine sağladığı imtiyazların daha sonraki belirli bir periyoda kadar\nuzatılmasını,\nö) Uçuş disiplinsizliği: Uçuş emniyetini sağlamaya yönelik belirlenmiş olan ulusal ve\nuluslararası kurallar dışında gerçekleştirilen eylemi,\np) Uçuş ekibi üyesi: Uçuş süresince bir hava aracının operasyonu için gerekli olan\ngörevleri yerine getirmekten sorumlu, Genel Müdürlük tarafından lisanslandırılmış kişileri,\nr) Uçuş simülatörü: Tam uçuş simülatörü, uçuş eğitim cihazı, uçuş ve navigasyon prosedür\neğitim cihazı veya temel alet eğitim cihazı kapsamındaki eğitim cihazlarını,\ns) Validasyon: EASA üyesi olmayan ülkelerce Şikago Sözleşmesinin Personel\nLisanslandırma konulu Ek-1’ine göre düzenlenmiş lisansların Türk tescilli hava araçlarında\nkullanımının geçerli kılınmasını,\nş) Yenileme: Bir yetkinin veya onayın geçerlilik süresinin sona ermesi sonucu,\ngereksinimlere uyulması koşuluyla, sözü edilen yetki veya onayın süresinin daha sonraki belirli\nbir periyoda kadar yeniden düzenlenmesini,\nt) Yetenek testi: Bir adayın lisans veya yetki tanzimi için, sözlü sınavı da içerecek şekilde\nyeteneklerini kontrol pilotuna sergilemesini,\nu) Yeterlilik kontrolü: Bir adayın yetkilerinin temdidi ya da yenilenmesi için, gerektiğinde\nsözlü sınavı da kapsayacak şekilde uçuş yeteneklerini kontrol pilotuna sergilemesini,\nü) Yetki: Lisans üzerinde lisansa ait özel koşulları, imtiyazları veya sınırlandırmaları\nbelirten kaydı,\nv) Yetkilendirme: Genel Müdürlük tarafından ilgili koşulları karşılayan gerçek ve tüzel\nkişilere belirli bir amaca yönelik verilen imtiyazı,\ny) Yönetici personel: Ulusal ve uluslararası mevzuatın gerekliliklerini yerine getirmekten\nGenel Müdürlüğe karşı sorumlu olan yöneticileri,\nifade eder."
+    },
+    {
+      "ref": "Madde 4(2)",
+      "parent_ref": "Madde 4",
+      "body": "(2) Bu Yönetmelikte geçen kısaltmalar;\na) ATPL: Havayolu nakliye pilotu lisansını,\nb) (Mülga:RG-19/11/2026-33435)\nc) BITD: Temel alet eğitim cihazını,\nç) BPL: Balon pilot lisansını,\nd) CPL: Ticari pilot lisansını,\ne) CRE: Sınıf yetkisi kontrol pilotluğunu,\nf) CRI: Sınıf yetkisi öğretmenini,\ng) ÇHHA: Çok hafif hava araçlarını,\nğ) EASA: Avrupa Havacılık Emniyet Ajansını,\nh) FE: Uçuş kontrol pilotunu,\nı) FFS: Tam uçuş simülatörünü,\n\ni) FI: Uçuş öğretmenini,\nj) FNPT: Uçuş ve navigasyon prosedür eğitim cihazını,\nk) FS: Uçuş simülatörünü,\nl) FTD: Uçuş eğitim cihazını,\nm) FIE: Uçuş öğretmeni yetkisi kontrol pilotunu,\nn) ICAO: Uluslararası Sivil Havacılık Organizasyonunu,\no) IFR: Aletli uçuş kuralları veya koşullarını,\nö) (Mülga:RG-19/11/2026-33435)\np) LAPL: Hafif hava aracı pilot lisansını,\nr) MCC: Uçuş ekibi işbirliğini,\ns) MCCI: Uçuş ekibi işbirliği öğretmenini,\nş) MPL: Çoklu ekip pilot lisansını,\nt) PPL: Hususi pilot lisansını,\nu) PIC: uçuş sorumlusu olarak görevlendirilen ve uçuşun emniyetli bir şekilde\ngerçekleştirilmesiyle yükümlü pilotu,\nü) R/T: Telsizle haberleşme yetkisini,\nv) SFE: Sentetik uçuş kontrol pilotluğunu,\ny) SFI: Sentetik uçuş öğretmenini,\nz) SPL: Planör pilot lisansını,\naa) TRE: Tip intibak yetkisi kontrol pilotunu,\nbb) TRI: Tip intibak yetkisi öğretmenini,\ncc) UPL: Çok hafif hava aracı pilotu lisansını,\nifade eder."
+    },
+    {
+      "ref": "Madde 4(3)",
+      "parent_ref": "Madde 4",
+      "body": "(3) Bu Yönetmelikte belirtilmeyen tanım ve kısaltmalar için 2920 sayılı Kanun, (Değişik\nibare:RG-15/1/2019-30656 Mükerrer) 4 sayılı Bakanlıklara Bağlı, İlgili, İlişkili Kurum ve\nKuruluşlar ile Diğer Kurum ve Kuruluşların Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi ve\nuluslararası sivil havacılık kuruluşları tarafından yayımlanan belgelerde belirtilen tanımlar esas\nalınır."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "Uygulama",
+      "body": "MADDE 5 – (1) Bu Yönetmelikte geçen lisans, yetki, yetkilendirme, onay veya sertifikalar,\naksi belirtilmediği takdirde, Avrupa Komisyonu tarafından yayımlanan 1178/2011 sayılı\nuluslararası regülasyonuna göre düzenlenmiş lisans, yetki, yetkilendirme, onay ya da\nsertifikalardır. Ancak, çok hafif hava araçları ile ilgili hususlar sadece milli usullere göre\ndüzenlenmektedir.\n(2) Bu Yönetmelikte bahsi geçen tüm uçuş simülatörleri Genel Müdürlük, EASA veya EASA\nüyesi bir ülke tarafından kalifikasyon onaylı olmak zorundadır.\n(3) (Değişik:RG-1/7/2022-31883) EASA veya üye ülkeler tarafından onaylanmış\norganizasyonlar dışında alınan hava aracı tip yetkisi eğitimleri, Genel Müdürlükçe uygun\ngörülmesi halinde, lisans üzerine işlenmek suretiyle, sadece o ülke tescilindeki hava araçlarında\nsınırlandırılarak kabul edilebilir."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "Uçuş ekibi üyesi olarak yetkilendirme",
+      "body": "MADDE 6 – (1) Türk sivil hava aracı tescilinde kayıtlı bir hava aracında uçuş ekibi üyesi\nolarak görev yapacak personelin, icra edilecek göreve uygun ve geçerli yetki veya yetkiler\niçeren;\na) Bu Yönetmelik hükümlerine göre düzenlenmiş bir lisansa veya,\nb) (Değişik:RG-1/7/2022-31883) EASA üyesi bir devlet tarafından tanzim edilmiş ve Genel\nMüdürlükçe sahibinin Türkiye'de çalıştırılmasına izin verilmiş geçerli bir Part-FCL lisansına veya,\nc) Yabancı bir ülke tarafından Şikago Sözleşmesinin Personel Lisanslandırma konulu Ek-1’ine göre düzenlenmiş ve Genel Müdürlük tarafından validasyonu yapılmış lisansa,\nsahip olması gerekir.\n\n(2) Lisans veya yetki sahibi bir kişi, lisansının veya yetkisinin kendisine tanıdığı\nimtiyazlardan başkasını kullanamaz.\n(3) Bir başvuru ya da lisans sahibinin bu Yönetmelikteki veya ilgili diğer düzenlemelerdeki\nkoşulları daha önceden veya hâlihazırda karşılamadığı tespit edildiğinde, Genel Müdürlük ilgili\nprosedürlerine uygun olarak ilgili lisans, yetki, yetkilendirme, onay veya sertifikanın imtiyazlarını\nsınırlandırır, askıya alır veya iptal eder."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "Lisans, yetki, yetkilendirme, onay ve sertifikaların kabulü",
+      "body": "MADDE 7 – (Değişik:RG-1/7/2022-31883)\n1) EASA üyesi devletlerce Avrupa Komisyonu tarafından yayımlanan 1178/2011 sayılı\nuluslararası regülasyonuna ve ilgili prosedür şartlarına göre verilen lisanslar, lisansla ilgili\nmevzuat gerekliliklerinin karşılanması koşulu ile Genel Müdürlükçe milli lisansa çevrilebilir.\nYetki, yetkilendirme, onay ve sertifikalar ise Genel Müdürlük tarafından aksi yönde koşullar\nbelirlenmedikçe kabul edilir. Genel Müdürlük ilgili ülkeden lisans, yetki, onay, yetkilendirme\nveya sertifikaların geçerliliğini teyit edebilir.\n(2) EASA üyesi olmayan bir devlet tarafından verilen bir lisans, Genel Müdürlüğün\ninisiyatifiyle Türk sivil hava aracı tescilinde kayıtlı bir hava aracında kullanım için validasyon\nyapılabilir.\n(3) Yabancı ülkeler tarafından düzenlenmiş lisanslar, lisansla ilgili tüm gereksinimlerin\nkarşılanması koşulu ile Genel Müdürlükçe milli lisansa çevrilebilir.\n(4) Bu Yönetmelik hükümlerinden farklı koşullara bağlı olarak tanzim edilmiş bir lisansın\nüzerinde bu farklılık belirtilir."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "Devlet hava araçlarında görev yapan pilotların kredilendirilmesi",
+      "body": "MADDE 8 – (Değişik:RG-1/7/2022-31883)\n(1) Bu Yönetmelikteki lisans ve yetkiler için başvuruda bulunan devlet hava araçlarında\ngörev alan pilotların devlet hava araçlarındaki görev yaparken kazandıkları bilgi, tecrübe ve\nyetenekleri mevzuattaki gereklilikler doğrultusunda kredilendirilebilir."
+    },
+    {
+      "ref": "Madde 9",
+      "heading": "Lisansların ve yetkilerin geçerliliği",
+      "body": "MADDE 9 – (1) Bir lisans sahibi, bu Yönetmelikte lisansı ile ilgili belirtilmiş olan şartların\nyerine getirilmemesi ve yeterliliğinin korunmaması halinde Genel Müdürlük tarafından verilen\nherhangi bir lisans veya yetki ile kendisine tanınan imtiyazları kullanamaz.\n(2) Bir lisansın geçerliliği, içindeki mevcut yetkilerin ve düzenlenme esasları Genel\nMüdürlük tarafından belirlenmiş sağlık sertifikasının geçerlilik süresi ile sınırlıdır.\n(3) Bir pilot, sahip olduğu imtiyazları kullanabilmek için geçerli lisansını, geçerli sağlık\nsertifikasını ve kimliğini ispatlayacak fotoğraflı ve muteber bir belgeyi yanında bulundurur.\n(4) (Değişik:RG-1/7/2022-31883) Bir lisans, sertifika veya yetki belgesinin tanzimi,\ntemdidi ya da yenilenmesi esnasında bir yetkinin geçerlilik süresi ilgili takvim ayının son gününe\nkadar uzatılır.\n(5) Uçak, helikopter ve hava gemisi kategorilerinde pilotlar telsiz haberleşmesinde\nkullanılan dilde en az operasyonel seviyede yeterliliğe sahip olmak zorundadır."
+    },
+    {
+      "ref": "Madde 10",
+      "heading": "Testlerin yapılmasıyla ilgili düzenlemeler",
+      "body": "MADDE 10 – (1) Genel Müdürlük, kendi adına yetenek testlerini ve yeterlilik kontrollerini\nyürütecek uygun nitelikteki kişileri belirleyerek kontrol pilotu olarak yetkilendirir.\n(2) Genel Müdürlük, gerekli olan kontrol pilotlarının sayısını; işletmelerde ve\norganizasyonlarda görev yapan pilotların sayısına ve bu işletmelerin ve organizasyonların\nyerleşik adreslerinin bölgelerine göre yoğunluğunu dikkate alarak belirler.\n(3) Genel Müdürlük, kontrol pilotlarının hangi yetkilere sahip olduğunu gösteren bir liste\ntutar ve yayınlar.\n(4) Kontrol pilotları, Genel Müdürlüğün yazılı izni olmadıkça, kendilerinin uçuş eğitimi\nverdikleri ve yetenek testi için önerdikleri adayları lisans veya yetki için teste tabi tutamaz.\n(5) Lisans veya yetki almak için yapılacak yetenek testinden önce adayın ilgili teorik bilgi\nsınavını geçmiş olması gerekir. ATPL tanzimi hariç, diğer yetenek test veya testlerine girecek\naday; ilgili test veya testlere, adayın eğitiminden sorumlu olan organizasyon tarafından sevk\n\nedilir."
+    },
+    {
+      "ref": "Madde 11",
+      "heading": "Tıbbi uygunluk",
+      "body": "MADDE 11 – (1) Bir lisansın imtiyazlarını kullanmak veya başvuruda bulunmak için lisans\nya da başvuru sahibinin Genel Müdürlük veya Genel Müdürlük tarafından yetkilendirilmiş bir\nhavacılık tıp merkezi tarafından verilmiş, lisans imtiyazlarına uygun sınıfta, geçerli bir sağlık\nsertifikasına sahip olması gerekir."
+    },
+    {
+      "ref": "Madde 12",
+      "heading": "Tıbbi uygunlukta azalma",
+      "body": "MADDE 12 – (1) Lisans sahipleri, hava araçlarını emniyetli bir şekilde kullanamayacak\nseviyede sağlık yönünden herhangi bir bozulmayı fark ettikleri zaman, lisanlarının ve ilgili yetki\nveya yetkilendirmelerinin imtiyazlarını kullanamazlar."
+    },
+    {
+      "ref": "Madde 13",
+      "heading": "Lisansı düzenleyen ülke",
+      "body": "MADDE 13 – (1) Lisans başvurusunda bulunan bir aday, lisans alabilmek için gerekli bütün\nşartları yeterli düzeyde karşıladığını Genel Müdürlüğe gösterir.\n(2) Eğitimin bütünlüğü ve denetlenebilirliği açısından, lisanslandırma işleminin eğitim\nalınan ülke tarafından gerçekleştirilmesi gerekir. Aksi durumlarda ve yarım kalmış eğitimlerde\nGenel Müdürlük tarafından herhangi bir şekilde kredilendirme/kabul işlemi yapılamaz.\n(3) (Değişik:RG-1/7/2022-31883) Tip yetkisine ve ilave yetkilere yönelik eğitimler, bu\nYönetmelik ve Part-FCL hükümlerine göre EASA veya EASA üyesi bir devlet tarafından\nyetkilendirilmiş onaylı eğitim organizasyonunda alınabilir.\n(4) (Mülga:RG-1/7/2022-31883)\n(5) (Mülga:RG-1/7/2022-31883)\n(6) (Mülga:RG-1/7/2022-31883)"
+    },
+    {
+      "ref": "Madde 14",
+      "heading": "Uçuş ekibi lisans formatı ve özellikleri",
+      "body": "MADDE 14 – (1) Bu Yönetmelik hükümlerine göre Genel Müdürlük tarafından\ndüzenlenecek uçuş ekibi lisanslarının formatı ve özellikleri, Genel Müdürlük tarafından\nuluslararası gereklilikler de göz önüne alınarak belirlenir."
+    },
+    {
+      "ref": "Madde 15",
+      "heading": "Uçuş süresinin kaydedilmesi",
+      "body": "MADDE 15 – (1) (Değişik:RG-1/7/2022-31883) Pilot olarak gerçekleştirilen tüm uçuşların\nayrıntıları, Genel Müdürlük tarafından belirlenen uçuş kayıt defteri formatına uygun olarak\nkaydedilir.\n(2) Lisans sahipleri tüm uçuş kayıtlarını tutmak ve istenildiğinde Genel Müdürlüğe sunmak\nzorundadır."
+    },
+    {
+      "ref": "Madde 16",
+      "heading": "Tüm pilot lisansları için genel şartlar",
+      "body": "MADDE 16 – (Değişik:RG-19/11/2026-33435)"
+    },
+    {
+      "ref": "Madde 16(1)",
+      "parent_ref": "Madde 16",
+      "body": "(1) Pilot lisansı için müracaatlarda aşağıdaki şartlar aranır:\na) Lisansın türüne uygun olarak geçerli sağlık sertifikası sahibi olmak.\nb) 26/9/2004 tarihli ve 5237 sayılı Türk Ceza Kanununun 53 üncü maddesinde belirtilen\nsüreler geçmiş olsa bile; kasten işlenen bir suçtan dolayı iki yıl veya daha fazla süreyle hapis\ncezası ile hüküm giymemiş olmak.\nc) Affa uğramış olsa bile;\n1) Devletin güvenliğine karşı suçlardan, Anayasal düzene ve bu düzenin işleyişine karşı\nsuçlardan, milli savunmaya karşı suçlardan, Devlet sırlarına karşı suçlar ve casusluktan, göçmen\nkaçakçılığı ve insan ticareti suçlarından, cinsel dokunulmazlığa karşı suçlardan,\n2) Uyuşturucu veya uyarıcı madde imal ve ticareti, uyuşturucu veya uyarıcı madde\nkullanılmasını kolaylaştırma, kullanmak için uyuşturucu veya uyarıcı madde satın alma, kabul\netme veya bulundurma ya da uyuşturucu veya uyarıcı madde kullanma, suçtan kaynaklanan\nmalvarlığı değerlerini aklama, örgüt, kasten öldürme, hileli iflas, ihaleye fesat karıştırma, edimin\nifasına fesat karıştırma, müstehcenlik, fuhuş, zimmet, irtikap, rüşvet, hırsızlık, dolandırıcılık,\nsahtecilik, suç işlemek amacıyla örgüt kurma, ulaşım araçlarının hareketinin engellenmesi,\nkaçırılması veya alıkonulması suçlarından,\n\n3)12/4/1991 tarihli ve 3713 sayılı Terörle Mücadele Kanununa, 21/3/2007 tarihli ve 5607\nsayılı Kaçakçılıkla Mücadele Kanununa, 10/7/1953 tarihli ve 6136 sayılı Ateşli Silahlar ve Bıçaklar\nile Diğer Aletler Hakkındaki Kanuna muhalefetten,\nhüküm giymemiş olmak.\nç) Terör örgütlerine veya Milli Güvenlik Kurulunca Devletin milli güvenliğine karşı\nfaaliyette bulunulduğuna karar verilen yapı, oluşum veya gruplara üyeliği, mensubiyeti veya\niltisakı yahut bunlarla irtibatı olduğu değerlendirilerek kamu görevinden çıkarılmamış olmak.\nd) Ticari hava taşımacılığında bulunmak isteyen, aletli uçuş yetkisi veya uçuş öğretmenliği\nyetkisi sahibi olmak isteyen pilotlar için en az lise veya dengi okul mezunu olmak."
+    },
+    {
+      "ref": "Madde 16(2)",
+      "parent_ref": "Madde 16",
+      "body": "(2) Durumları lisans tanziminden sonra değişerek birinci fıkranın (b), (c), (ç) ve (d)\nbentlerindeki şartları sağlamadığı veya lisans tanzimi sırasında gerçeğe aykırı belge sunduğu\ntespit edilenlerin pilot lisansları iptal edilir."
+    },
+    {
+      "ref": "Madde 17",
+      "heading": "Öğrenci pilot lisansı imtiyazları",
+      "body": "MADDE 17 – (1) Öğrenci pilot lisansı; uçak, helikopter, hava gemisi, balon, planör ve\nÇHHA kategorilerinde lisans almaya esas teşkil edecek eğitimleri alabilmeleri için pilot\nadaylarına eğitime başlamadan önce tanzim edilir. Öğrenci pilot lisansı ile sadece eğitim\namacıyla ve eğitim programına uygun olan uçuşlar yapılabilir. Başvuru, ilgili (Mülga ibare:RG-1/7/2022-31883) eğitim organizasyonu tarafından gerekli belge ve bilgileri kapsayan talep\nformları ile Genel Müdürlüğe yapılır. Bu belge, bilgi ve formlar üzerinde değerlendirmeler yapılır\nve durumu uygun olanlara öğrenci pilot lisansı düzenlenir.\n(2) Öğrenci pilot lisansı başvuru sahiplerinin sağlık sertifikalarında, tek pilota sertifikalı\nhava araçlarında sorumlu pilot olarak uçmalarına engel bir kısıtlama bulunmaması gerekir."
+    },
+    {
+      "ref": "Madde 18",
+      "heading": "Yalnız uçuş şartları",
+      "body": "MADDE 18 – (1) Pilot adaylarının eğitim planına uygun olarak gerekli yalnız uçuş ve yalnız\nseyrüsefer uçuşlarını icra edebilmeleri için yeterli ve gerekli eğitimlerin verilmesi uçuş\nöğretmenleri ve (Mülga ibare:RG-1/7/2022-31883) eğitim organizasyonu tarafından sağlanır ve\nbu durum uçuş kayıt defterleri ile öğrenci pilot lisanslarına uçuş öğretmeni tarafından\nkaydedilerek onaylanır.\n(2) (Değişik:RG-1/7/2022-31883) Öğrenci pilotların normal hava trafik akışını ihlal\netmeyecek ve uçuş emniyet kurallarına uygun olarak uçuşlarını icra etmelerini sağlayacak\ntedbirleri almaktan aday pilotun uçuşlarını yaptıran eğitim organizasyonu sorumludur.\n(3) Öğrenci pilotların yalnız uçuşa gönderilmeden önce ilgili hava trafik haberleşme\nkurallarını bildiği ve uygulayabildiği kayıt altına alınır. Öğrenci pilot lisansındaki R/T hanesi, R/T\nkontrolünü yapan uçuş öğretmeni tarafından onaylanır.\n(4) Öğrenci pilotların normal hava trafik akışını ihlal etmeyecek ve uçuş emniyet\nkurallarına uygun olarak uçuşlarını icra etmelerini sağlayacak tedbirleri almaktan aday pilotun\nuçuşlarını yaptıran onaylı eğitim organizasyonu sorumludur."
+    },
+    {
+      "ref": "Madde 19",
+      "heading": "Hafif hava aracı pilotu lisansı (LAPL) imtiyazları",
+      "body": "MADDE 19 – (1) Hafif hava aracı pilot lisansına sahip bir pilotun imtiyazı; ilgili hava aracı\nkategorisinde ticari olmayan operasyonlarda, herhangi bir gelir elde etmeksizin, sorumlu pilot\nolarak uçmaktır.\n(2) Hafif hava aracı pilot lisansı uçak, helikopter, planör ve balon kategorileri için\ndüzenlenir."
+    },
+    {
+      "ref": "Madde 20",
+      "heading": "Hususi pilot lisansı (PPL) imtiyazları",
+      "body": "MADDE 20 – (1) Hususi pilot lisansına sahip bir pilotun imtiyazı; ilgili hava aracı\nkategorisinde ticari olmayan operasyonlarda, herhangi bir gelir elde etmeksizin, sorumlu pilot\nya da ikinci pilot olarak uçmaktır.\n(2) Hususi pilot lisansı uçak, helikopter ve hava gemisi kategorileri için düzenlenir."
+    },
+    {
+      "ref": "Madde 21",
+      "heading": "Planör pilotu lisansı (SPL) imtiyazları",
+      "body": "MADDE 21 – (1) Planör pilotu lisansına sahip bir pilotun imtiyazı; planörlerle ve motorlu\nplanörlerle sorumlu pilot olarak uçmaktır."
+    },
+    {
+      "ref": "Madde 22",
+      "heading": "Balon pilotu lisansı (BPL) imtiyazları",
+      "body": "MADDE 22 – (1) Balon pilotu lisansına sahip bir pilotun imtiyazı; balonlarla ve sıcak hava\ngemileriyle sorumlu pilot olarak uçmaktır."
+    },
+    {
+      "ref": "Madde 23",
+      "heading": "Ticari pilot lisansı (CPL) imtiyazları",
+      "body": "MADDE 23 – (1) Ticari pilot lisansına sahip bir pilotun imtiyazı; ilgili hava aracı\nkategorisinde;\na) LAPL ve PPL sahiplerinin tüm imtiyazlarını kullanmak,\nb) Ticari hava taşımacılığı yapmayan bir hava aracında, sorumlu pilot ya da ikinci pilot\nolarak uçmak,\nc) Tek pilotlu hava aracında ticari hava taşımacılığında sorumlu pilot olarak uçmak,\nç) Ticari hava taşımacılığında ikinci pilot olarak uçmaktır.\n(2) Ticari pilot lisansı uçak, helikopter ve hava gemisi kategorileri için düzenlenir."
+    },
+    {
+      "ref": "Madde 24",
+      "heading": "Çoklu ekip pilot lisansı (MPL) imtiyazları",
+      "body": "MADDE 24 – (1) Çoklu ekip pilot lisansına sahip bir pilotun imtiyazı; ikinci pilot ile\nişletilmesi gereken uçakta ikinci pilot olarak görev yapmaktır.\n(2) Çoklu ekip pilot lisansı uçak kategorisi için düzenlenir."
+    },
+    {
+      "ref": "Madde 25",
+      "heading": "Havayolu nakliye pilotu lisansı (ATPL) imtiyazları",
+      "body": "MADDE 25 – (1) Havayolu nakliye pilotu lisansına sahip bir pilotun imtiyazı;\na) LAPL, PPL ve CPL sahibinin tüm imtiyazlarını kullanmak,\nb) Ticari hava taşımacılığındaki bir hava aracının sorumlu pilotu olarak görev yapmaktır.\n(2) Havayolu nakliye pilotu lisansı uçak, helikopter ve hava gemisi kategorileri için\ndüzenlenir."
+    },
+    {
+      "ref": "Madde 26",
+      "heading": "Aletli uçuş yetkisi (IR)",
+      "body": "MADDE 26 – (1) Bir uçak, helikopter, hava gemisi ya da dikey kalkışlı hava aracı ile IFR\nşartlardaki operasyonları; sadece söz konusu hava aracı kategorisine uygun bir aletli uçuş yetkisi\nolan PPL, CPL, MPL veya ATPL sahibi tarafından ya da yetenek testi veya çift kumanda uçuş\neğitimi sırasında gerçekleştirilebilir."
+    },
+    {
+      "ref": "Madde 27",
+      "heading": "Çok hafif hava aracı pilotu lisansı (UPL) imtiyazları",
+      "body": "MADDE 27 – (1) Çok hafif hava aracı pilotunun imtiyazı, sertifikasyonu çok hafif hava\naracı olarak yapılmış hava araçlarında sorumlu pilot olarak görev yapmaktır."
+    },
+    {
+      "ref": "Madde 28",
+      "heading": "İmtiyazlar",
+      "body": "MADDE 28 – (1) Sınıf veya tip yetkisi sahiplerinin imtiyazları, yetkide belirtilen sınıfta veya\ntipte hava araçlarında pilot olarak uçmaktır.\n(2) Lisans sahipleri, geçerli ve uygun bir sınıf veya tip yetkisine sahip olmadıkları\nmüddetçe bir hava aracında pilotluk yapamazlar."
+    },
+    {
+      "ref": "Madde 29",
+      "heading": "İlave yetkiler",
+      "body": "MADDE 29 – (1) Genel Müdürlük, lisans sahiplerine ilgili şartları sağlaması halinde\nakrobasi, planör ve pano çekme, gece uçuş yetkisi, dağ uçuşu yetkisi ve test uçuşu yetkisi gibi\nilave yetkiler verebilir."
+    },
+    {
+      "ref": "Madde 30",
+      "heading": "Genel koşullar",
+      "body": "MADDE 30 – (1) Uçuş eğitimi verecek tüm öğretmenler eğitim verecekleri hava aracında\ngeçerli yetki ile lisansa ve eğitim sırasında sorumlu pilot olarak uçabilme niteliğine sahip olmak\nzorundadır.\n(2) Öğretmenler verdikleri eğitime uygun bir öğretmenlik sertifikasına sahip olması\nhalinde, sentetik uçuş eğitimi veya MCC eğitimi verebilir.\n(3) Bir öğretmen, gerekli şartları yerine getirerek birden fazla öğretmenlik yetkisine sahip\nolabilir.\n(4) İlave öğretmen yetkisi için başvuran adaylar, sahip olduğu öğretmen yetkisi için daha\nönceden eğitim ve öğretimini görerek kazandıkları “eğitim ve öğretim tekniği” konusunda\n\nkredilendirilebilir."
+    },
+    {
+      "ref": "Madde 31",
+      "heading": "Öğretmenlik yetkileri",
+      "body": "MADDE 31 – (1) Uçuş öğretmenliği yetkileri 9 kategoride düzenlenir. Bunlar;\na) Uçuş öğretmenliği (FI),\nb) Tip yetkisi öğretmenliği (TRI),\nc) Sınıf yetkisi öğretmenliği (CRI),\nç) Aletli uçuş yetkisi öğretmenliği (IRI),\nd) Sentetik uçuş öğretmenliği (SFI),\ne) MCC öğretmenliği (MCCI),\nf) Sentetik eğitim öğretmenliği (STI),\ng) Dağ uçuşu yetkisi öğretmenliği (MI),\nğ) Test uçuşu öğretmenliğidir (FTI)."
+    },
+    {
+      "ref": "Madde 32",
+      "heading": "Genel koşullar",
+      "body": "MADDE 32 – (1) Kontrol pilotluğu yetkilendirmesi için kontrol pilotları;\na) Yetenek testleri, yeterlilik kontrolleri veya yetkinlik değerlendirmelerini icra etmek\nüzere en az yetkilendirilecekleri lisans, yetki veya sertifikaya denk lisansa, yetkiye veya\nsertifikaya ve bunlar için eğitim verme imtiyazlarına,\nb) Yetenek testi, yeterlilik kontrolü veya yetkinlik değerlendirmesinin hava aracı üzerinde\nyapıldığı durumlarda, söz konusu hava aracında PIC olarak uçma imtiyazına,\nsahip olmak zorundadır.\n(2) Bu Yönetmelikte belirtilen tecrübe ve nitelikleri taşıyan kontrol pilotları birden fazla\nkontrol pilotluğu yetkisi ile yetkilendirilebilirler.\n(3) Kontrol pilotları, Genel Müdürlük tarafından yayımlanan standardizasyon\ndüzenlemelerine uymak zorundadır."
+    },
+    {
+      "ref": "Madde 33",
+      "heading": "Kontrol pilotu yetkileri",
+      "body": "MADDE 33 – (1) Kontrol pilotu yetkileri 6 kategoride düzenlenir. Bunlar;\na) Uçuş kontrol pilotluğu (FE),\nb) Tip yetkisi kontrol pilotluğu (TRE),\nc) Sınıf yetkisi kontrol pilotluğu (CRE),\nç) Aletli uçuş yetkisi kontrol pilotluğu (IRE),\nd) Sentetik uçuş kontrol pilotluğu (SFE),\ne) Uçuş öğretmeni kontrol pilotluğudur (FIE)."
+    },
+    {
+      "ref": "Madde 34",
+      "heading": "Onaylı eğitim organizasyonları",
+      "body": "MADDE 34 – (1) Lisans ve yetki tanzimine yönelik eğitimler sadece Genel Müdürlükçe\nyetkilendirilmiş onaylı (Ek ibare:RG-1/7/2022-31883) veya beyan edilmiş eğitim\norganizasyonları bünyesinde gerçekleştirilebilir."
+    },
+    {
+      "ref": "Madde 35",
+      "heading": "Teorik bilgi gereksinimleri ve sınavlar",
+      "body": "MADDE 35 – (1) Pilot lisansı veya aletli uçuş yetkisi tanzimi için gerekli teorik bilgi\nsınavları Genel Müdürlük tarafından veya Genel Müdürlükçe bu amaca yönelik özel olarak\nyetkilendirilmiş organizasyonlar tarafından gerçekleştirilir.\n(2) Teorik bilgi sınavları öncesinde teorik bilgi eğitimi gereksinimlerinin sağlanması\nhususundan (Mülga ibare:RG-1/7/2022-31883) eğitim organizasyonları sorumludur."
+    },
+    {
+      "ref": "Madde 36",
+      "heading": "Sorumluluklar",
+      "body": "MADDE 36 – (Değişik:RG-1/7/2022-31883)\n(1) Bu Yönetmelikte belirtilen kuralların ve sınırlamaların uygulanmasından pilotlar, onaylı veya beyan edilmiş\neğitim organizasyonları ve yönetici personel ile organizasyonda görevli diğer ilgili personel Genel Müdürlüğe karşı\n\nsorumludur."
+    },
+    {
+      "ref": "Madde 37",
+      "heading": "İdari yaptırımlar",
+      "body": "İdari yaptırımlar"
+    },
+    {
+      "ref": "Madde 37(1)",
+      "parent_ref": "Madde 37",
+      "body": "(1) Bu maddede düzenlenen idari yaptırımlar, bu Yönetmelik hükümlerine\ngöre yetkilendirilen pilot, uçuş ve teorik bilgi öğretmeni, kontrol pilotu ve sorumlu yönetici\npersonel hakkında Genel Müdürlük tarafından oluşturulacak değerlendirme komisyonunun\nteklifi ve Genel Müdür onayı ile uygulanır. Değerlendirme komisyonu; Genel Müdürlük\npersoneli asgari 3 teknik denetçiden ve gerekli görülmesi halinde pilot veya hava trafik\nkontrolöründen oluşur. Komisyon tarafından gerekli görülmesi halinde idari yaptırım\nuygulanması söz konusu olan personel ile işletmenin sorumlu yöneticilerinin görüşlerine de\nbaşvurulabilir."
+    },
+    {
+      "ref": "Madde 37(2)",
+      "parent_ref": "Madde 37",
+      "body": "(2) (Değişik:RG-1/7/2022-31883) Genel Müdürlük tarafından lisanslandırılan veya\nyetkilendirilen pilot, onaylı eğitim organizasyonları ve yönetici personel ile organizasyonda\ngörevli diğer ilgili personel; bu Yönetmelikte belirtilen kurallara uymakla yükümlüdür. Bu\nYönetmelikte belirtilen kurallara uymayan onaylı eğitim organizasyonuna ve ilgili personele, 4\nsayılı Cumhurbaşkanlığı Kararnamesinin 437 nci ve 441 inci maddesinin birinci fıkrasının (b)\nbendi kapsamında, 2920 sayılı Kanunun 143 üncü maddesi ile 29/1/2013 tarihli ve 28543 sayılı\nResmî Gazete’de yayımlanan Sivil Havacılık Genel Müdürlüğü Tarafından Verilecek İdari Para\nCezaları Hakkında Yönetmelik (SHY-İPC)’te belirtilen idari para cezaları ve aşağıdaki idari\nyaptırımlar uygulanır:\na) Genel Müdürlük tarafından yetkilendirilen onaylı veya beyan edilmiş eğitim\norganizasyonlarının, bu Yönetmelikte veya diğer mevzuatta belirlenen asgari yeterliliklerin\ntamamının veya bir kısmının karşılanmadığının veya kaybedildiğinin tespit edilmesi halinde;\neğitim yetkileri, uygun hale getirilinceye kadar bir kısmı veya tamamı en fazla 3 ay süreyle askıya\nalınır, askı süresi içerisinde asgari yeterlilikler yerine getirilmediği takdirde de eğitim yetkileri\niptal edilir.\nb) Genel Müdürlük tarafından yetkilendirilen onaylı veya beyan edilmiş eğitim\norganizasyonlarının, yetkili kılındıkları eğitimleri onaylı eğitim el kitaplarına uygun şekilde\nzamanında ve tam olarak vermemesi halinde, ilgili eğitim yetkileri en fazla 3 ay süreyle askıya\nalınabilir, askı süresi içerisinde eksikliklerin giderilmemesi halinde eğitim yetkilerinin bir kısmı\nveya tamamı iptal edilir.\nc) Genel Müdürlük tarafından yetkilendirilen onaylı veya beyan edilmiş eğitim\norganizasyonları, görevinden ayrılan bir yönetici personeli en fazla 15 gün içinde Genel\nMüdürlüğe bildirir ve ayrılan bir yönetici personelin yerine atanacak yeni yönetici personeli en\nfazla 45 gün içinde Genel Müdürlüğün onayına sunar. Eğitim organizasyonu, 45 günlük süre\niçerisinde atama yapamaması halinde, makul sebeplerini Genel Müdürlüğe bildirerek ek süre\ntalebinde bulunabilir ve Genel Müdürlük talebi yerinde görürse sürenin bitiminden başlamak\nüzere en fazla 45 gün ek süre verir. Aksi durumlarda onaylı veya beyan edilmiş eğitim\norganizasyonunun yetkisi yönetici personel tamamlanıncaya kadar askıya alınır, 3 ay içerisinde\ntamamlanmadığı takdirde de iptal edilir.\nç) Bu Yönetmelikte belirtilen eğitim programlarını hazırlamayan, eğitimleri Genel\nMüdürlükten onaylı eğitim el kitaplarına uygun şekilde zamanında ve tam olarak vermeyen,\neğitim organizasyonlarında görevli eğitim müdürü ve uygunluğuna göre baş uçuş öğretmeni\nveya baş teorik bilgi öğretmeninin yönetici onay belgesi iptal edilir. Ayrıca Genel Müdürlük\ndüzenlemeleri ve yaptırımlarına uygun davranmayan onaylı veya beyan edilmiş eğitim\norganizasyonlarının ilgili yönetici personellerinin onayları iptal edilir.\nd) Sorumlu yönetici personelden herhangi birisinin yönetici onay belgesinin Genel\nMüdürlük tarafından ilk kez iptal edilmesi halinde bu yönetici en az üç yıl süreyle, ikinci kez\niptali halinde ise süresiz olarak onaylı veya beyan edilmiş eğitim organizasyonlarında yönetici\npersonel olarak görev alamaz.\ne) Bu Yönetmelik hükümlerine göre lisanslandırılan veya yetkilendirilen pilotların, bu\nYönetmelikte belirtilen imtiyazlarını uygun kullanmamaları veya uçuş disiplinsizliğinde\nbulunmaları halinde, Genel Müdürlük tarafından oluşturulacak bir değerlendirme\n\nkomisyonunun tespit edeceği kusur derecesine göre, pilot lisansları bir aydan iki yıla kadar\naskıya alınır. Askı bitim tarihinden itibaren 3 yıl içerisinde aynı ya da benzer uygunsuzluğun\ntekrarlanması halinde ise pilot lisansları bir daha verilmemek üzere iptal edilir. Uçuş emniyetini\nağır ihmal ile veya kasıtlı olarak ihlal edenlerin lisansları bu sürelere tabi olmaksızın\ndeğerlendirme komisyonu kararı ile iptal edilir.\nf) Yetkilendirilen uçuş ve teorik bilgi öğretmenlerinin, bu Yönetmelikte belirtilen\nimtiyazlarını uygun kullanmadıklarının tespiti halinde Genel Müdürlük tarafından oluşturulacak\nbir değerlendirme komisyonunun tespit edeceği kusur derecesine göre, öğretmenlik yetkileri bir\naydan bir yıla kadar askıya alınır. Askı bitim tarihinden itibaren 3 yıl içerisinde aynı ya da benzer\nuygunsuzluğun tekrarlanması halinde ise öğretmenlik yetkileri bir daha verilmemek üzere iptal\nedilir. Bu imtiyazlarını ağır ihmal ile veya kasıtlı olarak uygunsuz kullananların öğretmenlik\nyetkileri ve gerekli görülmesi halinde lisansları bu sürelere tabi olmaksızın değerlendirme\nkomisyonu kararı ile iptal edilir.\ng) Yetkilendirilen kontrol pilotlarının, bu Yönetmelikte belirtilen imtiyazlarını uygun\nkullanmadıklarının Genel Müdürlük tarafından oluşturulacak bir değerlendirme komisyonu\ntarafından tespiti halinde, kontrol pilotluğu yetkileri iptal edilir ve 3 yıl geçmeden tekrar\nverilmez. Aynı ya da benzer hareketin tekrarlanması halinde ise kontrol pilotluğu yetkileri bir\ndaha verilmemek üzere iptal edilir. Bu imtiyazlarını ağır ihmal ile veya kasıtlı olarak uygunsuz\nkullananların kontrol pilotluğu yetkisi ile beraber ve gerekli görülmesi halinde öğretmenlik\nyetkisi ve lisansları, değerlendirme komisyonu kararı ile askıya alınır veya iptal edilir.\nğ) Bu madde kapsamında değerlendirme komisyonu tarafından hakkında idari yaptırım\nuygulanmasına karar verilen pilotun başka bir ülke tarafından lisanslandırılmış olması\ndurumunda bu madde hükümlerine bakılmaksızın validasyon belgesi veya çalışma yetki belgesi\nyenilenmemek üzere iptal edilir ve pilot lisansını düzenleyen sivil havacılık teşkilatına bilgi\nverilir."
+    },
+    {
+      "ref": "Madde 37(3)",
+      "parent_ref": "Madde 37",
+      "body": "(3) Yetkinin iptal edilmesi durumunda yetki belgelerini, yönetici personel onay formlarını\nve diğer sertifikaların asıllarını 15 gün içerisinde Genel Müdürlüğe iade etmeyen onaylı eğitim\norganizasyonun ilgili yönetici personelinin yönetici personel onayı iptal edilir."
+    },
+    {
+      "ref": "Madde 37(4)",
+      "parent_ref": "Madde 37",
+      "body": "(4) (Değişik:RG-1/7/2022-31883) Genel Müdürlük tarafından yapılan denetleme\nesnasında, denetçilerin görevlerini yapmasına engel olunması, talep edilen bilgi ve belgelerin\nzamanında ve tam olarak denetçilere sunulmaması, gerçeğe aykırı belge tanzim edilmesi\nhalinde sorumlu yönetici personel onayı ile birlikte uygunsuzluğun etki alanı dikkate alınarak\nonaylı veya beyan edilmiş eğitim organizasyonunun yetkisinin tümü veya bir kısmı, Genel\nMüdürlük onayı ile iptal edilir."
+    },
+    {
+      "ref": "Madde 37(5)",
+      "parent_ref": "Madde 37",
+      "body": "(5) 16 ncı maddenin birinci fıkrasının (d) bendi hükümleri gereğince, Genel Müdürlükçe\ndüzenlenen pilot lisansları iptal edilen kişilerin, pilotluk yaptığı döneme ilişkin aldığı eğitimler,\nuçuş süreleri ve benzeri hususlar hakkında kredilendirme ve/veya dönüştürme yapılmaz ve yeni\npilot lisansı düzenlenmez. Genel Müdürlükten aldıkları pilot lisansları ile birlikte lisanslarına\nbağlı tüm sertifika ve yetkiler iptal edilir."
+    },
+    {
+      "ref": "Madde 38",
+      "heading": "Alt düzenleyici işlemler",
+      "body": "MADDE 38 – (1) Genel Müdürlük bu Yönetmelikte belirtilen hükümler çerçevesinde alt\ndüzenlemeler yapabilir."
+    },
+    {
+      "ref": "Geçici Madde 1",
+      "heading": "Geçiş süreci",
+      "body": "GEÇİCİ MADDE 1 – (Mülga:RG-19/11/2026-33435)"
+    },
+    {
+      "ref": "Madde 39",
+      "heading": "Yürürlükten kaldırılan yönetmelik",
+      "body": "MADDE 39 – (1) 6/6/2006 tarihli ve 26190 sayılı Resmî Gazete’de yayımlanan Uçak Pilotu\nLisans Yönetmeliği (SHY-1) yürürlükten kaldırılmıştır."
+    },
+    {
+      "ref": "Madde 40",
+      "heading": "Yürürlük",
+      "body": "MADDE 40 – (1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer."
+    },
+    {
+      "ref": "Madde 41",
+      "heading": "Yürütme",
+      "body": "MADDE 41 – (1) Bu Yönetmelik hükümlerini Sivil Havacılık Genel Müdürü yürütür."
+    }
+  ]
+}

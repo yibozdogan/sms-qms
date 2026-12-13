@@ -1,0 +1,420 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-MED",
+  "revision_label": "Rev.4 (31.12.2021)",
+  "content_sha256": "240ab2debda888c20e5338bc9ded6139e1c17967ada2c77abbb900b549242c97",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "not_applicable",
+      "note": "Hava Sağlık Birimi teşkilatı; Genel Müdürlük iç usulü, işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "not_applicable",
+      "note": "Hava Sağlık Birimi görev/yetkileri (AeMC/AME yetkilendirme); otorite yükümlülüğü."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "not_applicable",
+      "note": "Yetkili tabiplere özgü gereklilikler; işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "not_applicable",
+      "note": "Genel Müdürlük Sağlık Komisyonu iç işleyişi; işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "not_applicable",
+      "note": "Genel Müdürlük Sağlık Komisyonu iç işleyişi; işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "Madde 10(1)",
+      "suggestion": "not_applicable",
+      "note": "Genel Müdürlük Sağlık Komisyonu iç işleyişi; işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "Madde 10(2)",
+      "suggestion": "not_applicable",
+      "note": "Genel Müdürlük Sağlık Komisyonu iç işleyişi; işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "Madde 10(3)",
+      "suggestion": "not_applicable",
+      "note": "Genel Müdürlük Sağlık Komisyonu iç işleyişi; işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "Madde 10(4)",
+      "suggestion": "not_applicable",
+      "note": "Genel Müdürlük Sağlık Komisyonu iç işleyişi; işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "Madde 10(5)",
+      "suggestion": "not_applicable",
+      "note": "Genel Müdürlük Sağlık Komisyonu iç işleyişi; işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "Madde 10(6)",
+      "suggestion": "not_applicable",
+      "note": "Genel Müdürlük Sağlık Komisyonu iç işleyişi; işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "Madde 10(7)",
+      "suggestion": "not_applicable",
+      "note": "Genel Müdürlük Sağlık Komisyonu iç işleyişi; işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "not_applicable",
+      "note": "Sağlık Komisyonu görev alanları; Genel Müdürlük iç usulü."
+    },
+    {
+      "ref": "Madde 11(1)",
+      "suggestion": "not_applicable",
+      "note": "Sağlık Komisyonu görev alanı; Genel Müdürlük iç usulü, işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "Madde 11(2)",
+      "suggestion": "not_applicable",
+      "note": "Sağlık Komisyonu görev alanı; Genel Müdürlük iç usulü, işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "Madde 11(3)",
+      "suggestion": "not_applicable",
+      "note": "Sağlık Komisyonu görev alanı; Genel Müdürlük iç usulü, işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "Madde 11(4)",
+      "suggestion": "not_applicable",
+      "note": "Sağlık Komisyonu görev alanı; Genel Müdürlük iç usulü, işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "Madde 11(5)",
+      "suggestion": "applicable",
+      "note": "İşletme sorumlu yöneticisinin personel elverişliliği talebi Komisyona iletilebilir; işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 11(6)",
+      "suggestion": "not_applicable",
+      "note": "Sağlık Komisyonu görev alanı; Genel Müdürlük iç usulü, işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "Madde 11(7)",
+      "suggestion": "not_applicable",
+      "note": "Hava Sağlık Birimince sağlık belgesinin askıya alınması; otorite yetkisi."
+    },
+    {
+      "ref": "Madde 11(8)",
+      "suggestion": "not_applicable",
+      "note": "Sağlık Komisyonu görev alanı; Genel Müdürlük iç usulü, işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "Madde 11(9)",
+      "suggestion": "not_applicable",
+      "note": "Sağlık Komisyonu görev alanı; Genel Müdürlük iç usulü, işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "Madde 11(10)",
+      "suggestion": "not_applicable",
+      "note": "Mülga hüküm; uygulanmaz."
+    },
+    {
+      "ref": "Madde 11(11)",
+      "suggestion": "not_applicable",
+      "note": "Mülga hüküm; uygulanmaz."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "İşletmenin sağlık muayenesi istediği diğer personel raporu; teyit gerekli: kapsamdaki personel (ör. kabin hizmet elemanı)."
+    },
+    {
+      "ref": "Madde 13",
+      "suggestion": "applicable",
+      "note": "İstisnai durumlar ve AMC/GM'nin aynen uygulanması; genel hüküm olarak uygulanır."
+    },
+    {
+      "ref": "Madde 14",
+      "suggestion": "applicable",
+      "note": "Genel Müdürlük denetim yetkisi; işletme pilotlarının sağlık uyumu denetime tabidir."
+    },
+    {
+      "ref": "Madde 15",
+      "suggestion": "applicable",
+      "note": "Aykırılıklarda idari yaptırımlar; işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 15(1)",
+      "suggestion": "applicable",
+      "note": "Aykırılıkta 2920 s. Kanun md.143 idari para cezası; işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 15(2)",
+      "suggestion": "applicable",
+      "note": "Bulgu seviyesine göre ek yaptırımlar; işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 15(3)",
+      "suggestion": "not_applicable",
+      "note": "AME/yetkili tabip/OHMP/GMP belgelerinin askısı; hekimlere özgü."
+    },
+    {
+      "ref": "Madde 15(4)",
+      "suggestion": "not_applicable",
+      "note": "Askıya alınan AME/tabiplerin yeniden yetkilendirilmesi; hekimlere özgü."
+    },
+    {
+      "ref": "Madde 16",
+      "suggestion": "applicable",
+      "note": "İşletme bünyesindeki havacılık hekimi üzerinden yazışma; teyit gerekli: işletmede havacılık hekimi bulunursa."
+    },
+    {
+      "ref": "Geçici Madde 1",
+      "suggestion": "not_applicable",
+      "note": "Mülga hüküm; uygulanmaz."
+    },
+    {
+      "ref": "Madde 17",
+      "suggestion": "not_applicable",
+      "note": "Mülga hüküm; uygulanmaz."
+    },
+    {
+      "ref": "Madde 18",
+      "suggestion": "applicable",
+      "note": "Genel hüküm (yürürlük/yürütme/kaldırma); diğer mevzuattaki uygulamayla tutarlı olarak uygulanır."
+    },
+    {
+      "ref": "Madde 19",
+      "suggestion": "applicable",
+      "note": "Genel hüküm (yürürlük/yürütme/kaldırma); diğer mevzuattaki uygulamayla tutarlı olarak uygulanır."
+    },
+    {
+      "ref": "Ek",
+      "suggestion": "applicable",
+      "note": "Ek giriş hükmü (Part-MED/AMC/GM atfı); pilot sağlık gereklilikleri için uygulanır."
+    },
+    {
+      "ref": "MED.A.015",
+      "suggestion": "not_applicable",
+      "note": "Tıbbi gizlilik yükümlülüğü hekim ve sağlık görevlilerine aittir; işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "MED.A.020",
+      "suggestion": "applicable",
+      "note": "Tıbbi uygunlukta azalma; işletme pilotlarına uygulanır."
+    },
+    {
+      "ref": "MED.A.020(a)",
+      "suggestion": "applicable",
+      "note": "Sağlıkta azalma/ilaç kullanımında pilot görev yapamaz; işletme pilotlarına uygulanır."
+    },
+    {
+      "ref": "MED.A.020(b)",
+      "suggestion": "applicable",
+      "note": "Ameliyat, hastalık vb. hallerde pilotun AeMC/AME'ye başvurması; işletme pilotlarına uygulanır."
+    },
+    {
+      "ref": "MED.A.020(c)",
+      "suggestion": "applicable",
+      "note": "Sınıf 1 sahibi pilotun AeMC'ye başvurup uygunluk kararı alması; işletme pilotlarına uygulanır."
+    },
+    {
+      "ref": "MED.A.020(d)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "MED.A.020(e)",
+      "suggestion": "applicable",
+      "note": "Md.12 kapsamı diğer personelin hekime danışması; teyit gerekli: kapsamdaki personel (ör. kabin hizmet elemanı)."
+    },
+    {
+      "ref": "MED.A.025",
+      "suggestion": "not_applicable",
+      "note": "AeMC/AME/yetkili tabip yükümlülüğü; işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "MED.A.025(a)",
+      "suggestion": "not_applicable",
+      "note": "AeMC/AME/yetkili tabip yükümlülüğü; işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "MED.A.025(b)",
+      "suggestion": "not_applicable",
+      "note": "AeMC/AME/yetkili tabip yükümlülüğü; işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "MED.A.025(c)",
+      "suggestion": "not_applicable",
+      "note": "AeMC/AME/yetkili tabip yükümlülüğü; işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "MED.A.025(d)",
+      "suggestion": "not_applicable",
+      "note": "AeMC/AME/yetkili tabip yükümlülüğü; işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "MED.A.025(e)",
+      "suggestion": "not_applicable",
+      "note": "AeMC/AME/yetkili tabip yükümlülüğü; işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "MED.A.030",
+      "suggestion": "applicable",
+      "note": "Sağlık sertifikası gereklilikleri; işletme pilotları için Sınıf 1 şartı uygulanır."
+    },
+    {
+      "ref": "MED.A.030(a)",
+      "suggestion": "not_applicable",
+      "note": "Öğrenci pilotlara özgü; işletme pilotları lisanslı."
+    },
+    {
+      "ref": "MED.A.030(b)",
+      "suggestion": "applicable",
+      "note": "Lisans imtiyazı için geçerli sağlık sertifikası şartı; pilot dosyasında izlenir."
+    },
+    {
+      "ref": "MED.A.030(c)",
+      "suggestion": "not_applicable",
+      "note": "LAPL/UPL lisansına özgü; işletme pilotları CPL/ATPL sahibi."
+    },
+    {
+      "ref": "MED.A.030(d)",
+      "suggestion": "not_applicable",
+      "note": "Hava trafik kontrolörü (Sınıf 3) sertifikasına özgü; işletmeyi bağlamaz."
+    },
+    {
+      "ref": "MED.A.030(e)",
+      "suggestion": "not_applicable",
+      "note": "PPL/SPL/BPL/İHA lisanslarına özgü; işletme pilotları CPL/ATPL sahibi."
+    },
+    {
+      "ref": "MED.A.030(f)",
+      "suggestion": "not_applicable",
+      "note": "Planör/balon lisanslarına özgü; planör/balon işletilmiyor."
+    },
+    {
+      "ref": "MED.A.030(g)",
+      "suggestion": "not_applicable",
+      "note": "İHA/PPL/LAPL gece yetkisine özgü; işletme pilotları CPL/ATPL sahibi."
+    },
+    {
+      "ref": "MED.A.030(h)",
+      "suggestion": "applicable",
+      "note": "CPL/MPL/ATPL sahiplerine Sınıf 1 sağlık sertifikası şartı; işletme pilotlarına uygulanır."
+    },
+    {
+      "ref": "MED.A.030(ı)",
+      "suggestion": "not_applicable",
+      "note": "PPL/LAPL'ye IR eklenmesine özgü; işletme pilotları CPL/ATPL sahibi."
+    },
+    {
+      "ref": "MED.A.030(i)",
+      "suggestion": "applicable",
+      "note": "Lisansa yönelik tek sağlık sertifikası şartı; pilot dosyasında izlenir."
+    },
+    {
+      "ref": "MED.A.035",
+      "suggestion": "applicable",
+      "note": "Pilot düzeyinde sağlık sertifikası başvuru/temdit usulü; pilot dosyası takibi kapsamında uygulanır."
+    },
+    {
+      "ref": "MED.A.040",
+      "suggestion": "applicable",
+      "note": "Sağlık sertifikası tanzim/temdit/yenileme; pilot dosyası takibi kapsamında uygulanır."
+    },
+    {
+      "ref": "MED.A.040(a)",
+      "suggestion": "applicable",
+      "note": "Sertifika ancak uygunluk bulgusuyla temdit edilir; pilot dosyasında izlenir."
+    },
+    {
+      "ref": "MED.A.040(b)",
+      "suggestion": "not_applicable",
+      "note": "İlk tanzimde AeMC/AMS usulü; hekim/otorite süreci, işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "MED.A.040(c)",
+      "suggestion": "applicable",
+      "note": "Sınıf 1 temdit/yenilemesinin AeMC/AME'de yapılması; pilot dosyasında izlenir."
+    },
+    {
+      "ref": "MED.A.040(d)",
+      "suggestion": "not_applicable",
+      "note": "AeMC/AME'nin sertifika düzenleme koşulları; hekim usulü, işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "MED.A.040(e)",
+      "suggestion": "not_applicable",
+      "note": "Ek muayene talebi AeMC/AME/AMS yetkisi; hekim usulü, işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "MED.A.040(f)",
+      "suggestion": "not_applicable",
+      "note": "AMS'nin sertifika tanzim yetkisi; otorite usulü, işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "MED.A.045",
+      "suggestion": "applicable",
+      "note": "Sağlık sertifikası geçerlilik/temdit/yenileme; pilot dosyasında izlenir."
+    },
+    {
+      "ref": "MED.A.045(a)",
+      "suggestion": "applicable",
+      "note": "Sınıf 1 12 ay, 60 yaş üstü 6 ay geçerli; pilot dosyasında izlenir."
+    },
+    {
+      "ref": "MED.A.045(b)",
+      "suggestion": "applicable",
+      "note": "Temdit muayenesi zamanlaması ve bitiş tarihi hesabı; pilot dosyasında izlenir."
+    },
+    {
+      "ref": "MED.A.045(c)",
+      "suggestion": "applicable",
+      "note": "Süresi geçen sertifikanın yenilenmesi; pilot dosyasında izlenir."
+    },
+    {
+      "ref": "MED.A.045(ç)",
+      "suggestion": "applicable",
+      "note": "Kaza-kırım sonrası 48 saatte sağlık muayenesi; işletme pilotlarına uygulanır."
+    },
+    {
+      "ref": "MED.A.046",
+      "suggestion": "applicable",
+      "note": "Sertifika askı/iptalinde sahibinin bildirim yükümlülüğü; pilot uygunluğu izlenir."
+    },
+    {
+      "ref": "MED.A.050",
+      "suggestion": "not_applicable",
+      "note": "AeMC/AME/yetkili tabibin sevk ve kayıt devri usulü; işletmeyi doğrudan bağlamaz."
+    }
+  ]
+}

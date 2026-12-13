@@ -1,0 +1,270 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHY-1",
+  "revision_label": "Konsolide 19.11.2026",
+  "content_sha256": "f6acdb06e580d7ca172a736d031fea20a624239d3bc5b43dc915de8b59c67092",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4(1)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4(2)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4(3)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "Dış ATO/simülatör tip eğitiminde FFS kalifikasyonu ve ATO kabulü pilot dosyasında izlenir."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "applicable",
+      "note": "İşletme, görevlendirdiği pilotların lisans/yetki geçerliliğini izler; Türk/Part-FCL/valide lisans şartı pilot dosyasında kontrol edilir."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "applicable",
+      "note": "İşletme, görevlendirdiği pilotların lisans/yetki geçerliliğini izler; yabancı lisans çevirme/validasyonu pilot dosyasında izlenir."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "Devlet hava aracı kökenli pilot kredilendirmesi pilot dosyasında izlenir; teyit gerekli: böyle pilot istihdamı."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "applicable",
+      "note": "İşletme, görevlendirdiği pilotların lisans/yetki geçerliliğini izler; sağlık sertifikası, belgelerin taşınması ve dil yeterliliği kontrol edilir."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "applicable",
+      "note": "Çoğu GM test usulü; işletme TRE'sinin kendi eğittiği adayı test etmeme kuralı izlenir; teyit gerekli: TRE ataması."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "applicable",
+      "note": "İşletme, görevlendirdiği pilotların lisans/yetki geçerliliğini izler; geçerli sınıf sağlık sertifikası pilot dosyasında izlenir."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "Tıbbi uygunlukta azalmada pilotun görev almaması işletme prosedürüyle (OM-A) güvenceye alınır."
+    },
+    {
+      "ref": "Madde 13",
+      "suggestion": "applicable",
+      "note": "Tip/ilave yetki eğitimlerinin EASA onaylı dış ATO'dan alınması pilot dosyasında izlenir."
+    },
+    {
+      "ref": "Madde 14",
+      "suggestion": "not_applicable",
+      "note": "Lisans formatını Genel Müdürlük belirler; GM iç usulü, işletme yükümlülüğü yok."
+    },
+    {
+      "ref": "Madde 15",
+      "suggestion": "applicable",
+      "note": "İşletme, görevlendirdiği pilotların lisans/yetki geçerliliğini izler; uçuş kayıt defteri (logbook) kayıtları pilot dosyasında kontrol edilir."
+    },
+    {
+      "ref": "Madde 16",
+      "suggestion": "applicable",
+      "note": "İşletme, görevlendirdiği pilotların lisans/yetki geçerliliğini izler; lisans genel şartları (sabıka, eğitim düzeyi) pilot dosyasında izlenir."
+    },
+    {
+      "ref": "Madde 16(1)",
+      "suggestion": "applicable",
+      "note": "İşletme, görevlendirdiği pilotların lisans/yetki geçerliliğini izler; CAT pilotu için lise mezuniyeti ve adli şartlar pilot dosyasında izlenir."
+    },
+    {
+      "ref": "Madde 16(2)",
+      "suggestion": "applicable",
+      "note": "İşletme, görevlendirdiği pilotların lisans/yetki geçerliliğini izler; şart kaybıyla lisans iptali halinde pilot görevden alınır."
+    },
+    {
+      "ref": "Madde 17",
+      "suggestion": "not_applicable",
+      "note": "Öğrenci pilot lisansı eğitim organizasyonu sürecidir; işletme ATO değildir."
+    },
+    {
+      "ref": "Madde 18",
+      "suggestion": "not_applicable",
+      "note": "Öğrenci pilot yalnız uçuş şartları eğitim organizasyonuna aittir; işletme ATO değildir."
+    },
+    {
+      "ref": "Madde 19",
+      "suggestion": "not_applicable",
+      "note": "LAPL ticari olmayan operasyon imtiyazıdır; CAT CL650 görevlendirmesinde kullanılamaz."
+    },
+    {
+      "ref": "Madde 20",
+      "suggestion": "not_applicable",
+      "note": "PPL ticari olmayan operasyon imtiyazıdır; CAT CL650 görevlendirmesinde kullanılamaz."
+    },
+    {
+      "ref": "Madde 21",
+      "suggestion": "not_applicable",
+      "note": "Planör pilotu lisansı; işletmede planör yok."
+    },
+    {
+      "ref": "Madde 22",
+      "suggestion": "not_applicable",
+      "note": "Balon pilotu lisansı; işletmede balon/hava gemisi yok."
+    },
+    {
+      "ref": "Madde 23",
+      "suggestion": "applicable",
+      "note": "İşletme, görevlendirdiği pilotların lisans/yetki geçerliliğini izler; CPL sahibi ikinci pilotun CAT imtiyazı kontrol edilir."
+    },
+    {
+      "ref": "Madde 24",
+      "suggestion": "applicable",
+      "note": "İşletme, görevlendirdiği pilotların lisans/yetki geçerliliğini izler; MPL sahibi ikinci pilotun çok pilotlu uçak imtiyazı kontrol edilir."
+    },
+    {
+      "ref": "Madde 25",
+      "suggestion": "applicable",
+      "note": "İşletme, görevlendirdiği pilotların lisans/yetki geçerliliğini izler; CAT kaptan pilotu için ATPL şartı kontrol edilir."
+    },
+    {
+      "ref": "Madde 26",
+      "suggestion": "applicable",
+      "note": "İşletme, görevlendirdiği pilotların lisans/yetki geçerliliğini izler; IFR operasyon için geçerli IR pilot dosyasında izlenir."
+    },
+    {
+      "ref": "Madde 27",
+      "suggestion": "not_applicable",
+      "note": "Çok hafif hava aracı pilot lisansı; işletmede çok hafif hava aracı yok."
+    },
+    {
+      "ref": "Madde 28",
+      "suggestion": "applicable",
+      "note": "İşletme, görevlendirdiği pilotların lisans/yetki geçerliliğini izler; CL650 tip yetkisinin geçerliliği pilot dosyasında izlenir."
+    },
+    {
+      "ref": "Madde 29",
+      "suggestion": "applicable",
+      "note": "İlave yetkiler (ör. test uçuşu) gerektiğinde pilot dosyasında izlenir; teyit gerekli: test uçuşu ihtiyacı."
+    },
+    {
+      "ref": "Madde 30",
+      "suggestion": "applicable",
+      "note": "İşletme içinde görevlendirilecek TRI'nin lisans/yetki şartları pilot dosyasında izlenir."
+    },
+    {
+      "ref": "Madde 31",
+      "suggestion": "applicable",
+      "note": "TRI/SFI öğretmenlik yetkileri işletme içi eğitmen atamasında (SHT-OPS-N-O) kontrol edilir."
+    },
+    {
+      "ref": "Madde 32",
+      "suggestion": "applicable",
+      "note": "İşletme içinde görevlendirilecek TRE'nin kontrol pilotu şartları pilot dosyasında izlenir."
+    },
+    {
+      "ref": "Madde 33",
+      "suggestion": "applicable",
+      "note": "TRE kontrol pilotu yetkisi OPC görevlendirmesinde (SHT-OPS-N-O) kontrol edilir."
+    },
+    {
+      "ref": "Madde 34",
+      "suggestion": "applicable",
+      "note": "Tip eğitimi dış ATO'dan alınır; ATO'nun onaylı/beyanlı olması işletmece doğrulanır."
+    },
+    {
+      "ref": "Madde 35",
+      "suggestion": "not_applicable",
+      "note": "Teorik sınavlar GM/yetkili kurum ve eğitim organizasyonu sorumluluğu; işletme ATO değildir."
+    },
+    {
+      "ref": "Madde 36",
+      "suggestion": "applicable",
+      "note": "Pilotların kurallara uyum sorumluluğu; işletme görevlendirdiği pilotlar için izler."
+    },
+    {
+      "ref": "Madde 37",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 37(1)",
+      "suggestion": "applicable",
+      "note": "Pilot yaptırımlarında işletme sorumlu yöneticisinin görüşü alınabilir; sonuç pilot dosyasına işlenir."
+    },
+    {
+      "ref": "Madde 37(2)",
+      "suggestion": "applicable",
+      "note": "Pilot ve TRI/TRE yetki askısı/iptali (e–ğ) pilot dosyasında izlenir; ATO bentleri uygulanmaz."
+    },
+    {
+      "ref": "Madde 37(3)",
+      "suggestion": "not_applicable",
+      "note": "Onaylı eğitim organizasyonu yönetici personeline ilişkin; işletme ATO değildir."
+    },
+    {
+      "ref": "Madde 37(4)",
+      "suggestion": "not_applicable",
+      "note": "Eğitim organizasyonu yetki iptaline ilişkin; işletme ATO değildir."
+    },
+    {
+      "ref": "Madde 37(5)",
+      "suggestion": "applicable",
+      "note": "İşletme, görevlendirdiği pilotların lisans/yetki geçerliliğini izler; iptal edilen lisans ve bağlı yetkiler pilot dosyasında izlenir."
+    },
+    {
+      "ref": "Madde 38",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Geçici Madde 1",
+      "suggestion": "not_applicable",
+      "note": "Mülga hüküm."
+    },
+    {
+      "ref": "Madde 39",
+      "suggestion": "applicable",
+      "note": "Genel hüküm (yürürlük/yürütme/kaldırma); diğer mevzuattaki uygulamayla tutarlı olarak uygulanır."
+    },
+    {
+      "ref": "Madde 40",
+      "suggestion": "applicable",
+      "note": "Genel hüküm (yürürlük/yürütme/kaldırma); diğer mevzuattaki uygulamayla tutarlı olarak uygulanır."
+    },
+    {
+      "ref": "Madde 41",
+      "suggestion": "applicable",
+      "note": "Genel hüküm (yürürlük/yürütme/kaldırma); diğer mevzuattaki uygulamayla tutarlı olarak uygulanır."
+    }
+  ]
+}

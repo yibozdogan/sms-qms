@@ -1,0 +1,33 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHY-1",
+  "revision_label": "Konsolide 19.11.2026",
+  "content_sha256": "f6acdb06e580d7ca172a736d031fea20a624239d3bc5b43dc915de8b59c67092",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "Madde 7",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 4",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 3",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 2",
+      "result": "match"
+    }
+  ]
+}
