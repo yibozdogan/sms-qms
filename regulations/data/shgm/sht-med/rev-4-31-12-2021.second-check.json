@@ -1,0 +1,45 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-MED",
+  "revision_label": "Rev.4 (31.12.2021)",
+  "content_sha256": "240ab2debda888c20e5338bc9ded6139e1c17967ada2c77abbb900b549242c97",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "Madde 14",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 15",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 16",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 17",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11(6)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 12",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 13",
+      "result": "match"
+    }
+  ]
+}

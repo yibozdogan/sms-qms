@@ -1,0 +1,117 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-FCL",
+  "revision_label": "Değ. 01 (11.06.2025)",
+  "content_sha256": "4f87ab172f73f01287dc07da1c48769ce1e78910ed1e9a02b52793d460cee63b",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "FCL.905.TRI(a)",
+      "result": "match"
+    },
+    {
+      "ref": "FCL.925(b)",
+      "result": "match"
+    },
+    {
+      "ref": "FCL.940.SFI(c)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 4(1)",
+      "result": "match"
+    },
+    {
+      "ref": "FCL.930.CRI",
+      "result": "match"
+    },
+    {
+      "ref": "FCL.915(c)",
+      "result": "match"
+    },
+    {
+      "ref": "FCL.705",
+      "result": "match"
+    },
+    {
+      "ref": "FCL.740.PL",
+      "result": "match"
+    },
+    {
+      "ref": "FCL.060(b)",
+      "result": "match"
+    },
+    {
+      "ref": "FCL.710(e)",
+      "result": "match"
+    },
+    {
+      "ref": "FCL.055(b)",
+      "result": "match"
+    },
+    {
+      "ref": "FCL.070",
+      "result": "match"
+    },
+    {
+      "ref": "FCL.700",
+      "result": "match"
+    },
+    {
+      "ref": "FCL.720.PL(c)",
+      "result": "match"
+    },
+    {
+      "ref": "FCL.015",
+      "result": "match"
+    },
+    {
+      "ref": "FCL.065",
+      "result": "match"
+    },
+    {
+      "ref": "FCL.060",
+      "result": "match"
+    },
+    {
+      "ref": "FCL.710",
+      "result": "match"
+    },
+    {
+      "ref": "FCL.1015(b)",
+      "result": "match"
+    },
+    {
+      "ref": "FCL.925(d)",
+      "result": "match"
+    },
+    {
+      "ref": "FCL.940.SFI(b)",
+      "result": "match"
+    },
+    {
+      "ref": "FCL.740(c)",
+      "result": "match"
+    },
+    {
+      "ref": "FCL.915.FI(d)",
+      "result": "match"
+    },
+    {
+      "ref": "FCL.1000(a)",
+      "result": "match"
+    },
+    {
+      "ref": "FCL.915.FI(c)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10",
+      "result": "match"
+    },
+    {
+      "ref": "FCL.025(b)",
+      "result": "match"
+    }
+  ]
+}

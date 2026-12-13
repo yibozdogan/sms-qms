@@ -10,6 +10,10 @@ export function sectionOf(ref: string): string {
   if (/^((Ek\s+|Geçici\s+)?Madde|Article)(\s|$|\()/i.test(r)) return MAIN_TEXT_SECTION;
   const annex = /^(Ek-[^\s(.]+)/i.exec(r);
   if (annex) return annex[1];
+  // Part-FCL kuralları (SHT-FCL Ek-1: FCL.700(a), FCL.905.TRI): ALT BÖLÜM ref'te yok, kod numarasının yüzler basamağından
+  // çıkarılır: FCL.0xx -> "FCL A", FCL.7xx -> "FCL H", FCL.9xx -> "FCL J", FCL.10xx -> "FCL K".
+  const fcl = /^FCL\.(\d{3,4})(?=[.(\s]|$)/.exec(r);
+  if (fcl) return `FCL ${"ABCDEFGHIJK"[Math.floor(Number(fcl[1]) / 100)] ?? fcl[1]}`;
   // EASA tarzı kodlar: ilk iki noktalı bölüm (ORO.GEN.200(a) -> ORO.GEN, CAT.POL.A.105 -> CAT.POL).
   const easa = /^([A-Z]{2,}[0-9]*)\.([A-Z][A-Z0-9-]*)(?=[.(\s]|$)/.exec(r);
   if (easa) return `${easa[1]}.${easa[2]}`;

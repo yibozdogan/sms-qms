@@ -1,0 +1,1062 @@
+{
+ "authority_code": "SHGM",
+ "regulation_code": "SHT-FCL",
+ "revision_label": "Değ. 01 (11.06.2025)",
+ "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı",
+ "content_sha256": "4f87ab172f73f01287dc07da1c48769ce1e78910ed1e9a02b52793d460cee63b",
+ "missing_refs": [],
+ "results": [
+  {
+   "ref": "Madde 1",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 2",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 3",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 4",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 4(1)",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 4(2)",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 4(3)",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 5",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 6",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 7",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 8",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 9",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 10",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 11",
+   "result": "match"
+  },
+  {
+   "ref": "Madde 12",
+   "result": "match"
+  },
+  {
+   "ref": "Geçici Madde 1",
+   "result": "match"
+  },
+  {
+   "ref": "Geçici Madde 1(1)",
+   "result": "match"
+  },
+  {
+   "ref": "Geçici Madde 1(2)",
+   "result": "match"
+  },
+  {
+   "ref": "Geçici Madde 1(3)",
+   "result": "match"
+  },
+  {
+   "ref": "Geçici Madde 1(4)",
+   "result": "match"
+  },
+  {
+   "ref": "Geçici Madde 1(5)",
+   "result": "match"
+  },
+  {
+   "ref": "Ek-1",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.001",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.005",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.015",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.020",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.025",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.025(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.025(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.025(c)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.030",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.035",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.035(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.035(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.040",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.045",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.050",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.055",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.055(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.055(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.055(c)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.055(d)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.055(e)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.060",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.060(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.060(c)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.065",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.070",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.700",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.705",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.710",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.710(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.710(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.710(c)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.710(d)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.710(da)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.710(e)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.725",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.725(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.725(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.725(c)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.725(d)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.725(da)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.725(db)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.725(e)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.725(f)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.740",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.740(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.740(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.740(c)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.720.A",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.720.A(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.720.A(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.720.A(c)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.720.A(d)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.725.A",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.730.A",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.735.A",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.740.A",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.740.A(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.740.A(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.740.A(c)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.745.A",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.720.H",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.720.H(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.720.H(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.720.H(c)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.735.H",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.735.H(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.735.H(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.735.H(c)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.735.H(d)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.735.H(e)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.740.H",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.740.H(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.740.H(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.740.H(c)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.740.H(d)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.740.H(e)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.740.H(f)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.720.PL",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.720.PL(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.720.PL(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.720.PL(c)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.725.PL",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.740.PL",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.720.As",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.735.As",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.740.As",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.900",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.900(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.900(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.900(c)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.915",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.915(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.915(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.915(c)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.915(d)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.920",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.925",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.925(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.925(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.925(c)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.925(d)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.930",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.935",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.940",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.945",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.FI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.FI(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.FI(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.FI(c)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.FI(d)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.FI(e)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.FI(f)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.FI(g)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.FI(h)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.FI(i)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.FI(j)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.FI(k)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.910.FI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.915.FI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.915.FI(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.915.FI(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.915.FI(c)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.915.FI(d)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.930.FI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.940.FI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.940.FI(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.940.FI(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.TRI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.TRI(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.TRI(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.910.TRI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.910.TRI(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.910.TRI(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.910.TRI(c)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.910.TRI(d)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.915.TRI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.915.TRI(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.915.TRI(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.915.TRI(c)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.915.TRI(d)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.915.TRI(e)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.930.TRI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.930.TRI(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.930.TRI(aa)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.930.TRI(ab)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.930.TRI(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.930.TRI(c)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.935.TRI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.940.TRI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.940.TRI(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.940.TRI(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.CRI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.CRI(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.CRI(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.CRI(ba)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.CRI(c)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.915.CRI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.930.CRI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.940.CRI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.IRI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.915.IRI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.930.IRI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.940.IRI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.SFI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.SFI(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.SFI(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.SFI(c)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.SFI(d)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.SFI(e)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.910.SFI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.915.SFI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.915.SFI(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.915.SFI(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.915.SFI(c)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.915.SFI(d)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.915.SFI(e)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.930.SFI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.940.SFI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.940.SFI(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.940.SFI(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.940.SFI(c)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.940.SFI(d)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.940.SFI(e)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.MCCI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.910.MCCI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.915.MCCI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.930.MCCI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.940.MCCI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.STI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.910.STI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.915.STI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.930.STI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.940.STI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.MI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.915.MI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.930.MI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.940.MI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.905.FTI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.915.FTI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.930.FTI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.940.FTI",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1000",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1000(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1000(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1005",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1010",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1015",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1015(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1015(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1015(c)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1020",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1025",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1025(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1025(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1025(c)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1025(d)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1030",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1030(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1030(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1030(c)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1030(d)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1005.FE",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1005.FE(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1005.FE(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1005.FE(c)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1010.FE",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1005.TRE",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1010.TRE",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1010.TRE(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1010.TRE(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1005.CRE",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1010.CRE",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1005.IRE",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1010.IRE",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1005.SFE",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1005.SFE(a)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1005.SFE(b)",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1010.SFE",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1005.FIE",
+   "result": "match"
+  },
+  {
+   "ref": "FCL.1010.FIE",
+   "result": "match"
+  }
+ ]
+}

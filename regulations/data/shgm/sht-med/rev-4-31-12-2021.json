@@ -1,0 +1,439 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "SHT-MED",
+    "title": "Havacılık Sağlık Talimatı",
+    "kind": "talimat",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "Rev.4 (31.12.2021)",
+    "published_on": "2021-12-31",
+    "effective_on": "2021-12-31",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.2_Talimatlar/10.2.4_Uçuş Ekibi Lisanslama (FCL)/SHT-MED Havacılık Sağlık/SHT-MED Rev4.pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Amaç",
+      "body": "MADDE 1 - (1) Bu Talimatın amacı havacılık personelinin sağlık muayene kurallarını ve\nbunların uygulama usullerini düzenlemek; uygulayıcı kamu, özel kurum ve kuruluşlar ile gerçek ve\ntüzel kişilerin özellikleri ile görev, yetki ve sorumluluklarını belirlemek, bu konudaki faaliyetleri\ndüzenlemektir."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Kapsam",
+      "body": "MADDE 2 - (1) Bu Talimat; sivil havacılık alanında sağlık sertifikası ve/veya raporu almış,\nalacak, temdit edecek veya yenileyecek kişileri, bu işlemleri gerçekleştirmekle yetkilendirilecek\ntabipleri ve bunlara eğitim veren veya bünyelerinde bulunduran kamu kurum ve kuruluşları ile gerçek\nve tüzel kişileri kapsar."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Dayanak",
+      "body": "MADDE 3 - (1) Bu Talimat, 14/10/1983 tarih ve 2920 sayılı Türk Sivil Havacılık Kanunu,\n15/07/2018 tarihli ve 30479 sayılı Resmi Gazete'de yayımlanan 4 sayılı Cumhurbaşkanlığı\nKararnamesinin 441 inci maddesinin birinci fıkrasının (b) bendine ve 31/01/2007 tarih ve 26420\nsayılı Resmi Gazete'de yayımlanan Hava Trafik Kontrol Hizmetleri Personeli Lisans Ve\nDerecelendirme Yönetmeliğine ve 02/06/2017 tarih ve 30084 sayılı Resmi Gazete'de yayımlanan\nPilot Lisans Yönetmeliğine dayanılarak hazırlanmıştır.\n(2) Şikago Konvansiyonu Ek-1 Bölüm 6 gereklilikleri esas alınmıştır."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Avrupa Birliği mevzuatına uyum",
+      "body": "MADDE 4 - (1) Bu Talimatın hazırlanmasında, (AT) 2018/1139 sayılı Avrupa Parlamentosu ve\nKonsey Tüzüğüne uygun olarak Sivil Havacılık Uçuş Ekibine Uygulanacak Teknik Gereklilikleri ve\nİdari Usulleri Belirleyen 3 Kasım 2011 tarihli ve (AB) 1178/2011 sayılı Komisyon Tüzüğü'nün PART-\nMED Başlıklı 4 no'lu Eki ve Hava Trafik Kontrolörlerinin Lisans ve Sertifikalarına Uygulanacak\nTeknik Gereklilikleri ve İdari Usulleri Belirleyen 20 Şubat 2015 tarihli ve (AB) 2015/340 sayılı\nKomisyon Tüzüğü'nün PART ATCO-MED Başlıklı 4 no'lu Eki dikkate alınmıştır."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "Tanım Ve Kısaltmalar",
+      "body": "MADDE 5 - (1) Bu Talimatta geçen;\na) Adil kültür: İnsanların emniyetle ilgili bilgileri güven içinde paylaşabildikleri ve paylaşmak\niçin teşvik edildikleri ve ödüllendirildikleri, kabul edilebilir ve edilemez davranışlar arasındaki ilkesel\nayrımın bilinir hale getirildiği, emniyetli düşünmeyi, sorgulamayı, rehavete karşı direnci,\nmükemmelliğe yönelişi, kişisel sorumluluğu ve kurum içi otokontrolü kapsayan bir yaklaşımı,\nb) AeMC: Aeromedical Centre / Havacılık Tıp Merkezini,\nc) Akademik tıbbi durum kanaati: Bu Talimat içerisinde yer almayan tıbbi gereklilikler\nhakkında Lisans veren otorite tarafından kabul edilebilir nitelikte bir ya da daha fazla sayıda uzman\nhekim tarafından, ilgili vakaya yönelik olarak, nesnel ve ayrımcılık gütmeyen ölçütlere dayanılarak,\ngerektiğinde havacılık operasyonları veya diğer uzmanlarla istişare içerisinde varılan kanaat anlamını,\nç) Amatör havacılık: Amatör havacılardan oluşan gerçek veya tüzel kişilerin, ticari ve mali\nkazanç ile üçüncü kişilere ticari sayılabilecek hizmet verme maksadı olmaksızın, tescil sertifikasında\nkullanım amacı amatör havacılık olarak ifade edilen, tarihî ve silahlı kuvvetlerin hizmetinde bulunmuş\nhava araçları dahil olmak üzere, azami kalkış ağırlığı 2.000 kg ve altında olan, kompleks olmayan ve\nsadece kişisel ve amatör amaçlı kullanılan hava araçları veya amatör yapım hava araçları ile yürüttüğü\nhavacılık faaliyetlerini,\nd) AME: Aeromedical Examiner / Yetkilendirilmiş Hava ve Uzay Hekimliği Uzmanını veya\nUçuş Tabibini,\ne) AMS: Aeromedical Section / Genel Müdürlükte faaliyet gösteren Hava Sağlık Birimini,\nf) Araştırma: Bir sağlık sorununun mevcut olup olmadığını tespit etmek amacı ile adayın\nşüphelenilen patolojik durumunun muayeneler ve tetkikler vasıtasıyla değerlendirilmesini,\ng) ATPL: Havayolu nakliye pilotu lisansını,\nğ) Bilgi yönetim sistemi (BYS): Genel Müdürlüğün görev alanına giren konularda; iş\nsüreçlerini elektronik ortama taşıyarak etkinlik, verimlilik ve maliyet tasarrufu elde etmesini\nsağlamak,denetim görevini yerine getirmek, mevzuatlarda geçen belgeleri basmak, onay durumunu\nbildirmek, yeni iş anlayışı için gerekli kültürel değişimi gerçekleştirmek, ortak veri tabanı\noluşturmak, Kurum içinde ve havacılık sektörü ile bilişim teknolojileri üzerinden iletişim sağlamak,\nraporlama ve istatistiki bilgi alabilmek ve dinamik web sayfaları için altyapı oluşturmak amacıyla\nkullanılan uygulamayı,\nh) BPL: Balon pilot lisansını,\nı) CPL: Ticari pilot lisansını,\ni) Çalışma ortamı değerlendirmesi: Tıbbi gereklilikleri sağlayamayan ya da sınırda sağlayan\nama rahatsızlığının havacılık sağlık muayenesini gerçekleştiren hekim tarafından görevlerini mevzuata\nuygun yapmasına engel olmadığı ve istenen emniyetli performans düzeyine sahip olduğu\ndeğerlendirilen havacılık personeli için sağlık yönünden Genel Müdürlük tarafından yetkilendirilen\nuçuş tabibi ve hizmet sağlayıcısının gözetiminde görev yerinde özel durumuna yönelik beceri ve\ndeneyiminin raporlandığı tıbbi değerlendirmeyi,\nj) ÇOD: Çalışma ortamı değerlendirmesini,\nk) Değerlendirme: Herhangi bir kişinin sağlık açısından uçuş ve göreve uygunluğu konusunda,\nsöz konusu kişinin tıbbi açıdan geçmişine, gerçekleştirilmesi öngörülen sağlık muayenelerine ve\ngerekli görülen diğer muayenelere, EKG, tansiyon ölçümleri, kan testleri ve röntgen filmleri de dâhil\nolmak ancak bunlarla sınırlı kalmamak kaydıyla çeşitli tıbbi tetkiklere dayanılarak varılan kanaati,\nl) EASA: Avrupa Havacılık Emniyet Ajansını,\nm) Genel Müdür: Sivil Havacılık Genel Müdürü'nü,\nn) ( Mülga: 11/09/2020 - 8243 )\no) Genel Müdürlük: Sivil Havacılık Genel Müdürlüğünü,\nö) GMP: Ulaştırma ve Altyapı Bakanlığı ile Sağlık Bakanlığı arasında protokol yapılmasına\nbağlı olarak genel havacılık tıbbı alanında geçerli eğitimi almış Genel Müdürlük tarafından AeMC\nbulunmayan il sınırları içerisinde ihtiyaç duyulması halinde yetkilendirilebilir aile hekimini,\np) Hava sağlık birimi: Genel Müdürlük bünyesinde faaliyet gösteren Genel Müdürlük adına\nhavacılık sağlık faaliyetlerini yürüten ve bu Talimatta yer alan görev, yetki ve sorumlulukların takip,\nkontrol ve koordinasyonunu sağlayan birimini,\nr) Hava Trafik Kontrolörü: Hava trafik kontrolör lisansına haiz ve bu lisansa hizmet sağlayıcı\nkuruluş tarafından işlenmiş derece veya derecelerin verdiği yetkiler dahilinde doğrudan hava trafik\nkontrol hizmeti veren kişiyi veya iyi derecede İngilizce lisan bilgisine sahip, başarılı çalışmaları ile\ntemayüz etmiş, hava trafik kontrolörü olarak en az 5 yıl dereceli çalışmış kişiler arasından, hava\nseyrüsefer hizmet sağlayıcısı seyrüsefer dairesi başkanlığı hava trafik müdürlüğünce oluşturulan en az\nüç kişilik komisyon tarafından yapılacak yazılı ve sözlü sınav ile seçilerek seyrüsefer dairesi\nbaşkanlığında görevlendirilen Sınıf 3 sağlık sertifikası kapsamına giren personeli,\ns) Hava ve uzay hekimliği uzmanı; 26/04/2014 tarih ve 28983 sayılı Resmi Gazete'de\nyayımlanan Tıpta ve Diş Hekimliğinde Uzmanlık Eğitimi Yönetmeliğinde geçen, havacılık ve uzay\nfaaliyet sahasında insanı etkileyen her türlü fiziksel-fizyolojik-psikolojik-sosyal etkenleri, bu\netkilerin sonuçlarını, korunma yöntemlerini inceleyen, değerlendiren, patolojik süreçlerin\ntedavilerini yöneten ve tüm bu konularda araştırma faaliyetlerini yürüten Genel Müdürlükçe\nyetkilendirildiği takdirde HTEK lerde sivil havacılık tıbbı konusunda sağlık eğitimlerini veren,\nAeMClerde havacılık personeli sağlık muayene ve değerlendirmelerini yapan, Sivil Havacılık Sağlık\nKomisyonu faaliyetlerine katılan, 0.40 dersi Teorik Bilgi Öğretmenliği yapan, uzman tıp doktorlarını,\nş) Havacılık psikoloğu: Sivil Havacılık Sağlık Komisyonu tarafından kabul edilen, Havacılık\npsikolojisi ve meslektaş destek programı konularını içeren en az 40 saatlik ders programına katılım\nsağladığını belgeleyen ve Genel Müdürlükçe yetkilendirilmiş klinik psikologları veya bu programa\nkatılım sağlayan Psikiyatri uzmanı, Medikal Asesör, AME ve Yetkili Tabip sorumluluğunda psikolojik\ndestek veren psikologları,\nt) Havacılık tıbbı eğitimi: Havacılık tıbbı konusunda en az 60 saat temel ve 60 saat ileri\ndüzeyde olmak üzere belirli muayene tekniklerini içeren teorik ve pratik eğitimi,\nu) Havacılık sağlık muayenesi: Havacılık personeli veya adaylarının, lisans ve sertifikalarının\nverdiği hak ve yetkileri kullanabilmeleri için bu Talimat maddelerine göre başlangıçta, ihtiyaç\nduyulması halinde ve belirli aralıklarla tekrarlamaları gereken AME, Yetkili Tabip, OHMP ve GMP\ntarafından yapılan asgari fizik muayene ile başlayan sağlık muayenesini,\nü) Havacılık tıp merkezi: Havacılık personeli sağlık muayene ve değerlendirmelerinin\nyapılması için Genel Müdürlük tarafından yetkilendirilmiş, yetkili uçuş tabipleri ile havacılık\npersoneli ve havayolu ile taşınan yolcu sağlığı konusunda ulusal ve uluslararası mevzuata uygun\nbilimsel kanıt, çalışma ve istatistiki araştırmalara dayanan görüş ve karar bildiren, yapılan havacılık\nsağlık muayenelerini Lisans veren otorite ile paylaşan kamu/özel kurum ve kuruluşları ile gerçek veya\ntüzel kişilere ait sağlık işletmelerinin bünyesinde kurulmuş birimleri,\nv) HTEK: Genel Müdürlük tarafından yetki verilmiş havacılık tıbbı eğitim kuruluşunu,\ny) ICAO: Uluslararası Sivil Havacılık Örgütünü,\nz) İHA pilotu: İşletici tarafından uçuşun idaresinden sorumlu olmak üzere tayin edilmiş, uçuş\nsüresince İnsansız Hava Aracının her türlü harekâtında uçuş kontrollerini çalıştıran veya otonom\noperasyonunu planlayan ve takip eden kişiyi,\naa) İtiraz muayenesi: Bu Talimatta geçen herhangi bir sağlık sertifikası veya sağlık muayene\nraporuna sahip havacılık personeli ve adayı tarafından tekrarlanması istenen havacılık sağlık\nmuayenelerini,\nbb) Kaza-kırım: Uçuş harekatı esnasında, kişilerin tali nedenlerle veya kendi kendini veya\nbirbirlerini yaralamaları veya uçuş ekibi ve yolcular için ayrılan yerler dışında saklanarak kaçak\nseyahat edenlerin yaralanmaları hariç olmak üzere, hava aracı içinde veya hava aracından kopan\nparçalar da dahil olmak üzere hava aracının herhangi bir parçasının çarpmasıyla veya hava basıncına\nmaruz kalmak suretiyle yaralanması, motor ve aksesuarlarda meydana gelen arıza ve hafif hasarlar\nhariç olmak üzere hava aracının fiziksel yapısının veya performansının ve uçuş karakteristiğinin menfi\nyönde etkilendiği ve bunların değiştirilmesi veya tamirini gerektirecek derecede hasar ve arızalanması\nve hava aracının kaybolması veya enkaza ulaşılamayacak bir yere düşmesi ile sonuçlanan olayları,\ncc) Kısıtlama: Herhangi bir sağlık sertifikasına, sağlık muayene raporuna ya da lisansa eklenen\nve kısıtlama sahibinin mesleki imtiyazlarının tatbiki sırasında uyulması gereken kaydını,\nçç) Kontrol muayenesi: Medikal Asesör, Sivil Havacılık Sağlık Komisyonu, AME, Yetkili\nTabip, GMP veya OHMP tarafından tekrarlanması istenen havacılık sağlık muayenelerini,\ndd) LAPL: Hafif Hava Aracı Pilot Lisansını, Amatör Havacılık Pilot Lisansını,\nee) Lisans veren otorite: Lisansı veya sertifika tanzim eden ya da herhangi bir kişinin lisans\nveya sertifika tanzim etmesi için müracaatta bulunduğu devletin yetkili otoritesi veya kişinin henüz bir\nlisans veya sertifika başvurusunda bulunmadığı durumlarda AMS'yi,\nff) MPL: Çok ekip üyeli pilot lisansını,\ngg) Medikal asesör: Genel Müdürlük bünyesinde çalışan, havacılık tıbbı konusunda gerekli\neğitimi almış, ilk yardım, havadan hasta/yaralı tahliyesi, işyeri hekimliği, pilotaj, eğiticinin eğitimi\nve/veya TUT ve ÇOD konularında tecrübeli, askeri veya sivil havacılık alanında sağlık sertifikası ya da\nyerine geçen belge düzenlenmiş, havacılık sağlık muayenelerinin incelemelerini, ihtiyaç duyması\nhalinde fizik muayene ile sertifikasyon ve havacılık sağlık muayene rapor işlemlerini gerçekleştiren\nuçuş tabibini,\nğğ) OHMP: T.C. Ulaştırma ve Altyapı Bakanlığı ile T.C. Aile, Çalışma ve Sosyal Hizmetler\nBakanlığı arasında işyeri hekimlerinin havacılık personeline sertifika verebilmesi ile ilgili konuda\nprotokol yapılır. Protokol yapılmasına müteakip genel havacılık tıbbı alanında geçerli eğitimi almış\nGenel Müdürlük tarafından AeMC bulunmayan il sınırları içerisinde ihtiyaç duyulması halinde\nyetkilendirilebilir işyeri hekimini,\nhh) OML: Yalnızca nitelikli yardımcı pilot ile birlikte veya yardımcı pilot olarak geçerlidir,\nıı) OSL: Operational Safety Pilot Limitation/Operasyonel Emniyet Pilotu Sınırlamasını,\nii) PPL: Private Pilot Licence/Hususi Pilot Lisansını,\njj) Renk ayırt etme kabiliyeti: Adayın hava seyrüseferinde kullanılan renkleri kolaylıkla ayırt\nedebilmesi ve havacılıkta kullanılan renkli ışıkları doğru bir şekilde tanımlayabilmesi becerisini,\nkk) Sağlık kurul kararı: Genel Müdürlük tarafından yetkilendirilen AeMC görüşüyle, ilgili\nvakaya yönelik olarak, nesnel ve ayrımcılık gütmeyen ölçütlere dayanılarak, gerektiğinde uçuş\noperasyonları veya diğer uzmanlarla istişare içerisinde varılan kararı,\nll) Sağlık kurulu: Dâhiliye, nöroloji, psikiyatri, göz hastalıkları, kulak burun boğaz hastalıkları\nuzmanları ve yetkili uçuş tabibinden oluşan Havacılık Sağlık Muayene kurulunu,\nmm) Sağlık muayene raporu: AMS, AeMC, AME, yetkili tabip, GMP veya OHMP tarafından\nhavacılık sağlık muayenesi neticesinde kabin ekibi üyesi, diğer havacılık personeli ve adaylarına\nverilen belgeyi,\nnn) Sağlık sertifikası: Havacılık sağlık muayenesi sonrasında havacılık personeli ve adaylarına\nAMS, AeMC, AME, Yetkili Tabip veya GMP tarafından düzenlenebilen Sınıf 1, 2, 3 veya LAPL olarak\nisimlendirilen sağlık durumunu gösterir belgeyi,\n\noo) SHT-APAM: 16/04/2019 tarihli Kontrole Tabi Havacilik Personelinin Alkol ve Psikoaktif\nMadde Kontrollerine İlişkin Talimatı,\nöö) SHY-6C: 09/01/2016 tarihli ve 29588 sayılı Resmi Gazete'de yayımlanan Amatör\nHavacılık Faaliyetleri Yönetmeliğini,\npp) SHY-İPC: 29/01/2013 tarihli ve 28543 sayılı Resmi Gazete'de yayımlanan Sivil Havacılık\nGenel Müdürlüğü Tarafından Verilecek İdari Para Cezaları Hakkında Yönetmeliği,\nrr) SPL: Planör pilot lisansını,\nss) Temdit: Bir yetkinin veya onayın, geçerlilik süresi bitmeden veya izin verilen sure\niçerisinde gereksinimlerin yerine getirilmesi koşuluyla, sahibine sağladığı imtiyazların daha sonraki\nbelirli bir periyoda kadar uzatılmasını,\nşş) Tıbbi uçuş testi: Tıbbi gereklilikleri sağlayamayan ya da sınırda sağlayan ama\nrahatsızlığının havacılık sağlık muayenesini gerçekleştiren hekim tarafından görevlerini mevzuata\nuygun yapmasına engel olmadığı ve istenen emniyetli performans düzeyine sahip olduğu\ndeğerlendirilen havacılık personeli için sağlık yönünden Genel Müdürlük tarafından yetkilendirilen\nhekim gözetiminde özel durumuna yönelik beceri ve deneyiminin raporlandığı uygulamalı uçuş\ntestini,\ntt) TUT: Tıbbi Uçuş Testini,\nuu) UPL: Çok hafif hava aracı pilotu lisansını,\nüü) Yenileme: Bir yetkinin veya onayın geçerlilik süresinin sona ermesi sonucu,\ngereksinimlere uyulması koşuluyla, sözü edilen yetki veya onayın süresinin daha sonraki belirli bir\nperiyoda kadar yeniden düzenlenmesini,\nvv) Yeterlilik değerlendirmesi: Bir AME, yetkili tabip, GMP ve OHMP adayının yetkilerinin\nverilmesi, temdidi ya da yenilenmesi için uygulamaya yönelik havacılık sağlık muayene bilgilerinin\nMedikal Asesörce kontrolünü,\nyy) Yetki: Özel koşulları, imtiyazları veya sınırlandırmaları belirten kaydını,\nzz) Yetkilendirme: Genel Müdürlük tarafından ilgili koşulları karşılayan gerçek ve tüzel\nkişilere belirli bir amaca yönelik verilen imtiyazı,\naaa) Yetkili Tabip: Genel Müdürlük tarafından gerek görülmesi halinde OHMP, GMP, kısmen\nAME yetkilerini icra edebilen, lisans veya sertifika başvuru sahiplerinin ilk ve yenileme muayeneleri\nhariç sağlık muayenelerini yapmak ve Sınıf 2, 3 ve LAPL sağlık sertifika ve raporlarını düzenlemek\namacıyla Genel Müdürlük tarafından yetkilendirilmiş, havacılık tıbbı alanında geçerli eğitim almış tıp\ndoktorlarını,\nbbb) Yetkili uçuş tabibi: Havacılık tıbbı alanında geçerli eğitimi almış, koruyucu hekim olarak\nAMS, Havacılık işletmeleri veya Genel Müdürlük tarafından yetkili bir Havacılık Tıp Merkezinde\ngörev yapan, havacılık personeli sağlık muayenelerinin ve değerlendirmelerinin yapılmasından sağlık\nsertifika veya sağlık muayene raporlarının düzenlenmesinden sorumlu olan, Genel Müdürlükçe\nyetkilendirilmiş tıp doktorlarını,\n\nifade eder."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "Genel",
+      "body": "MADDE 6 - (1) Genel Müdürlük adına koruyucu hekimlik bakışı ile havacılık sağlık\nfaaliyetlerini yürüten ve bu Talimatta yer alan görev, yetki ve sorumlulukların takip, kontrol ve\nkoordinasyonunu sağlayan Hava Sağlık Birimi, tercihen kadrosunda havacılık tıbbı konusunda eğitim\nalmış Medikal Asesör tarafından yönetilir ve havacılık tıbbi konusunda eğitim almış tıp doktorları\nistihdam edilir."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "Hava Sağlık Birimi Görev, Yetki ve Sorumlulukları",
+      "body": "MADDE 7 - (1) Hava Sağlık Birimi;\na) Havacılık sağlık muayenesi yapacak AeMC, AME ve gerek görülmesi halinde OHMP, GMP\nve yetkili tabipleri yetkilendirir, denetleme ve değerlendirilmesini sağlar.\nb) Havacılık sağlık muayenelerinin planlama ve koordinasyonunu sağlar. Muayene ve\nraporların 2018/1139 sayılı Avrupa Parlamentosu ve Konsey Tüzüğüne uygun olarak Sivil Havacılık\nUçuş Ekibine Uygulanacak Teknik Gereklilikleri ve İdari Usulleri Belirleyen 3 Kasım 2011 tarihli ve\n1178/2011 sayılı Komisyon Tüzüğü'nün PART- MED Başlıklı 4 no'lu Eki ve Hava Trafik\nKontrolörlerinin Lisans ve Sertifikalarına Uygulanacak Teknik Gereklilikleri ve İdari Usulleri\nBelirleyen 20 Şubat 2015 tarihli ve 2015/340 sayılı Komisyon Tüzüğü'nün PART ATCO-MED\nbaşlıklı 4 no'lu Eki ile AMC kabul edilebilir uyumluluk yöntemleri ve GM yönlendirici notları\nŞikago Konvansiyonu Ek-1 Bölüm 6 ve bu Talimat hükümlerine uygunluğunu denetler ve ilgili\ndüzenlemeleri yapar. Bu raporları toplar, tasnif eder ve arşivler.\nc) Eski muayene raporlarını, muayene yapacak AeMC/AME, Yetkili Tabip, GMP, OHMP ve\nGenel Müdürlükçe izin verilmesi halinde diğer otoritelerin kullanımına açık tutar. AMS, ilgili\nkurumlarla gerekli teması kurarak söz konusu raporları temin eder. Bu raporları daha sonraki\nmuayenelerde yararlanılmak üzere tasnif ederek arşivler.\nç) AeMC, AME, Yetkili Tabip, OHMP ve GMP'nin her türlü sertifika ve rapor sahibine ait tıbbi\nuygunlukta azalma, geçici elverişsizlik, belirlenen kısıtlama ve elverişlilik kararları dışında kalan\ndurumlarda ve yetkisini aşan konularda ilgili havacılık personeli hakkında uçuşa veya göreve uygunluk\nyönünden değerlendirmeleri yapar. Sınıf 1, 2 ve 3 sağlık sertifika sahipleri hakkında kalıcı\nelverişsizlik kararları verir.\nd) Tartışmalı konular veya itirazların varlığı halinde konuyu bu alanda belirlediği tecrübeye,\nuzmanlara ve ileri teknik donanıma sahip itiraz ve kontrol muayenesi yapan havacılık tıp merkezleri ve\nilgili birimlerle değerlendirerek, Sivil Havacılık Sağlık Komisyonu ve/veya ICAO ile EASA'nın ilgili\nkomitelerinden görüş ister.\ne) AME, Yetkili Tabip, OHMP veya GMP eğitimi için gereken kurs ve eğitimi verebilecek\nhavacılık tıbbı eğitim kurumlarını yetkilendirir ve denetler.\nf) Tıbbi gereklilikleri sağlayamayan ya da sınırda sağlayan ama rahatsızlığının havacılık sağlık\nmuayenesini gerçekleştiren hekim tarafından görevlerini mevzuata uygun yapmasına engel olmadığı\nve emniyetli performansını etkilemediği değerlendirilen havacılık personelinden uygulamalı uçuş\ntestlerinde beceri ve deneyim değerlendirmesine yönelik Tıbbi Uçuş Testi veya görev yerinde beceri\nve deneyim değerlendirmesine yönelik Çalışma Ortamı Değerlendirmesi yapılmasını isteyebilir."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "Yetkili tabiplere özgü gereklilikler",
+      "body": "MADDE 8 - (1) Havacılık tıbbı eğitimi alan Yetkili Tabipler, SHY-6C Yönetmeliği ve bu\nTalimatta belirtilen görev ve sorumlulukları icra ederler.\n(2) AeMC bulunan iller ve bunların komşu illeri hariç olmak üzere havacılık saglik muayenesi\nyapılmasına ihtiyaç duyulan illerde detaylı gerekçeleri ile ilk başvuran Yetkili Tabip adayı, havacılık\ntıbbı eğitimi almış olması ve başvuru tarihinden önceki 3 yıl içerisinde en az 30 havacılık sağlık\nmuayenesi icra etmiş olması şartı ile Genel Müdürlük tarafından en fazla iki yıl süresince\nyetkilendirilir."
+    },
+    {
+      "ref": "Madde 9",
+      "heading": "Komisyon üyeleri",
+      "body": "MADDE 9 - (1) Genel Müdürlüğün havacılık tıbbı alanındaki düzenlemelerine ve ihtilaflı tıbbı\nkonularda nihai kararların verilmesinde yardımcı olmak amacıyla bir danışma komisyonu olarak Sivil\nHavacılık Sağlık Komisyonu teşkil edilir.\n(2) Sivil Havacılık Sağlık Komisyonu tamamı tıp doktoru olan ve Genel Müdürlükçe seçilen\ndokuz üyeden oluşur. Adaylar Genel Müdürlük tarafından Hava ve Uzay Hekimliği Uzmanlığı\nbulunanlar ve/veya Üniversite öğretim üyeleri arasından, AeMC sağlık kurullarında görev alan veya\n0.40 dersi Teorik Bilgi Öğretmenliği için yetkilendirilen kişilerden, AME'ler ve AMS'de Medikal\nAsesör olarak çalışan kişiler arasından seçilir. Komisyon Genel Müdürlük tarafından atanan asil ve\nyedek üyelerle, Genel Müdür veya İlgili Genel Müdür Yardımcılığına bağlı olarak görev yapar.\n(3) Üyeler ve Yedek üyeler tercihen havacılık tıbbının temel dallarından birinde uzmanlığı olan\nkişiler, havacılık tıbbı eğitimine sahip veya Havacılık Sağlığı ile ilgili konularda kesintisiz 3 (üç) yıl\nSınıf 1 Sağlık sertifikası düzenleme yetkisi bulunan kişiler arasından 9 üye ve azami 9 yedek üye\nolacak şekilde seçilir."
+    },
+    {
+      "ref": "Madde 10",
+      "heading": "Komisyonun işleyişi",
+      "body": "Komisyonun işleyişi"
+    },
+    {
+      "ref": "Madde 10(1)",
+      "parent_ref": "Madde 10",
+      "body": "(1) Sivil Havacılık Sağlık Komisyonu üyeleri başvuru dilekçelerini Genel\nMüdürlüğe sunduktan sonra Genel Müdürlük kararı ile üç yıllık bir süre için atanırlar. Görev süresi\nyenilenebilir. Hava Sağlık Birim Sorumlusu komisyon başkanıdır. Genel Müdürlük kararı ile ikinci\nbaşkan belirlenir. İkinci başkan, komisyon görüşü alınmayan Hava Sağlık Birimi kararlarına itiraz\nhalinde veya başkanın bulunmadığı ya da mazeretli olduğu durumlarda komisyon başkanlığı görevini\nyürütür. Sivil Havacılık Sağlık Komisyonunun herhangi bir üyesi görev süresi dolmadan görevinden\nayrılırsa bu Talimatın 9uncu maddesinin 3üncü fıkrasında belirtilen koşullar dahilinde yerine eksik\nkalan görev süresinin sonuna kadar geçerli olmak üzere toplantılara katılım durumu gözetilerek yedek\nüyeler arasından atama yapılır."
+    },
+    {
+      "ref": "Madde 10(2)",
+      "parent_ref": "Madde 10",
+      "body": "(2) Komisyon toplantı ve karar yeter sayıları beş (5) tir ve komisyon üyelerinden aksi\nbildirilmediği sürece 5 (beş) işgünü içerisinde elektronik ortamda kararlarının bildirilmesi istenir.\nGörüşmeler kapalı oturumda yapılır. Sivil Havacılık Sağlık Komisyonunun üyeleri, her oturuma\nbaşkan tarafından şahsen çağrılır ve Genel Müdürlükçe bildirilen ve belirlenen şekilde toplantı ve\ngündemine ilişkin işlem yapması ve komisyon görüşünü oluşturacak kararını bildirmesi istenir."
+    },
+    {
+      "ref": "Madde 10(3)",
+      "parent_ref": "Madde 10",
+      "body": "(3) Sivil Havacılık Sağlık Komisyonu başkanı tarafından Komisyon görüşü veya önerisiyle,\nKomisyon alt grupları oluşturulabilir. Komisyon üye ve yedek üyeleri kurulan alt gruplarda görev alır.\nKomisyon başkanı oluşturulan alt gruplara konunun uzmanı en az 3(üç) uzman doktor görevlendirmesi\nile alt grup başkanını belirler ve alt grup başkanı ihtiyaç olması halinde , öncelikle AeMC'lerde\nhavacılık sağlık muayenesine katılan ve sağlık kurulunda imzası bulunan hekimlerden ve belirlediği\ndanışmanlardan destek alır. Komisyon tarafından bildirilen süre içerisinde alt grup başkanı alt grup\nkararını Komisyon başkanına bildirir. Komisyon alt gruplarında karar yeter sayısı üye, yedek üye\nayırımı yapılmaksızın alt grup üye sayısının salt çoğunluğudur, eşitlik halinde karar Komisyon\ntarafından verilir. Alt gruplar tarafından alınan her karar elektronik ortamda Komisyon görüşüne\nsunulur ve 5 işgünü içerisinde komisyon karar yeter sayısı ile aksi yönde gerekçeli karar\nbildirilmemişse komisyon alt grup kararı komisyon kararı olarak dikkat alınır."
+    },
+    {
+      "ref": "Madde 10(4)",
+      "parent_ref": "Madde 10",
+      "body": "(4) Komisyon başkanı ve üyeleri tam bir bağımsızlık ve tarafsızlık içerisinde görev yaparlar.\nKomisyon başkanı ve üyeler komisyona ve vakalarına dair görüşürken, kurul dışındaki faaliyetleri\ndolayısıyla daha önceden öğrendikleri veya kendilerinin aldığı bir kararla ilgili görüşme ve oylamalara\nkatılmaktan imtina ederler. Bu şekilde toplantıya katılmaktan imtina edildiği durumlar toplantı karar\nyeter sayısının hesaplanmasında dikkate alınmaz."
+    },
+    {
+      "ref": "Madde 10(5)",
+      "parent_ref": "Madde 10",
+      "body": "(5) Komisyon, olağan durumlarda, toplantılarda belirlenen ve gerek duyulduğunda yine\ntoplantılarda alınan kararlarla sıklığı değiştirilen aralıklarla toplanır. Olağan dışı durumlarda üst\nyönetim ya da komisyon üyeleri tarafından toplantı talep edilir ve tüm üyelerin bilgilendirilmesi ile\nek toplantılar yapılabilir. Toplantıların duyurusu, takibi, kayıt altına alınması ve raporlanması\nKomisyon Başkanı tarafından yapılır."
+    },
+    {
+      "ref": "Madde 10(6)",
+      "parent_ref": "Madde 10",
+      "body": "(6) Bu Talimatın 11 inci maddesinde belirtilen konularda başvuruda bulunan kişilere,\ntaleplerinin inceleneceği oturumun tarih aralığı bildirilir. Bu kişiler, Komisyon önünde görüşlerini\naçıklama talebinde bulunabilirler, komisyonun oy çokluğuna göre bu talep dikkate alınır, talep kabul\nedilirse toplantının kesin tarihi bu kişilere bildirilir. Kişi ilgili tarihte toplantıya katılmamışsa oy\nçokluğu ile karar alınması halinde bir defaya mahsus toplantı tarihi değiştirilebilir. Toplantılarda\nalınan kararlar Genel Müdürün veya Genel Müdür Yardımcısının onayına sunulur ve onayın ardından\nilgili havacılık personeli veya işletmesine Komisyon Başkanı tarafından resmi bildirim yapılır.\n\nÜYELER | GÖREVLERİ\nHava Sağlık Birim Sorumlusu | Komisyon Başkanı\nHava ve Uzay Hekimliği Uzmanı (başvuru yoksa Uçuş tabibi) | Üye\nYetkili Uçuş Tabibi | Üye\nYetkili Uçuş Tabibi | Üye\nDâhiliye Uzmanı | Üye\nGöz Hastalıkları Uzmanı | Üye\nKBB Hastalıkları Uzmanı | Üye\nNöroloji Uzmanı | Üye\nPsikiyatri Uzmanı | Üye"
+    },
+    {
+      "ref": "Madde 10(7)",
+      "parent_ref": "Madde 10",
+      "body": "(7) Son 1 (Bir) yıllık takvim boyunca etkinlik şeklinde bildirilen SHSK toplantılarının\nyarısından fazlasına mazeretsiz katılım sağlamayan yada gündemi hakkında görüş bildirimi yapmayan\nasil veya yedek üyeler bir daha alınmamak üzere SHSK üyeliğinden çıkarılır. Geçmişte Genel\nMüdürlüğümüzce Yetkilendirilen ama yetkili bir AeMC' de çalışmayan üyelerin katılım sağladığı ve\ngörüş bildirdiği her bir SHSK toplantısı karşılığında bu üyelere yeniden yetkilendirme yapılacağı\ndurumlarda MED.D.015 (d)maddesi gereği lisans veren otorite gözetiminde bir gün çalışmış ve\nayrıca 3 ay Sınıf 1 yetkili AME gibi hizmet vermiş sayılır."
+    },
+    {
+      "ref": "Madde 11",
+      "heading": "Komisyonun görev alanları",
+      "body": "Komisyonun görev alanları"
+    },
+    {
+      "ref": "Madde 11(1)",
+      "parent_ref": "Madde 11",
+      "body": "(1) Havacılık Personelinin çalışma elverişliliğini ilgilendiren salgın hastalık\nverilerini analiz eder, zarar görme risklerinin azaltılmasına yönelik uçuş emniyetini etkileyen tıbbi\nsorunlarını inceler ve ilgili kurum ve kuruluşlarla eşgüdüm sağlar."
+    },
+    {
+      "ref": "Madde 11(2)",
+      "parent_ref": "Madde 11",
+      "body": "(2) Havacılık Personeli ve adaylarının havacılık sağlık muayenesi sırasında farklı AeMC'lerde\ndüzenlenen Geçici veya Kalıcı Elverişsizlik raporları hakkında ve ilgili süreler konusunda tavsiye\nniteliğinde görüş açıklar."
+    },
+    {
+      "ref": "Madde 11(3)",
+      "parent_ref": "Madde 11",
+      "body": "(3) Bu talimatta yetki gereklilikleri bildirilen kişilerin ve havacılık personeli ile adaylarının\nhavacılık sağlık muayeneleriyle ilgili kararlara itirazları hakkında tavsiye niteliğinde görüş açıklar."
+    },
+    {
+      "ref": "Madde 11(4)",
+      "parent_ref": "Madde 11",
+      "body": "(4) Genel Müdürlüğün Havacılık Sağlığını ilgilendiren mevzuat ve kaynak dökümanlarının\nhazırlanması sırasında görüş açıklar.\na) ( Mülga: 11/09/2020 - 8243 )\nb) ( Mülga: 11/09/2020 - 8243 )\nc) ( Mülga: 11/09/2020 - 8243 )\nç) ( Mülga: 11/09/2020 - 8243 )"
+    },
+    {
+      "ref": "Madde 11(5)",
+      "parent_ref": "Madde 11",
+      "body": "(5) Komisyon üyesi hekimlerden ikisinin olumlu görüşü alınarak bir havacılık personelinin\nelverişliliğiyle ilgili havacılık personelinin çalıştığı işyeri sorumlu yöneticisi tarafından iletilen\ntalebin kararı konusunda nihai hükmün verilmesi amacıyla Hava Sağlık Birim Sorumlusu Sivil\nHavacılık Sağlık Komisyonuna başvurabilir."
+    },
+    {
+      "ref": "Madde 11(6)",
+      "parent_ref": "Madde 11",
+      "body": "(6) Sivil Havacılık Sağlık Komisyonu Başkanı, Komisyon tarafından alınan kararların\nsonuçlarını da göz önünde bulundurarak sağlık sertifikalarını ve raporlarını imzalama yetkisine\nsahiptir."
+    },
+    {
+      "ref": "Madde 11(7)",
+      "parent_ref": "Madde 11",
+      "body": "(7) Hava Sağlık Birim Sorumlusu, bir havacılık personelinin kuşku uyandıran tıbbi durumundan\ndolayı can ve mal güvenliği açısından yakın bir tehlikenin belirdiği hallerde, resmi bildirim üzerine\nilgili personelin sağlık belgesine en fazla iki ay süresince askıya alınmasına karar verebilir. Bu\ndurumda, ilgili personelin tıbbi elverişliliği konusunda nihai kararın alınması için Sivil Havacılık\nSağlık Komisyonuna başvurabilir."
+    },
+    {
+      "ref": "Madde 11(8)",
+      "parent_ref": "Madde 11",
+      "body": "(8) Sivil Havacılık Sağlık Komisyonuna, bu Talimatın yürürlük tarihi öncesi konular veya\nvakalar hakkında 01.09.2020 tarihinden sonra başvurulamaz. Komisyon tarafından konu ve benzer\nvakalar hakkında daha önce tavsiye niteliğinde bir görüş bildirilmişse aynı konu ve benzer vakalar için\nkomisyona yeniden başvuru yapılamaz. Nihai karar Hava Sağlık Birimi tarafından verilir."
+    },
+    {
+      "ref": "Madde 11(9)",
+      "parent_ref": "Madde 11",
+      "body": "(9) 15/05/1987 tarih ve 19461 sayılı resmi gazetede yayınlanan Sağlık Hizmetleri Temel\nKanununa uygun teşkil edilen etik kurul onayı alınan bilimsel yayın/araştırma için Genel Müdürlük\notomasyon kayıt sisteminde arşivlenen havacılık personeline ait sağlık verilerinin kullanılabilme\nşartları, izinleri ve çıktıları hakkında Genel Müdürlüğe tavsiye niteliğinde görüş verir."
+    },
+    {
+      "ref": "Madde 11(10)",
+      "parent_ref": "Madde 11",
+      "body": "(10) ( Mülga: 11/09/2020 - 8243 )"
+    },
+    {
+      "ref": "Madde 11(11)",
+      "parent_ref": "Madde 11",
+      "body": "(11) ( Mülga: 11/09/2020 - 8243 )"
+    },
+    {
+      "ref": "Madde 12",
+      "heading": "Sağlık raporları",
+      "body": "MADDE 12 - (1) Bu mevzuat ve eklerinde geçmeyen ama Genel Müdürlük veya havacılık\nişletmeleri tarafından havacılık sağlık muayenesi istenen personelden aksi belirtilmedikçe AeMC'ler\nile AeMC bulunan iller ve bunların komşu illeri hariç olmak üzere AME ve yetkili tabiplerin\nsorumluluğunda tam teşekküllü hastanelerden, alınacak fiziksel, zihinsel iyilik halini gösterir, tanımlı\ngörevlerini yapmalarında MED.C.020 ve AMC1. MED.C.025 maddeleri emsal alınarak sağlık\nyönünden sakınca olmadığını bildiren sağlık raporu istenir. Bu rapor her beş (5) yılda bir yenilenir.\n(2) ( Mülga: 11/09/2020 - 8243 )"
+    },
+    {
+      "ref": "Madde 13",
+      "heading": "İstisnai ve Özel Durumlar",
+      "body": "MADDE 13 - (1) Bu Talimat ve Ek'inde belirtilen hususlarda, arama ve kurtarma faaliyetleri,\nsel, yangın, deprem gibi doğal afetler, acil halk sağlığını ilgilendiren salgın hastalıklar ve mücbir\nsebeplerde, bu Talimat ve Ek'inde zorunlu kılınan muayene sayıları, tecrübe gereksinimleri ve Genel\nMüdürlük hizmet tarifesinde belirtilen ücretlendirmeler ile ilgili hususlarda belirtilen şartlar\naranmaksızın bir (1) yılı aşmamak üzere Genel Müdürlüğün izni ile istisnai uygulamalar yapılabilir.\n(2) Bu talimat ve Ek'inde geçmeyen hususlarda Şikago Konvansiyonu Ek-1 Bölüm 6 ve EASA\ntarafından yayımlanan kabul edilebilir uyumluluk yöntemleri (AMC) ve yönlendirici notları (GM)\nGenel Müdürlükçe aksi belirtilmedikçe aynen kabul edilir ve uygulanır. Genel Müdürlük tarafından\nbelirtilen kaynak dökümanlar kullanılır.\n(3) ( Mülga: 11/09/2020 - 8243 )\n(4) ( Mülga: 11/09/2020 - 8243 )"
+    },
+    {
+      "ref": "Madde 14",
+      "heading": "Gözetim ve denetim",
+      "body": "MADDE 14 - (1) Genel Müdürlük bu Talimat ve Eki hükümlerinin uygulanmasına yönelik\ndenetim yapmaya yetkilidir.\n(2) AeMC başkanları, AME, GMP, OHMP ve Yetkili Tabipler bu Talimat ve Ek'inde sunulan\nHavacılık Sağlık Gerekliliklerine dair çeşitli nedenlerle gerçekleşen uyumsuzlukları veya ihlalleri\nGenel Müdürlüğe 7 (yedi) iş günü içerisinde resmi yazı ile bildirir."
+    },
+    {
+      "ref": "Madde 15",
+      "heading": "Aykırı davranışlar ve idari yaptırımlar",
+      "body": "Aykırı davranışlar ve idari yaptırımlar"
+    },
+    {
+      "ref": "Madde 15(1)",
+      "parent_ref": "Madde 15",
+      "body": "(1) Bu Talimat hükümlerine aykırı davranışlarda bulunan gerçek ve tüzel kişiler\nhakkında 2920 Sayılı Kanun'un 143'üncü Maddesi ve/veya SHY-İPC gereğince gerekli idari para\ncezası uygulanır."
+    },
+    {
+      "ref": "Madde 15(2)",
+      "parent_ref": "Madde 15",
+      "body": "(2) 29/09/2015 tarihli Havacılık İşletmeleri Denetimlerine İlişkin Uygulama Esasları\nTalimatında belirtilen bulgu seviyeleri ve kusur derecesi de göz önünde bulundurularak bu Talimat\nhükümlerine aykırı hususların devamı ve/veya tekrarı halinde ayrıca;\na) Bulgunun birinci seviyede olması ve verilen süre içerisinde giderilememesi durumunda\nyetki iptal işlemi gerçekleştirilir.\nb) İlgilinin belgesi veya sertifikası ile kazandığı imtiyazlar azami 6 (altı) ay süre ile askıya\nalınır. Sahtecilik şüphesi bulunduğu durumlarda ilgilinin belgesi veya sertifikası ile kazandığı\nimtiyazlar şüphenin giderilmesi veya kesinleşmesine kadar askıya alınır ve kesinleşmesi durumunda\nkesinleşme tarihinden itibaren bir (1) yıl süre ile yeniden belge veya sertifika düzenleme işlemi\nyapılmaz.\nc) Mevzuatta geçen uygulamalara aykırı işlem yapılmasına bağlı verilen yetkilerin 1 (bir) defa\naskıya alınması durumunda verilen yetki için yeniden yetki askı işlemi gerektiren durumda yetki iptal\nişlemi uygulanır.\nç) AeMC'lerin BYS uygulamasında yaptığı işlemler, uçuş emniyetini doğrudan ilgilendiren\nmenfi hususlar istisnai olmak üzere, SHY-SMS Yönetmeliğinde geçen Adil Kültür yaklaşımı\niçerisinde değerlendirilir. AeMC gönderimleri ile Hava Sağlık Birimince yapılan kontrollerde ilgili\nAeMC tarafından benzer hatanın belli bir oranda tekrarlandığının tespiti halinde ise ilgili merkez ve\nmerkezler hakkında idari tedbir alınacaktır."
+    },
+    {
+      "ref": "Madde 15(3)",
+      "parent_ref": "Madde 15",
+      "body": "(3) Bu Talimat Ek'inde yer alan MED.D.025 maddesine göre AME, Yetkili Tabip, OHMP ve\nGMP belgeleri azami 6 (altı) ay süre ile askıya alınır."
+    },
+    {
+      "ref": "Madde 15(4)",
+      "parent_ref": "Madde 15",
+      "body": "(4) Yetkili oldukları süre boyunca bu Talimat Ek'inde yer alan MED.D.025 maddesine göre\nyetkileri askıya alınan AME, Yetkili Tabip, OHMP ve GMP için yetki askı tarihinden itibaren en az 6\n(altı) ay süresince yeniden yetkilendirme işlemi yapılmaz."
+    },
+    {
+      "ref": "Madde 16",
+      "heading": "Hasta Mahremiyeti",
+      "body": "MADDE 16 - (1) Havacılık işletmesinin bünyesinde sadece havacılık tıbbı eğitimi almış\nhekim olması durumunda bu hekimler adına BYS uygulamasında kendi işletmesinde görev alan\nhavacılık personelinin sağlık muayene kayıtlarını görebilecek şekilde kullanıcı tanımlaması yapılır ve\nGenel Müdürlükçe tıbbi gizlilik sözleşmesi yapılan bu hekimler aracılığı ile işletmede çalışan\nhavacılık personelinin tıbbi uygunluk durumu hakkında işletme ile her türlü resmi yazışma\ngerçekleştirilir.\n\n(2) ( Mülga: 11/09/2020 - 8243 )"
+    },
+    {
+      "ref": "Geçici Madde 1",
+      "heading": "Geçiş hükmü",
+      "body": "GEÇİCİ MADDE 1 - (1) ( Mülga: 11/09/2020 - 8243 )"
+    },
+    {
+      "ref": "Madde 17",
+      "heading": "Yürürlükten kaldırılan mevzuat",
+      "body": "MADDE 17 - (1) ( Mülga: 11/09/2020 - 8243 )"
+    },
+    {
+      "ref": "Madde 18",
+      "heading": "Yürürlük",
+      "body": "MADDE 18 - (1) Bu Talimatta yapılan değişiklikler:\na) Sınıf 3 sağlık sertifikası ve Yetkili Tabip, OHMP veya GMP yetki belgesinin tanzimine\nilişkin gereklilikler 01/11/2020 tarihinde,\nb) Sınıf 3 sağlık sertifikası ve Yetkili Tabip, OHMP veya GMP yetki belgesinin tanzimine\nilişkin gereklilikler dışında kalan değişiklikler, bu Talimatın yayımlandığı tarihten itibaren yürürlüğe\ngirer."
+    },
+    {
+      "ref": "Madde 19",
+      "heading": "Yürütme",
+      "body": "MADDE 19 - (1) Bu Talimat hükümlerini Genel Müdür yürütür."
+    },
+    {
+      "ref": "Ek",
+      "heading": "Havacılık Sağlık Gereklilikleri",
+      "body": "1)İşbu EK'te belirtilen gerekliliklere ek olarak Şikago Konvansiyonu Ek-1 Bölüm 6 ve ICAO 8984\nHavacılık Tıbbı El Kitabı sağlık gereklilikleri ve Sınıf 1, 2, LAPL ve kabin ekibi sağlık muayene raporu\ngereklilikleri için 3 Kasım 2011 tarihli ve 1178/2011 sayılı Komisyon Tüzüğü'nün PART-MED Başlıklı\n4 no'lu Eki ve Sınıf 3 için 20 Şubat 2015 tarihli ve 2015/340 sayılı Komisyon Tüzüğü'nün PART ATCO-\nMED Başlıklı 4 no'lu Eki ile kabul edilebilir uyumluluk yöntemleri (AMC) ve yönlendirici notları\n(GM)'ne ayrıca bakılmalıdır."
+    },
+    {
+      "ref": "MED.A.015",
+      "heading": "Tıbbi gizlilik ve deontoloji",
+      "body": "Sağlık muayenelerine, değerlendirmelerine, sağlık sertifikası ve sağlık muayene raporu düzenleme\nsüreclerine müdahil olan Medikal Asesör, AME, Yetkili Tabip, GMP, OHMP ve tüm görevliler hasta -\ndoktor mahremiyeti ve tıbbi gizliliğini her koşul altında korunmasından ve tıbbi deontoloji\nbakımından 24/03/2016 tarih ve 6698 sayılı Kişisel Verilerin Korunması Kanunu, 19 Şubat 1960\ntarih ve 10436 sayılı Resmi Gazetede yayımlanan Tıbbi Deontoloji Tüzüğü ve bu Talimata göre\nsorumlu ve yükümlüdür.",
+      "parent_ref": "Ek"
+    },
+    {
+      "ref": "MED.A.020",
+      "heading": "Tıbbi uygunlukta azalma",
+      "body": "MED.A.020 Tıbbi uygunlukta azalma",
+      "parent_ref": "Ek"
+    },
+    {
+      "ref": "MED.A.020(a)",
+      "parent_ref": "MED.A.020",
+      "body": "a)Aşağıda belirtilen durumlarda Lisans ve sertifika sahipleri lisans ve sertifikalarının imtiyazlarını ve\nilgili yetkileri tatbik edemez ve Öğrenci pilotlar yalnız uçamazlar:\n1)Sağlık durumlarında, bu imtiyazları emniyetli bir şekilde tatbik etmelerini engelleyecek\nherhangi bir bozulma tespit etmeleri halinde,\n2)İlgili lisansın imtiyazlarını emniyetli bir şekilde tatbik etmelerini engellemesi muhtemel\nreçeteli ya da reçetesiz bir ilaç veya kanunen yasak olan bir maddeyi kullanmaları halinde,\n3)Uçuş emniyetini tehlikeye düşürebilecek tıbbi tedavi, cerrahi tedavi veya sair tedavi görmeleri\nhalinde."
+    },
+    {
+      "ref": "MED.A.020(b)",
+      "parent_ref": "MED.A.020",
+      "body": "b)Ayrıca, lisans ve sertifika sahipleri aşağıda belirtilen durumlarda vakit kaybetmeksizin bir AeMC,\nAME, Yetkili tabip, GMP veya OHMP'ye başvurmalıdırlar:\n1)Herhangi bir cerrahi operasyona ya da invaziv müdahaleye maruz kaldıkları takdirde,\n2)Herhangi bir ilacı düzenli olarak kullanmaya başladıkları takdirde,\n3)Uçuş ekibi üyesi veya Hava Trafik Kontrolörü olarak görevlerini yapmayı engelleyici önemli\nbir yaralanmaya veya sakatlanmaya maruz kaldıkları takdirde,\n4)Uçuş ekibi üyesi veya Hava Trafik Kontrolörü olarak görevlerini yapmayı engelleyici önemli\nbir hastalıktan muztarip oldukları takdirde,\n5)Gebe oldukları takdirde,\n6)Herhangi bir hastanede veya sağlık kliniğinde yatırıldıkları takdirde,\n7)İlk kez düzeltici merceğe ihtiyaç duyduklarında."
+    },
+    {
+      "ref": "MED.A.020(c)",
+      "parent_ref": "MED.A.020",
+      "body": "c)Bu durumlarda:\n1)Sınıf 1, 2 veya 3 sağlık sertifikasına sahip olan kişilerin varsa Yetkili Tabip veya AME'sine\nbildirim yapılarak bir AeMC'ye başvurusu gerekmektedir. AeMC veya AME lisans sahibinin\nsağlık açısından uçuşa uygunluğunu muayene eder ve sağlığının imtiyazlarını yeniden tatbik\netmeye uygun olup olmadığına karar verir,\n2)LAPL sağlık sertifikalarına sahip olan kişilerin söz konusu sağlık sertifikasını imzalamış olan\nAeMC'ye AME'ye veya Yetkili Tabibe başvurusu gerekmektedir. AeMC, AME veya Yetkili tabip\nlisans sahibinin sağlık açısından uçuşa uygunluğunu muayene eder ve sağlığının imtiyazlarını\nyeniden tatbik etmeye uygun olup olmadığına karar verir,"
+    },
+    {
+      "ref": "MED.A.020(d)",
+      "parent_ref": "MED.A.020",
+      "body": "d)Kabin ekibi üyeleri sağlık açısından uçuşa uygunluklarında emniyet ile ilgili görevlerini ve\nsorumluluklarını yerine getirmelerine mani olabilecek herhangi bir bozulma tespit ettiklerinde hava\naracında herhangi bir görev ifa etmez ve kabin ekibi onaylarının imtiyazlarını tatbik etmezler,"
+    },
+    {
+      "ref": "MED.A.020(e)",
+      "parent_ref": "MED.A.020",
+      "body": "e)Ayrıca yukarıda (b) (1) ila (b) (7) bentleri arasında belirtilen sağlık sorunlarından herhangi birine\nmaruz kalmaları durumunda, kabin ekibi üyeleri ve bu Talimatın 12. maddesinde belirtilen diğer\nhavacılık personeli duruma bağlı olarak havacılık işletmesinde asgari olarak temel havacılık tıbbı\neğitimi almış bir işyeri hekimine, OHMP'ye, Yetkili Tabibe, AME'ye veya AeMC'ye danışacaklardır.\nOHMP, Yetkili Tabip, AME, veya AeMC ise kabin ekibi üyesinin ve diğer havacılık personelinin\nsağlık açısından uçuş ve/veya göreve uygunluğunu muayene eder ve sağlığının emniyet ile ilgili\ngörevlerini yeniden üstlenmeye uygun olup olmadığına karar verir."
+    },
+    {
+      "ref": "MED.A.025",
+      "heading": "AeMC, AME, OHMP, GMP ve Yetkili Tabip yükümlülükleri",
+      "body": "MED.A.025 AeMC, AME, OHMP, GMP ve Yetkili Tabip yükümlülükleri",
+      "parent_ref": "Ek"
+    },
+    {
+      "ref": "MED.A.025(a)",
+      "parent_ref": "MED.A.025",
+      "body": "a)Sağlık muayenelerini veya değerlendirmelerini icra ederken AeMC, AME, GMP, OHMP ve Yetkili\nTabibin:\n1)Kişiyle herhangi bir dil engeli olmaksızın iletişim kurulabilmesini sağlaması,\n2)Kişiyi, tıbbi açıdan geçmişi ile ilgili olarak eksik, tutarsız veya yanlış bilgiler vermesinin\nsonuçları hakkında bilgilendirmesi gerekmektedir.\n3)Başvuru sahibi tıbbi öyküsüyle ilgili eksik, kusurlu veya yanlış beyanda bulunursa, Lisans veren\notorite ve AMS'yi bilgilendirir, bu bilgilendirmeyi işletme yetkilileri de yapabilir.\n4)Başvuru sahibi işlemin herhangi bir aşamasında sertifika veya sağlık muayene raporu\nbaşvurusunu geri çekerse, aynı gün AMS'yi \"muayene terk edildi\" olarak bilgilendirir."
+    },
+    {
+      "ref": "MED.A.025(b)",
+      "parent_ref": "MED.A.025",
+      "body": "b)Sağlık muayenesinin ve/veya değerlendirmesinin ardından AeMC, AME, GMP, OHMP ve Yetkili\nTabip:\n1)Kişiye sağlığının uçuşa veya göreve uygun olduğu ya da olmadığını bildirmeli veya duruma\nbağlı olarak kişiyi lisans veren otoriteye, AMS'ye, AeMC'ye ya da AME'ye sevk etmelidir.\n2)Uçuş eğitimi, lisans veya kabin ekibi onayı imtiyazlarının tahdidine yol açabilecek her türlü\nkısıtlamayı kişiye bildirmelidir.\n3)Kişinin sağlığının uçmaya uygun bulunmaması halinde, kişiye kontrol veya itiraz muayene\nhakkına sahip olduğunu hatırlatmalıdır.\n4)Sağlık sertifikası veya sağlık muayene raporu için başvuran kişiler bağlamında, detaylı\ndeğerlendirme sonucunu içeren imzalı ya da elektronik olarak tasdik edilmiş bir karar yazısını,\nmuayene belgeleri ve sağlık sertifikasının veya sağlık muayene raporunun sureti ile birlikte 5 iş\ngünü içerisinde lisans veren otoriteye ve AMS'ye göndermelidir.\n5)Başvuru sahibini, MED.A.020 maddesinde belirtildiği üzere, tıbbi uygunlukta azalma\ndurumundaki sorumlulukları hakkında bilgilendirir."
+    },
+    {
+      "ref": "MED.A.025(c)",
+      "parent_ref": "MED.A.025",
+      "body": "c)Havacılık sağlık muayenelerinin gerçekleştirilmesi ve AMS ye danışılan durumlar ile SHSK\ngörüşü, TUT ve ÇOD istenilen durumlar Genel Müdürlük tarafından bildirilen şekilde yapılır."
+    },
+    {
+      "ref": "MED.A.025(d)",
+      "parent_ref": "MED.A.025",
+      "body": "d)AeMC'ler, AME'ler, GMP'ler, OHMP'ler ve Yetkili Tabipler bu Talimat uyarınca icra edilen sağlık\nmuayenelerini ve değerlendirmelerini ve bunların sonuçlarına ilişkin kayıtları ulusal mevzuata uygun\nbir şekilde tutacaklar ve özellikle her sertifika muayenesinde Havacılık Sağlık Sertifikası Başvuru\nFormu ve Sağlık Sertifika Muayene Raporu ile Kabin Ekibi ve Diğer Havacılık Personeli Sağlık\nMuayene Başvuru Formunun eksiksiz doldurulmasını sağlayacaklardır."
+    },
+    {
+      "ref": "MED.A.025(e)",
+      "parent_ref": "MED.A.025",
+      "body": "e)Sağlık sertifikasyonu, muayene raporu düzenlenmesi, gözetim, denetim ve/veya yönetim için\ngerekli görülmesi halinde, AeMC'ler, AME'ler, GMP'ler, OHMP'ler ve Yetkili Tabipler talep\nedildiğinde, tüm sağlık kayıtlarını ve raporlarını AMS'ye sunacaktır."
+    },
+    {
+      "ref": "MED.A.030",
+      "heading": "Sağlık sertifikası gereklilikleri",
+      "body": "MED.A.030 Sağlık sertifikası gereklilikleri",
+      "parent_ref": "Ek"
+    },
+    {
+      "ref": "MED.A.030(a)",
+      "parent_ref": "MED.A.030",
+      "body": "a)Öğrenci pilotlar ilgili lisans için gerekli olan geçerli bir sağlık sertifikasına sahip olmadan yalnız\nuçmayacaklardır."
+    },
+    {
+      "ref": "MED.A.030(b)",
+      "parent_ref": "MED.A.030",
+      "body": "b)SHT- FCL'e uygun lisans başvuru sahiplerinin ilgili lisans imtiyazlarını emniyetli bir şekilde tatbik\nedebilmeleri için bu Talimat kapsamında düzenlenmiş bir sağlık sertifikasına sahip olmaları\ngerekmektedir."
+    },
+    {
+      "ref": "MED.A.030(c)",
+      "parent_ref": "MED.A.030",
+      "body": "c)Hafif Hava Aracı Pilotu Lisansına (LAPL) veya Çok Hafif Hava Aracı Pilotu Lisansına (UPL)\nmüracaat eden ya da sahip olan kişilerin en azından bir LAPL sağlık sertifikasına sahip olmaları\ngerekmektedir."
+    },
+    {
+      "ref": "MED.A.030(d)",
+      "parent_ref": "MED.A.030",
+      "body": "d)Hava trafik kontrolörü lisansı veya öğrenci hava trafik kontrolörü lisansına müracaat eden başvuru\nsahipleri Sınıf 3 sağlık sertifikasına sahip olmalıdır."
+    },
+    {
+      "ref": "MED.A.030(e)",
+      "parent_ref": "MED.A.030",
+      "body": "e)Hususi Pilot Lisansına (PPL), Planör Pilotu Lisansına (SPL) ya da balon pilotu lisansına (BPL),\nİHA 2 ve İHA 3 Pilotu Lisansına müracaat eden ya da sahip olan kişilerin en azından Sınıf 2 sağlık\nsertifikasına sahip olmaları gerekmektedir."
+    },
+    {
+      "ref": "MED.A.030(f)",
+      "parent_ref": "MED.A.030",
+      "body": "f)SPL veya BPL'ye müracaat eden ya da sahip olan ve ticari planör ya da balon uçuşlarına müdahil\nolan kişilerin en azından Sınıf 2 sağlık sertifikasına sahip olmaları gerekmektedir."
+    },
+    {
+      "ref": "MED.A.030(g)",
+      "parent_ref": "MED.A.030",
+      "body": "g)İHA 2 ve İHA 3 Pilotu Lisansına, PPL'ye ya da LAPL'ye gece uçuşu yetkisinin de eklenmesi\ndurumunda lisans sahibinin renk ayırt etme kabiliyetine sahip olması gerekmektedir."
+    },
+    {
+      "ref": "MED.A.030(h)",
+      "parent_ref": "MED.A.030",
+      "body": "h)Ticari pilot lisansına (CPL), çok ekip üyeli pilot lisansına (MPL) ya da havayolu nakliye pilotu\nlisansına (ATPL) müracaat eden ya da sahip olan kişilerin 1. sınıf sağlık sertifikasına sahip olmaları\ngerekmektedir."
+    },
+    {
+      "ref": "MED.A.030(ı)",
+      "parent_ref": "MED.A.030",
+      "body": "ı)PPL'e veya LAPL'a aletli uçuş yetkisinin eklenmesi durumunda, lisans sahibinin Sınıf 1 sağlık\nsertifikasına sahip olan kişiler için gereken periyotlara ve standartlara uygun olarak, saf ton\nodyometri muayenesinden geçmesi gerekir."
+    },
+    {
+      "ref": "MED.A.030(i)",
+      "parent_ref": "MED.A.030",
+      "body": "i) ( Mülga: 11/09/2020 - 8243 )\ni)Genel Müdürlük tarafından düzenlenmiş geçerli bir lisans ve sertifikasına sahip olan havacılık\npersonelinin ilgili lisans veya sertifikasına yönelik bu Talimat uyarınca düzenlenmiş sadece bir sağlık\nsertifikası veya sağlık muayene raporuna sahip olmaları gerekir. Bu Talimat uyarınca düzenlenmeyen\nsertifika ve sağlık muayene raporları ile ilk havacılık sağlık muayeneleri hariç havacılık sağlık\nmuayenesi başlatılamaz."
+    },
+    {
+      "ref": "MED.A.035",
+      "heading": "Sağlık sertifikası başvurusu",
+      "body": "a)Sağlık sertifikası başvuruları Genel Müdürlük tarafından bildirilen şekilde yapılmalıdır.\nb)Sağlık sertifikasına başvuran kişiler duruma bağlı olarak AMS'ye, AeMC'ye, AME'ye, GMP'ye veya\nYetkili Tabibe aşağıdaki bilgi ve belgeleri sunmalıdırlar:\n1)Kimlik belgesi (T.C. Nüfus Cüzdanı veya Pasaport/Ehliyet),\n2)Aşağıdaki hususları içeren imzalı bir beyanı:\ni)Tıbbi açıdan geçmişlerine yönelik tıbbi bulguları,\nii)Daha önce sağlık sertifikası muayenesine tabi tutulup tutulmadıklarını ve tabi tutulmuşlar\nise bu muayenenin kimin tarafından gerçekleştirildiğini ve sonucunu,\niii)Kısıtlamalı uçuşa elverişlilik durumu olup olmadığını, sağlık açısından uçuşa veya göreve\nuygun olmadıklarının tespit edilmiş olup olmadığını ya da sağlık sertifikalarının askıya\nalınmış ya da iptal edilmiş olup olmadığını,\nc)Sağlık sertifikasının temdidi ya da yenilenmesi için başvuran kişilerin en son sahip oldukları sağlık\nsertifikasının aslını ihtiyaç duyulması halinde muayene evrağını muayene öncesinde AeMC'ye,\nAME'ye, GMP'ye veya Yetkili Tabibe ibraz etmeleri gerekmektedir.",
+      "parent_ref": "Ek"
+    },
+    {
+      "ref": "MED.A.040",
+      "heading": "Sağlık sertifikalarının tanzimi, temdidi ve yenilenmesi",
+      "body": "MED.A.040 Sağlık sertifikalarının tanzimi, temdidi ve yenilenmesi",
+      "parent_ref": "Ek"
+    },
+    {
+      "ref": "MED.A.040(a)",
+      "parent_ref": "MED.A.040",
+      "body": "a)Sağlık sertifikası ancak gerekli sağlık muayenelerinin ve/veya değerlendirmelerinin\ntamamlanmasının ve kişinin sağlığının uçuşa veya göreve uygun bulunmasının ardından tanzim veya\ntemdit edilebilir ya da yenilenebilir."
+    },
+    {
+      "ref": "MED.A.040(b)",
+      "parent_ref": "MED.A.040",
+      "body": "b)İlk kez tanzim edilen sağlık sertifikaları:\n1) ( Değişik: ) AMS onayı gerektiren bir kısıtlama önerilmemişse, Sınıf 1,2, 3 ve LAPL sağlık\nsertifikalarının AEMC tarafından ilk tanzim edilmesi gerekmektedir.\n2) ( Değişik: ) Sınıf 2 ve LAPL sağlık sertifikaları; AMS onayı gerektiren bir kısıtlama\nönerilmemişse, AME veya Yetkili Tabip tarafından ayrıca ilk kez tanzim edilebilecektir.\n3) ( Değişik: ) Genel Müdürlüğün izni ile sağlık sertifikalarının ilk kez tanzim edilmesi\nhususunda bu Talimatın 13 üncü maddesi uyarınca gerekli değişiklikler yapılabilir."
+    },
+    {
+      "ref": "MED.A.040(c)",
+      "parent_ref": "MED.A.040",
+      "body": "c)Temdit ve yenileme:\n1)Sınıf 1, 2, 3 veya LAPL sağlık sertifikalarının bir AeMC veya AME tarafından temdit edilmesi\nveya yenilenmesi gerekmektedir. Yetkili Tabip yetkilendirilme durumuna göre sadece Sınıf 2, 3\nveya LAPL sağlık sertifikalarını temdit edebilir. GMP yalnızca LAPL sağlık sertifikalarını temdit\nedebilir.\n2) ( Mülga: 11/09/2020 - 8243 )"
+    },
+    {
+      "ref": "MED.A.040(d)",
+      "parent_ref": "MED.A.040",
+      "body": "d)AeMC AME, GMP veya Yetkili Tabip sağlık sertifikasını ancak aşağıda belirtilen koşullarda tanzim\nveya temdit ederler ya da yenilerler:\n1)Başvuru sahibinin tıbbi açıdan geçmişine yönelik tüm bilgileri eksiksiz bir şekilde sunması ve\nAeMC, AME, GMP veya Yetkili Tabip tarafından talep edilmesi halinde, başvuru sahibinin\ndoktoru ya da herhangi bir sağlık uzmanı tarafından gerçekleştirilen sağlık muayenelerinin ve\ntetkiklerinin sonuçlarını sunması,\n2)AeMC'nin, AME'nin, GMP'nin veya Yetkili Tabibin başvuru sahibinin bu Talimatta öngörülen\ntüm gereklilikleri karşıladığını doğrulamak amacı ile sağlık değerlendirmesini, ilgili sağlık\nsertifikası için gereken sağlık muayenelerine ve tetkiklerine dayanarak yapmış olması,"
+    },
+    {
+      "ref": "MED.A.040(e)",
+      "parent_ref": "MED.A.040",
+      "body": "e)AME, AeMC, veya sevk edilmesi durumunda AMS sağlık sertifikası tanzim ya da temdit edilmeden\nveya yenilenmeden önce, klinik veya epidemiyolojik açıdan endike olması durumunda veya başvuru\nsahibinin isteği doğrultusunda başvuru sahibinin ilave sağlık muayenelerine ve incelemelerine tabi\ntutulmasını talep edebilir."
+    },
+    {
+      "ref": "MED.A.040(f)",
+      "parent_ref": "MED.A.040",
+      "body": "f)AMS ilk sağlık sertifikası tanzim edebilir ya da daha önce tanzim edilmiş bir sağlık sertifikasını\nyeniden tanzim edebilir.\n1) ( Mülga: 11/09/2020 - 8243 )\n2) ( Mülga: 11/09/2020 - 8243 )"
+    },
+    {
+      "ref": "MED.A.045",
+      "heading": "Sağlık sertifikalarının geçerlilik süresi, temdidi ve yenilenmesi",
+      "body": "MED.A.045 Sağlık sertifikalarının geçerlilik süresi, temdidi ve yenilenmesi",
+      "parent_ref": "Ek"
+    },
+    {
+      "ref": "MED.A.045(a)",
+      "parent_ref": "MED.A.045",
+      "body": "a)Geçerlilik\n1)Sınıf 1 sağlık sertifikaları 12 ay süre ile geçerli olacaktır.\n2)Sınıf 1 sağlık sertifikalarının geçerlilik süresi aşağıda belirtilen durumlarda 6 aya düşürülür:\ni)Lisans sahibinin tek pilotlu ticari hava taşımacılığı operasyonlarında yolcu taşıması ve 40\nyaşına ulaşmış olması,\nii)Lisans sahibinin 60 yaşına ulaşmış olması,\n3)2. sınıf sağlık sertifikalarının geçerlilik süreleri aşağıda belirtilmiştir:\ni)Lisans sahibi 40 yaşına ulaşıncaya kadar 60 ay olup, lisans sahibi 40 yaşına ulaşmadan önce\ntanzim edilmiş olan sağlık sertifikalarının geçerlilik süresi, lisans sahibi 42 yaşına ulaştığında\nsona erer,\nii)Lisans sahibi 40 ila 50 yaş arasında iken 24 ay olup, lisans sahibi 50 yaşına ulaşmadan önce\ntanzim edilmiş olan sağlık sertifikalarının geçerlilik süresi, lisans sahibi 51 yaşına ulaştığında\nsona erer,\niii)Lisans sahibi 50 yaşını geçtikten sonra 12 aydır.\n4)Sınıf 3 sağlık sertifikaları 24 ay süre ile geçerli olacaktır.\ni)Lisans sahibi 50 yaşına ulaşmış olması durumunda geçerlilik süresi 12 aya düşürülür. 50\nyaşına ulaşmadan önce tanzim edilmiş olan sağlık sertifikalarının geçerlilik süresi, lisans\nsahibi 51 yaşına ulaştığında sona erer.\n5)LAPL sağlık sertifikalarının geçerlilik süreleri aşağıda belirtilmiştir:\ni)Lisans sahibi 40 yaşına ulaşıncaya kadar 60 ay olup lisans sahibi 40 yaşına ulaşmadan önce\ntanzim edilmiş olan sağlık sertifikalarının geçerlilik süresi, lisans sahibi 42 yaşına ulaştığında\nsona erer.\nii)Lisans sahibi 40 yaşını geçtikten sonra 24 aydır.\n6)Sağlık sertifikalarının geçerlilik süresi:\ni)Başvuru sahibinin sağlık muayenesinin gerçekleştirildiği tarihteki doğum gününe bağlı\nolarak belirlenir.\nii)İlk kez tanzim edilen ya da yenilenen sertifikalar bağlamında, sağlık muayenesinin\ngerçekleştirildiği tarihten itibaren, temdit edilen sertifikalar bağlamında ise bir önceki sağlık\nsertifikasının geçerlilik süresinin sona erdiği tarihten itibaren hesaplanır.\niii)Sağlık sertifikasında zorunlu tutulan ilgili muayeneler veya özel tetkiklerde yukarıdaki\nhesaplamalar yıl itibarı ile yaşına göre ve sertifika bitiş tarihlerine uygun olarak yapılır.\niv)Sağlık sertikalarının geçerlilik süreleri havacılık sağlık muayenelerine gidilemediği\ndurumlarda yukarıda belirtilen süreleri aşacak şekilde ertelenemez ve lisans sahipleri\nlisanslarının imtiyazlarını ve ilgili yetkilerini tatbik edemezler.\nv)Havacılık sağlık muayenesi için sevk edilen, konsültasyon istenilen, kontrol muayenesi\ngereken ve SHT-APAM Talimatı uyarınca havacılık sağlık muayenesi ile takip gereken\ndurumlarda söz konusu muayenelere 5 (beş) iş günü içerisinde girmeyen lisans sahipleri\nlisanslarının imtiyazlarını ve ilgili yetkilerini tatbik edemezler."
+    },
+    {
+      "ref": "MED.A.045(b)",
+      "parent_ref": "MED.A.045",
+      "body": "b)Temdit\nSağlık sertifikasının veya sağlık muayene raporunun temdidine yönelik muayeneler ve/veya\ndeğerlendirmeler sağlık sertifikasının veya sağlık muayene raporunun geçerlilik süresi ve izin verilen\nsüre boyunca gerçekleştirilebilir. Havacılık personeli sağlık belgelerinin geçerlilik süresi sona\nermeden; 45 gün öncesine kadar yapılan Temdit muayene ve/veya değerlendirmelerinde yeni\nverilecek belgenin bitiş tarihi hesaplamalarında bir önceki belgenin geçerlilik süresinin sona\nereceği tarih esas alınırken Havacılık personeli sağlık belgelerinin geçerlilik süresi sona ermeden 45\ngünden daha önce veya izin verilen 45 gün sonrasına kadar yapılan temdit muayenelerinde ise\nverilecek sertifikanın bitiş tarihinin hesaplanmasında yapılan muayene tarihi esas alınır."
+    },
+    {
+      "ref": "MED.A.045(c)",
+      "parent_ref": "MED.A.045",
+      "body": "c)Yenileme\n1)Sağlık sertifikasına sahip olan kişinin (b) fıkrası hükümlerine uymaması durumunda, yenileme\nmuayenesinin ve/veya değerlendirmesinin gerçekleştirilmesi gerekir.\n2)Sınıf 1, 2 veya 3 sağlık sertifikalarına ilişkin olarak:\ni)Sağlık sertifikasının geçerlilik süresinin sona erdiği tarihten itibaren 45 günden fazla bir\nsüre geçmiş olması halinde, AeMC, AME başvuru sahibinin sağlık kayıtlarını\ndeğerlendirdikten sonra bildirilen kapsamda yenileme muayenesini gerçekleştirir.\nii)Sağlık sertifikasının geçerlilik süresinin sona erdiği tarihten itibaren 5 yıl geçmiş olması\nhalinde ilk kez tanzim edilecek sağlık sertifikaları için öngörülen muayene koşulları geçerli\nolur.\n3)LAPL sağlık sertifikaları bağlamında, AeMC, AME, Yetkili Tabip veya GMP başvuru sahibinin\ntıbbi açıdan geçmişini değerlendirir ve sağlık muayenesini ve/veya değerlendirmesini\nMED.B.005 ve MED.B.095 doğrultusunda icra eder."
+    },
+    {
+      "ref": "MED.A.045(ç)",
+      "parent_ref": "MED.A.045",
+      "body": "ç)Kaza-kırım sonrası havacılık sağlık muayeneleri:\nHavacılık personelinin, kaza-kırımdan itibaren 48 saat içerisinde kaza-kırım sonrası havacılık sağlık\nmuayenelerine girmeleri gerekir."
+    },
+    {
+      "ref": "MED.A.046",
+      "heading": "Sağlık sertifikalarının muhafaza altına alınması, askıya alınması veya iptali",
+      "body": "a)Sağlık sertifikaları AMS tarafından bildirildiği şekilde AeMC, AME, GMP veya Yetkili Tabip\ntarafından muhafaza altına alınabilir. AMS tarafından askıya alınabilir veya iptal edilebilir.\nb)Sağlık Sertifikasının muhafaza altına alındığı veya askıya alındığı durumda 5 iş günü içerisinde,\niptal edildiği durumda aynı gün içerisinde durum Sertifika sahibi ile askıya alan veya iptal eden\ntarafından Lisans veren otoriteye ve AMS ye bildirilir.",
+      "parent_ref": "Ek"
+    },
+    {
+      "ref": "MED.A.050",
+      "heading": "Sevk",
+      "body": "a)Sınıf 1, 2 veya 3 sağlık sertifikası için başvuruda bulunan kişilerin MED.B.001 uyarınca\ndeğerlendirilerek lisans veren otoriteye sevk edilmeleri durumunda, AeMC, AME ve Yetkili Tabip\nilgili tıbbi kayıtları istenilmesi halinde lisans veren otoriteye devreder.\nb)LAPL sağlık sertifikası için başvuruda bulunan kişilerin MED.B.001 uyarınca AeMC'ye veya\nAME'ye sevk edilmeleri durumunda, Yetkili Tabip, GMP ilgili tıbbi kayıtları istenilmesi halinde\nAeMC'ye veya AME'ye devreder.\nc)AME, AeMC ve AMS'ye yapılan sevklerde uçuşa elverişlilik yönünden karar ya da kanaatin\nbildirilmesi gerekmektedir.",
+      "parent_ref": "Ek"
+    }
+  ]
+}

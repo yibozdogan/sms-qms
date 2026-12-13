@@ -1,0 +1,1325 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-FCL",
+  "revision_label": "Değ. 01 (11.06.2025)",
+  "content_sha256": "4f87ab172f73f01287dc07da1c48769ce1e78910ed1e9a02b52793d460cee63b",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4(1)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4(2)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4(3)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "Pilotların Talimat ve Ek gerekliliklerine uyma yükümlülüğü; işletme pilotlarına uygulanır."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "not_applicable",
+      "note": "Yurtdışı tek pilotlu uçuşların lisans için kredilendirilmesi; lisans alma usulü, işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "applicable",
+      "note": "OML kısıtlı öğretmen/kontrol pilotu; işletme içi TRI/TRE görevlendirilebileceğinden uygulanır."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "EASA lisanslı pilot çalıştırmak için işletmenin yetki belgesi alması; pilot istihdamında uygulanır."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "applicable",
+      "note": "Yabancı ICAO lisanslı pilot validasyonu; işletme bu pilotları görevlendirirse uygulanır."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "applicable",
+      "note": "Genel hüküm (yürürlük/yürütme/kaldırma); diğer mevzuattaki uygulamayla tutarlı olarak uygulanır."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "applicable",
+      "note": "Genel hüküm (yürürlük/yürütme/kaldırma); diğer mevzuattaki uygulamayla tutarlı olarak uygulanır."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "Genel hüküm (yürürlük/yürütme/kaldırma); diğer mevzuattaki uygulamayla tutarlı olarak uygulanır."
+    },
+    {
+      "ref": "Geçici Madde 1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Geçici Madde 1(1)",
+      "suggestion": "applicable",
+      "note": "Madde 8/9 (b) bentlerinin 01/01/2027 yürürlüğü; yabancı lisanslı pilot istihdamında izlenir."
+    },
+    {
+      "ref": "Geçici Madde 1(2)",
+      "suggestion": "applicable",
+      "note": "Yabancı lisanslı pilotların lisans çevrimi; teyit gerekli: yabancı lisanslı pilot görevlendirilirse."
+    },
+    {
+      "ref": "Geçici Madde 1(3)",
+      "suggestion": "applicable",
+      "note": "Yabancı lisanslı pilotların lisans çevrimi; teyit gerekli: yabancı lisanslı pilot görevlendirilirse."
+    },
+    {
+      "ref": "Geçici Madde 1(4)",
+      "suggestion": "not_applicable",
+      "note": "Yayından önce başlamış eğitim/sınavlar için geçiş; lisans alma usulü, işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "Geçici Madde 1(5)",
+      "suggestion": "not_applicable",
+      "note": "ATO/DTO el kitaplarının uyumlaştırılması; işletme ATO/DTO değil."
+    },
+    {
+      "ref": "Ek-1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "FCL.001",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "FCL.005",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "FCL.015",
+      "suggestion": "applicable",
+      "note": "Lisans/yetki temdit ve yenileme usulü; pilot yetki geçerlilikleri pilot dosyasında izlenir."
+    },
+    {
+      "ref": "FCL.020",
+      "suggestion": "not_applicable",
+      "note": "Öğrenci pilotlara özgü; lisans alma usulü; işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "FCL.025",
+      "suggestion": "not_applicable",
+      "note": "Teorik bilgi sınavları; lisans alma usulü; işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "FCL.025(a)",
+      "suggestion": "not_applicable",
+      "note": "Lisans alma usulü; işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "FCL.025(b)",
+      "suggestion": "not_applicable",
+      "note": "Lisans alma usulü; işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "FCL.025(c)",
+      "suggestion": "not_applicable",
+      "note": "Lisans alma usulü; işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "FCL.030",
+      "suggestion": "not_applicable",
+      "note": "Yetenek testine başvuru ön şartları; lisans alma usulü; işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "FCL.035",
+      "suggestion": "not_applicable",
+      "note": "Uçuş süresi/teorik bilgi kredilendirmesi; lisans alma usulü; işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "FCL.035(a)",
+      "suggestion": "not_applicable",
+      "note": "Lisans alma usulü; işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "FCL.035(b)",
+      "suggestion": "not_applicable",
+      "note": "Lisans alma usulü; işletmeyi doğrudan bağlamaz."
+    },
+    {
+      "ref": "FCL.040",
+      "suggestion": "applicable",
+      "note": "Lisans imtiyazı ancak geçerli yetki ve sağlık sertifikasıyla kullanılır; pilot dosyasında izlenir."
+    },
+    {
+      "ref": "FCL.045",
+      "suggestion": "applicable",
+      "note": "Pilotların lisans ve sağlık sertifikasını uçuşta taşıması; işletme pilotlarına uygulanır."
+    },
+    {
+      "ref": "FCL.050",
+      "suggestion": "applicable",
+      "note": "Pilot uçuş kayıtlarının tutulması; işletme pilotlarına uygulanır."
+    },
+    {
+      "ref": "FCL.055",
+      "suggestion": "applicable",
+      "note": "Dil yeterliliği; uluslararası IFR uçuş yapan pilotlar için izlenir."
+    },
+    {
+      "ref": "FCL.055(a)",
+      "suggestion": "applicable",
+      "note": "Telsiz kullanan pilotların dil yeterliliği lisansta işli olmalı; pilot dosyasında izlenir."
+    },
+    {
+      "ref": "FCL.055(b)",
+      "suggestion": "applicable",
+      "note": "Dil yeterliliği değerlendirmesi; pilot dosyasında izlenir."
+    },
+    {
+      "ref": "FCL.055(c)",
+      "suggestion": "applicable",
+      "note": "Dil yeterliliği seviye geçerlilik süreleri; pilot dosyasında izlenir."
+    },
+    {
+      "ref": "FCL.055(d)",
+      "suggestion": "applicable",
+      "note": "IR sahiplerinin İngilizce yeterliliği; IFR uluslararası operasyonda uygulanır."
+    },
+    {
+      "ref": "FCL.055(e)",
+      "suggestion": "applicable",
+      "note": "IR sahiplerinin İngilizce yeterliliğinin gösterilmesi; IFR operasyonda uygulanır."
+    },
+    {
+      "ref": "FCL.060",
+      "suggestion": "applicable",
+      "note": "Son dönem tecrübesi; CAT yolcu operasyonundaki pilotlara uygulanır."
+    },
+    {
+      "ref": "FCL.060(b)",
+      "suggestion": "applicable",
+      "note": "90 günde 3 kalkış/iniş ve gece tecrübesi; CAT yolcu operasyonunda uygulanır."
+    },
+    {
+      "ref": "FCL.060(c)",
+      "suggestion": "applicable",
+      "note": "CAT'ye özgü son tecrübe uzatma/eğitim uçuşu şartları; işletmeye uygulanır."
+    },
+    {
+      "ref": "FCL.065",
+      "suggestion": "applicable",
+      "note": "CAT'de 60/65 yaş sınırları; iki pilotlu CAT operasyonunda uygulanır."
+    },
+    {
+      "ref": "FCL.070",
+      "suggestion": "applicable",
+      "note": "Lisans/yetki askı ve iptali; görevlendirilen pilotların durumu izlenir."
+    },
+    {
+      "ref": "FCL.700",
+      "suggestion": "applicable",
+      "note": "Geçerli tip yetkisi şartı; CL650 tip yetkisi gerektirir."
+    },
+    {
+      "ref": "FCL.705",
+      "suggestion": "applicable",
+      "note": "Tip yetkisi imtiyazları; CL650 pilotlarına uygulanır."
+    },
+    {
+      "ref": "FCL.710",
+      "suggestion": "applicable",
+      "note": "Tip yetkisi varyantları ve fark eğitimi; CL650 pilotlarına uygulanır."
+    },
+    {
+      "ref": "FCL.710(a)",
+      "suggestion": "applicable",
+      "note": "Varyanta genişletme için fark/aşinalık eğitimi; CL650 pilotlarına uygulanır."
+    },
+    {
+      "ref": "FCL.710(b)",
+      "suggestion": "applicable",
+      "note": "Fark eğitiminin yapılacağı yer; CL650 pilotlarına uygulanır."
+    },
+    {
+      "ref": "FCL.710(c)",
+      "suggestion": "not_applicable",
+      "note": "Sınıf yetkili uçaklar ve hafif tek motorlu helikopterlere özgü; CL650 çok pilotlu tip yetkili."
+    },
+    {
+      "ref": "FCL.710(d)",
+      "suggestion": "applicable",
+      "note": "Son 2 yılda uçulmayan varyant için ek eğitim; CL650 pilotlarına uygulanır."
+    },
+    {
+      "ref": "FCL.710(da)",
+      "suggestion": "not_applicable",
+      "note": "TMG/SEP sınıf yetkisi varyantlarına özgü; CL650 çok pilotlu tip yetkili."
+    },
+    {
+      "ref": "FCL.710(e)",
+      "suggestion": "applicable",
+      "note": "Fark eğitiminin kayıt defterine işlenmesi; CL650 pilotlarına uygulanır."
+    },
+    {
+      "ref": "FCL.725",
+      "suggestion": "applicable",
+      "note": "Tip yetkisi tanzim gereklilikleri; CL650 tip yetkisi için uygulanır."
+    },
+    {
+      "ref": "FCL.725(a)",
+      "suggestion": "applicable",
+      "note": "Tip yetkisi kursu ATO'da; dış ATO'dan alınan CL650 tip eğitimi için uygulanır."
+    },
+    {
+      "ref": "FCL.725(b)",
+      "suggestion": "applicable",
+      "note": "Tip yetkisi teorik sınavı; CL650 tip yetkisi için uygulanır."
+    },
+    {
+      "ref": "FCL.725(c)",
+      "suggestion": "applicable",
+      "note": "Tip yetkisi yetenek testi; CL650 tip yetkisi için uygulanır."
+    },
+    {
+      "ref": "FCL.725(d)",
+      "suggestion": "not_applicable",
+      "note": "Tek pilotlu uçak/sınıf yetkisine özgü; CL650 çok pilotlu tip yetkili uçak."
+    },
+    {
+      "ref": "FCL.725(da)",
+      "suggestion": "not_applicable",
+      "note": "Tek pilotlu uçak/sınıf yetkisine özgü; CL650 çok pilotlu tip yetkili uçak."
+    },
+    {
+      "ref": "FCL.725(db)",
+      "suggestion": "not_applicable",
+      "note": "Tek pilotlu uçak/sınıf yetkisine özgü; CL650 çok pilotlu tip yetkili uçak."
+    },
+    {
+      "ref": "FCL.725(e)",
+      "suggestion": "applicable",
+      "note": "Test uçuşu yetkili pilotun tip yetkisi; teyit gerekli: FCL.820 yetkili pilot görevlendirilirse."
+    },
+    {
+      "ref": "FCL.725(f)",
+      "suggestion": "not_applicable",
+      "note": "SPL/TMG sınıf yetkisine özgü; CL650 çok pilotlu tip yetkili."
+    },
+    {
+      "ref": "FCL.740",
+      "suggestion": "applicable",
+      "note": "Tip yetkisi geçerlilik ve yenileme; CL650 pilotlarına uygulanır."
+    },
+    {
+      "ref": "FCL.740(a)",
+      "suggestion": "applicable",
+      "note": "Çok pilotlu tip yetkisi 1 yıl geçerli; pilot dosyasında izlenir."
+    },
+    {
+      "ref": "FCL.740(b)",
+      "suggestion": "applicable",
+      "note": "Süresi dolan tip yetkisinin yenilenmesi; CL650 pilotlarına uygulanır."
+    },
+    {
+      "ref": "FCL.740(c)",
+      "suggestion": "applicable",
+      "note": "EBT'de başarısız olup ayrılan pilotun tip imtiyazı kısıtı; işe alımda pilot dosyasında izlenir."
+    },
+    {
+      "ref": "FCL.720.A",
+      "suggestion": "applicable",
+      "note": "Uçak tip yetkisi ön koşulları; CL650 tip yetkisi için uygulanır."
+    },
+    {
+      "ref": "FCL.720.A(a)",
+      "suggestion": "not_applicable",
+      "note": "Tek pilotlu uçak/sınıf yetkisine özgü; CL650 çok pilotlu tip yetkili uçak."
+    },
+    {
+      "ref": "FCL.720.A(b)",
+      "suggestion": "applicable",
+      "note": "Çok pilotlu uçakta ilk tip yetkisi ön koşulları; CL650 için uygulanır."
+    },
+    {
+      "ref": "FCL.720.A(c)",
+      "suggestion": "applicable",
+      "note": "Seyir safhası ikinci pilotu tahditli tip yetkisi; bu yetkili pilot görevlendirilirse izlenir."
+    },
+    {
+      "ref": "FCL.720.A(d)",
+      "suggestion": "applicable",
+      "note": "OSD'de öngörülen gözetim altında uçuş tahdidi; CL650 pilotlarına uygulanır."
+    },
+    {
+      "ref": "FCL.725.A",
+      "suggestion": "applicable",
+      "note": "(c) bendi çok pilotlu tip kursunda UPRT şartı; (a)/(b) tek pilotlu kısımları uygulanmaz."
+    },
+    {
+      "ref": "FCL.730.A",
+      "suggestion": "applicable",
+      "note": "ZFTT kursu ön şartları; çok pilotlu turbojet CL650 için uygulanır."
+    },
+    {
+      "ref": "FCL.735.A",
+      "suggestion": "applicable",
+      "note": "MCC eğitimi; çok pilotlu CL650 tip yetkisi ön koşulu."
+    },
+    {
+      "ref": "FCL.740.A",
+      "suggestion": "applicable",
+      "note": "Uçak tip yetkisi temdidi; CL650 pilotlarına uygulanır."
+    },
+    {
+      "ref": "FCL.740.A(a)",
+      "suggestion": "applicable",
+      "note": "Çok motorlu tip yetkisi temdidi (yeterlilik kontrolü); CL650 pilotlarına uygulanır."
+    },
+    {
+      "ref": "FCL.740.A(b)",
+      "suggestion": "not_applicable",
+      "note": "SEP/TMG tek pilotlu tek motorlu sınıf yetkisi temdidi; CL650 çok pilotlu tip yetkili."
+    },
+    {
+      "ref": "FCL.740.A(c)",
+      "suggestion": "applicable",
+      "note": "Yeterlilik kontrolünde başarısızlık halinde imtiyaz kısıtı; CL650 pilotlarına uygulanır."
+    },
+    {
+      "ref": "FCL.745.A",
+      "suggestion": "applicable",
+      "note": "İleri seviye UPRT kursu; çok pilotlu tip yetkisi ön koşulu olarak uygulanır."
+    },
+    {
+      "ref": "FCL.720.H",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; CL650 uçak, helikopter işletilmiyor."
+    },
+    {
+      "ref": "FCL.720.H(a)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; CL650 uçak, helikopter işletilmiyor."
+    },
+    {
+      "ref": "FCL.720.H(b)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; CL650 uçak, helikopter işletilmiyor."
+    },
+    {
+      "ref": "FCL.720.H(c)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; CL650 uçak, helikopter işletilmiyor."
+    },
+    {
+      "ref": "FCL.735.H",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; CL650 uçak, helikopter işletilmiyor."
+    },
+    {
+      "ref": "FCL.735.H(a)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; CL650 uçak, helikopter işletilmiyor."
+    },
+    {
+      "ref": "FCL.735.H(b)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; CL650 uçak, helikopter işletilmiyor."
+    },
+    {
+      "ref": "FCL.735.H(c)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; CL650 uçak, helikopter işletilmiyor."
+    },
+    {
+      "ref": "FCL.735.H(d)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; CL650 uçak, helikopter işletilmiyor."
+    },
+    {
+      "ref": "FCL.735.H(e)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; CL650 uçak, helikopter işletilmiyor."
+    },
+    {
+      "ref": "FCL.740.H",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; CL650 uçak, helikopter işletilmiyor."
+    },
+    {
+      "ref": "FCL.740.H(a)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; CL650 uçak, helikopter işletilmiyor."
+    },
+    {
+      "ref": "FCL.740.H(b)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; CL650 uçak, helikopter işletilmiyor."
+    },
+    {
+      "ref": "FCL.740.H(c)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; CL650 uçak, helikopter işletilmiyor."
+    },
+    {
+      "ref": "FCL.740.H(d)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; CL650 uçak, helikopter işletilmiyor."
+    },
+    {
+      "ref": "FCL.740.H(e)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; CL650 uçak, helikopter işletilmiyor."
+    },
+    {
+      "ref": "FCL.740.H(f)",
+      "suggestion": "not_applicable",
+      "note": "Helikopterlere özgü hüküm; CL650 uçak, helikopter işletilmiyor."
+    },
+    {
+      "ref": "FCL.720.PL",
+      "suggestion": "not_applicable",
+      "note": "Dikey kalkışlı hava aracına (powered-lift) özgü; işletme yalnız CL650 uçak işletiyor."
+    },
+    {
+      "ref": "FCL.720.PL(a)",
+      "suggestion": "not_applicable",
+      "note": "Dikey kalkışlı hava aracına (powered-lift) özgü; işletme yalnız CL650 uçak işletiyor."
+    },
+    {
+      "ref": "FCL.720.PL(b)",
+      "suggestion": "not_applicable",
+      "note": "Dikey kalkışlı hava aracına (powered-lift) özgü; işletme yalnız CL650 uçak işletiyor."
+    },
+    {
+      "ref": "FCL.720.PL(c)",
+      "suggestion": "not_applicable",
+      "note": "Dikey kalkışlı hava aracına (powered-lift) özgü; işletme yalnız CL650 uçak işletiyor."
+    },
+    {
+      "ref": "FCL.725.PL",
+      "suggestion": "not_applicable",
+      "note": "Dikey kalkışlı hava aracına (powered-lift) özgü; işletme yalnız CL650 uçak işletiyor."
+    },
+    {
+      "ref": "FCL.740.PL",
+      "suggestion": "not_applicable",
+      "note": "Dikey kalkışlı hava aracına (powered-lift) özgü; işletme yalnız CL650 uçak işletiyor."
+    },
+    {
+      "ref": "FCL.720.As",
+      "suggestion": "not_applicable",
+      "note": "Hava gemilerine özgü hüküm; işletme yalnız CL650 uçak işletiyor."
+    },
+    {
+      "ref": "FCL.735.As",
+      "suggestion": "not_applicable",
+      "note": "Hava gemilerine özgü hüküm; işletme yalnız CL650 uçak işletiyor."
+    },
+    {
+      "ref": "FCL.740.As",
+      "suggestion": "not_applicable",
+      "note": "Hava gemilerine özgü hüküm; işletme yalnız CL650 uçak işletiyor."
+    },
+    {
+      "ref": "FCL.900",
+      "suggestion": "applicable",
+      "note": "Genel eğitmen kuralı; işletmede görevlendirilecek TRI için uygulanır."
+    },
+    {
+      "ref": "FCL.900(a)",
+      "suggestion": "applicable",
+      "note": "Genel eğitmen kuralı; işletmede görevlendirilecek TRI için uygulanır."
+    },
+    {
+      "ref": "FCL.900(b)",
+      "suggestion": "applicable",
+      "note": "Yeni tip/özel durumda özel öğretmen yetkisi; işletme içi TRI için uygulanabilir."
+    },
+    {
+      "ref": "FCL.900(c)",
+      "suggestion": "applicable",
+      "note": "Yurt dışı öğretmen yetkilerinin çevrimi; işletme içi TRI görevlendirmesinde uygulanır."
+    },
+    {
+      "ref": "FCL.915",
+      "suggestion": "applicable",
+      "note": "Genel eğitmen kuralı; işletmede görevlendirilecek TRI için uygulanır."
+    },
+    {
+      "ref": "FCL.915(a)",
+      "suggestion": "applicable",
+      "note": "Genel eğitmen kuralı; işletmede görevlendirilecek TRI için uygulanır."
+    },
+    {
+      "ref": "FCL.915(b)",
+      "suggestion": "applicable",
+      "note": "Genel eğitmen kuralı; işletmede görevlendirilecek TRI için uygulanır."
+    },
+    {
+      "ref": "FCL.915(c)",
+      "suggestion": "applicable",
+      "note": "Genel eğitmen kuralı; işletmede görevlendirilecek TRI için uygulanır."
+    },
+    {
+      "ref": "FCL.915(d)",
+      "suggestion": "not_applicable",
+      "note": "ATO'da AUPRT kursu (FCL.745.A) öğretmenliğine özgü; işletme ATO değil."
+    },
+    {
+      "ref": "FCL.920",
+      "suggestion": "applicable",
+      "note": "Genel eğitmen kuralı; işletmede görevlendirilecek TRI için uygulanır."
+    },
+    {
+      "ref": "FCL.925",
+      "suggestion": "not_applicable",
+      "note": "MPL eğitimi veren öğretmenlere özgü; MPL kursu ATO'da yürütülür, işletme ATO değil."
+    },
+    {
+      "ref": "FCL.925(a)",
+      "suggestion": "not_applicable",
+      "note": "MPL öğretmenlerine özgü; işletme ATO değil."
+    },
+    {
+      "ref": "FCL.925(b)",
+      "suggestion": "not_applicable",
+      "note": "MPL öğretmenlerine özgü; işletme ATO değil."
+    },
+    {
+      "ref": "FCL.925(c)",
+      "suggestion": "not_applicable",
+      "note": "MPL öğretmenlerine özgü; işletme ATO değil."
+    },
+    {
+      "ref": "FCL.925(d)",
+      "suggestion": "not_applicable",
+      "note": "MPL öğretmenlerine özgü; işletme ATO değil."
+    },
+    {
+      "ref": "FCL.930",
+      "suggestion": "applicable",
+      "note": "Genel eğitmen kuralı; işletmede görevlendirilecek TRI için uygulanır."
+    },
+    {
+      "ref": "FCL.935",
+      "suggestion": "applicable",
+      "note": "Genel eğitmen kuralı; işletmede görevlendirilecek TRI için uygulanır."
+    },
+    {
+      "ref": "FCL.940",
+      "suggestion": "applicable",
+      "note": "Genel eğitmen kuralı; işletmede görevlendirilecek TRI için uygulanır."
+    },
+    {
+      "ref": "FCL.945",
+      "suggestion": "not_applicable",
+      "note": "SEP/TMG ve tek motorlu helikopter temdit işlemine özgü; CL650 çok pilotlu tip yetkili."
+    },
+    {
+      "ref": "FCL.905.FI",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.905.FI(a)",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.905.FI(b)",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.905.FI(c)",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.905.FI(d)",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.905.FI(e)",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.905.FI(f)",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.905.FI(g)",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.905.FI(h)",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.905.FI(i)",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.905.FI(j)",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.905.FI(k)",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.910.FI",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.915.FI",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.915.FI(a)",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.915.FI(b)",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.915.FI(c)",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.915.FI(d)",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.930.FI",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.940.FI",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.940.FI(a)",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.940.FI(b)",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.905.TRI",
+      "suggestion": "applicable",
+      "note": "TRI kuralı; işletme içinde CL650 TRI görevlendirilebilir."
+    },
+    {
+      "ref": "FCL.905.TRI(a)",
+      "suggestion": "applicable",
+      "note": "TRI kuralı; işletme içinde CL650 TRI görevlendirilebilir."
+    },
+    {
+      "ref": "FCL.905.TRI(b)",
+      "suggestion": "applicable",
+      "note": "EBT öğretmen standardizasyonu koşulu; işletme içi TRI görevlendirilirse uygulanır."
+    },
+    {
+      "ref": "FCL.910.TRI",
+      "suggestion": "applicable",
+      "note": "TRI kuralı; işletme içinde CL650 TRI görevlendirilebilir."
+    },
+    {
+      "ref": "FCL.910.TRI(a)",
+      "suggestion": "applicable",
+      "note": "TRI kuralı; işletme içinde CL650 TRI görevlendirilebilir."
+    },
+    {
+      "ref": "FCL.910.TRI(b)",
+      "suggestion": "applicable",
+      "note": "TRI(A) tahditli imtiyazları; işletme içi CL650 TRI için uygulanır."
+    },
+    {
+      "ref": "FCL.910.TRI(c)",
+      "suggestion": "not_applicable",
+      "note": "TRI(H) helikopterlere özgü; helikopter işletilmiyor."
+    },
+    {
+      "ref": "FCL.910.TRI(d)",
+      "suggestion": "applicable",
+      "note": "FCL.725(e) ile tip yetkisi alan TRI; teyit gerekli: test uçuşu yetkili TRI görevlendirilirse."
+    },
+    {
+      "ref": "FCL.915.TRI",
+      "suggestion": "applicable",
+      "note": "TRI kuralı; işletme içinde CL650 TRI görevlendirilebilir."
+    },
+    {
+      "ref": "FCL.915.TRI(a)",
+      "suggestion": "applicable",
+      "note": "TRI kuralı; işletme içinde CL650 TRI görevlendirilebilir."
+    },
+    {
+      "ref": "FCL.915.TRI(b)",
+      "suggestion": "applicable",
+      "note": "TRI(MPA) ön koşulları; çok pilotlu CL650 TRI için uygulanır."
+    },
+    {
+      "ref": "FCL.915.TRI(c)",
+      "suggestion": "not_applicable",
+      "note": "TRI(SPA) tek pilotlu uçaklara özgü; CL650 çok pilotlu."
+    },
+    {
+      "ref": "FCL.915.TRI(d)",
+      "suggestion": "not_applicable",
+      "note": "TRI(H) helikopterlere özgü; helikopter işletilmiyor."
+    },
+    {
+      "ref": "FCL.915.TRI(e)",
+      "suggestion": "not_applicable",
+      "note": "TRI(PL) dikey kalkışlı hava aracına özgü; işletilmiyor."
+    },
+    {
+      "ref": "FCL.930.TRI",
+      "suggestion": "applicable",
+      "note": "TRI kuralı; işletme içinde CL650 TRI görevlendirilebilir."
+    },
+    {
+      "ref": "FCL.930.TRI(a)",
+      "suggestion": "applicable",
+      "note": "TRI kuralı; işletme içinde CL650 TRI görevlendirilebilir."
+    },
+    {
+      "ref": "FCL.930.TRI(aa)",
+      "suggestion": "applicable",
+      "note": "TRI kursu istisnaları; (1) helikopter kısmı hariç işletme içi TRI için uygulanabilir."
+    },
+    {
+      "ref": "FCL.930.TRI(ab)",
+      "suggestion": "applicable",
+      "note": "TRI kuralı; işletme içinde CL650 TRI görevlendirilebilir."
+    },
+    {
+      "ref": "FCL.930.TRI(b)",
+      "suggestion": "applicable",
+      "note": "TRI kuralı; işletme içinde CL650 TRI görevlendirilebilir."
+    },
+    {
+      "ref": "FCL.930.TRI(c)",
+      "suggestion": "applicable",
+      "note": "TRI kuralı; işletme içinde CL650 TRI görevlendirilebilir."
+    },
+    {
+      "ref": "FCL.935.TRI",
+      "suggestion": "applicable",
+      "note": "TRI kuralı; işletme içinde CL650 TRI görevlendirilebilir."
+    },
+    {
+      "ref": "FCL.940.TRI",
+      "suggestion": "applicable",
+      "note": "TRI kuralı; işletme içinde CL650 TRI görevlendirilebilir."
+    },
+    {
+      "ref": "FCL.940.TRI(a)",
+      "suggestion": "applicable",
+      "note": "TRI kuralı; işletme içinde CL650 TRI görevlendirilebilir."
+    },
+    {
+      "ref": "FCL.940.TRI(b)",
+      "suggestion": "applicable",
+      "note": "TRI kuralı; işletme içinde CL650 TRI görevlendirilebilir."
+    },
+    {
+      "ref": "FCL.905.CRI",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.905.CRI(a)",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.905.CRI(b)",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.905.CRI(ba)",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.905.CRI(c)",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.915.CRI",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.930.CRI",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.940.CRI",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.905.IRI",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.915.IRI",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.930.IRI",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.940.IRI",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.905.SFI",
+      "suggestion": "applicable",
+      "note": "SFI kuralı; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+    },
+    {
+      "ref": "FCL.905.SFI(a)",
+      "suggestion": "applicable",
+      "note": "SFI kuralı; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+    },
+    {
+      "ref": "FCL.905.SFI(b)",
+      "suggestion": "not_applicable",
+      "note": "Tek pilotlu uçaklar için SFI imtiyazları; CL650 çok pilotlu."
+    },
+    {
+      "ref": "FCL.905.SFI(c)",
+      "suggestion": "applicable",
+      "note": "Çok pilotlu uçak SFI imtiyazları; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+    },
+    {
+      "ref": "FCL.905.SFI(d)",
+      "suggestion": "not_applicable",
+      "note": "SFI(H) helikopterlere özgü; helikopter işletilmiyor."
+    },
+    {
+      "ref": "FCL.905.SFI(e)",
+      "suggestion": "applicable",
+      "note": "SFI EBT standardizasyonu; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+    },
+    {
+      "ref": "FCL.910.SFI",
+      "suggestion": "applicable",
+      "note": "SFI kuralı; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+    },
+    {
+      "ref": "FCL.915.SFI",
+      "suggestion": "applicable",
+      "note": "SFI kuralı; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+    },
+    {
+      "ref": "FCL.915.SFI(a)",
+      "suggestion": "applicable",
+      "note": "SFI kuralı; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+    },
+    {
+      "ref": "FCL.915.SFI(b)",
+      "suggestion": "applicable",
+      "note": "SFI kuralı; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+    },
+    {
+      "ref": "FCL.915.SFI(c)",
+      "suggestion": "applicable",
+      "note": "Çok pilotlu uçak SFI(A) ön koşulları; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+    },
+    {
+      "ref": "FCL.915.SFI(d)",
+      "suggestion": "not_applicable",
+      "note": "Tek pilotlu yüksek performanslı kompleks uçak SFI'sına özgü; CL650 çok pilotlu."
+    },
+    {
+      "ref": "FCL.915.SFI(e)",
+      "suggestion": "not_applicable",
+      "note": "SFI(H) helikopterlere özgü; helikopter işletilmiyor."
+    },
+    {
+      "ref": "FCL.930.SFI",
+      "suggestion": "applicable",
+      "note": "SFI kuralı; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+    },
+    {
+      "ref": "FCL.940.SFI",
+      "suggestion": "applicable",
+      "note": "SFI kuralı; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+    },
+    {
+      "ref": "FCL.940.SFI(a)",
+      "suggestion": "applicable",
+      "note": "SFI kuralı; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+    },
+    {
+      "ref": "FCL.940.SFI(b)",
+      "suggestion": "applicable",
+      "note": "SFI kuralı; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+    },
+    {
+      "ref": "FCL.940.SFI(c)",
+      "suggestion": "applicable",
+      "note": "SFI kuralı; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+    },
+    {
+      "ref": "FCL.940.SFI(d)",
+      "suggestion": "applicable",
+      "note": "SFI kuralı; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+    },
+    {
+      "ref": "FCL.940.SFI(e)",
+      "suggestion": "applicable",
+      "note": "SFI kuralı; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+    },
+    {
+      "ref": "FCL.905.MCCI",
+      "suggestion": "applicable",
+      "note": "MCCI kuralı; teyit gerekli: işletme bünyesinde MCCI görevlendirilirse."
+    },
+    {
+      "ref": "FCL.910.MCCI",
+      "suggestion": "applicable",
+      "note": "MCCI kuralı; teyit gerekli: işletme bünyesinde MCCI görevlendirilirse."
+    },
+    {
+      "ref": "FCL.915.MCCI",
+      "suggestion": "applicable",
+      "note": "MCCI kuralı; teyit gerekli: işletme bünyesinde MCCI görevlendirilirse."
+    },
+    {
+      "ref": "FCL.930.MCCI",
+      "suggestion": "applicable",
+      "note": "MCCI kuralı; teyit gerekli: işletme bünyesinde MCCI görevlendirilirse."
+    },
+    {
+      "ref": "FCL.940.MCCI",
+      "suggestion": "applicable",
+      "note": "MCCI kuralı; teyit gerekli: işletme bünyesinde MCCI görevlendirilirse."
+    },
+    {
+      "ref": "FCL.905.STI",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.910.STI",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.915.STI",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.930.STI",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.940.STI",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.905.MI",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.915.MI",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.930.MI",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.940.MI",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.905.FTI",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.915.FTI",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.930.FTI",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.940.FTI",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu eğitmen türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.1000",
+      "suggestion": "applicable",
+      "note": "Genel kontrol pilotu kuralı; işletmede görevlendirilecek TRE için uygulanır."
+    },
+    {
+      "ref": "FCL.1000(a)",
+      "suggestion": "applicable",
+      "note": "Genel kontrol pilotu kuralı; işletmede görevlendirilecek TRE için uygulanır."
+    },
+    {
+      "ref": "FCL.1000(b)",
+      "suggestion": "applicable",
+      "note": "Filoya yeni tip katılımında özel kontrol pilotu yetkisi; işletmeye uygulanabilir."
+    },
+    {
+      "ref": "FCL.1005",
+      "suggestion": "applicable",
+      "note": "Kontrol pilotu tarafsızlığı; işletme içi TRE görevlendirmesinde uygulanır."
+    },
+    {
+      "ref": "FCL.1010",
+      "suggestion": "applicable",
+      "note": "Genel kontrol pilotu kuralı; işletmede görevlendirilecek TRE için uygulanır."
+    },
+    {
+      "ref": "FCL.1015",
+      "suggestion": "applicable",
+      "note": "Genel kontrol pilotu kuralı; işletmede görevlendirilecek TRE için uygulanır."
+    },
+    {
+      "ref": "FCL.1015(a)",
+      "suggestion": "applicable",
+      "note": "Genel kontrol pilotu kuralı; işletmede görevlendirilecek TRE için uygulanır."
+    },
+    {
+      "ref": "FCL.1015(b)",
+      "suggestion": "applicable",
+      "note": "Genel kontrol pilotu kuralı; işletmede görevlendirilecek TRE için uygulanır."
+    },
+    {
+      "ref": "FCL.1015(c)",
+      "suggestion": "applicable",
+      "note": "Genel kontrol pilotu kuralı; işletmede görevlendirilecek TRE için uygulanır."
+    },
+    {
+      "ref": "FCL.1020",
+      "suggestion": "applicable",
+      "note": "Genel kontrol pilotu kuralı; işletmede görevlendirilecek TRE için uygulanır."
+    },
+    {
+      "ref": "FCL.1025",
+      "suggestion": "applicable",
+      "note": "Genel kontrol pilotu kuralı; işletmede görevlendirilecek TRE için uygulanır."
+    },
+    {
+      "ref": "FCL.1025(a)",
+      "suggestion": "applicable",
+      "note": "Genel kontrol pilotu kuralı; işletmede görevlendirilecek TRE için uygulanır."
+    },
+    {
+      "ref": "FCL.1025(b)",
+      "suggestion": "applicable",
+      "note": "Genel kontrol pilotu kuralı; işletmede görevlendirilecek TRE için uygulanır."
+    },
+    {
+      "ref": "FCL.1025(c)",
+      "suggestion": "applicable",
+      "note": "Genel kontrol pilotu kuralı; işletmede görevlendirilecek TRE için uygulanır."
+    },
+    {
+      "ref": "FCL.1025(d)",
+      "suggestion": "applicable",
+      "note": "Genel kontrol pilotu kuralı; işletmede görevlendirilecek TRE için uygulanır."
+    },
+    {
+      "ref": "FCL.1030",
+      "suggestion": "applicable",
+      "note": "Genel kontrol pilotu kuralı; işletmede görevlendirilecek TRE için uygulanır."
+    },
+    {
+      "ref": "FCL.1030(a)",
+      "suggestion": "applicable",
+      "note": "Genel kontrol pilotu kuralı; işletmede görevlendirilecek TRE için uygulanır."
+    },
+    {
+      "ref": "FCL.1030(b)",
+      "suggestion": "applicable",
+      "note": "Genel kontrol pilotu kuralı; işletmede görevlendirilecek TRE için uygulanır."
+    },
+    {
+      "ref": "FCL.1030(c)",
+      "suggestion": "applicable",
+      "note": "Genel kontrol pilotu kuralı; işletmede görevlendirilecek TRE için uygulanır."
+    },
+    {
+      "ref": "FCL.1030(d)",
+      "suggestion": "applicable",
+      "note": "Genel kontrol pilotu kuralı; işletmede görevlendirilecek TRE için uygulanır."
+    },
+    {
+      "ref": "FCL.1005.FE",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu kontrol pilotu türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.1005.FE(a)",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu kontrol pilotu türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.1005.FE(b)",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu kontrol pilotu türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.1005.FE(c)",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu kontrol pilotu türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.1010.FE",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu kontrol pilotu türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.1005.TRE",
+      "suggestion": "applicable",
+      "note": "TRE(A) imtiyazları; işletme içi CL650 TRE için uygulanır ((b) TRE(H) kısmı hariç)."
+    },
+    {
+      "ref": "FCL.1010.TRE",
+      "suggestion": "applicable",
+      "note": "TRE kuralı; işletme içinde CL650 TRE görevlendirilebilir."
+    },
+    {
+      "ref": "FCL.1010.TRE(a)",
+      "suggestion": "applicable",
+      "note": "TRE(A) ön koşulları; işletme içi CL650 TRE için uygulanır."
+    },
+    {
+      "ref": "FCL.1010.TRE(b)",
+      "suggestion": "not_applicable",
+      "note": "TRE(H) helikopterlere özgü; helikopter işletilmiyor."
+    },
+    {
+      "ref": "FCL.1005.CRE",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu kontrol pilotu türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.1010.CRE",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu kontrol pilotu türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.1005.IRE",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu kontrol pilotu türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.1010.IRE",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu kontrol pilotu türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.1005.SFE",
+      "suggestion": "applicable",
+      "note": "SFE kuralı; teyit gerekli: işletme bünyesinde SFE görevlendirilirse."
+    },
+    {
+      "ref": "FCL.1005.SFE(a)",
+      "suggestion": "applicable",
+      "note": "SFE(A) imtiyazları; teyit gerekli: işletme bünyesinde SFE görevlendirilirse."
+    },
+    {
+      "ref": "FCL.1005.SFE(b)",
+      "suggestion": "not_applicable",
+      "note": "SFE(H) helikopterlere özgü; helikopter işletilmiyor."
+    },
+    {
+      "ref": "FCL.1010.SFE",
+      "suggestion": "applicable",
+      "note": "SFE(A) çok pilotlu uçak ön koşulları; teyit gerekli: işletme bünyesinde SFE görevlendirilirse."
+    },
+    {
+      "ref": "FCL.1005.FIE",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu kontrol pilotu türü kullanılmıyor."
+    },
+    {
+      "ref": "FCL.1010.FIE",
+      "suggestion": "not_applicable",
+      "note": "İşletme ATO değil; bu kontrol pilotu türü kullanılmıyor."
+    }
+  ]
+}

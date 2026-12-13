@@ -86,7 +86,9 @@ npm run record:applicability -- <revizyon>.applicability.json
 | SHY-1 | Konsolide 19.11.2026 | 52 | 52 | 0 | 6 | 6 |
 | SHT-APAM | Değ. 00 (16.04.2019) | 54 | 54 | 0 | 6 | 6 |
 | SHT-OPS-N-O | 24.12.2021 | 46 | 46 | 0 | 5 | 5 |
-| **Toplam** | | **3051** | **3051** | **0** | **332** | **332** |
+| SHT-FCL | Değ. 01 (11.06.2025) | 263 | 263 | 0 | 27 | 27 |
+| SHT-MED | Rev.4 (31.12.2021) | 82 | 82 | 0 | 9 | 9 |
+| **Toplam** | | **3396** | **3396** | **0** | **368** | **368** |
 
 İlk turda ajanlar iki gerçek ayrıştırma hatası buldu; ikisi de düzeltilip yeni bir ajanla yeniden doğrulandı:
 - SHY-6A: `EK MADDE 1` ve `GEÇİCİ MADDE 1–4` tanınmamış, Madde 50'nin içine karışmıştı (8 uyumsuz, 5 eksik madde).
@@ -216,3 +218,13 @@ npm run record:applicability -- <revizyon>.applicability.json
   - SHT-APAM 49/54: AeMC usulleri ve süresi dolmuş geçiş hükümleri uygulanmaz. Madde 5(1) "teyit gerekli": kabin hizmet elemanına emniyet görevi verilmezse kontrole tabi personel değildir.
   - SHT-OPS-N-O 37/46: kabin ekibi eğitmen/kontrolör hükümleri (Madde 7(2), 9(2), 12) uygulanmaz.
   - Yürürlük, yürütme ve kaldırma maddeleri diğer mevzuattaki gibi "uygulanır" olarak işaretlendi.
+
+### SHT-FCL ve SHT-MED (lisans ve sağlık, grup 10'un ikinci parçası)
+
+- Kapsam (Yusuf'un kararı, 13.12.2026): SHT-FCL ana metni (Madde 1–12, Geçici Madde 1) ve Part-FCL ALT BÖLÜM A (genel), H (sınıf/tip yetkileri), J (eğitmenler; TRI), K (examiner; TRE). ALT BÖLÜM B–G, I, Ek 1.1–1.10 (yetenek testi tabloları) ve Ek-2 alınmadı. SHT-MED ana metni (Madde 1–19, Geçici Madde 1), Ek giriş paragrafı ve ALT BÖLÜM A (MED.A.015–050); ALT BÖLÜM B (klinik kriterler), C (kabin ekibi), D (AME/AeMC) alınmadı.
+- Ayrıştırma `regulations/tools/parse_fcl.py` / `build_fcl.py` ve `parse_med.py` / `build_med.py` (`--raw`, `--out`), `pdftotext -layout` metninden. Her kural kodu bir kayıttır (`FCL.700`, `MED.A.020`); 1.500 karakteri aşan ve iki ya da daha fazla üst düzey bendi olan kurallar bentlere bölünür (`FCL.700(a)`, `MED.A.020(a)`). Bölüm anahtarları: `FCL A`, `FCL H`, `FCL J`, `FCL K`, `MED.A`.
+- SHT-FCL kaynağı Dropbox'taki `SHT-FCL (11.06.2025).pdf` (yayım 04.09.2024, Değ. 01). Kaynakta FCL.010 yoktur (tanımlar Madde 4'te); FCL.060 (b) ile başlar.
+- SHT-MED kaynağı SHGM sitesindeki `SHT-MED-Rev4.pdf`; `source_path` Dropbox'taki hedef konumu gösterir (`10.2.4_Uçuş Ekibi Lisanslama (FCL)/SHT-MED Havacılık Sağlık/SHT-MED Rev4.pdf`, dosya oraya konmalı). PDF'te künye yok; tarih envanterdeki Rev4 tarihi (31.12.2021). Madde 10(6)'daki iki sütunlu tablo "Sütun1 | Sütun2" satırlarıyla yazıldı. MED.A.030'da kaynakta iki "i)" vardır, tek kayıtta tutuldu.
+- Uygulanabilirlik önerisi (profil 2.2):
+  - SHT-FCL 142/263: lisans alma usulleri, tek pilot/sınıf yetkisi bentleri, helikopter/powered-lift/hava gemisi kuralları, FI/CRI/IRI/STI/MI/FTI eğitmenleri, FE/CRE/IRE/FIE examiner'ları, MPL eğitmenleri (FCL.925), UPRT eğitmeni (FCL.915(d)) ve FCL.945 uygulanmaz. SFI, MCCI ve SFE kuralları "teyit gerekli: işletme bünyesinde görevlendirilirse"; Geçici Madde 1(2)–(3) yabancı lisanslı pilot kullanımına, FCL.725(e) ve FCL.910.TRI(d) test uçuşu yetkisine bağlı.
+  - SHT-MED 35/82: Hava Sağlık Birimi, yetkili tabip ve sağlık kurulu iç işleyişi, hekim yaptırımları, mülga hükümler, MED.A.015 (gizlilik), kabin ekibi (MED.A.020(d)), AeMC/AME görevleri ve LAPL/PPL/planör/balon/İHA/ATC sertifika hükümleri uygulanmaz. Madde 12 ve MED.A.020(e) (kabin hizmet elemanından rapor istenirse) ve Madde 16 (işletme tabibi) "teyit gerekli".
