@@ -1,0 +1,235 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHUO4208",
+  "revision_label": "e-Devlet listesi 07.11.2026",
+  "content_sha256": "fbc332927c6a20d1c1f2660f628ab8a077bb791b240df108bd62c05f9a8ecc71",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Gereklilik 1",
+      "suggestion": "applicable",
+      "note": "KEP ile yapılan başvurunun üst yazısı ve sayısı yüklenmeli."
+    },
+    {
+      "ref": "Gereklilik 2",
+      "suggestion": "applicable",
+      "note": "İşletmenin ticari unvanı (MMA HAVACILIK A.Ş.) beyan edilmeli; Ek-2 m.1 karşılığı."
+    },
+    {
+      "ref": "Gereklilik 3",
+      "suggestion": "applicable",
+      "note": "Adres/ana harekât üssü, planlanan hatlar ve yedek meydanlar beyan edilmeli; Ek-2 m.2 ve m.18 karşılığı."
+    },
+    {
+      "ref": "Gereklilik 4",
+      "suggestion": "applicable",
+      "note": "Planlanan operasyon tipleri (hava taksi, IFR, RVSM/NAT HLA/EDTO vb.) beyan edilmeli; Ek-2 m.17 karşılığı."
+    },
+    {
+      "ref": "Gereklilik 5",
+      "suggestion": "applicable",
+      "note": "Şirket ana sözleşmesi yüklenmeli; Ek-2 m.3 karşılığı."
+    },
+    {
+      "ref": "Gereklilik 6",
+      "suggestion": "applicable",
+      "note": "Kuruluştan itibaren tüm Ticaret Sicili Gazeteleri veya suretleri yüklenmeli; Ek-2 m.4 karşılığı."
+    },
+    {
+      "ref": "Gereklilik 7",
+      "suggestion": "applicable",
+      "note": "Hissedarların ad/soyad listesi sunulmalı; Ek-2 m.6 karşılığı."
+    },
+    {
+      "ref": "Gereklilik 8",
+      "suggestion": "applicable",
+      "note": "Sermaye sahiplerinin kimlik fotokopileri sunulmalı; Ek-2 m.6 karşılığı."
+    },
+    {
+      "ref": "Gereklilik 9",
+      "suggestion": "applicable",
+      "note": "Sermaye sahiplerinin özgeçmiş bilgileri sunulmalı; Ek-2 m.6 karşılığı."
+    },
+    {
+      "ref": "Gereklilik 10",
+      "suggestion": "applicable",
+      "note": "Sermaye sahiplerinin son 3 ay içinde alınmış arşiv kayıtlı adli sicil belgeleri sunulmalı."
+    },
+    {
+      "ref": "Gereklilik 11",
+      "suggestion": "applicable",
+      "note": "Sermaye sahiplerinin noter onaylı tebligat adres beyanları sunulmalı; Ek-2 m.7 karşılığı."
+    },
+    {
+      "ref": "Gereklilik 12",
+      "suggestion": "applicable",
+      "note": "Bağlı holding/kuruluş belgeleri; teyit gerekli: işletmenin bağlı olduğu holding/kuruluş yoksa 'yok' beyanı."
+    },
+    {
+      "ref": "Gereklilik 13",
+      "suggestion": "applicable",
+      "note": "Yönetim/müdürler kurulu başkanının adı-soyadı beyan edilmeli; Ek-2 m.9 karşılığı."
+    },
+    {
+      "ref": "Gereklilik 14",
+      "suggestion": "applicable",
+      "note": "Yönetim/müdürler kurulu başkan yardımcısının adı-soyadı beyan edilmeli; Ek-2 m.9 karşılığı."
+    },
+    {
+      "ref": "Gereklilik 15",
+      "suggestion": "applicable",
+      "note": "Yönetim/müdürler kurulu üyelerinin adı-soyadı ve görevleri beyan edilmeli; Ek-2 m.9 karşılığı."
+    },
+    {
+      "ref": "Gereklilik 16",
+      "suggestion": "applicable",
+      "note": "Kurul başkan/üyelerinin kimlik, özgeçmiş, son 3 ay adli sicil ve noter onaylı adres beyanları sunulmalı."
+    },
+    {
+      "ref": "Gereklilik 17",
+      "suggestion": "applicable",
+      "note": "Temsil ve ilzam yetkililerinin isim listesi ve imza sirküleri sunulmalı; Ek-2 m.10 karşılığı."
+    },
+    {
+      "ref": "Gereklilik 18",
+      "suggestion": "applicable",
+      "note": "Kurucu, paydaş, dolaylı paydaş ve yöneticiler için SHY-6A m.13'e aykırılık olmadığı taahhüdü sunulmalı."
+    },
+    {
+      "ref": "Gereklilik 19",
+      "suggestion": "applicable",
+      "note": "Kayıtlı ve ödenmiş sermayeye ilişkin YMM raporu sunulmalı; Ek-2 m.8 karşılığı."
+    },
+    {
+      "ref": "Gereklilik 20",
+      "suggestion": "applicable",
+      "note": "İşletme ve tüzel hissedarların vergi/SGK borcu yok belgeleri ve son mali tablolar sunulmalı; Ek-2 m.11-12."
+    },
+    {
+      "ref": "Gereklilik 21",
+      "suggestion": "applicable",
+      "note": "Gerçek kişi hissedarların diğer şirket bağlantıları; teyit gerekli: SHY-6A Ek-2 m.13 yalnız 20+ koltukta istiyor; e-Devlet listesi hava taksiye de istiyor."
+    },
+    {
+      "ref": "Gereklilik 22",
+      "suggestion": "applicable",
+      "note": "Hissedarın diğer şirketteki pay/temsil yetkisi; teyit gerekli: SHY-6A Ek-2 m.13 yalnız 20+ koltukta istiyor; e-Devlet listesi hava taksiye de istiyor."
+    },
+    {
+      "ref": "Gereklilik 23",
+      "suggestion": "applicable",
+      "note": "Ortak olunan şirketin bilanço/borç belgeleri; teyit gerekli: SHY-6A Ek-2 m.13 yalnız 20+ koltukta istiyor; e-Devlet listesi hava taksiye de istiyor."
+    },
+    {
+      "ref": "Gereklilik 24",
+      "suggestion": "applicable",
+      "note": "Üç aylık işletme giderlerinin kaynağı; teyit gerekli: SHY-6A Ek-2 m.14 yalnız 20+ koltukta istiyor; e-Devlet listesi hava taksiye de istiyor."
+    },
+    {
+      "ref": "Gereklilik 25",
+      "suggestion": "applicable",
+      "note": "Tasarlanan işletme teşkilat şeması sunulmalı; Ek-2 m.15 karşılığı."
+    },
+    {
+      "ref": "Gereklilik 26",
+      "suggestion": "applicable",
+      "note": "Teşkilatta görev alan personel isimleri sunulmalı."
+    },
+    {
+      "ref": "Gereklilik 27",
+      "suggestion": "applicable",
+      "note": "Sorumlu yönetici personel özgeçmiş, lisans, adli sicil ve eksik eğitim planı/taahhüdü sunulmalı; Ek-2 m.16."
+    },
+    {
+      "ref": "Gereklilik 28",
+      "suggestion": "applicable",
+      "note": "Sorumlu müdürün adı-soyadı beyan edilmeli."
+    },
+    {
+      "ref": "Gereklilik 29",
+      "suggestion": "applicable",
+      "note": "Kalite sistem yöneticisinin adı-soyadı beyan edilmeli."
+    },
+    {
+      "ref": "Gereklilik 30",
+      "suggestion": "applicable",
+      "note": "Emniyet sistem yöneticisinin adı-soyadı beyan edilmeli."
+    },
+    {
+      "ref": "Gereklilik 31",
+      "suggestion": "applicable",
+      "note": "Uçuş işletmeden sorumlu yönetici personelin adı-soyadı beyan edilmeli."
+    },
+    {
+      "ref": "Gereklilik 32",
+      "suggestion": "applicable",
+      "note": "Eğitimden sorumlu yönetici personelin adı-soyadı beyan edilmeli."
+    },
+    {
+      "ref": "Gereklilik 33",
+      "suggestion": "applicable",
+      "note": "Yer işletmeden sorumlu yönetici personelin adı-soyadı beyan edilmeli (yer hizmeti dışarıdan olsa da)."
+    },
+    {
+      "ref": "Gereklilik 34",
+      "suggestion": "applicable",
+      "note": "Bakımdan sorumlu yönetici personelin adı-soyadı beyan edilmeli (CAMO işletme içinde)."
+    },
+    {
+      "ref": "Gereklilik 35",
+      "suggestion": "applicable",
+      "note": "Güvenlikten sorumlu yetkili yöneticinin adı-soyadı beyan edilmeli (SeMS talimatı)."
+    },
+    {
+      "ref": "Gereklilik 36",
+      "suggestion": "applicable",
+      "note": "Hava aracı temin planı, tipi ve adedi (CL650 TC-KZU, 1 adet) sunulmalı; Ek-2 m.19 karşılığı."
+    },
+    {
+      "ref": "Gereklilik 37",
+      "suggestion": "applicable",
+      "note": "Hava aracı temin şekli ve öngörülen fiyat-ödeme şartları sunulmalı; Ek-2 m.19 karşılığı."
+    },
+    {
+      "ref": "Gereklilik 38",
+      "suggestion": "applicable",
+      "note": "Uçuş ekibi temin ve eğitim planı sunulmalı; Ek-2 m.21 karşılığı."
+    },
+    {
+      "ref": "Gereklilik 39",
+      "suggestion": "applicable",
+      "note": "Görev alması planlanan pilotların lisans ve sağlık sertifikaları sunulmalı."
+    },
+    {
+      "ref": "Gereklilik 40",
+      "suggestion": "applicable",
+      "note": "Fizibilite raporu sunulmalı; Ek-2 m.23 karşılığı."
+    },
+    {
+      "ref": "Gereklilik 41",
+      "suggestion": "applicable",
+      "note": "İki bankadan referans mektubu; teyit gerekli: SHY-6A Ek-2 m.24 yalnız 20+ koltukta istiyor; e-Devlet listesi hava taksiye de istiyor."
+    },
+    {
+      "ref": "Gereklilik 42",
+      "suggestion": "applicable",
+      "note": "SHY-CA (CAMO) yetki başvurusu planlaması sunulmalı; CAMO işletme içinde kurulacak."
+    },
+    {
+      "ref": "Gereklilik 43",
+      "suggestion": "applicable",
+      "note": "Bakım anlaşması (SHT-145/yurt dışı MRO sözleşmeleri) sunulmalı."
+    },
+    {
+      "ref": "Gereklilik 44",
+      "suggestion": "applicable",
+      "note": "TC-KZU için bakım programı sunulmalı."
+    },
+    {
+      "ref": "Gereklilik 45",
+      "suggestion": "applicable",
+      "note": "Bakım personelinin temin ve eğitim planı sunulmalı; Ek-2 m.22 karşılığı."
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "SHY-6A EKLER",
+    "title": "Ticari Hava Taşıma İşletmeleri Yönetmeliği (SHY-6A) Ekleri: Ön İzin ve İşletme Ruhsatı Talep Dosyaları",
+    "kind": "yonetmelik",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "SHGM Ek dosyası 25.04.2022",
+    "published_on": "2022-04-25",
+    "effective_on": "2022-04-25",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.1_Yönetmelikler/10.1.1_Lisanslandırma/SHY-6A Ticari Hava Taşıma İşletmeleri/SHY-6A_Ekler (Ek-1 Başvuru Formu, Ek-2 Ön İzin, Ek-3 Ruhsat Dosyası).doc"
+  },
+  "requirements": [
+    {
+      "ref": "Ek-2",
+      "heading": "Ön İzin Talep Dosyası",
+      "body": "ÖN İZİN TALEP DOSYASI"
+    },
+    {
+      "ref": "Ek-2 Madde 1",
+      "body": "1. İşletmecinin ticaret unvanı ve adresi,",
+      "parent_ref": "Ek-2"
+    },
+    {
+      "ref": "Ek-2 Madde 2",
+      "body": "2. İşletmecinin ana harekât üssü,",
+      "parent_ref": "Ek-2"
+    },
+    {
+      "ref": "Ek-2 Madde 3",
+      "body": "3. Şirket ana sözleşmesinin sureti,",
+      "parent_ref": "Ek-2"
+    },
+    {
+      "ref": "Ek-2 Madde 4",
+      "body": "4. İşletmenin kuruluşundan itibaren yayımlanmış tüm ticaret sicili gazeteleri veya suretleri,",
+      "parent_ref": "Ek-2"
+    },
+    {
+      "ref": "Ek-2 Madde 5",
+      "body": "5. Mevcut Kurucu üyelerin isimleri, T.C. Kimlik Numaraları, özgeçmişleri ve bu Yönetmeliğin 13 üncü maddesinin birinci fıkrasının (ç) bendine aykırı durumlarının olmadığının taahhüt edilmesi, (Bakınız Açıklama 1 ve 2) Genel Müdürlük ihtiyaç halinde adli sicil belgesi talep edebilir.",
+      "parent_ref": "Ek-2"
+    },
+    {
+      "ref": "Ek-2 Madde 6",
+      "body": "6. Tasarlanan sermaye ve sahipleri, paydaşlar arasında tüzel kişilik bulunması durumunda tüzel kişiliğin paydaşları, T.C. Kimlik Numaraları, öz geçmişleri ve Bİ’de işlem gören payları hariç mevcut gerçek ve/veya tüzel kişi paydaşları ile tüzel kişi paydaşların dolaylı paya sahip gerçek kişi paydaşlarının bu Yönetmeliğin 13 üncü maddesinin birinci fıkrasının (ç) bendine aykırı durumlarının olmadığının taahhüt edilmesi, (Bakınız Açıklama 1 ve 2)Genel Müdürlük ihtiyaç halinde adli sicil belgesi talep edebilir.",
+      "parent_ref": "Ek-2"
+    },
+    {
+      "ref": "Ek-2 Madde 7",
+      "body": "7. Paydaşların noterden tasdikli tebligat adresleri, (Tebligat adreslerinin daha sonradan değişmesi durumunda yeni adreslerin bildirimi işletme sorumluluğundadır.)",
+      "parent_ref": "Ek-2"
+    },
+    {
+      "ref": "Ek-2 Madde 8",
+      "body": "8. Bu Yönetmelikle istenen, ödenmesi gereken sermayenin tamamının ödendiğine dair Yeminli Mali Müşavir Raporu,",
+      "parent_ref": "Ek-2"
+    },
+    {
+      "ref": "Ek-2 Madde 9",
+      "body": "9. Yönetim Kurulu veya Ortaklar Kurulu üyelerinin isimleri, öz geçmişleri, T.C. Kimlik Numaraları ve bu Yönetmeliğin 13 üncü maddesinin birinci fıkrasının (ç) bendine aykırı durumlarının olmadığının taahhüt edilmesi, (Bakınız Açıklama 1 ve 2)Genel Müdürlük ihtiyaç halinde adli sicil belgesi talep edebilir.",
+      "parent_ref": "Ek-2"
+    },
+    {
+      "ref": "Ek-2 Madde 10",
+      "body": "10. İşletmeyi temsil ve ilzam yetkisi bulunan şahısların isim listesi,T.C. Kimlik Numaraları ve imza sirküleri ile bu Yönetmeliğin 13 üncü maddesinin birinci fıkrasının (ç) bendine aykırı durumlarının olmadığının taahhüt edilmesi, (Bakınız Açıklama 1 ve 2)Genel Müdürlük ihtiyaç halinde adli sicil belgesi talep edebilir.",
+      "parent_ref": "Ek-2"
+    },
+    {
+      "ref": "Ek-2 Madde 11",
+      "body": "11. İşletmenin, paydaşlarının ve paydaşların ticari faaliyetlerinden dolayı sahip oldukları diğer şirketlerin devlete vergi borcunun olmadığını gösteren taahhüt name, (Bakınız Açıklama 1 ve 2), Genel Müdürlük ihtiyaç halinde resmi yazı talep edebilir.",
+      "parent_ref": "Ek-2"
+    },
+    {
+      "ref": "Ek-2 Madde 12",
+      "body": "12. İşletmenin ve paydaşlarının ticari faaliyetlerinden dolayı sahip oldukları diğer şirketlerin devlete SSK prim borcunun olmadığını gösteren taahhüt name, (Bakınız Açıklama 1 ve 2),Genel Müdürlük ihtiyaç halinde resmi yazı talep edebilir.",
+      "parent_ref": "Ek-2"
+    },
+    {
+      "ref": "Ek-2 Madde 13",
+      "body": "13. 20 ve daha fazla koltuk kapasitesine sahip uçaklarla yolcu ve/veya yük taşımacılığı yapacak işletmecilerin paydaşlarının başka ticari kuruluşlardaki ticari bağlantıları ve bu kuruluşların ticari faaliyetleri hakkında detaylı bilgi, şirket ortağı ise; pay oranı, sermaye oranı, şirketi temsil ve ilzam yetkisinin bulunup bulunmadığı, ortak olunan şirketin en son bilançosu ve gelir-gider tablosu,",
+      "parent_ref": "Ek-2"
+    },
+    {
+      "ref": "Ek-2 Madde 14",
+      "body": "14. 20 ve daha fazla koltuk kapasitesine sahip uçaklarla yolcu ve/veya yük taşımacılığı yapacak işletmecilerin; İşletme ruhsatı aldıktan sonra uçuşlarından elde edeceği gelirler dikkate alınmaksızın en az üç aylık uçak kirası, yakıt, personel, bakım, sigorta, yer hizmetleri, havaalanları ve Eurocontrol gibi işletme giderlerini hangi kaynaklarından karşılayacağını gösterir bilgi ve belgeler,",
+      "parent_ref": "Ek-2"
+    },
+    {
+      "ref": "Ek-2 Madde 15",
+      "body": "15. Tasarlanan işletme teşkilat şeması,",
+      "parent_ref": "Ek-2"
+    },
+    {
+      "ref": "Ek-2 Madde 16",
+      "body": "16. İşletmede görev alması planlanan sorumlu yönetici personel isimleri, özgeçmişleri, lisans ve sertifika suretleri ile bu Yönetmeliğin 13 üncü maddesinin birinci fıkrasının (ç) bendine aykırı durumlarının olmadığının taahhüt edilmesi ve bu Yönetmelikte belirtilen alması gerekli eğitimlerden eksik olanlarının ne zaman alınacağının planlanması ve asıl ruhsat aşamasından önce tamamlanacağına dair taahhütname, (Bakınız Açıklama 1 ve 2)",
+      "parent_ref": "Ek-2"
+    },
+    {
+      "ref": "Ek-2 Madde 17",
+      "body": "17. İşletme cinsleri:\na) Tarifeli ve Tarifesiz Seferlerle yolcu ve yük taşımacılığı, b) Tarifesiz Seferlerle yolcu ve yük taşımacılığı,\nc) Tarifeli ve Tarifesiz Seferlerle Yük Taşımacılığı, ç) Hava taksi,",
+      "parent_ref": "Ek-2"
+    },
+    {
+      "ref": "Ek-2 Madde 18",
+      "body": "18. İşletme yapılması planlanan hatlar ve isimleri;\na) İç hat,\nb) Dış hat,\nc) İç ve Dış Hat",
+      "parent_ref": "Ek-2"
+    },
+    {
+      "ref": "Ek-2 Madde 19",
+      "body": "19. Uçak temin planı;\na) Uçak tipi ve adedi,\nb) Temin edilecek ülke ve firma, c) Temin şekli\n1.Satın alma,\n2.Kiralama,\n3.Kira-satın alma,\nç) Öngörülen fiyat ve ödeme şartları,",
+      "parent_ref": "Ek-2"
+    },
+    {
+      "ref": "Ek-2 Madde 20",
+      "body": "20. Uçak bakım planı,",
+      "parent_ref": "Ek-2"
+    },
+    {
+      "ref": "Ek-2 Madde 21",
+      "body": "21. Uçuş ekibi temin ve eğitim planı,",
+      "parent_ref": "Ek-2"
+    },
+    {
+      "ref": "Ek-2 Madde 22",
+      "body": "22. Bakım personeli temin ve eğitim planı,",
+      "parent_ref": "Ek-2"
+    },
+    {
+      "ref": "Ek-2 Madde 23",
+      "body": "23. Fizibilite Raporları,\na) Talep edilen işletme türüne göre şirket kuruluş giderleri de dâhil, operasyona başlanması planlanan tarihten itibaren üç yıllık her türlü gelir, gider ve yatırım tahminlerini kapsayan fizibilite raporu,\nb) Hat bazında maliyetleri de kapsayacak şekilde, en az üç yıllık detaylı nakit akış tabloları,",
+      "parent_ref": "Ek-2"
+    },
+    {
+      "ref": "Ek-2 Madde 24",
+      "body": "24. 20 ve daha fazla koltuk kapasitesine sahip uçaklarla yolcu ve/veya yük taşımacılığı yapacak işletmecilerin veya büyük paydaşının Türkiye'de veya Türkiye'de muhabir bankası bulunan yurtdışındaki en az iki bankadan alınmış kredibilitesini gösteren referans mektubu,",
+      "parent_ref": "Ek-2"
+    },
+    {
+      "ref": "Ek-2 Açıklamalar",
+      "body": "1- Taahhüt formlarında taahhütte bulunan kişi ile birlikte işletme sorumlu müdürünün de imzası bulunması gereklidir.\n2-Taahhüde aykırı durumların tespiti halinde verilen ön izin Genel Müdürlük tarafından iptal edilir.",
+      "parent_ref": "Ek-2"
+    },
+    {
+      "ref": "Ek-3",
+      "heading": "İşletme Ruhsatı Talep Dosyası",
+      "body": "İŞLETME RUHSATI TALEP DOSYASI"
+    },
+    {
+      "ref": "Ek-3 Madde 1",
+      "body": "1. İşletmecinin ticari unvanı ve adresi, Değişiklik varsa şirket ana sözleşmesinin tadil metni sureti,",
+      "parent_ref": "Ek-3"
+    },
+    {
+      "ref": "Ek-3 Madde 2",
+      "body": "2. Değişiklik varsa paydaşların ve/veya yeni yönetim kurulu üyelerinin isimleri, T.C. Kimlik Numaraları, özgeçmişleri ve bu Yönetmeliğin 13 üncü maddesinin birinci fıkrasının (ç) bendine aykırı durumlarının olmadığının taahhüt edilmesi (Bakınız Açıklama 1 ve 2) ile yönetim kurulu üyeliğine seçildiğine dair yönetim kurulu kararı (Türkiye Ticaret Sicili Gazetesi),",
+      "parent_ref": "Ek-3"
+    },
+    {
+      "ref": "Ek-3 Madde 3",
+      "body": "3. İşletme teşkilatının son hali ile işletmede görev alan sorumlu yönetici personelde değişiklik ve eksik eğitim varsa bunlara ait bilgiler,",
+      "parent_ref": "Ek-3"
+    },
+    {
+      "ref": "Ek-3 Madde 4",
+      "body": "4. İşletmenin mali durumu\na) Taahhüt edilen ve ödenmiş sermaye, b) Hisse senetleri ve sahipleri,",
+      "parent_ref": "Ek-3"
+    },
+    {
+      "ref": "Ek-3 Madde 5",
+      "body": "5. Talep edilen işletme hatlarında değişiklik varsa son durum,",
+      "parent_ref": "Ek-3"
+    },
+    {
+      "ref": "Ek-3 Madde 6",
+      "body": "6. Uçakların temin durumunda değişiklik varsa son durumu,",
+      "parent_ref": "Ek-3"
+    },
+    {
+      "ref": "Ek-3 Madde 7",
+      "body": "7. Uçakların Uçak, yolcu ve üçüncü şahıs sigorta belgeleri,",
+      "parent_ref": "Ek-3"
+    },
+    {
+      "ref": "Ek-3 Madde 8",
+      "body": "8. Uçakların tescil ve uçuşa elverişlilik durumu,",
+      "parent_ref": "Ek-3"
+    },
+    {
+      "ref": "Ek-3 Madde 9",
+      "body": "9. İşletmede görev alan pilot isimleri ve lisans fotokopileri, hizmet sözleşmeleri, SSK bildirimleri, Eğitimden sorumlu yönetici personel tarafından işletmede görev alan pilotların eğitimlerine ilişkin rapor,",
+      "parent_ref": "Ek-3"
+    },
+    {
+      "ref": "Ek-3 Madde 10",
+      "body": "10. İşletmede görev alan bakım personeli isimleri ve lisans fotokopileri, hizmet sözleşmeleri, SGK bildirimleri, teknikten sorumlu yönetici personel tarafından işletmede görev alan bakım personelinin eğitimlerine ilişkin rapor,",
+      "parent_ref": "Ek-3"
+    },
+    {
+      "ref": "Ek-3 Madde 11",
+      "body": "11. İşletmede görev alan kabin personeli ve/veya yükleme uzmanları isimleri, hizmet sözleşmeleri ve SGK bildirimleri, Eğitimden sorumlu yönetici personel tarafından işletmede görev alan kabin personelinin eğitimlerine ilişkin rapor,",
+      "parent_ref": "Ek-3"
+    },
+    {
+      "ref": "Ek-3 Madde 12",
+      "body": "12. İşletmede görev alan uçuş harekât uzmanları isimleri ve lisans fotokopileri, hizmet sözleşmeleri, SGK bildirimleri, Eğitimden sorumlu yönetici personel tarafından işletmede görev alan uçuş harekât uzmanlarının eğitimlerine ilişkin rapor,",
+      "parent_ref": "Ek-3"
+    },
+    {
+      "ref": "Ek-3 Madde 13",
+      "body": "13. Doküman uyum aşamasında onaylanan tüm dokümanların onay sayfalarının suretleri,",
+      "parent_ref": "Ek-3"
+    },
+    {
+      "ref": "Ek-3 Madde 14",
+      "body": "14. Bakım anlaşması sureti,",
+      "parent_ref": "Ek-3"
+    },
+    {
+      "ref": "Ek-3 Madde 15",
+      "body": "15. Yer hizmetleri kuruluşu ile yapılan anlaşma sureti,",
+      "parent_ref": "Ek-3"
+    },
+    {
+      "ref": "Ek-3 Madde 16",
+      "body": "16. Revize edilmiş fizibilite raporları;\na) Talep edilen işletme türüne göre şirket kuruluş giderleri de dâhil, operasyona başlanması planlanan tarihten itibaren üç yıllık her türlü gelir, gider ve yatırım tahminlerini kapsayan revize edilmiş fizibilite raporu,\nb) Hat bazında maliyetleri de kapsayacak şekilde, en az üç yıllık detaylı nakit akış tabloları,",
+      "parent_ref": "Ek-3"
+    },
+    {
+      "ref": "Ek-3 Madde 17",
+      "body": "17. İşletmecinin emniyet ve kalite birimi tarafından işletmenin tüm birimlerine yapılan kalite denetleme raporu,",
+      "parent_ref": "Ek-3"
+    },
+    {
+      "ref": "Ek-3 Madde 18",
+      "body": "18. Faaliyet takviminde yer alan tüm faaliyetlerin tamamlandığına dair taahhütname,",
+      "parent_ref": "Ek-3"
+    },
+    {
+      "ref": "Ek-3 Açıklamalar",
+      "body": "1- Taahhüt formlarında taahhütte bulunan kişi ile birlikte işletme sorumlu müdürünün de imzası bulunması gereklidir.\n2- Taahhüde aykırı durumların tespiti halinde verilen ön izin Genel Müdürlük tarafından iptal edilir.",
+      "parent_ref": "Ek-3"
+    }
+  ]
+}

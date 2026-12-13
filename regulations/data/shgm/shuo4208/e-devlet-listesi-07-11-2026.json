@@ -1,0 +1,200 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "SHUO4208",
+    "title": "Hava Taksi Ön İzin Başvurusu e-Devlet Hizmet Gereklilikleri (SHUO4208)",
+    "kind": "diger",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "e-Devlet listesi 07.11.2026",
+    "published_on": "2026-11-07",
+    "effective_on": "2026-11-07",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.1_Yönetmelikler/10.1.1_Lisanslandırma/SHY-6A Ticari Hava Taşıma İşletmeleri/SHUO4208 Hizmet Gereklilikleri (07.11.2026).xlsx"
+  },
+  "requirements": [
+    {
+      "ref": "Gereklilik 1",
+      "body": "1. Genel Müdürlüğümüze KEP üzerinden yapılan başvurunun üst yazısı ve sayısı\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 2",
+      "body": "2. İşletmenin Ticari Unvanı\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 3",
+      "body": "3. İşletmenin Adresi/Ana Harekât Üssü. Operasyon yapılması planlanan hatlar (İç hat, Dış Hat, İç ve Dış Hat) ve kullanılacak yedek meydanlar\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 4",
+      "body": "4. Planlanan Operasyon Tipleri\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 5",
+      "body": "5. Şirket Ana Sözleşmesi\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 6",
+      "body": "6. İşletmenin Kuruluşundan İtibaren Yayınlanmış Tüm Ticaret Sicil Gazeteleri veya Suretleri\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 7",
+      "body": "7. Hissedarlar Adı/Soyadı Listesi\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 8",
+      "body": "8. Sermaye sahiplerinin kimlik fotokopileri\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 9",
+      "body": "9. Sermaye sahiplerinin özgeçmiş bilgileri\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 10",
+      "body": "10. Sermaye sahiplerinin başvuru tarihinden en fazla üç ay önce alınmış arşiv kaydı içeren adli sicil belgeleri\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 11",
+      "body": "11. Sermaye sahiplerinin noter onaylı tebligat adres beyanları\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 12",
+      "body": "12. Bağlı Bulunan Holding veya Kuruluşlara İlişkin Belgeler\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 13",
+      "body": "13. Yönetim/Müdürler Kurulu Başkanı Adı/Soyadı\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 14",
+      "body": "14. Yönetim/Müdürler Kurulu Başkanı Yrd. Adı/Soyadı\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 15",
+      "body": "15. Yönetim/Müdürler Kurulu Üyeleri Adı/Soyadı ve Görevleri\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 16",
+      "body": "16. Yönetim/Müdürler Kurulu Başkan ve üyelerinin kimlik fotokopileri, özgeçmiş bilgileri ve başvuru tarihinden en fazla üç ay önce alınmış arşiv kaydı içeren adli sicil belgeleri, noter onaylı tebligat adres beyanları\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 17",
+      "body": "17. İşletmeyi Temsil ve İlzam Yetkisi Bulunan Şahısların İsim Listesi ve İmza Sirküleri\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 18",
+      "body": "18. İşletmenin Gerçek ve Tüzel Kişi Kurucuları ve Paydaşları İle Tüzel Kişilerde Dolaylı Paya Sahip Gerçek Kişi Paydaşların ve İşletmenin Tüzel Kişiliğini Temsil ve İdare Etmeye Yetkili Yöneticilerinin SHY-6A Yönetmeliği Madde 13' e Aykırı Durumlarının Olmadığının Taahhüt Edilmesi\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 19",
+      "body": "19. Kayıtlı Sermaye ve Ödenmiş Sermaye Durumuna ilişkin YMM raporu\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 20",
+      "body": "20. İşletmenin, İşletmenin Tüzel Kişi Hissedarlarının ve Hissedarı Olduğu İşletmelerin Devlete Vergi ve SGK Borcu Olmadığını Gösteren Resmî Belgeler ve en son mali tabloları\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 21",
+      "body": "21. Gerçek Kişi Hissedarların Başka Ticari Kuruluşlardaki Ticari Bağlantıları ve Bu Kuruluşların Ticari Faaliyetleri hakkında bilgi\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 22",
+      "body": "22. Gerçek Kişi Hissedar Şirket Ortağı ise, Hisse Oranı, Sermaye Oranı, Şirketi Temsil ve İlzam Yetkisinin Bulunup Bulunmadığı\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 23",
+      "body": "23. Ortak Olunan Şirketin En Son Bilançosu ve Gelir-Tablosu, Devlete Vergi ve SGK Borcu Olmadığını Gösteren Resmî Belgeler\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 24",
+      "body": "24. İşletme Ruhsatı Aldıktan Sonra Uçuşlarından Elde Edeceği Gelirler ve Bu Yönetmelik Gereğince Vermesi Gereken Teminat Mektubu Dikkate Alınmaksızın En Az Üç Aylık Uçak Kirası, Yakıt, Personel, Bakım, Sigorta, Yer Hizmetleri, Havaalanları Ve Eurocontrol Gibi İşletme Giderlerini Hangi Kaynaklarından Karşılayacağını Gösterir Bilgi ve Belgeler\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 25",
+      "body": "25. Tasarlanan İşletme Teşkilat Şeması\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 26",
+      "body": "26. Teşkilatta Görev Alan Personel İsimleri\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 27",
+      "body": "27. İşletmede Görev Alması Planlanan Sorumlu Yönetici Personel İsimleri, Özgeçmişleri, Lisans ve Sertifika Suretleri ile Başvuru Tarihinden En Fazla 3 Ay Önce Alınmış Adli Sicil Kayıtları ve Bu Yönetmelikte Belirtilen Alması Gerekli Eğitimlerden Eksik Olanlarının Ne Zaman Alınacağının Planlanması ve Asıl Ruhsat Aşamasından Önce Tamamlanacağına Dair Taahhütname\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 28",
+      "body": "28. Sorumlu Müdür Adı/Soyadı\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 29",
+      "body": "29. Kalite Sistem Yöneticisi Adı/Soyadı\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 30",
+      "body": "30. Emniyet Sistem Yöneticisi Adı/Soyadı\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 31",
+      "body": "31. Uçuş İşletmeden Sorumlu Yönetici Personel Adı/Soyadı\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 32",
+      "body": "32. Eğitimden Sorumlu Yönetici Personel Adı/Soyadı\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 33",
+      "body": "33. Yer İşletmeden Sorumlu Yönetici Personel Adı/Soyadı\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 34",
+      "body": "34. Bakımdan Sorumlu Yönetici Personel Adı/Soyadı\nBirim: Sürekli Uçuşa Elverişlilik Koordinatörlüğü\nMevzuat: Sürekli Uçuşa Elverişlilik Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 35",
+      "body": "35. Güvenlikten Sorumlu Yetkili Yönetici Adı/Soyadı\nBirim: Havacılık Güvenliği Standartları ve Sertifikasyon Koordinatörlüğü\nMevzuat: HAVACILIK İŞLETMELERİ GÜVENLİK YÖNETİM SİSTEMİ (SeMS) TALİMATI\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 36",
+      "body": "36. Hava Aracı temin planı, tipi ve adedi\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 37",
+      "body": "37. Hava Aracı temin şekli ve öngörülen fiyat-ödeme şartları\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 38",
+      "body": "38. Uçuş Ekibi Temin Ve Eğitim Planı\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 39",
+      "body": "39. İşletmede görev alması planlanan pilotların lisans ve sağlık sertifikaları\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 40",
+      "body": "40. Fizibilite Raporu\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 41",
+      "body": "41. İşletmenin veya büyük hissedarının Türkiye'de veya Türkiye'de muhabir bankası bulunan yurtdışındaki en az iki bankadan alınmış kredibilitesini gösteren referans mektubu\nBirim: Uçuş Standartları Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 42",
+      "body": "42. SHY-CA Yetki başvurusu planlamaları\nBirim: Sürekli Uçuşa Elverişlilik Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 43",
+      "body": "43. Bakım Anlaşması\nBirim: Sürekli Uçuşa Elverişlilik Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 44",
+      "body": "44. Bakım Programı\nBirim: Sürekli Uçuşa Elverişlilik Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    },
+    {
+      "ref": "Gereklilik 45",
+      "body": "45. Bakım Personelinin Temin ve Eğitim Planı\nBirim: Sürekli Uçuşa Elverişlilik Koordinatörlüğü\nMevzuat: Ticari Hava Taşıma İşletmeleri Yönetmeliği\nİstek türü: Dosya ve Veri\nTahmini cevaplama süresi: 60 Gün"
+    }
+  ]
+}

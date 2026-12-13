@@ -211,6 +211,51 @@ def sht_denetim_lines(footer_pages=8):
     lines[i:i + 6] = ['MADDE 9- (1) Denetim raporu aşağıda belirtilen hususları içerecek', 'şekilde düzenlenir.']
     return lines
 
+def shy_6a_ekler(lines):
+    # Ek-2 (Ön İzin Talep Dosyası) ve Ek-3 (İşletme Ruhsatı Talep Dosyası); Ek-1 (başvuru formu şablonu) alınmaz.
+    # Bir madde "N." ile başlar (N sıradaki numara); a)/b)/ç)/1./2. ile başlayan alt satırlar satır sonuyla korunur,
+    # başka satırlar (madde 8 "Yeminli Mali Müşavir Raporu,", Ek-3 madde 2 devamı) önceki satıra boşlukla eklenir.
+    lines = [re.sub(r'\s+', ' ', l).strip() for l in lines]
+    def section(start, end, title, ref, heading, n_items):
+        part = lines[start:end]
+        assert part[0].startswith('EK - ') or title in part
+        out = [{"ref": ref, "heading": heading, "body": title}]
+        items, expl, in_expl = [], [], False
+        for l in part:
+            if not l or l in ('1', title) or l.startswith('EK - '):
+                continue
+            if l == 'Açıklamalar:':
+                in_expl = True
+            elif in_expl:
+                expl.append(l)
+            elif re.match(rf'^{len(items) + 1}\.\s*\S', l):
+                items.append(l)
+            elif re.match(r'^([a-zç]\)|\d\.)', l):
+                items[-1] += '\n' + l
+            elif items:
+                items[-1] += ' ' + l
+        assert len(items) == n_items and len(expl) == 2, (ref, len(items), len(expl))
+        out += [{"ref": f"{ref} Madde {i}", "body": b, "parent_ref": ref} for i, b in enumerate(items, 1)]
+        out.append({"ref": f"{ref} Açıklamalar", "body": '\n'.join(expl), "parent_ref": ref})
+        return out
+    e2 = lines.index('EK - 2')
+    e3 = lines.index('EK - 3')
+    reqs = (section(e2, e3 - 1, 'ÖN İZİN TALEP DOSYASI', 'Ek-2', 'Ön İzin Talep Dosyası', 24)
+            + section(e3 - 1, len(lines), 'İŞLETME RUHSATI TALEP DOSYASI', 'Ek-3', 'İşletme Ruhsatı Talep Dosyası', 18))
+    assert len(reqs) == 46
+    return reqs
+
+def shuo4208(lines):
+    # e-Devlet hizmet gereklilik listesi (TSV): Sıra No, Gereklilik, Organizasyon, Mevzuat, İstek Türü, Süre.
+    rows = [l.split('\t') for l in lines[1:] if l.strip()]
+    assert len(rows) == 45
+    reqs = []
+    for n, (no, g, org, mev, tur, sure) in enumerate(rows, 1):
+        assert int(no) == n and len(rows[n - 1]) == 6
+        t = lambda x: re.sub(r'\s+', ' ', x).strip().rstrip(',').strip()
+        reqs.append({"ref": f"Gereklilik {n}", "body": f"{n}. {t(g)}\nBirim: {t(org)}\nMevzuat: {t(mev)}\nİstek türü: {t(tur)}\nTahmini cevaplama süresi: {t(sure)}"})
+    return reqs
+
 docs = {
   'shy-sms': dict(
     lines=lambda: clean_pages(open(f'{R}/shy-sms.txt').read(), header_end='YÖNETMELİK', drop=[r'Sayfa \d+ / \d+']),
@@ -486,6 +531,23 @@ docs = {
          "source_path": BASE + "10.3_Genelgeler/10.3.3_Operasyon/UOD-2018-3 El Kitabı İnceleme ve Onay İşlemleri/UOD-2018-3 (02.06.2020).pdf"},
     kw={'end_marker': r'^EKLER:'},
     post=uod_2018_3_ek1),
+  'shy-6a-ekler': dict(
+    # SHGM'nin resmî Ek dosyası (SHY-6A-Ek1.doc; Dropbox kopyasının metni aynıdır). Dosya Ek-1, Ek-2 ve Ek-3'ü içerir; yalnız Ek-2 ve Ek-3 alınır.
+    # Ek-1 (işletme ruhsatı başvuru formu şablonu) alınmaz: SHY-6A Madde 28(1) gereği hava taksi işletmeleri Ek-2 ile başvurur,
+    # Ek-1 formu yalnız 20+ koltuk/kargo işletmeleri içindir. Ek-3'ün başlık satırı "EK - 3"ten önce gelir; sondaki tek başına sayfa numarası atılır.
+    lines=lambda: open(f'{R}/shy-6a-ekler.txt').read().split('\n'),
+    parser=shy_6a_ekler,
+    reg={"code": "SHY-6A EKLER", "title": "Ticari Hava Taşıma İşletmeleri Yönetmeliği (SHY-6A) Ekleri: Ön İzin ve İşletme Ruhsatı Talep Dosyaları", "kind": "yonetmelik", "phase": "faz_1a"},
+    rev={"label": "SHGM Ek dosyası 25.04.2022", "published_on": "2022-04-25", "effective_on": "2022-04-25",
+         "source_path": BASE + "10.1_Yönetmelikler/10.1.1_Lisanslandırma/SHY-6A Ticari Hava Taşıma İşletmeleri/SHY-6A_Ekler (Ek-1 Başvuru Formu, Ek-2 Ön İzin, Ek-3 Ruhsat Dosyası).doc"}),
+  'shuo4208': dict(
+    # SHGM e-Devlet hizmet gereklilik listesi (SHUO4208, hava taksi ön izin); xlsx metni Dropbox'tan okunup TSV olarak kaydedildi.
+    # Mevzuat sütunundaki sondaki ", " atılır.
+    lines=lambda: open(f'{R}/shuo4208.tsv').read().split('\n'),
+    parser=shuo4208,
+    reg={"code": "SHUO4208", "title": "Hava Taksi Ön İzin Başvurusu e-Devlet Hizmet Gereklilikleri (SHUO4208)", "kind": "diger", "phase": "faz_1a"},
+    rev={"label": "e-Devlet listesi 07.11.2026", "published_on": "2026-11-07", "effective_on": "2026-11-07",
+         "source_path": BASE + "10.1_Yönetmelikler/10.1.1_Lisanslandırma/SHY-6A Ticari Hava Taşıma İşletmeleri/SHUO4208 Hizmet Gereklilikleri (07.11.2026).xlsx"}),
 }
 
 for code, d in docs.items():
