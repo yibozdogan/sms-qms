@@ -1,0 +1,66 @@
+{
+  "authority_code": "HMB",
+  "regulation_code": "SİGORTA-3Ş",
+  "revision_label": "RG 27.07.2017 / 30136",
+  "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı",
+  "content_sha256": "8fe9f10318149eac5ee16456a8cef3f5d4d9b794a3051933cbcb88a2600840cf",
+  "missing_refs": [],
+  "results": [
+    {
+      "ref": "Madde 1",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 2",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 3",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 4",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 12",
+      "result": "match"
+    }
+  ]
+}

@@ -162,6 +162,21 @@ UED_2023_2_WM = r'5|6-|16|91|34|-5|66|11|49|53'
 UED_EN_PAGE = [r'Airworthiness Department', r'GENELGE', r'UED-20\d\d/\d', r'Memorandum on .*\(Rev\.\d+\)',
                r'Doküman No: SHGM\.SDE\.52217814\.FR\.24', r'Yürürlük Tarihi: 01\.06\.2020', r'Revizyon No-Tarihi: 00-00\.00\.0000', r'\d/\d', r'']
 
+# resmigazete.gov.tr sayfa künyesi: yazdırma tarihi/saati, kurum adı, sayfa URL'si ve "n/3" sayfa numarası.
+SIGORTA_PAGE = [r'\d+\.\d+\.\d{4} \d+:\d+', r'Başbakanlık Mevzuatı Geliştirme ve Yayın Genel Müdürlüğü', r'https://www\.resmigazete\.gov\.tr/eskiler/\S+', r'\d/\d']
+def sigorta_join_page_breaks(lines):
+    # Künye satırları atılınca sayfa sınırında kalan boş satırı kaldırır: önceki satır "," veya ";" ile bitiyorsa liste sürüyordur.
+    out = []
+    for i, l in enumerate(lines):
+        if not l.strip() and out and out[-1].rstrip().endswith((',', ';')): continue
+        out.append(l)
+    return out
+SIGORTA_3S_TABLE = ['', 'Kategori | Azami Kalkış Ağırlığı | Asgari Teminat Tutarı (Özel Çekme Hakkı – SDR)', "1 | 500 kg’a kadar | 750.000", '2 | 500 kg (dâhil) – 1000 kg | 1.500.000',
+    '3 | 1.000 kg (dâhil) – 2.700 kg | 3.000.000', '4 | 2.700 kg (dâhil) – 6.000 kg | 7.000.000', '5 | 6.000 kg (dâhil) – 12.000 kg | 18.000.000',
+    '6 | 12.000 kg (dâhil) – 25.000 kg | 80.000.000', '7 | 25.000 kg (dâhil) – 50.000 kg | 150.000.000', '8 | 50.000 kg (dâhil) – 200.000 kg | 300.000.000',
+    '9 | 200.000 kg (dâhil) – 500.000 kg | 500.000.000', '10 | 500.000 kg ve üstü | 700.000.000',
+    '* Özel Çekme Hakkı (SDR), Uluslar Arası Para Fonu tarafından kullanılan kaydi para birimini ifade eder. Özel Çekme Hakkının diğer para birimlerine dönüştürülmesinde Türkiye Cumhuriyet Merkez Bankası tarafından Resmî Gazete’de ilan edilen kurlar esas alınır.']
+
 docs = {
   'shy-sms': dict(
     lines=lambda: clean_pages(open(f'{R}/shy-sms.txt').read(), header_end='YÖNETMELİK', drop=[r'Sayfa \d+ / \d+']),
@@ -389,6 +404,26 @@ docs = {
     rev={"label": "Konsolide 19.11.2026", "published_on": "2026-11-19", "effective_on": "2026-11-19",
          "source_path": BASE + "10.1_Yönetmelikler/10.1.3_Uçuş Ekibi Lisanslama (FCL)/SHY-1 Pilot Lisans/SHY-1_Konsolide (son değ. RG 19.11.2026-33435).pdf"},
     kw={'end_marker': r'^Yönetmeliğin Yayımlandığı'}),
+  'sigorta-ucuncu-sahis': dict(
+    # resmigazete.gov.tr sayfa çıktısı (RG 27.07.2017/30136); sayfa künyesi (tarih/saat, kurum adı, URL, "n/3") atılır. Giriş satırları
+    # (Resmî Gazete, tarih, sayı, YÖNETMELİK, başlık) ilk MADDE'den önce kaldığı için hiçbir maddeye girmez; Ek yok.
+    # Madde 8(1)'deki asgari teminat tablosu PDF'te resim olarak durur, metinde yoktur: PDF s.2'deki tablo resminden elle aktarıldı
+    # ve "olamaz." satırından hemen sonra eklenir.
+    lines=lambda: [x for l in sigorta_join_page_breaks(clean_pages(open(f'{R}/sigorta-ucuncu-sahis.txt').read(), drop=SIGORTA_PAGE)) for x in ([l] + SIGORTA_3S_TABLE if l.strip() == 'olamaz.' else [l])],
+    reg={"code": "SİGORTA-3Ş", "title": "Sivil Hava Araçları Üçüncü Şahıs Mali Sorumluluk Sigortası Hakkında Yönetmelik", "kind": "yonetmelik", "phase": "faz_1a"},
+    rev={"label": "RG 27.07.2017 / 30136", "published_on": "2017-07-27", "effective_on": "2017-07-27",
+         "source_path": BASE + "10.1_Yönetmelikler/10.1.8_Sigorta/Üçüncü Şahıs Mali Sorumluluk Sigortası/Üçüncü Şahıs Mali Sorumluluk Sigortası Yönetmeliği (RG 27.07.2017).pdf"},
+    kw={},
+    # Hazine ve Maliye Bakanlığı yönetmeliği: SHGM klasörünün yanındaki hmb/ klasörüne yazılır.
+    auth={"code": "HMB", "name": "Hazine ve Maliye Bakanlığı"}, out_dir='hmb'),
+  'sigorta-yolcu': dict(
+    # resmigazete.gov.tr sayfa çıktısı (RG 27.07.2017/30136); sayfa künyesi atılır. Son sayfa yalnız künyedir. Ek yok.
+    lines=lambda: sigorta_join_page_breaks(clean_pages(open(f'{R}/sigorta-yolcu.txt').read(), drop=SIGORTA_PAGE)),
+    reg={"code": "SİGORTA-YOLCU", "title": "Türkiye’de Faaliyet Gösteren Hava Araçları İçin Yolcu, Bagaj, Yük ve Posta Malî Sorumluluk Sigortası Hakkında Yönetmelik", "kind": "yonetmelik", "phase": "faz_1a"},
+    rev={"label": "RG 27.07.2017 / 30136", "published_on": "2017-07-27", "effective_on": "2017-07-27",
+         "source_path": BASE + "10.1_Yönetmelikler/10.1.8_Sigorta/Yolcu, Bagaj, Yük ve Posta Mali Sorumluluk Sigortası/Yolcu, Bagaj, Yük ve Posta Mali Sorumluluk Sigortası Yönetmeliği (RG 27.07.2017).pdf"},
+    kw={},
+    auth={"code": "HMB", "name": "Hazine ve Maliye Bakanlığı"}, out_dir='hmb'),
 }
 
 for code, d in docs.items():

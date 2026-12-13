@@ -88,7 +88,9 @@ npm run record:applicability -- <revizyon>.applicability.json
 | SHT-OPS-N-O | 24.12.2021 | 46 | 46 | 0 | 5 | 5 |
 | SHT-FCL | Değ. 01 (11.06.2025) | 263 | 263 | 0 | 27 | 27 |
 | SHT-MED | Rev.4 (31.12.2021) | 82 | 82 | 0 | 9 | 9 |
-| **Toplam** | | **3396** | **3396** | **0** | **368** | **368** |
+| SİGORTA-3Ş (HMB) | RG 27.07.2017 / 30136 | 14 | 14 | 0 | 3 | 3 |
+| SİGORTA-YOLCU (HMB) | RG 27.07.2017 / 30136 | 13 | 13 | 0 | 3 | 3 |
+| **Toplam** | | **3423** | **3423** | **0** | **374** | **374** |
 
 İlk turda ajanlar iki gerçek ayrıştırma hatası buldu; ikisi de düzeltilip yeni bir ajanla yeniden doğrulandı:
 - SHY-6A: `EK MADDE 1` ve `GEÇİCİ MADDE 1–4` tanınmamış, Madde 50'nin içine karışmıştı (8 uyumsuz, 5 eksik madde).
@@ -228,3 +230,10 @@ npm run record:applicability -- <revizyon>.applicability.json
 - Uygulanabilirlik önerisi (profil 2.2):
   - SHT-FCL 118/263: lisans alma usulleri, tek pilot/sınıf yetkisi bentleri, helikopter/powered-lift/hava gemisi kuralları, FI/CRI/IRI/STI/MI/FTI eğitmenleri, FE/CRE/IRE/FIE examiner'ları, MPL eğitmenleri (FCL.925), UPRT eğitmeni (FCL.915(d)) ve FCL.945 uygulanmaz. SFI, MCCI ve SFE kuralları da Yusuf'un teyidiyle (13.12.2026: bu rollerde görevli olmayacak) uygulanmaz; Geçici Madde 1(2)–(3) yabancı lisanslı pilot kullanımına, FCL.725(e) ve FCL.910.TRI(d) test uçuşu yetkisine bağlı.
   - SHT-MED 32/82: Hava Sağlık Birimi, yetkili tabip ve sağlık kurulu iç işleyişi, hekim yaptırımları, mülga hükümler, MED.A.015 (gizlilik), kabin ekibi (MED.A.020(d)), AeMC/AME görevleri ve LAPL/PPL/planör/balon/İHA/ATC sertifika hükümleri uygulanmaz. Madde 12 ve MED.A.020(e) (kabin ekibi kullanılırsa) ile Madde 16 (işletme tabibi yok) Yusuf'un teyidiyle (13.12.2026) uygulanmaz.
+
+### Sigorta yönetmelikleri (grup 11)
+
+- Kaynaklar: `10.1_Yönetmelikler/10.1.8_Sigorta/` altındaki iki Resmî Gazete çıktısı (RG 27.07.2017 / 30136): Sivil Hava Araçları Üçüncü Şahıs Mali Sorumluluk Sigortası Hakkında Yönetmelik (SİGORTA-3Ş, 12 madde, 14 kayıt) ve Türkiye'de Faaliyet Gösteren Hava Araçları İçin Yolcu, Bagaj, Yük ve Posta Malî Sorumluluk Sigortası Hakkında Yönetmelik (SİGORTA-YOLCU, 13 madde). Her ikisi de Hazine ve Ulaştırma bakanlıklarının ortak yönetmeliğidir; yürütme Hazine'ye ait olduğu için otorite `HMB` (Hazine ve Maliye Bakanlığı), dosyalar `hmb/` klasöründe. SHGM mevzuat listesinde değişiklik görünmüyor (13.12.2026).
+- SİGORTA-3Ş Madde 8(1)'deki asgari teminat tablosu PDF'te resimdir; `build.py` içinde resimden elle aktarıldı (`Kategori | Azami Kalkış Ağırlığı | Asgari Teminat Tutarı` satırları). İkinci ajan ilk sürümde sütun başlığının kısaltıldığını ve "1000 kg" yazımının değiştirildiğini buldu; kaynağa göre düzeltildi, belge yeni ajanla yeniden doğrulandı (14/14) ve yeni örneklem kontrol edildi (3/3).
+- SHGM 2026 hizmet tarifesi envanterde "Ref" (uyumluluk konusu değil, Yusuf 12.12.2026) olduğu için yüklenmedi.
+- Uygulanabilirlik önerisi (profil 2.2): 27 kaydın 27'si uygulanır. CL650 kategori 6 (12.000–25.000 kg): olay başına asgari 80.000.000 SDR, ticari iç ve dış hatta %100. Yolcu başına 250.000 SDR, gecikme 4.694 SDR, bagaj 1.131 SDR. Yük/posta bentleri kargo kabul edilmediği için ilgisizdir, ama kayıtlar bagajı da kapsadığından bütün olarak uygulanır.

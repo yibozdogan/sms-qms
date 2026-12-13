@@ -1,0 +1,75 @@
+{
+  "authority_code": "HMB",
+  "regulation_code": "SİGORTA-YOLCU",
+  "revision_label": "RG 27.07.2017 / 30136",
+  "content_sha256": "c2952d5600f69c924dfcd1af36761db90ddc410c50b8905c48cfe921bdb0cadd",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Amaç maddesi; yolcu taşıyan ticari taşıyıcı Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Kapsam maddesi; yolcu ve bagaj sorumluluğu kapsamda, istisnalar (devlet, zirai, balon) ilgisiz."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Dayanak maddesi; genel hüküm, kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "Taşıyıcı olarak yolcu, bagaj ve gecikme zararlarından sorumluluk Aeroglobe'a uygulanır."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "applicable",
+      "note": "Taşıyıcı yolcu/bagaj sorumluluk sigortasını savaş/terör riskleriyle yaptırır, her uçuşta geçerli tutar."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "applicable",
+      "note": "Poliçe uçakta bulundurulur, örneği/sertifikası SHGM'ye ibraz edilir; sigorta şirketi bildirimi bilgi amaçlı."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "Yolcu başına 250.000 SDR, gecikme 4.694 SDR, bagaj 1.131 SDR uygulanır; yük/posta ve balon bentleri ilgisiz."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "applicable",
+      "note": "Yolcu bagajı taşındığından bagaj hasar ihbar süreleri uygulanır; yük kısmı ilgisiz (kargo kabul edilmiyor)."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "applicable",
+      "note": "Sigorta yükümlülüğüne uyulmadan uçuş yasağı ve yaptırımlar taşıyıcıya uygulanır."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "applicable",
+      "note": "Genel hüküm (yürürlük/yürütme/kaldırma); diğer mevzuattaki uygulamayla tutarlı olarak uygulanır."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "Genel hüküm (yürürlük/yürütme/kaldırma); diğer mevzuattaki uygulamayla tutarlı olarak uygulanır."
+    },
+    {
+      "ref": "Madde 13",
+      "suggestion": "applicable",
+      "note": "Genel hüküm (yürürlük/yürütme/kaldırma); diğer mevzuattaki uygulamayla tutarlı olarak uygulanır."
+    }
+  ]
+}

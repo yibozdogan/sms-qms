@@ -1,0 +1,85 @@
+{
+  "authority": {
+    "code": "HMB",
+    "name": "Hazine ve Maliye Bakanlığı"
+  },
+  "regulation": {
+    "code": "SİGORTA-YOLCU",
+    "title": "Türkiye’de Faaliyet Gösteren Hava Araçları İçin Yolcu, Bagaj, Yük ve Posta Malî Sorumluluk Sigortası Hakkında Yönetmelik",
+    "kind": "yonetmelik",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "RG 27.07.2017 / 30136",
+    "published_on": "2017-07-27",
+    "effective_on": "2017-07-27",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.1_Yönetmelikler/10.1.8_Sigorta/Yolcu, Bagaj, Yük ve Posta Mali Sorumluluk Sigortası/Yolcu, Bagaj, Yük ve Posta Mali Sorumluluk Sigortası Yönetmeliği (RG 27.07.2017).pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Amaç",
+      "body": "MADDE 1 – (1) Bu Yönetmeliğin amacı; yolcu, yük ve posta taşımaları yapmaya Ulaştırma, Denizcilik ve\nHaberleşme Bakanlığı tarafından yetkili kılınan taşıyıcılar ile başka bir ülkeden yetki almış taşıyıcıların taşıma\nsözleşmelerinden doğabilecek yolcuya, bagaja, yüke ve postaya verebilecekleri zararlara karşı yaptırmaları gereken\nsigortaya ilişkin usul ve esasları belirlemektir."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Kapsam",
+      "body": "MADDE 2 – (1) Bu Yönetmelik, taşıyıcının; yolcunun ölümü veya herhangi bir bedensel zarara uğramasına\nneden olan ve hava aracında veya biniş yahut iniş esnasında meydana gelen kaza ile bagaj, yük veya postanın taşıma\nesnasında, hava aracında, havaalanında veya havaalanı dışına inilmesi halinde, taşıyıcının muhafaza ve nezareti altında\nbulunduğu süre içinde kaybı veya zarara uğramasından ve yolcu, bagaj, yük ve posta taşımasında yaşanan gecikme\ndolayısıyla karşı karşıya bulunduğu hukuki sorumluluğa karşı yaptırılacak sigortayı kapsar.\n(2) Ancak, bu Yönetmelik hükümleri:\na) 5/6/1945 tarihli ve 4749 sayılı Kanunla onaylanmış olan 7/12/1944 tarihli Milletlerarası Sivil Havacılık\nAnlaşmasının 3 üncü maddesinin (b) bendinde 14/10/1983 tarihli ve 2920 sayılı Türk Sivil Havacılık Kanununun 3\nüncü maddesinin (c) bendinde tanımlanan Devlet hava araçları,\nb) Orman yangınları ve zirai mücadele amaçlı uçuşlarda kullanılan hava araçları,\nc) Savaş ve terör rizikoları bakımından; ticari olmayan amaçlarla ve uluslararası sınırlar ihlâl edilmemek\nkaydıyla yetkili kişilerce uçuş eğitimi vermek amacıyla ülke içinde gerçekleştirilen uçuşlarda kullanılan, balon, planör\nve çok hafif hava araçları,\nhakkında uygulanmaz."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Dayanak",
+      "body": "MADDE 3 – (1) Bu Yönetmelik, 9/12/1994 tarihli ve 4059 sayılı Hazine Müsteşarlığının Teşkilat ve Görevleri\nHakkında Kanunun 8 inci maddesi, 14/10/1983 tarihli ve 2920 sayılı Türk Sivil Havacılık Kanununun 132 nci maddesi\nile 10/11/2005 tarihli ve 5431 sayılı Sivil Havacılık Genel Müdürlüğü Teşkilat ve Görevleri Hakkında Kanunun 4 üncü\nmaddesine dayanılarak hazırlanmıştır."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Tanımlar",
+      "body": "MADDE 4 – (1) Bu Yönetmelikte yer alan;\na) Azami kalkış ağırlığı: Hava aracının işletme el kitabında ve tip sertifikasında kalkmasına yetki verilen yakıt\nve her türlü yükü ihtiva eden azami kalkış ağırlığını,\nb) Bagaj: 2920 sayılı Kanunun 109 uncu maddesine göre düzenlenen her türlü formattaki bagaj kuponu bilgisi\nkarşılığında taşıyıcının sorumluluğuna devredilen tescil ettirilmiş bagajı,\nc) Bakanlık: Ulaştırma, Denizcilik ve Haberleşme Bakanlığını,\nç) Hava aracı: Havalanabilen ve havada seyredebilme kabiliyetine sahip her türlü aracı,\nd) Kanun: 14/10/1983 tarihli ve 2920 sayılı Türk Sivil Havacılık Kanununu,\ne) Müsteşarlık: Hazine Müsteşarlığını,\nf) SDR: Uluslararası Para Fonu tarafından kullanılan kaydi para birimini (Özel Çekme Hakkı),\ng) SHGM: Sivil Havacılık Genel Müdürlüğünü,\nğ) Taşıyıcı: Yolcu, yük ve posta taşımaları yapmak için ruhsata sahip gerçek veya tüzel kişileri,\nh) Türk hava sahası: Türkiye Cumhuriyetinin egemenliği altındaki ülke ile Türk karasuları üzerindeki sahayı,\nı) Yolcu: Kanunun 107 nci maddesine göre düzenlenen yolcu taşıma sözleşmesi kapsamında seyahat etmek\namacıyla uçuş ve kabin ekibinden farklı olarak hava aracında bulunan şahsı,\ni) Yük: Kanunun 110 uncu maddesine göre düzenlenen yük taşıma sözleşmesi kapsamında taşıyıcının\nsorumluluğuna devredilen yükü,\nifade eder."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "Sorumluluk",
+      "body": "MADDE 5 – (1) Taşıyıcı, yolcunun ölümü veya herhangi bir bedensel zarara uğramasına neden olan ve hava\naracında veya biniş yahut iniş esnasında meydana gelen kaza ile bagaj, yük veya postanın taşıma esnasında, hava\naracında, havaalanında veya havaalanı dışına inilmesi halinde, muhafaza ve nezareti altında bulunduğu süre içinde\nkaybı veya zarara uğramasından ve yolcu, bagaj, yük ve posta taşımasında yaşanan gecikme dolayısıyla uğranılan\nzarardan sorumludur.\n(2) Bir hava aracının havada veya yerde, hareket halinde veya hareketsiz olması fark etmeksizin, bir uçuşun\ndoğrudan amaçlarına yönelik olarak faaliyete geçirilmesi, hava aracının işletilmesi şeklinde kabul edilir."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "Sigorta yaptırma yükümlülüğü",
+      "body": "MADDE 6 – (1) Taşıyıcı, 5 inci maddede tanımlanan sorumluluklarına karşı; savaş, terör, uçak kaçırma,\nsabotaj, kanun dışı müsadere ve halk hareketleri risklerini de teminat altına alacak şekilde sigorta yaptırmak\nzorundadır.\n(2) Maruz kalınacak kâr kaybı ve işgücü kaybı dâhil tüm dolaylı zararlar, bu sigortanın kapsamı dışındadır.\n(3) Taşıyıcı, gerçekleştirdiği her bir uçuşta geçerli bir sigorta poliçesi bulundurmak ve bunun sürekliliğini\nsağlamakla yükümlüdür."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "Sigortanın ispatı",
+      "body": "MADDE 7 – (1) Sigorta yükümlülüğü yerine getirilmeyen hava araçları ile uçuş yapılması yasaktır. Sigorta\npoliçesi hava aracında bulundurulmadan uçuş icra edilemez. Taşıyıcı sigorta poliçesinin bir örneğini ya da sigorta\nsözleşmesinin varlığını gösteren ve yetkililerce imzalanmış bir belgeyi (sigorta sertifikası vb.) SHGM’ye ibraz etmek\nzorundadır.\n(2) SHGM, gerekli gördüğü takdirde, taşıyıcı ya da ilgili sigorta şirketinden, sigorta poliçesinin geçerliliğine\ndair ilave belge isteyebilir.\n(3) Türkiye’de yerleşik sigorta şirketleri, bu Yönetmelik kapsamındaki sigortanın herhangi bir nedenle\nsonlanması halinde durumu derhal SHGM’ye bildirir."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "Asgari teminat tutarları",
+      "body": "MADDE 8 – (1) Bu Yönetmeliğin 6 ncı maddesinin birinci fıkrasına göre yaptırılan sigortanın asgari teminat\ntutarları aşağıda belirtilmiştir.\na) Yolcunun ölümü ya da bedensel yaralanması halinde taşıyıcının asgari sigorta yükümlülüğü yolcu başına\n250.000 SDR’dir. Ticari olmayan ve azami kalkış ağırlığı 2.700 kg’dan daha aşağı olan hava araçlarıyla yapılan\nuçuşlarda yolcu başına asgari sigorta teminatı 113.100 SDR’dir. Yolcu taşımacılığında gecikmeden dolayı taşıyıcının\nasgari sigorta yükümlülüğü yolcu başına 4.694 SDR’dir.\nb) Balon, planör ve çok hafif hava araçları ile yapılan uçuşlarda yolcu başına asgari sigorta teminatı (a)\nbendinde yer alan teminat tutarlarının %50’si oranında uygulanır.\nc) Ticari uçuşlarda, kayıp, zarar ve gecikme riskleri için; bagajla ilgili olarak asgari sigorta yükümlülüğü yolcu\nbaşına 1.131 SDR, yük ve postayla ilgili olarak asgari sigorta yükümlülüğü kilogram başına 19 SDR’dir.\nç) İnsansız hava araçları ile yapılan ticari amaçlı yük ve posta taşımalarına uygulanacak sigorta teminatı\nsözleşme yapan taraflarca belirlenir."
+    },
+    {
+      "ref": "Madde 9",
+      "heading": "Bagaj ve yük için hasar ihbarı",
+      "body": "MADDE 9 – (1) Yolcu bagajının veya yükün, teslim almaya yetkili kişi tarafından itiraz edilmeden kabulü,\ntaşıma belgesine uygun ve iyi durumda teslim edildikleri anlamına gelir.\n(2) Hasar veya kayıp halinde, teslim almaya yetkili kişi tarafından bu durum öğrenildiğinde derhal ve teslim\ntarihinden itibaren yolcu bagajı için en geç yedi gün, yük için en geç on dört gün içinde taşıyıcıya ihbarda bulunulması\ngerekir. Gecikme halinde ihbar, bagajın veya yükün tesliminden itibaren en geç yirmi bir gün içinde yapılmalıdır."
+    },
+    {
+      "ref": "Madde 10",
+      "heading": "Yaptırımlar",
+      "body": "MADDE 10 – (1) Taşıyıcıların bu Yönetmelikte belirtilen yükümlülüklere riayet etmeden uçuş yapması\nyasaktır. Sigorta yükümlülüğünü yerine getirmediği tespit edilen hava aracının Türk hava sahasını kullanmasına,\nhavaalanlarına inişine ve uçuş halinde bulunmayan hava aracının kalkışına izin verilmez ve mevzuatın öngördüğü\ndiğer yaptırımlar uygulanır."
+    },
+    {
+      "ref": "Madde 11",
+      "heading": "Yürürlükten kaldırılan yönetmelik",
+      "body": "MADDE 11 – (1) 15/11/2006 tarihli ve 26347 sayılı Resmî Gazete’de yayımlanan Türkiye Cumhuriyeti\nSınırları İçinde İniş veya Kalkış Yapan Türk ve Yabancı Sivil Hava Araçları Mali Mesuliyet Sigortası Yönetmeliği\nyürürlükten kaldırılmıştır."
+    },
+    {
+      "ref": "Madde 12",
+      "heading": "Yürürlük",
+      "body": "MADDE 12 – (1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer."
+    },
+    {
+      "ref": "Madde 13",
+      "heading": "Yürütme",
+      "body": "MADDE 13 – (1) Bu Yönetmelik hükümlerini Hazine Müsteşarlığının bağlı olduğu Bakan yürütür."
+    }
+  ]
+}
