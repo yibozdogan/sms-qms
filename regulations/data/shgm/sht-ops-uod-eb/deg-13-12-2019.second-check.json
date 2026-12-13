@@ -1,0 +1,21 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-OPS UOD/EB",
+  "revision_label": "Değ. 13.12.2019",
+  "content_sha256": "2a17d09e9250b94771c6756545ec4953a14414ce4901b53b265d8a520f45fdf6",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "Madde 8",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 2",
+      "result": "match"
+    }
+  ]
+}

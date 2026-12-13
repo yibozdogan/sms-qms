@@ -1,0 +1,70 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "UOD-2018/3",
+    "title": "El Kitabı İnceleme ve Onay İşlemleri Genelgesi",
+    "kind": "genelge",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "Rev. 02.06.2020",
+    "published_on": "2020-06-02",
+    "effective_on": "2020-06-02",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.3_Genelgeler/10.3.3_Operasyon/UOD-2018-3 El Kitabı İnceleme ve Onay İşlemleri/UOD-2018-3 (02.06.2020).pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Amaç",
+      "body": "MADDE 1 - (1) Bu Genelgenin amacı, Genel Müdürlükçe yetkilendirilmiş\nişleticiler/organizasyonlar tarafından gerçekleştirilmekte olan faaliyetler için ulusal ve/veya\nuluslararası mevzuat gereği hazırlanan el kitaplarının incelenmesi, kabul edilmesi, onaylanması veya\nreddedilmesi süreçlerinin elektronik bir sistem aracılığıyla daha etkin ve verimli bir şekilde\ntamamlanmasına ilişkin esas ve usulleri belirlemek ve bu konudaki faaliyetleri düzenlemektir."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Kapsam",
+      "body": "MADDE 2 - (1) Bu Genelge, Ulaştırma ve Altyapı Bakanlığı ve/veya Genel Müdürlüğümüz\ntarafından ruhsatlandırılmış havayolu ve hava taksi işletmelerini, onaylı eğitim organizasyonlarını,\nuçuş harekât uzmanı eğitim kuruluşlarını, dil yeterliliği hizmet sağlayıcılarını ve AeMC'leri kapsar."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Dayanak",
+      "body": "MADDE 3 - (1) Bu Genelge 06/03/2020 tarih ve 31060 sayılı Resmi Gazetede yayımlanan\nTicari Hava Taşıma İşletmeleri Yönetmeliği (SHY-6A), 16/03/2016 tarih ve 29655 sayılı Resmi\nGazetede yayımlanan Uçuş Harekat Uzmanı Lisans Yönetmeliği (SHY-UHU), 15/09/2017 tarihli\nUçuş Operasyonlarına Yönelik Usul ve Esaslar Talimatı (SHT-OPS), 08/06/2017 tarihli Uçuş Ekibi\nOrganizasyon Gereklilikleri Talimatı (SHT-ORA), 14/05/2019 tarihli Çok Hafif Hava Aracı Pilotu\nLisanslandırma Talimatı (SHT-UPL) ve 08/08/2018 tarihli Dil Yeterliliği Talimatı (SHT-1DY)\nmevzuatlarına dayanılarak hazırlanmıştır."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Tanımlar ve kısaltmalar",
+      "body": "MADDE 4 - (1) Bu Genelgede geçen;\na) AeMC; Havacılık tıp merkezlerini,\nb) Değerlendirmeden sorumlu uzman personel; El kitabında incelenmesi uzmanlık\ngerektiren konuların inceleme ve değerlendirme işlemlerini gerçekleşitiren personeli,\nc) El kitabı inceleme ve onay işlemleri otomasyon sistemi; Bu Genelge kapsamında\nsorumlu olan işletme ve organizasyonların, ilgili mevzuat kapsamında hazırlamakla yükümlü oldukları\nEk'te listelenen el kitaplarının elektronik ortamda incelenmesi ve onaylanması için Genel Müdürlük\ntarafından hazırlanan sistemi,\nç) El kitabı yöneticisi; El kitabının inceleme, onay ve sertifikalandırma süreçlerini koordine\neden personeli,\nd) SHT-1DY; 08/08/2018 tarihli Dil Yeterliliği Talimatı'nı,\ne) SHT-UPL; 14/05/2019 tarihli Çok Hafif Hava Aracı Pilotu Lisanslandırma Talimatı'nı,\nf) SHT-OPS; 15/09/2017 tarihli Uçuş Operasyonlarına Yönelik Usul ve Esaslar Talimatı'nı,\ng) SHT-ORA; 08/06/2017 tarihli Uçuş Ekibi Organizasyon Gereklilikleri Talimatı'nı,\nı) SHY-6A; 06/03/2020 tarih ve 31060 sayılı Resmi Gazetede yayımlanan Ticari Hava Taşıma\nİşletmeleri Yönetmeliği'ni,\ni) SHY-UHU; 16/03/2016 tarih ve 29655 sayılı Resmi Gazetede yayımlanan Uçuş Harekat\nUzmanı Lisans Yönetmeliği'ni ifade eder."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "İşletici/organizasyon görev ve sorumlulukları",
+      "body": "MADDE 5 - (1) İşleticiler/organizasyonlar tarafından el kitabı inceleme ve onay işlemleri\notomasyon sistemi kullanılarak onaya sunulan el kitaplarının yüklenmesi, incelenmesi ve onaylanması\nhususlarına ilişkin görev ve sorumluluklar aşağıda listelenmektedir:\na) http://elkitabi.shgm.gov.tr adresini kullanarak el kitabı girişleri ile ilgili gereklilikleri\nyerine getirmek ve tüm bilgilerin ve içeriklerin güncelliğini sağlamak.\nb) El kitaplarına yönelik tanımlanan her başlık için ulusal/uluslararası mevzuat ve uyumluluk\nkontrol listesi referans ilişkilendirmelerini uygun bir şekilde yapmak.\nc) El kitapları içeriklerini, ulusal ve/veya uluslararası mevzuatlara uyumlu olarak hazırlamak.\nç) Genel Müdürlük onayı gerektiren ve referans havuzunda \"Onay gerektiriyor\" olarak\nbelirtilen ulusal/uluslararası bir mevzuatın referans olarak verildiği prosedürlerin, onay işlemi\ntamamlanmadan uygulanmamasını temin etmek.\nd) Referans havuzunda \"Onay gerektiriyor\" olarak belirtilen ulusal/uluslararası mevzuatın\nreferans verildiği bir prosedürde yapılması planlanan değişikliğin, emniyeti doğrudan ilgilendirdiği ve\nivedi olarak yürürlüğe girmesi gerektiği işletici tarafından değerlendirilmiş ise sistemdeki taahhüt\nformu onaylanarak ilgili prosedür geçici revizyon kapsamına dahil edilir ve yürürlüğe alınır. Bu\ndurumda sistem tarafından gerekli bilgilendirme el kitabı yöneticisine iletilir.\ne) Referans havuzunda \"Onay gerektirmiyor\" olarak belirtilen ulusal ve/veya uluslararası\nmevzuatın referans olarak verildiği prosedürler için yeni revizyon veya geçici revizyon işlemi\nbaşlatılarak sisteme gerekli girişlerin yapılması ve yürürlüğe alınması mümkündür. Geçici\nrevizyonların azami 12 ay içerisinde yeni revizyon olarak onaya sunulması gerekmektedir.\nf) Geçici revizyon olarak sisteme girişi yapılan prosedürlerin yönetilmesini ve uygulanmasını\nsağlayacak tüm gerekli tedbirleri almak.\ng) İnceleme ve onay işlemlerinin sağlıklı bir şekilde yapılabilmesi için revizyon başvurularını\nsüresi içerisinde gerçekleştirmek.\nğ) El kitabı işlemlerinden sorumlu personel için yapılacak ilk yetki başvurusu, yetki\ndeğişiklikleri ve yetki iptaline yönelik bilgilendirmeleri Genel Müdürlüğe yapmak."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "İnceleme ve değerlendirme süreci",
+      "body": "MADDE 6 - (1) El Kitabı İnceleme ve Onay İşlemleri Otomasyon Sistemi kullanılarak onaya\nsunulan el kitaplarının inceleme ve onay süreçlerine ait adımlar aşağıda listelenmektedir:\na) Onaya sunulan el kitabı ilgili personel tarafından Uçuş Operasyon Daire Başkanlığı hizmet\nstandartlarında belirtilen süre içerisinde incelenir. İnceleme ve değerlendirme neticesinde eksiklik\ntespit edilmiş ise, her bir madde için inceleme ve değerlendirmeyi yapan personel tarafından\neksiklikler belirtilir, \"Onaylanmadı\" olarak işaretlenir ve işletmeye/organizasyona sistem üzerinden\niletilir. Ayrıca otomatik e-posta ile de bilgilendirme yapılır.\nb) Başvuru kapsamındaki tüm başlıkların olumlu değerlendirilmesi halinde, ilgili el kitabı\nsorumlusu tarafından sistem üzerinden el kitabının pdf versiyonu oluşturularak Genel Müdürlüğümüz\ntarafından bir onay sertifikası düzenlenir.\nc) Elektronik imza kullanılarak imzalanan sertifikalara sistem üzerinden erişim sağlanabilecek\nolup, ayrıca herhangi bir bildirimde bulunulmaz. Elektronik imza kullanılarak imzalanmayan\nsertifikaların ıslak imzalı halleri resmi bir yazı ile işleticiye/organizasyona iletilir."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "Denetim ve idari yaptırımlar",
+      "body": "MADDE 7 - (1) Bu Genelge'nin 5inci maddesinde yer alan işletici/organizasyon\nsorumluluklarını yerine getirmeyenler hakkında 2920 sayılı Türk Sivil Havacılık Kanunu'nun 143üncü\nmaddesi ve 29/01/2013 tarih ve 28543 sayılı Resmi Gazetede yayımlanan Sivil Havacılık Genel\nMüdürlüğü Tarafından Verilecek İdari Para Cezaları Hakında Yönetmelik (SHY-İPC) gereği idari\nişlem uygulanır."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "Yürürlük",
+      "body": "MADDE 8 - (1) Bu Genelge, yayımlandığı tarihte yürürlüğe girer."
+    },
+    {
+      "ref": "Madde 9",
+      "heading": "Yürütme",
+      "body": "MADDE 9 - (1) Bu Genelge hükümlerini Sivil Havacılık Genel Müdürü yürütür."
+    },
+    {
+      "ref": "Ek-1",
+      "heading": "Onay ve Değerlendirme İşlemine Tabi El Kitapları",
+      "body": "1.1.  İşletme El Kitabı Bölüm A\n1.2.  Filodaki her bir tip hava aracı için ayrı olarak hazırlanmış İşletme El Kitabı Bölüm B\n1.3.  İşletme El Kitabı Bölüm C\n1.4.  İşletme El Kitabı Bölüm D\n1.5.  Filodaki her bir tip hava aracı için ayrı olarak hazırlanmış Asgari Teçhizat Listeleri\n(MEL)\n1.6. Yirmi ve daha fazla koltuk kapasiteli hava araçları ile yolcu ve yük taşımacılığı ve\nsadece yük taşımacılığı için;\n1.6.1. Kabin Ekibi El kitabı (CCM)\n1.6.2. Kabin Ekibi Eğitimi El Kitabı (CCTM)\n1.6.3. Emniyet El Kitabı (SMM)\n1.6.4. Uyumluluk İzleme El Kitabı (CMM)\n1.6.5. Yönetim Sistemi El Kitabı (MSM)\n1.7. ATO Eğitim El Kitabı\n1.8. ATO İşletme El Kitabı\n1.9. ATO Uyumluluk İzleme El Kitabı\n1.10. ATO SMS El Kitabı\n1.11. ÇHHA ATO Eğitim El Kitabı\n1.12. ÇHHA ATO İşletme El Kitabı\n1.13. ÇHHA ATO Uyumluluk İzleme El Kitabı\n1.14. ÇHHA ATO SMS El Kitabı\n1.15. İngilizce Dil Yeterliliği Hizmet Sağlayıcı El Kitabı\n1.16. Uçuş Harekât Uzmanı Eğitim El Kitabı\n1.17. Balon İşletme El Kitabı\n1.18. Havacılık Tıp Merkezi (AeMC) El Kitabı\n1.19. Havacılık Tıbbı Eğitim Kurumu (HTEK) El Kitabı\n\nNot: ATO yetkisine sahip hava taksi veya havayolu işletmeleri, SMM ve CMM veya MSM el\nkitaplarını ATO kapsamında ayrıca hazırlamayacaktır. Söz konusu el kitapları hem operasyon\nhem de ATO gerekliliklerini karşılayacak şekilde hazırlanmalıdır."
+    }
+  ]
+}

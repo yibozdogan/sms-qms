@@ -1,0 +1,270 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "SHT-DENETİM",
+    "title": "Havacılık İşletmeleri Denetimlerine İlişkin Uygulama Esasları Talimatı",
+    "kind": "talimat",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "Değ. 06 (28.08.2024)",
+    "published_on": "2024-08-28",
+    "effective_on": "2024-08-28",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.2_Talimatlar/10.2.7_Uyumluluk ve Denetim/SHT-DENETİM Havacılık İşletmeleri Denetimleri/SHT-DENETİM v2.pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Amaç",
+      "body": "MADDE 1- (1) Bu Talimatın amacı, havacılık işletmelerinin denetimleri, bu\ndenetimler sırasında kullanılacak kontrol formları ve tespit edilecek bulgular ile denetim sonrası\nhazırlanacak olan raporlara ilişkin usul ve esasları düzenlemektir."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Kapsam",
+      "body": "MADDE 2- (1) (Değişik: 28/08/2024- E-53475534-020-85039) Bu Talimat,\nülkemizde ve/veya yurtdışında sivil havacılık faaliyeti gerçekleştiren ve/veya yurtdışında\nyerleşik olup ülkemize sivil havacılık faaliyetleri kapsamında hizmet veren veya hizmet vermek\nüzere başvuruda bulunan tüm yerli ve yabancı gerçek kişilere, özel hukuk tüzel kişilerine, kamu\nkurum ve kuruluşlarına Genel Müdürlük tarafından gerçekleştirilen denetim ve inceleme\nfaaliyetlerini kapsar."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Hukuki Dayanak",
+      "body": "MADDE 3- (1) (Değişik: 28/08/2024- E-53475534-020-85039) ) Bu Talimat,\n14/10/1983 tarihli ve 2920 sayılı Türk Sivil Havacılık Kanunu ve 4 sayılı Bakanlıklara Bağlı,\nİlgili, İlişkili Kurum ve Kuruluşlar ile Diğer Kurum ve Kuruluşların Teşkilatı Hakkında\nCumhurbaşkanlığı Kararnamesi’nin 437’nci maddesine dayanılarak hazırlanmıştır."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Tanımlar",
+      "body": "MADDE 4- (1) Bu Talimatta geçen;\na) Genel Müdür: Sivil Havacılık Genel Müdürü’nü,\nb) Genel Müdürlük: Sivil Havacılık Genel Müdürlüğü’nü,\nc) (Değişik: 11/06/2024 - 9182) Havacılık işletmeleri: Genel Müdürlük tarafından\n2920 sayılı Türk Sivil Havacılık Kanunu ve 4 Sayılı Cumhurbaşkanlığı Kararnamesi’ne göre\nyetkilendirilmiş havacılık kuruluşlarını,\nç) Kök neden: Uygunsuzluğun oluşmasına neden olan, ortadan kaldırılması halinde\naynı uygunsuzluğun tekrar oluşmasını engelleyecek gerçek durum ya da olayı,\nd) Ön denetim raporu: Denetim sonucunda heyet başkanı tarafından işletme\nyetkililerine sunulan henüz Genel Müdürlük tarafından onaylanmamış ve nihai olarak bulgu\nseviyelendirilmesine tabi tutulmamış raporu,\ne) SAFA: Yabancı hava araçlarına yapılan ramp denetlemesini,\nf) SANA: Yerli hava araçlarına yapılan ramp denetlemesini,\ng) Teknik denetçi: Sivil havacılıkla ilgili olarak, hava aracı uçuşa elverişlilik, hava\naracı bakım ve imalat, personel lisansları, havaalanları, hava trafik yönetim hizmetleri, yer\nhizmetleri, sivil havacılık güvenliği, havacılık işletmeleri, havacılık bakım, sağlık ve eğitim\nkuruluşlarını inceleme ve denetleme yapmak üzere Genel Müdürlük tarafından görevlendirilen\npersoneli,\nğ) Teknik Denetleme: Sivil havacılıkla ilgili olarak; hava aracı uçuşa elverişlilik, hava\naracı bakım ve imalat, personel lisansları, havaalanları, hava trafik yönetim hizmetleri, yer\nhizmetleri, sivil havacılık güvenliği, havacılık işletmeleri, havacılık bakım, sağlık ve eğitim\nkuruluşları ile diğer hususlarda yapılan denetlemeleri,\nh) Yol boyu uçuş denetimi: Hava aracının park yerinden ayrıldığı andan tekrar park\nyerine ulaşıp tümüyle durana kadarki süreçte gerçekleştirilen operasyonel denetimi,\nı) (Ek: 21/03/2014- 52217814-010.07/118) SHY-21: Hava Aracı ve İlgili Ürün, Parça\nve Cihazın Uçuşa Elverişlilik ve Çevresel Sertifikasyonu Yönetmeliğini,\ni) (Ek: 21/03/2014- 52217814-010.07/118) SHY-M: Sürekli Uçuşa Elverişlilik ve\nBakım Sorumluluğu Yönetmeliğini,\nj) (Ek: 21/03/2014- 52217814-010.07/118) SHY-145: Onaylı Hava Aracı Bakım\nKuruluşları Yönetmeliğini,\nk) (Ek: 21/03/2014- 52217814-010.07/118) SHY-147: Hava Aracı Bakım Eğitim\nKuruluşları Yönetmeliğini,\nl) (Ek: 28/08/2024- E-53475534-020-85039) Denetim öncesi faaliyetler: Denetimin\nkapsamı, denetçilerin ve denetlenecek işletme sorumluları ve denetlemeye yönelik bilgi, belge\nvs. paylaşımın yapıldığı faaliyetleri kapsayan süreci,\nm) (Ek: 28/08/2024- E-53475534-020-85039) Denetim sonrası faaliyetler: Denetim\nesnasındaki bulgular, işletmenin bulgulara erişimi, bulgulara yönelik kanıtları ve itirazları,\ndenetim faaliyetinin sonlandırılmasını kapsayan süreci,\nn) (Ek: 28/08/2024- E-53475534-020-85039) Denetlenen işletme: Genel Müdürlük\ntarafından denetlenen tüm yerli ve yabancı gerçek kişileri, özel hukuk tüzel kişilerini, kamu\nkurum ve kuruluşlarını,\no) (Ek: 28/08/2024- E-53475534-020-85039) Geleneksel yöntem: Otomasyon sistemi\nkullanılmadan, resmi yazışma ve formlar üzerinden yürütülen denetim usulünü,\nö) (Ek: 28/08/2024- E-53475534-020-85039) Otomasyon sistemi: Genel Müdürlük\ntarafından geliştirilen denetim süreçlerinin yürütüldüğü otomasyon sistemini,\nifade eder."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "Denetim ve amacı",
+      "body": "MADDE 5- (1) Denetim, 2920 ve 5431 sayılı Kanunlara göre yetkilendirilen havacılık\nişletmelerinin uçuş, yer, can ve mal emniyet ve güvenliğini sağlayacak şekilde faaliyetlerinin\ndoğruluğunun, güvenilirliğinin, 5431 ve 2920 sayılı Kanunlar, bu Kanunlara ilişkin yayımlanan\nYönetmelik, Talimat, Genelge hükümlerine, havacılığa ilişkin diğer ulusal mevzuat\nhükümlerine, uluslararası sözleşmelere, Genel Müdürlük tarafından sivil havacılığı düzenlemek\nmaksadıyla alınmış önlemlere ve ülkemizin üyesi bulunduğu Uluslararası Sivil Havacılık\nKuruluşları tarafından yayımlanan dokümanlarda belirtilen kurallara uygunluk derecesinin\naraştırılması ve sonuçlarının ilgili taraflara bildirilmesi amacıyla bilgi, belge toplanması ve bu\nbilgi, belgelerin değerlendirilmesi sonucunda görüş oluşturulması ve rapora bağlanmasından\noluşan süreçtir. Havacılık işletmelerinin sivil havacılık mevzuatı kapsamındaki tüm faaliyetleri\ndenetime tabi tutulur.\n(2) Denetim, havacılık işletmelerinin faaliyetleri sırasında ve tüm kayıt, belge ve\noperasyonları üzerinden yürütülür. Havacılık işletmeleri tarafından kurulan iç sistemlerinin\netkinliği de bu kapsamda değerlendirilir."
+    },
+    {
+      "ref": "Madde 5/A",
+      "heading": "Denetim Yöntemi",
+      "body": "MADDE 5/A- (Ek: 28/08/2024- E-53475534-020-85039) (1) Genel Müdürlükçe\nyetkilendirilen teknik denetçiler tarafından gerçekleştirilen denetimler geleneksel yöntemle veya\notomasyon sistemi aracılığıyla yürütülür. Denetimde hangi yöntemin kullanılacağını Genel\nMüdürlük belirler.\n(2) Denetimin otomasyon sistemi aracılığıyla yürütülmesi halinde, denetim öncesi,\ndenetim ve denetim sonrası faaliyetler otomasyon sistemi üzerinden gerçekleştirilir."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "Denetçilerin yetkileri",
+      "body": "MADDE 6- (1) Genel Müdürlük tarafından yetkilendirilen denetçiler; 15/04/2006\ntarihli ve 26140 sayılı Resmi Gazete’de yayımlanan Sivil Havacılık Genel Müdürlüğü Teknik\nDenetçilerin Görev, Yetki ve Sorumlulukları ile Çalışma Usul ve Esasları Hakkında\nYönetmelikte belirtilen yetkilere sahiptir."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "Denetleme heyetinin oluşumu ve görevlendirilmesi",
+      "body": "MADDE 7- (1) Denetleme heyeti, denetlenecek olan işletmenin büyüklüğü,\nfaaliyetleri ile denetimin nitelik ve kapsamına bağlı olarak Genel Müdürlük veya Genel\nMüdürlük tarafından bu konuda 5/4/2012 tarihli ve 28255 sayılı Resmi Gazete’de yayımlanan\nSivil Havacılık İşletmeleri Yetkili Denetim Kuruluşları Yönetmeliğine göre yetkilendirilmiş\nbağımsız denetim kuruluşları tarafından belirlenir.\n(2) (Değişik: 28/09/2015-52217814-010.07/381) Denetleme heyeti, bir heyet başkanı\nile yeter sayıda teknik denetçiler ve/veya teknik denetçi adaylarından oluşur. Heyet başkanı\nteknik denetçi olup, heyet asgari iki kişiden oluşur. Heliport denetimleri en az 1 teknik denetçi\ntarafından gerçekleştirilir. Gerek duyulduğunda denetimde bulunmasında fayda görülen yeterli\nsayıda diğer personel de denetim heyetinde yer alabilir.\n(3) (Değişik: 11/06/2024 - 9182) Genel Müdürlük tarafından yapılacak denetimlerde\nher bir denetim heyetine, denetim görevi verilmesi Genel Müdür veya Genel Müdür Yardımcısı\nveya Daire Başkanı onayı ile yürürlüğe girer.\n(4) (Değişik: 11/06/2024 - 9182) Uçuşa elverişlilik gözden geçirme, özel uçuş izni,\nhava aracı sertifikasyonu ve yol boyu uçuş denetimleri ile Uçuşa Elverişlilik Dairesi görevleri\nkapsamındaki kuruluşların denetiminde, denetleme heyetinin asgari iki kişi olma zorunluluğu\nyoktur.\n(5) ( Mülga: 11/06/2024 - 9182 )"
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "Denetim faaliyetinin yürütülmesi ve denetim aşamaları",
+      "body": "Denetim faaliyetinin yürütülmesi ve denetim aşamaları"
+    },
+    {
+      "ref": "Madde 8(1)",
+      "parent_ref": "Madde 8",
+      "body": "(1) Planlı denetim faaliyetleri, Genel Müdürlük tarafından belirlenen\ndenetim takvimine uygun olarak, plansız denetim faaliyetleri ise yeri ve zamanı önceden\nbelirlenmiş ve ilgili kurum ve kuruluşlara bildirilmeden ani olarak yapılacak şekilde yürütülür.\nTaslak denetim takvimi Genel Müdürlük tarafından her yıl için bir önceki yılın Ekim ayı sonuna\nkadar yayınlanır. Genel Müdürlük, yapılan başvurulara göre tüm işletmeler için kesinleşen\ndenetim planını bir önceki yılın Aralık ayı sonuna kadar yayımlar. Genel Müdürlük gerekli\nhallerde planlı denetleme tarihlerini değiştirmeye yetkilidir."
+    },
+    {
+      "ref": "Madde 8(2)",
+      "parent_ref": "Madde 8",
+      "body": "(2) Her bir denetim öncesinde; denetime ilişkin denetleme heyeti tarafından önceki\ndenetimlerde tespit edilen bulguların durumu, yönetici personel durumları, el kitabı onay ve\nkabul durumları, kiralamalar, yaşanan olay ve kazalar, ilgili ise diğer birimler tarafından yapılan\ndenetim sonuçları, SAFA, SANA bulgu ortalamaları ve benzeri konular incelenerek denetime\nhazırlık yapılır."
+    },
+    {
+      "ref": "Madde 8(3)",
+      "parent_ref": "Madde 8",
+      "body": "(3) Her bir denetim; açılış toplantısı, denetimin yapılması ve kapanış toplantısı\naşamalarından oluşur."
+    },
+    {
+      "ref": "Madde 8(4)",
+      "parent_ref": "Madde 8",
+      "body": "(4) Açılış toplantılarına denetime katılan tüm denetleme heyeti üyeleri ve denetlenen\nişletmenin ilgili birimlerinin sorumlu yöneticilerinin katılımı sağlanır. Açılış toplantısında;\nkarşılıklı tanışma, denetimin amacı, denetimde kullanılacak kontrol formları, hangi birimlerin ne\nzaman ve ne kadar süre ile denetleneceği, işletmenin faaliyetleri hakkında kısa bilgilendirme ve\nkapanış toplantısının ne zaman yapılacağı konuları görüşülür."
+    },
+    {
+      "ref": "Madde 8(5)",
+      "parent_ref": "Madde 8",
+      "body": "(5) Her bir denetim ve birim bazında hazırlanan ve bir örneği bu Talimatın Ek 1’inde\nyer alan denetleme kontrol formları Genel Müdürlük resmi internet sayfasında yayınlanır ve\ndenetimler sırasında kullanılır. Kontrol formlarında yer alan sorulardan bazıları denetim içeriği\nve süresine göre teknik denetçinin takdirine bağlı olarak denetim sırasında kullanılmayabilir.\nDenetleme kontrol formları sivil havacılık mevzuatında yapılan değişikliklere uygun olarak\ngüncellenir."
+    },
+    {
+      "ref": "Madde 8(6)",
+      "parent_ref": "Madde 8",
+      "body": "(6) Denetim heyeti tarafından gerekli görülmesi halinde, denetim sırasında denetleme\nheyet üyeleri arasında denetime yönelik kısa süreli ara toplantılar gerçekleştirilir. Her günün\nsonunda ise denetleme heyeti tarafından o günün değerlendirmesi yapılır."
+    },
+    {
+      "ref": "Madde 8(7)",
+      "parent_ref": "Madde 8",
+      "body": "(7) Kapanış toplantılarına denetime katılan tüm denetleme heyeti üyeleri ve denetlenen\nişletmenin ilgili birimlerinin sorumlu yöneticilerinin katılımı sağlanır. Kapanış toplantılarında\ndenetim sırasında tespit edilen bulgular, bulguların referansları ve seviyeleri, raporun ön rapor\nolduğu ve Genel Müdürlükteki incelemede nihai rapor halini alacağı açıklaması ile birlikte\nişletme yetkililerine bildirilir ve varsa itiraz edilen konular tartışılır."
+    },
+    {
+      "ref": "Madde 8(8)",
+      "parent_ref": "Madde 8",
+      "body": "(8) Kapanış toplantılarında denetim sırasında tespit edilen bulguları içeren ve bir örneği\nbu Talimatın Ek 2’sinde yer alan ön denetim raporu asgari iki nüsha halinde hazırlanarak\ndenetleme heyeti üyeleri ile denetlenen işletmenin yetkilileri tarafından karşılıklı imzalanır ve bir\nörneği işletmeye verilir."
+    },
+    {
+      "ref": "Madde 8(9)",
+      "parent_ref": "Madde 8",
+      "body": "(9) Ön denetim raporu denetim sonunda karşılıklı imzalanarak işletmelere bildirilmiş\nsayılır. Denetlenen işletmeler tarafından denetim sonunda tespit edilen bulgulara itiraz olması\ndurumunda itiraz gerekçelerine ön denetim raporlarında yer verilir."
+    },
+    {
+      "ref": "Madde 8(10)",
+      "parent_ref": "Madde 8",
+      "body": "(10) Ön denetim raporu; işletmelerin uçuş emniyet ve güvenliğinin aksatılmadan\nsürdürülmesine yönelik, tespit edilen bulguların zaman kaybedilmeden giderilmesi için bilgi\nsağlayıcı mahiyette olup, kesinlik arz etmez. Ön raporda yer alan bulgular ve bulgu seviyeleri\nGenel Müdürlük değerlendirmesi sonucu değiştirilebilir."
+    },
+    {
+      "ref": "Madde 8(11)",
+      "parent_ref": "Madde 8",
+      "body": "(11) Ön denetim raporunda yer alan bulgular, bulgu seviyeleri ve itiraz edilen bulgulara\nilişkin; denetime müteakip, on iş günü içinde Genel Müdürlük tarafından değerlendirme\nyapılarak değerlendirme sonucu ilgili işletmeye asıl denetim raporu ile gönderilir."
+    },
+    {
+      "ref": "Madde 9",
+      "heading": "Denetim raporu",
+      "body": "Denetim raporu"
+    },
+    {
+      "ref": "Madde 9(1)",
+      "parent_ref": "Madde 9",
+      "body": "(1) Denetim raporu aşağıda belirtilen hususları içerecek\nşekilde düzenlenir.\n\na) Denetlemenin\nGenel Müdürlük veya yetkili bağımsız denetim kuruluşu\ntarafından gerçekleştirildiği,\nb) Denetlenen işletme unvanı,\nc) Denetleme tarihi ve yeri,\nç) Denetleme konusu,\nd) Denetleme heyetindeki üyelerin isim ve unvanları,\ne) Görüşülen personelin isim ve unvanları,\nf) Giriş, denetime ve denetlenen işletmeye ilişkin bilgilendirme,\ng) Aynı konuda daha önce yapılan denetimde tespit edilen bulguların durumu,\nğ) Denetlemede tespit edilen bulgular, referanslar, seviyeleri ve değerlendirme\nkonuları,\nh) Denetlemede tespit edilen bulguların denetlenen kuruluş tarafından kabul edilip\nedilmediği,\nı) Sonuç, denetleme heyetinin işletme ve denetime ilişkin genel değerlendirmesi,\ni) Denetleme heyeti üyeleri imzaları ve denetleme raporu düzenleme tarihi."
+    },
+    {
+      "ref": "Madde 9(2)",
+      "parent_ref": "Madde 9",
+      "body": "(2) Denetim raporuna aşağıda yer alan belgeler ilave edilir;\na) Genel Müdürlük tarafından yapılan denetlemelerde görev onayının bir kopyası.\nb) Denetim sırasında kullanılan kontrol formları.\nc) Denetim sırasında tespit edilen bulguları içeren karşılıklı imzalı ön denetim raporu.\nç) Denetim sırasında tespit edilen bulguların kanıtları."
+    },
+    {
+      "ref": "Madde 9(3)",
+      "parent_ref": "Madde 9",
+      "body": "(3) Denetimler sırasında birinci seviye bulgu tespit edilmesi durumunda tespit edilen\nbirinci seviye bulgular denetleme heyeti tarafından derhal Genel Müdürlüğe iletilir."
+    },
+    {
+      "ref": "Madde 9(4)",
+      "parent_ref": "Madde 9",
+      "body": "(4) Örneği bu Talimatın Ek 3’ünde yer alan denetim raporları, denetleme heyeti\ntarafından düzenlenerek heyet başkanı tarafından Genel Müdür onayına sunulur. Onaydan geçen\ndenetleme raporu, varsa direktifleri de kapsayacak şekilde en geç 10 iş günü içerisinde ilgili\nkurum veya kuruluşlara tebliğ edilir."
+    },
+    {
+      "ref": "Madde 9(5)",
+      "parent_ref": "Madde 9",
+      "body": "(5) (Değişik: 21/03/2014- 52217814-010.07/118) Uluslararası standartlarda yer alan\nve Genel Müdürlük tarafından aynen kabul edilerek ilgili Yönetmelikler ile belirlenen yol boyu\nuçuş kontrolü, SAFA/SANA, SHY-21, SHY-M, SHY-145, SHY-147, güvenlik denetimleri ve\nbenzeri denetimler için bu maddede belirtilen denetim raporu kullanılmaz."
+    },
+    {
+      "ref": "Madde 9(6)",
+      "parent_ref": "Madde 9",
+      "body": "(6) Denetim raporundaki bulgular değerlendirmenin nedenini şüpheye yer\nbırakmayacak şekilde açıklanmalı, denetlenen kuruluşun eksikliği gidermek üzere gerekli\nönlemleri alması için yeterli ayrıntıyı içermelidir."
+    },
+    {
+      "ref": "Madde 10",
+      "heading": "Denetim bulgu seviyeleri",
+      "body": "Denetim bulgu seviyeleri"
+    },
+    {
+      "ref": "Madde 10(1)",
+      "parent_ref": "Madde 10",
+      "body": "(1) Gerçekleştirilecek denetimlerde tespit edilen bulgular aşağıdaki\nşekilde seviyelendirilir:\na) Birinci seviye bulgu: ilgili sivil havacılık düzenlemelerine aykırı olan, emniyet ve\ngüvenlik standardını düşüren, uçuş ve yer emniyeti ile güvenliğini doğrudan ciddi olarak\netkileyebilecek önemli bir yetersizlik veya kusurdur,\nb) İkinci seviye bulgu: ilgili sivil havacılık düzenlemelerine aykırı olan, emniyet ve\ngüvenlik standardının düşmesine yol açabilecek ancak uçuş ve yer emniyeti ile güvenliğini\ndoğrudan etkilemeyecek herhangi bir yetersizlik veya kusurdur,\nc) Gözlem: ilgili sivil havacılık düzenlemelerinde yer alan emniyet standardının\narttırılmasına yönelik iyileştirme istekleridir."
+    },
+    {
+      "ref": "Madde 10(2)",
+      "parent_ref": "Madde 10",
+      "body": "(2) İlk yetkilendirme veya yetki kapsamı değişikliği denetimlerinde tespit edilen\nbulgular için seviye belirlemesi yapılmaz."
+    },
+    {
+      "ref": "Madde 10(3)",
+      "parent_ref": "Madde 10",
+      "body": "(3) Tespit edilen tüm bulgular seviyeleri ile birlikte Genel Müdürlük bulgu havuzunda\ntoplanır. Bulgu havuzunun güncel tutulması ve takibinden ilgili müdürlük ve daire başkanlığı\nsorumludur. Bulgu havuzu takip formu örneği bu Talimatın Ek 7’sinde yer almaktadır."
+    },
+    {
+      "ref": "Madde 10(4)",
+      "parent_ref": "Madde 10",
+      "body": "(4) Bir önceki denetimde ikinci seviye olarak tespit edilen bulgunun müteakip\ndenetimde tekrar etmesi durumunda birinci seviye olarak seviyelendirilmesi Genel Müdürlük\ntarafından ayrıca değerlendirilir."
+    },
+    {
+      "ref": "Madde 10(5)",
+      "parent_ref": "Madde 10",
+      "body": "(5) Uluslararası standartlarda yer alan ve Genel Müdürlük tarafından aynen kabul\nedilerek ilgili Yönetmeliklerde belirtilen yol boyu uçuş kontrolü, SAFA/SANA, güvenlik\ndenetimleri ve benzeri denetimlerin bulgu seviyeleri için bu maddede yer alan seviyeler\nkullanılmaz."
+    },
+    {
+      "ref": "Madde 11",
+      "heading": "Bulgu kapatma süreleri",
+      "body": "Bulgu kapatma süreleri"
+    },
+    {
+      "ref": "Madde 11(1)",
+      "parent_ref": "Madde 11",
+      "body": "(1) Gerçekleştirilecek denetimlerde tespit edilen bulguların işletmeye\ntebliğ edildiği tarihten itibaren bulgunun giderilmesi sürecine bağlı olarak;\na) Birinci seviye olması durumunda Genel Müdürlük tarafından en fazla 10 güne kadar\nsüre verilerek,\nb) İkinci seviye olması durumunda Genel Müdürlük tarafından en fazla 90 güne kadar\nsüre verilerek,\nc) Gözlem olması durumunda herhangi bir süre verilmeksizin veya Genel Müdürlük\ntarafından verilecek süre içerisinde düzeltme istenir."
+    },
+    {
+      "ref": "Madde 11(2)",
+      "parent_ref": "Madde 11",
+      "body": "(2) (Değişik: 21/03/2014- 52217814-010.07/118) Denetimlerde tespit edilen birinci\nseviye bulguların Genel Müdürlük tarafından değerlendirilmesi sonucunda; 2920 sayılı\nKanun’un 27 nci maddesi ile 5431 sayılı Kanun’un 4, 8, 8A ve 10 uncu maddesi kapsamında\nsüre verilmeden işletmenin uçuş veya faaliyeti direkt olarak durdurulabilir. SHY- 21, SHY-M,\nSHY-145 ve SHY-147 Yönetmelikleri ile diğer ilgili mevzuat kapsamında tespit edilmiş olan\nbirinci seviye bulgular için ilgili mevzuatta yer alan idari yaptırımlar uygulanır."
+    },
+    {
+      "ref": "Madde 11(3)",
+      "parent_ref": "Madde 11",
+      "body": "(3) Denetimlerde tespit edilen tüm bulguların değerlendirilmesi ve diğer birimler\ntarafından yapılan denetim raporlarının karşılaştırılması sonucunda; 2920 sayılı Kanun’un 27 nci\nmaddesi ile 5431 sayılı Kanun’un 4, 8, 8A ve 10 uncu maddesi kapsamında süre verilmeden\ndirekt uçuş veya faaliyet durdurma yapılabilir."
+    },
+    {
+      "ref": "Madde 11(4)",
+      "parent_ref": "Madde 11",
+      "body": "(4) Denetimlerde tespit edilen bulguların verilen süre içerisinde kapatılamaması\ndurumunda 2920 ve 5431 sayılı kanunlar ve ilgili mevzuatta belirtilen yaptırımlar, Genel\nMüdürlük tarafından uygulanır."
+    },
+    {
+      "ref": "Madde 11(5)",
+      "parent_ref": "Madde 11",
+      "body": "(5) (Değişik: 21/03/2014- 52217814-010.07/118) Uluslararası standartlarda yer alan ve\nGenel Müdürlük tarafından aynen kabul edilerek ilgili Yönetmeliklerde belirtilen yol boyu uçuş\nkontrolü, SAFA/SANA, SHY-21, SHY-M, SHY-145, SHY-147, güvenlik denetimi, havaalanları\ndenetimi ve benzeri denetimler için bu maddede yer alan bulgu kapatma süreleri kullanılmaz."
+    },
+    {
+      "ref": "Madde 11(6)",
+      "parent_ref": "Madde 11",
+      "body": "(6) (Ek: 04/08/2015-52217814-010.07/286) SHY-21, SHY-M, SHY-145 ve SHY-147\nkapsamında yapılan denetlemelerde tespit edilen bulguların giderilmesine dair işletme tarafından\nyapılan düzeltici ve önleyici işlemler, kök neden analizleriyle birlikte, incelemeye imkân vermek\nüzere, tanınan bulgu kapatma süresinden 15 gün öncesinde rapor halinde Genel Müdürlüğe\nsunulur."
+    },
+    {
+      "ref": "Madde 12",
+      "heading": "Ek değerlendirme raporu",
+      "body": "Ek değerlendirme raporu"
+    },
+    {
+      "ref": "Madde 12(1)",
+      "parent_ref": "Madde 12",
+      "body": "(1) Gerçekleştirilen denetimler sonucu işletmelere verilen süreler içinde;\nişletmeler tarafından düzeltici ve önleyici faaliyetler belirtilerek, tespit edilen bulguların kök\nneden analizi yapılarak, bulgular bir daha tekrarlanmayacak şekilde kapatılır. Bu husus\nişletmenin ilgili yönetici personelinin sorumluluğunda ve kalite ile emniyet yöneticilerinin\ntakibindedir. İşletmeler tarafından yapılan kök neden analizleri ile düzeltici faaliyetler bu\nTalimatın Ek 4’ünde yer alan form kullanılarak Genel Müdürlüğe gönderilir."
+    },
+    {
+      "ref": "Madde 12(2)",
+      "parent_ref": "Madde 12",
+      "body": "(2) Gerçekleştirilen denetimler sonucu tespit edilen bulgulara işletmeler tarafından\nyapılan kök neden analizleri ile düzeltici işlemler Genel Müdürlük ilgili birimi tarafından\ndeğerlendirilir ve tespit edilen bulgunun kapatılıp, kapatılmadığı belirlenir."
+    },
+    {
+      "ref": "Madde 12(3)",
+      "parent_ref": "Madde 12",
+      "body": "(3) Bulgu kapatma durumunun tespitini teminen; bu Talimatın Ek 5’ inde örnek olarak\nverilen veya benzeri ek değerlendirme raporu düzenlenir. İlk ek değerlendirmeden sonra\nyapılacak olan ek değerlendirmelerde sadece açık olan bulgular dikkate alınır. Söz konusu açık\nbulguların kapatılması için ilgili işletmeye, bu Talimatta yer alan bulgu seviyeleri için belirlenen\nazami süreleri geçmeyecek şekilde yeniden süre verilebilir."
+    },
+    {
+      "ref": "Madde 12(4)",
+      "parent_ref": "Madde 12",
+      "body": "(4) Denetimler sonucu işletmeler tarafından yapılan düzeltici işlemlere ilişkin ek\ndeğerlendirme raporu, ilgili belgelerin Genel Müdürlüğe ulaşmasını müteakip on beş iş günü\niçinde sonuçlandırılarak ilgili işletmeye gönderilir."
+    },
+    {
+      "ref": "Madde 12(5)",
+      "parent_ref": "Madde 12",
+      "body": "(5) Gerçekleştirilen denetimler sonucu tespit edilen bulgulara işletmeler tarafından\nyapılan düzeltici işlemlerin Genel Müdürlük ilgili birimi tarafından yerinde denetim yapılarak\ndeğerlendirme yapılması durumunda bu Talimatın Ek 6’ sında örneği verilen ek değerlendirme\nraporu düzenlenir."
+    },
+    {
+      "ref": "Madde 13",
+      "heading": "Geçiş Süreci",
+      "body": "MADDE 13- (1) Bu Talimatın yayımlanmasına müteakip 3 ay içinde Genel Müdürlük\nilgili birimleri tarafından her bir denetim alanında kontrol formları güncellenerek güvenlik\nkısıtlaması bulunmayanlar Genel Müdürlük resmi internet sayfasında kontrol formları başlığı\naltında yayınlanır."
+    },
+    {
+      "ref": "Madde 14",
+      "heading": "Talimatta hüküm bulunmayan haller",
+      "body": "MADDE 14- (1) Bu Talimatta hüküm bulunmayan hallere ilişkin düzenlemeler ulusal\nve uluslararası mevzuat hükümlerine ICAO, EASA, EUROCONTROL ve ECAC tarafından\nyapılan değişikliklere paralel olarak Genel Müdürlük tarafından yapılır."
+    },
+    {
+      "ref": "Madde 15",
+      "heading": "Yürürlük",
+      "body": "MADDE 15- (1) Bu Talimat yayımı tarihinde yürürlüğe girer."
+    },
+    {
+      "ref": "Madde 16",
+      "heading": "Yürütme",
+      "body": "MADDE 16- (1) Bu Talimat hükümlerini Sivil Havacılık Genel Müdürü yürütür."
+    }
+  ]
+}

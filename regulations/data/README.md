@@ -90,7 +90,10 @@ npm run record:applicability -- <revizyon>.applicability.json
 | SHT-MED | Rev.4 (31.12.2021) | 82 | 82 | 0 | 9 | 9 |
 | SİGORTA-3Ş (HMB) | RG 27.07.2017 / 30136 | 14 | 14 | 0 | 3 | 3 |
 | SİGORTA-YOLCU (HMB) | RG 27.07.2017 / 30136 | 13 | 13 | 0 | 3 | 3 |
-| **Toplam** | | **3423** | **3423** | **0** | **374** | **374** |
+| SHT-DENETİM | Değ. 06 (28.08.2024) | 50 | 50 | 0 | 5 | 5 |
+| SHT-OPS UOD/EB | Değ. 13.12.2019 | 9 | 9 | 0 | 3 | 3 |
+| UOD-2018/3 | Rev. 02.06.2020 | 10 | 10 | 0 | 3 | 3 |
+| **Toplam** | | **3492** | **3492** | **0** | **385** | **385** |
 
 İlk turda ajanlar iki gerçek ayrıştırma hatası buldu; ikisi de düzeltilip yeni bir ajanla yeniden doğrulandı:
 - SHY-6A: `EK MADDE 1` ve `GEÇİCİ MADDE 1–4` tanınmamış, Madde 50'nin içine karışmıştı (8 uyumsuz, 5 eksik madde).
@@ -237,3 +240,11 @@ npm run record:applicability -- <revizyon>.applicability.json
 - SİGORTA-3Ş Madde 8(1)'deki asgari teminat tablosu PDF'te resimdir; `build.py` içinde resimden elle aktarıldı (`Kategori | Azami Kalkış Ağırlığı | Asgari Teminat Tutarı` satırları). İkinci ajan ilk sürümde sütun başlığının kısaltıldığını ve "1000 kg" yazımının değiştirildiğini buldu; kaynağa göre düzeltildi, belge yeni ajanla yeniden doğrulandı (14/14) ve yeni örneklem kontrol edildi (3/3).
 - SHGM 2026 hizmet tarifesi envanterde "Ref" (uyumluluk konusu değil, Yusuf 12.12.2026) olduğu için yüklenmedi.
 - Uygulanabilirlik önerisi (profil 2.2): 27 kaydın 27'si uygulanır. CL650 kategori 6 (12.000–25.000 kg): olay başına asgari 80.000.000 SDR, ticari iç ve dış hatta %100. Yolcu başına 250.000 SDR, gecikme 4.694 SDR, bagaj 1.131 SDR. Yük/posta bentleri kargo kabul edilmediği için ilgisizdir, ama kayıtlar bagajı da kapsadığından bütün olarak uygulanır.
+
+### SHT-DENETİM, SHT-OPS UOD/EB, UOD-2018/3 (denetim ve el kitabı onayı, grup 12)
+
+- SHT-DENETİM: SHGM sitesindeki v2 (28.08.2024 değişikliği işlenmiş; Dropbox'taki `SHT-DENETİM v2.pdf` ile aynı dosya). Madde 1–16 ve Madde 5/A (kaynakta küçük harfli "Madde 5/A-"; ayrıştırıcı için büyük harfe çevrildi). Madde 9(1) kaynakta tablo düzeninde olduğundan -layout okuma sırasıyla birleştirildi. Madde 16'dan sonraki Ek-1…Ek-7 rapor ve form şablonları alınmadı. 50 kayıt.
+- SHT-OPS UOD/EB: SHGM sitesindeki `SHT-OD.pdf` (13.12.2019 değişikliği; Dropbox'taki `SHT-OPS UOD-EB.pdf` ile aynı dosya). Madde 1–9. EK-1/EK-2 (direktif ve bülten form şablonları) alınmadı.
+- UOD-2018/3: 02.06.2020 revizyonu ve Ek-1 (Onay ve Değerlendirme İşlemine Tabi El Kitapları; envanterdeki "Onaya Tabi El Kitapları Listesi" budur) SHGM sitesinden indirildi; Dropbox'a `10.3_Genelgeler/10.3.3_Operasyon/UOD-2018-3 El Kitabı İnceleme ve Onay İşlemleri/` altına konuldu. Madde 1'in ilk satırı PDF'te harfleri boşluklu basıldığından düz yazıyla düzeltildi. Madde 1–9 ve Ek-1, 10 kayıt.
+- İlk ajanlar şablon ekleri `missing_refs`e yazmıştı; ekler bilerek alınmadığı için liste boşaltıldı (SHT-APAM'daki gibi).
+- Uygulanabilirlik önerisi (profil 2.2): 69 kaydın 69'u uygulanır. SHGM iç usulleri "SHGM usulü; işletme bilgi ve hazırlık amacıyla izler" notuyla uygulanır. SHT-DENETİM Madde 11(6) (SHY-21/M/145/147 denetimlerinde bulgu kapatmadan 15 gün önce rapor) "teyit gerekli: CAMO denetimleri SHY-M/SHT-CAM kapsamında mı". UOD-2018/3 Ek-1'de Aeroglobe için onaya tabi olanlar OM-A, OM-B (CL650), OM-C, OM-D ve MEL; 20 ve üstü koltuk için olan CCM/CCTM/SMM/CMM/MSM ile ATO ve diğer organizasyon el kitapları uygulanmaz.

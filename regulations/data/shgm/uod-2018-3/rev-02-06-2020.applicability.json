@@ -1,0 +1,60 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "UOD-2018/3",
+  "revision_label": "Rev. 02.06.2020",
+  "content_sha256": "5dd25e5a450067c74ae3f21fe7f2f016c07a8faeeb4e8a232f032bda06a15a22",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Hava taksi işletmeleri Genelge kapsamındadır; Aeroglobe el kitaplarını elkitabi.shgm.gov.tr üzerinden onaya sunar."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanımlar ve kısaltmalar; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "El kitabı otomasyon sistemi kullanımı, revizyon/geçici revizyon ve yetki bildirimleri işletme sorumluluğudur."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "applicable",
+      "note": "OM-A/B/C/D ve MEL'in sistemde inceleme ve onay süreci işletmenin el kitaplarına uygulanır."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "applicable",
+      "note": "Madde 5 sorumluluklarına uyulmaması halinde idari yaptırım işletmeye uygulanabilir."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "Genel hüküm (yürürlük/yürütme/kaldırma); diğer mevzuattaki uygulamayla tutarlı olarak uygulanır."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "applicable",
+      "note": "Genel hüküm (yürürlük/yürütme/kaldırma); diğer mevzuattaki uygulamayla tutarlı olarak uygulanır."
+    },
+    {
+      "ref": "Ek-1",
+      "suggestion": "applicable",
+      "note": "Onaya tabi: OM-A, OM-B (CL650), OM-C, OM-D, MEL. 1.6 (20+ koltuk: CCM/CCTM/SMM/CMM/MSM) ve ATO/ÇHHA/dil/UHU/balon/AeMC/HTEK uygulanmaz."
+    }
+  ]
+}
