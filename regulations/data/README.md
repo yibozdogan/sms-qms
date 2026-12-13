@@ -77,7 +77,13 @@ npm run record:applicability -- <revizyon>.applicability.json
 | UED-2026/1 | 15.09.2026 | 35 | 35 | 0 | 4 | 4 |
 | UED-2017/1 | Rev.06 (29.12.2023) | 23 | 23 | 0 | 3 | 3 |
 | UED-2023/6 | Rev.00 (29.12.2023) | 20 | 20 | 0 | 3 | 3 |
-| **Toplam** | | **2610** | **2610** | **0** | **282** | **282** |
+| EU 452/2014 (EASA) | Konsolide 11.04.2023 | 36 | 36 | 0 | 4 | 4 |
+| UK 452/2014 (UK CAA) | Revised 31.12.2020 | 28 | 28 | 0 | 3 | 3 |
+| 14 CFR Part 129 (FAA) | eCFR 10.12.2026 | 112 | 112 | 0 | 12 | 12 |
+| 14 CFR Part 211 (US DOT) | eCFR 10.12.2026 | 45 | 45 | 0 | 5 | 5 |
+| 14 CFR Part 212 (US DOT) | eCFR 10.12.2026 | 54 | 54 | 0 | 6 | 6 |
+| EAR TCO AMC/GM (EASA) | Temmuz 2026 | 14 | 14 | 0 | 3 | 3 |
+| **Toplam** | | **2899** | **2899** | **0** | **315** | **315** |
 
 İlk turda ajanlar iki gerçek ayrıştırma hatası buldu; ikisi de düzeltilip yeni bir ajanla yeniden doğrulandı:
 - SHY-6A: `EK MADDE 1` ve `GEÇİCİ MADDE 1–4` tanınmamış, Madde 50'nin içine karışmıştı (8 uyumsuz, 5 eksik madde).
@@ -183,3 +189,16 @@ npm run record:applicability -- <revizyon>.applicability.json
   - UED-2023/2: tasarım/üretim, bakım kuruluşu, bireysel lisans süreçleri ve ithalat (ikinci uçakta uygulanır) uygulanmaz.
   - UED-2026/1: SHT-21 ve İHA sertifikasyon şartnameleri uygulanmaz; AltMoC hükümleri "teyit gerekli: başvuru yapılırsa".
   - UED-2017/1 ve UED-2023/6: MRO'nun iç süreçleri uygulanmaz. CRS, olay bildirimi ve onay geçerliliği gibi hükümler "CAMO, sözleşmeli yurt dışı MRO'da doğrular" notuyla uygulanır.
+
+### Üçüncü ülke işletici izinleri (EU/UK 452/2014, EAR TCO AMC/GM, 14 CFR 129, 211, 212)
+
+- Otoriteler: `EASA`, `UK-CAA`, `FAA`, `US-DOT`; dosyalar `regulations/data/{easa,uk-caa,faa,us-dot}/` altında. Ayrıştırma `regulations/tools/parse_foreign.py` + `build_foreign.py` (`--raw`, `--out`). Kapsam envantere göre: işletici yükümlülükleri ve başvuru hükümleri; otorite bölümleri (EU/UK Annex 2 Part-ART vb.) alınmadı.
+- Kaynaklar `10.4_Yabancı Otoriteler/` altında. EU metni EUR-Lex konsolide sürümü (11.04.2023); kapanış cümlesi ("binding in its entirety…") atıldı. UK metni legislation.gov.uk'teki son revize sürüm (31.12.2020), tarayıcı çıktısı. eCFR PDF'leri resmî eCFR XML'inden üretildi (10.12.2026 itibarıyla güncel).
+- Ref biçimi: EU/UK'de "Article N(…)" ve "TCO.200(a)"; CFR'de "§ 129.7(a)". Uzun paragraflar (a), (b)… düzeyinde bölünür; "(c)(1) …" ile başlayan satır da (c) paragrafının başıdır (ikinci kontrolde § 212.10 (c)–(f)'nin (b)'ye karıştığı bulunup düzeltildi). Part 212'nin Appendix A (teminat formu) ve Appendix B (beyan formu) form şablonu olduğundan alınmadı.
+- **EAR TCO AMC/GM** (`EASA/EAR TCO (Rev Temmuz 2026).pdf`): Yusuf'un kararıyla (12.12.2026) Part-TCO'nun AMC ve GM blokları ayrı bir mevzuat olarak yüklendi, çünkü alternatif uyum yöntemi geliştirilmedikçe AMC fiilen zorunludur; GM açıklayıcıdır ama izlenir. 14 kayıt (4 AMC, 10 GM); ref başlıktaki koddur (`AMC1 TCO.200(b)`), bloklar bölünmez, bölüm anahtarı `AMC/GM TCO`. Kural metinleri ve Annex 2 Part-ART AMC/GM'leri alınmadı. Yayım tarihi 01.07.2026 varsayımdır (EAR'da yalnız "July 2026" yazar); yürürlük ED Decision 2023/006/R'nin uygulanma tarihi 21.04.2023. Uygulanabilirlik: 12 uygulanır; GM1 TCO.300(e)(1)–(2) (kiralanan uçak) uygulanmaz.
+- EAR'ın değişiklik tablosuna göre son kural değişikliği Delegated Regulation (EU) 2023/659'dur (11.04.2023) ve AMC/GM son olarak ED Decision 2023/006/R ile değişti; yani yüklenen 11.04.2023 konsolide metni Temmuz 2026 itibarıyla günceldir.
+- Uygulanabilirlik önerisi (profil 2.2): 275 kaydın 185'i uygulanır, 90'ı uygulanmaz.
+  - EU 452/2014 32/36, UK 452/2014 27/28: geçiş hükümleri ve TCO.300(e) (kiralanan uçak) uygulanmaz.
+  - 14 CFR 129 42/112: ABD tescilli uçak hükümleri ve Subpart B, döner kanat ve eski tip hükümleri uygulanmaz; § 129.28(a)–(c) 19 koltuk istisnası "teyit gerekli: TCDS koltuk sayısı".
+  - 14 CFR 211 36/45: Serbest Bağlı Devletler (§ 211.30–35) uygulanmaz.
+  - 14 CFR 212 48/54: yalnız ABD taşıyıcılarına ait hükümler (§ 212.3(h)–(l), § 212.9(a)) uygulanmaz. § 212.10 charter ön izni hükümleri "teyit gerekli: DOT izin türü" notuyla uygulanır.

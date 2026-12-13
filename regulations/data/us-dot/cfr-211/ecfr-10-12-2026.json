@@ -1,0 +1,245 @@
+{
+  "authority": {
+    "code": "US-DOT",
+    "name": "U.S. Department of Transportation"
+  },
+  "regulation": {
+    "code": "14 CFR 211",
+    "title": "Applications for Permits to Foreign Air Carriers",
+    "kind": "diger",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "eCFR 10.12.2026",
+    "published_on": "2026-12-10",
+    "effective_on": "2026-12-10",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.4_Yabancı Otoriteler/DOT/14 CFR Part 211 (up to date as of 10.12.2026).pdf"
+  },
+  "requirements": [
+    {
+      "ref": "§ 211.1",
+      "heading": "Purpose.",
+      "body": "This part sets forth the filing and evidence requirements for foreign air carriers applying for\nauthority to engage in foreign air transportation under section 41301 of Title 49 of the United States\nCode (Transportation)."
+    },
+    {
+      "ref": "§ 211.2",
+      "heading": "Applicability.",
+      "body": "(a) Except as provided in paragraph (b) of this section, this part applies to all foreign air carriers\nseeking initial foreign air carrier permits or the transfer, renewal, or amendment of an existing\nforeign air carrier permit.\n\n(b) Canadian charter air taxi operators, foreign indirect air carriers of property, and foreign charter\noperators are not required to submit applications under this part. Instead, Canadian charter air taxi\noperators shall register under part 294 of this chapter, foreign indirect air carriers of property shall\nregister under part 297 of this chapter, and foreign charter operators shall register under subpart E of\npart 380 of this chapter."
+    },
+    {
+      "ref": "§ 211.10",
+      "heading": "Filing specifications.",
+      "body": "(a) Except as provided in paragraph (b) of this section, applicants shall follow the requirements in §\n302.3 of this chapter as to execution, number of copies, and formal specifications of papers.\n\n(b) Mexican air taxi operators filing applications for foreign air carrier permits authorizing charter\nflights across the Mexico-United States border with small aircraft (a maximum passenger capacity\nof 60 seats or less, or a maximum payload capacity of 18,000 pounds or less) shall file an original\nand two copies of the application. The application shall conform to the instruction document\navailable from the Foreign Air Carrier Licensing Division, Office of International Aviation,\nDepartment of Transportation, 1200 New Jersey Avenue, SE., Washington, DC 20590.\n(c) An application shall have consecutively numbered pages, and shall clearly describe and identify\neach exhibit by a separate number or symbol. All exhibits are part of the application to which they\nare attached.\n\n(d) Applications shall state all weights, measures and monetary units in U.S. terms, and all text in\nEnglish."
+    },
+    {
+      "ref": "§ 211.11",
+      "heading": "Verification.",
+      "body": "Applications shall be verified and subscribed and sworn to before a Notary Public or other officer\nauthorized to administer oaths in the jurisdiction in which the application is executed. An\napplication verified before a United States consular officer meets the requirements of this section."
+    },
+    {
+      "ref": "§ 211.12",
+      "heading": "Filing and service.",
+      "body": "All types of applications for foreign air carrier permits (initial, renewal, amendment, or transfer) are\nfiled as of the date the applications are received at the Department's Docket Facility. Each applicant\nshall serve those persons as required in part 302, subpart B, of this chapter."
+    },
+    {
+      "ref": "§ 211.13",
+      "heading": "Amendments to applications.",
+      "body": "An applicant shall submit any information required by this part that is omitted from the original\napplication, or any additional information, as an amendment to the original application. Applicants\nshall consecutively number amendments to applications and shall comply with the requirements of\nthis subpart."
+    },
+    {
+      "ref": "§ 211.14",
+      "heading": "Incorporation by reference.",
+      "body": "Where two or more applications are filed by a single carrier, the applicant may incorporate lengthy\nexhibits, or other documents, attached to one application into others by reference. The applicant may\nnot incorporate by reference and update any information from a previous docket unless submitted\nwithin the past 2 years. The applicant must identify the docket, and the page number or exhibit\nnumber being incorporated, and state that there has been no change in that information since\nsubmitting the original information."
+    },
+    {
+      "ref": "§ 211.15",
+      "heading": "Statements of fact.",
+      "body": "The applicant shall include only significant and relevant facts in an application. Each application\nshall contain adequate information with respect to the evidence required in subpart C of this part.\nThe application may contain other information and data the applicant considers necessary to explain\nparticular circumstances."
+    },
+    {
+      "ref": "§ 211.16",
+      "heading": "Oral hearing.",
+      "body": "If an oral evidentiary hearing is convened, the applicant must make available witnesses who are\ncompetent and able to testify to the accuracy of the statements and documents submitted."
+    },
+    {
+      "ref": "§ 211.20",
+      "heading": "Initial foreign air carrier permit or transfer of a permit.",
+      "body": "A person applying for an initial foreign air carrier permit or the transfer of a permit shall submit the\ninformation listed below. The applicant must fully comply with this requirement. If the applicant is\nunable to respond to an item, the application shall contain an explanation, and include substitute\ninformation most closely approximating the information requested. The Department may require an\napplicant to provide additional information as necessary."
+    },
+    {
+      "ref": "§ 211.20(a)",
+      "parent_ref": "§ 211.20",
+      "body": "(a) State the name and address of the applicant, the nature of its organization (individual,\npartnership, corporation, etc.), and, if other than an individual, the name of the country under the\nlaws of which it is organized and the statutory citation of such laws, if any."
+    },
+    {
+      "ref": "§ 211.20(b)",
+      "parent_ref": "§ 211.20",
+      "body": "(b) State the name and official address of the government air transport authority of applicant's\ncountry of citizenship having regulatory jurisdiction over applicant."
+    },
+    {
+      "ref": "§ 211.20(c)",
+      "parent_ref": "§ 211.20",
+      "body": "(c) Supply the following information regarding the services proposed:\n\n(1) A complete statement of the authority sought; and\n\n(2) A description of the services proposed, specifying:\n\n(i) The point or points in the United States proposed to be served;\n\n(ii) The frequency of service planned at the start of operations, indicating any seasonal variations;\nwhether the service proposed is to be scheduled, nonscheduled or charter; whether the service would\nbe passenger, or property and mail, or a combination; and the type of equipment (and configuration)\nto be used; and\n\n(iii) A service schedule stating the manner in which the service will be operated (e.g., nonstop or\nmulti-stop, and the identity of proposed intermediate traffic and nontraffic points)."
+    },
+    {
+      "ref": "§ 211.20(d)",
+      "parent_ref": "§ 211.20",
+      "body": "(d) Provide the names, addresses (both residence and business), and citizenship of all Directors,\nOfficers and key management personnel, including the President, Vice Presidents, the Directors or\nSupervisors of Operations, Maintenance, and Finance, and the chief pilot and chief inspector.\nIndicate whether any of these persons are related by blood or marriage."
+    },
+    {
+      "ref": "§ 211.20(e)",
+      "parent_ref": "§ 211.20",
+      "body": "(e) Provide the names and citizenship of all persons holding five percent (5%) or more of the capital\nstock or capital of the applicant. Also indicate the number and percentage of shares of stock or\npercentage of capital held by each. If five percent or more of the applicant's stock is held by a\ncorporation or partnership, set forth the name and citizenship of each person holding five percent or\nmore of the entire capital stock or capital of that corporation or partnership and the respective\ninterest of each. If any shares are held for the benefit of another person, give the name and\ncitizenship of that person."
+    },
+    {
+      "ref": "§ 211.20(f)",
+      "parent_ref": "§ 211.20",
+      "body": "(f) If the applicant is not wholly owned by its homeland government, state whether the applicant\n(each officer, director, manager, or holder of five percent or more of the capital stock) holds any\ninterest directly or indirectly (through brokers or holding companies) in any of the entities listed\nbelow. If no interest is held, so state.\n\n(1) Any U.S. carrier;\n\n(2) Any other foreign air carrier;\n\n(3) Any persons engaged in the business of aeronautics; and\n\n(4) Any common carrier, or any person whose principal business is the holding of stock in, or\ncontrol of, any air carrier."
+    },
+    {
+      "ref": "§ 211.20(g)",
+      "parent_ref": "§ 211.20",
+      "body": "(g) Indicate the relationship between the applicant and its homeland government. If the applicant is\nwholly owned or substantially owned by the government, indicate which governmental department\nhas responsibility for managerial decisions."
+    },
+    {
+      "ref": "§ 211.20(h)",
+      "parent_ref": "§ 211.20",
+      "body": "(h) State whether the applicant's insurance coverage meets or exceeds the liability limits of 14 CFR\npart 205. State the name(s) of its insurance carrier(s)."
+    },
+    {
+      "ref": "§ 211.20(i)",
+      "parent_ref": "§ 211.20",
+      "body": "(i) Supply certified evidence, in English, of the applicant's operating authority issued by its\ngovernment that relates to the operations proposed. This evidence must include a description of the\napplicant's present authority, the expiration date of this authority, and the manner in which it is\nexpected to be renewed."
+    },
+    {
+      "ref": "§ 211.20(j)",
+      "parent_ref": "§ 211.20",
+      "body": "(j) Summarize the operating history of the applicant. Include the types of transportation services\nrendered, points served, etc., from the beginning of operations to the present. Also, if the applicant is\na new airline (i.e., an airline that began direct air services within the past 12 months), briefly\nsummarize the business experience of each officer, director and key management personnel,\nemphasizing any air transportation experience."
+    },
+    {
+      "ref": "§ 211.20(k)",
+      "parent_ref": "§ 211.20",
+      "body": "(k) Provide a list of the aircraft owned, leased and operated by the applicant. State each aircraft\nregistration number and the country of registration. If leased, state the address and citizenship of\neach lessor. Describe any plans for the acquisition or lease of additional aircraft if the present permit\napplication is granted as proposed. If any of the listed aircraft will not be used exclusively by the\napplicant, explain its proposed use. State whether any aircraft are or will be wet-leased."
+    },
+    {
+      "ref": "§ 211.20(l)",
+      "parent_ref": "§ 211.20",
+      "body": "(l) State where and by whom the maintenance of the aircraft is or will be performed. State whether\nthe applicant's maintenance program complies with the provisions of ICAO Pilots and Airmen\nAnnexes 1, 6 (Part 1) and 7. Also state whether the applicant's home country is a contracting State to\nthe Convention on International Civil Aviation."
+    },
+    {
+      "ref": "§ 211.20(m)",
+      "parent_ref": "§ 211.20",
+      "body": "(m) Briefly describe any agreements or cooperative working arrangements (e.g., block-space, wet-\nlease), both oral and written, entered with and between the applicant, or on behalf of the applicant,\nand any U.S. or foreign air carrier, affecting the proposed services to the United States that are not\non file with the Department. If there are no such agreements, so state."
+    },
+    {
+      "ref": "§ 211.20(n)",
+      "parent_ref": "§ 211.20",
+      "body": "(n) Supply financial data summaries, setting forth in U.S. dollars the applicant's profit and loss\nstatements and balance sheets for the 2 most recent available years (calendar or fiscal). These\nsummaries must be accompanied by a statement from the applicant's official responsible for\npreparation of the summaries that the submissions are complete and accurate. These summaries\nmust include the following data, but need not be more detailed than the financial data summaries\npublished by ICAO:\n\n(1) The profit and loss summary shall identify:\n(i) Total air transport operating revenues (separated into three categories: passenger, cargo, and other\ntransport revenues);\n\n(ii) Total air transport operating expenses;\n\n(iii) Operating result (difference between (i) and (ii));\n\n(iv) Non-operating items; and\n\n(v) Profit or loss after income taxes.\n\n(2) The balance sheet summary shall state and identify:\n\n(i) Current assets;\n\n(ii) Flight equipment (after depreciation);\n\n(iii) Other assets;\n\n(iv) Total assets (sum of (i) through (iii));\n\n(v) Current liabilities;\n\n(vi) Other liabilities;\n\n(vii) Long-term debt;\n\n(viii) Capital stock;\n\n(ix) Retained earnings (balance including capital surplus); and\n\n(x) Total liabilities and equity (sum of (v) through (ix))."
+    },
+    {
+      "ref": "§ 211.20(o)",
+      "parent_ref": "§ 211.20",
+      "body": "(o) Describe the amount, type and reason for financial assistance received or expected from the\napplicant's home government, if any."
+    },
+    {
+      "ref": "§ 211.20(p)",
+      "parent_ref": "§ 211.20",
+      "body": "(p) Submit an estimate showing the total traffic and the financial results of the proposed services for\nthe first full year of normal operations and the supporting data employed to calculate the financial\nforecast."
+    },
+    {
+      "ref": "§ 211.20(q)",
+      "parent_ref": "§ 211.20",
+      "body": "(q) If the air transportation proposed is not covered by an air transport agreement, state in narrative\nform each of the elements of reciprocity or comity relied upon for the requested authority. If the\nauthority requested is governed by an agreement, state whether the applicant has been formally\ndesignated by its homeland government, and, if so, cite the diplomatic note."
+    },
+    {
+      "ref": "§ 211.20(r)",
+      "parent_ref": "§ 211.20",
+      "body": "(r) To the extent not described in paragraph (q), state the policy of the applicant's homeland\ngovernment with respect to U.S. carriers' applications for scheduled and charter authority.\nSpecifically state whether the homeland government grants Fifth Freedom traffic rights to U.S.\ncarriers."
+    },
+    {
+      "ref": "§ 211.20(s)",
+      "parent_ref": "§ 211.20",
+      "body": "(s) For the preceding 5 years, state whether the applicant has been involved in any safety or tariff\nviolations or any fatal accidents. If so, furnish details."
+    },
+    {
+      "ref": "§ 211.20(t)",
+      "parent_ref": "§ 211.20",
+      "body": "(t) Submit 3 completed copies of OST Form 4523 (Waiver of liability limits under the Warsaw\nConvention)."
+    },
+    {
+      "ref": "§ 211.21",
+      "heading": "Amendments or renewal of foreign air carrier permits.",
+      "body": "A person applying for an amendment or renewal of a foreign air carrier permit shall submit the\ninformation listed below. The applicant must comply fully with this requirement. If the applicant is\nunable to respond to an item, the application shall contain an explanation and include substitute\ninformation most closely approximating the information requested. The Department may require an\napplicant to provide any additional information necessary."
+    },
+    {
+      "ref": "§ 211.21(a)",
+      "parent_ref": "§ 211.21",
+      "body": "(a) The information required in paragraphs (a), (b), (i), (o), (q), (r), and (s), of § 211.20."
+    },
+    {
+      "ref": "§ 211.21(b)",
+      "parent_ref": "§ 211.21",
+      "body": "(b) Except if seeking renewal of existing authority, the information specified in paragraphs (c) and\n(p) of § 211.20 regarding the new or altered services proposed to be operated."
+    },
+    {
+      "ref": "§ 211.21(c)",
+      "parent_ref": "§ 211.21",
+      "body": "(c) If the financial material for the applicant on file with the Department is more than 2 years old,\nfinancial summaries setting forth, in U.S. dollars, the applicant's profit and loss statements and\nbalance sheets for the 2 most recent available years (calendar or fiscal) as required in paragraph (n)\nof § 211.20, together with the statement of completeness and accuracy required by that paragraph. If\nthe financial material on file with the Department is 2 years old or less, the applicant may\nincorporate that information by reference as described in § 211.14 of this part."
+    },
+    {
+      "ref": "§ 211.21(d)",
+      "parent_ref": "§ 211.21",
+      "body": "(d) If the ownership and control of the applicant are substantially unchanged, so state. If a change\nhas occurred, the applicant shall respond to the paragraph in § 211.20 that most closely relates to the\nchange that has taken place."
+    },
+    {
+      "ref": "§ 211.21(e)",
+      "parent_ref": "§ 211.21",
+      "body": "(e) A statement that applicant's maintenance program continues to comply with the provisions of\nICAO Pilots and Airmen Annexes 1, 6 (Part 1) and 7."
+    },
+    {
+      "ref": "§ 211.30",
+      "heading": "Eligibility.",
+      "body": "Foreign carriers owned and controlled by citizens of the Federated States of Micronesia, the\nMarshall Islands, Palau and/or the United States may, in accordance with the provisions of\nparagraph 5(b) of Article IX of the Federal Programs and Services Agreement, implementing section\n221(a)(5) of the Compact of Free Association between the United States and those governments,\napply for authority as “Freely Associated State Air Carriers.” The permit application for such\nauthority shall be labeled on the front page, “Application for Freely Associated State Foreign Air\nCarrier Permit.”"
+    },
+    {
+      "ref": "§ 211.31",
+      "heading": "Application.",
+      "body": "The application shall include, in addition to other requirements of this part, documentation clearly\nestablishing:\n\n(a) That the carrier is organized under the laws of the Federated States of Micronesia, the Marshall\nIslands, Palau or the United States;\n\n(b) That substantial ownership and effective control of the carrier are held by citizens of the\nFederated States of Micronesia, the Marshall Islands, Palau and/or the United States;\n\n(c) That citizens of other countries do not have interests in the carrier sufficient to permit them\nsubstantially to influence its actions, or that substantial justification exists for a temporary waiver of\nthis requirement;\n(d) That the Administrator of the Federal Aviation Administration has determined that the carrier\ncomplies with such safety standards as the Administrator considers to be required; and\n\n(e) That the government or governments of the Freely Associated States concerned have consented\nto the carrier's operation as a “Freely Associated State Air Carrier.”"
+    },
+    {
+      "ref": "§ 211.32",
+      "heading": "Issuance of permit.",
+      "body": "If the Department is satisfied that the applicant meets the requirements of § 211.31 (a) through (e),\nand that grant of all or part of the requested authority would otherwise be in the public interest, the\nDepartment may, subject to Presidential review under 49 U.S.C. 41307, issue a “Freely Associated\nState Foreign Air Carrier Permit” to the applicant, including such terms, conditions or limitations as\nthe Department may find to be in the public interest."
+    },
+    {
+      "ref": "§ 211.33",
+      "heading": "Interstate and interstate authority.",
+      "body": "§ 211.33 Interstate and interstate authority."
+    },
+    {
+      "ref": "§ 211.33(a)",
+      "parent_ref": "§ 211.33",
+      "body": "(a) An application under this subpart may include a request, in addition to other foreign air\ntransportation, for authority to engage in interstate air transportation between Guam, the\nCommonwealth of the Northern Mariana Islands and Honolulu, Hawaii, and interstate air\ntransportation within the Commonwealth of the Northern Mariana Islands. A request for all or part\nof such limited interstate air transportation authority shall be supported by documentation\nestablishing:\n\n(1) The impact of such interstate air transportation services on the economic projections of the\ncarrier's proposed operations;\n\n(2) The need for such proposed interstate air transportation by the affected U.S. points;\n\n(3) The economic impact of such interstate air transportation on services provided by other carriers\nproviding essential air transportation services to eligible Freely Associated State points within the\nscope of part 272 of this chapter."
+    },
+    {
+      "ref": "§ 211.33(b)",
+      "parent_ref": "§ 211.33",
+      "body": "(b) The Department may grant a Freely Associated State Air Carrier authority to engage in all or part\nof the interstate air transportation requested in paragraph (a) of this section provided that the\nDepartment finds:\n\n(1) That grant of such interstate air transportation authority would be in furtherance of the objectives\nof the Compact of Free Association and related agreements between the United States and the Freely\nAssociated States, and would otherwise be in the public interest; and\n\n(2) That grant of such interstate air transportation authority would not significantly impair the\neconomic viability of existing services providing essential air transportation to any eligible Freely\nAssociated State point within the scope of part 272 of this chapter, or significantly increase\ncompensation that may be required to maintain any such essential air transportation."
+    },
+    {
+      "ref": "§ 211.33(c)",
+      "parent_ref": "§ 211.33",
+      "body": "(c) The Department may, at any time, subject to Presidential review under section 41307, suspend,\nmodify, or revoke such interstate authority if it concludes that the requirements specified in\nparagraph (b) of this section are not then being met."
+    },
+    {
+      "ref": "§ 211.34",
+      "heading": "Other permits.",
+      "body": "Nothing in this section shall be construed as limiting the authority of the Department to issue a\nforeign air carrier permit, other than a Freely Associated State Foreign Air Carrier Permit, to a\ncarrier owned or controlled, in whole or in part, by citizens of the Federated States of Micronesia,\nthe Marshall Islands or Palau, that does not meet the requirements of this section."
+    },
+    {
+      "ref": "§ 211.35",
+      "heading": "Termination of eligibility.",
+      "body": "The eligibility of a carrier owned or controlled, in whole or in part, by citizens of the Federated\nStates of Micronesia, the Marshall Islands or Palau, respectively, for issuance of a Freely Associated\nState Foreign Air Carrier Permit under this subpart shall exist only for such period as subparagraphs\n(a), (d), and (e) (eligibility for Freely Associated State essential air transportation subsidy\ncompensation), or subparagraph (c) (limited interstate air transportation authority), of paragraph (5)\nof the Agreement on Civil Aviation Economic Services and Related Programs (Article IX of the\nFederal Programs and Services Agreement) remain in effect between the Government of those\nStates and the Government of the United States, insofar as authority is conferred by such permits for\npurposes specified in those subparagraphs."
+    }
+  ]
+}

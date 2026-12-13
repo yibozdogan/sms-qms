@@ -1,0 +1,160 @@
+{
+  "authority": {
+    "code": "UK-CAA",
+    "name": "UK Civil Aviation Authority"
+  },
+  "regulation": {
+    "code": "UK 452/2014",
+    "title": "UK Regulation (EU) No 452/2014 — Third Country Operators (Part-TCO)",
+    "kind": "diger",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "Revised 31.12.2020",
+    "published_on": "2020-12-31",
+    "effective_on": "2020-12-31",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.4_Yabancı Otoriteler/UK CAA/UK 452-2014 (Latest available revised, 31.12.2020).pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Article 1",
+      "heading": "Subject matter and scope",
+      "body": "This Regulation lays down detailed rules for third country operators of aircraft referred to in\nArticle 4(1)(d) of Regulation (EC) No 216/2008 engaged in commercial air transport\noperations into, within or out of the United Kingdom, including conditions for issuing,\nmaintaining, amending, limiting, suspending or revoking their authorisations, the privileges\nand responsibilities of the holders of authorisations as well as conditions under which\noperations shall be prohibited, limited or subject to certain conditions in the interest of safety."
+    },
+    {
+      "ref": "Article 2",
+      "heading": "Definitions",
+      "body": "For the purposes of this Regulation:\n\n(1) ‘alternative means of compliance’ are those that propose an alternative to an existing\nAcceptable Means of Compliance (AMC) or those that propose new means to\nestablish compliance with Regulation (EC) No 216/2008 and its Implementing Rules\nfor which no associated AMC have been adopted by the CAA;\n\n(2) ‘commercial air transport (CAT) operation’ means an aircraft operation to transport\npassengers, cargo or mail for remuneration or other valuable consideration;\n\n(3) ‘flight’ means a departure from a specified aerodrome towards a specified destination\naerodrome;\n\n(4) ‘third country operator’ means any operator holding an air operator certificate issued\nby another country."
+    },
+    {
+      "ref": "Article 3",
+      "heading": "Authorisations",
+      "body": "Third country operators shall only engage in commercial air transport operations within, into\nor out of the United Kingdom if they comply with the requirements of Annex 1 and hold\nan authorisation issued by the CAA in accordance with Annex 2 to this Regulation."
+    },
+    {
+      "ref": "Article 4",
+      "heading": "Entry into force",
+      "body": "1. This Regulation shall enter into force on the 20th day following that of its publication in\nthe Official Journal of the European Union.\n\nIt shall apply from the 20th day following that of its publication in the Official Journal of the\nEuropean Union."
+    },
+    {
+      "ref": "TCO.100",
+      "heading": "Scope",
+      "body": "This Annex (hereafter referred to as ‘Part-TCO’) establishes requirements to be followed by a\nthird country operator engaged in commercial air transport operations into, within or out of\nthe United Kingdom."
+    },
+    {
+      "ref": "TCO.105",
+      "heading": "Means of compliance",
+      "body": "(a) Alternative means of compliance to the AMC adopted by the\nCAA may be used by a third country operator to establish\ncompliance with Regulation (EC) No 216/2008 and Part-TCO.\n\n(b) When a third country operator subject to an authorisation wishes to\nuse an alternative means of compliance to the AMC adopted by the\nCAA to establish compliance with Regulation (EC) No 216/2008\nand Part-TCO, it shall, prior to implementing it, notify it to the\nCAA with a full description of the alternative means of\ncompliance. The description shall include any revisions to manuals or\nprocedures that may be relevant, as well as an assessment\ndemonstrating that the Implementing Rules are met.\n\nThe third country operator may implement these alternative means of compliance subject to\nprior approval by the CAA and upon receipt of the notification as prescribed in ART.105\n\nin Annex 2 (hereafter referred to as ‘Part-ART’)."
+    },
+    {
+      "ref": "TCO.110",
+      "heading": "Mitigating measures",
+      "body": "(a) When the State of operator or the State of registry have notified\ndifferences to ICAO standards that have been identified by the\nCAA in accordance with ART.200(d) in Part-ART, the third\ncountry operator may propose mitigating measures to establish\ncompliance with Part-TCO.\n\n(b) The third country operator shall demonstrate to the CAA that\nthese measures ensure an equivalent level of safety to that achieved\nby the standard to which differences have been notified."
+    },
+    {
+      "ref": "TCO.115",
+      "heading": "Access",
+      "body": "(a) The third country operator shall ensure that any person authorised by\nthe CAA will be permitted to board such aircraft, at any time,\nwith or without prior notice to:\n\n(1) inspect the documents and manuals to be carried\non board and to perform inspections to ensure\ncompliance with Part-TCO; or\n\n(2) carry out a ramp inspection as referred to in\nAnnex II to Commission Regulation (EU) No\n965/2012.\n\n(b) The third country operator shall ensure that any person authorised by\nthe CAA is granted access to any of its facilities or documents\nrelated to its activities, including any subcontracted activities, to\ndetermine compliance with Part-TCO."
+    },
+    {
+      "ref": "TCO.200",
+      "heading": "General requirements",
+      "body": "TCO.200 General requirements"
+    },
+    {
+      "ref": "TCO.200(a)",
+      "parent_ref": "TCO.200",
+      "body": "(a) The third country operator shall comply with:\n\n(1) the applicable standards contained in the\nAnnexes to the Convention on International Civil\nAviation, in particular Annexes 1 (Personnel\nlicensing), 2 (Rules of the Air), 6 (Operation of\nAircraft, Part I (International Commercial Air\nTransport — Aeroplanes) or Part III (International\nOperations- Helicopters)), as applicable, 8\n(Airworthiness of Aircraft), 18 (Dangerous Goods),\nand 19 (Safety Management);\n\n(2) the mitigating measures accepted by the\nCAA in accordance with ART.200(d);\n(3) the relevant requirements of Part-TCO; and\n\n(4) the applicable United Kingdom rules of the\nair."
+    },
+    {
+      "ref": "TCO.200(b)",
+      "parent_ref": "TCO.200",
+      "body": "(b) The third country operator shall ensure that an aircraft operated into,\nwithin or out of the United Kingdom is operated in accordance\nwith:\n\n(1) its air operator certificate (AOC) and associated\noperations specifications; and\n\n(2) the authorisation issued in accordance with this\nRegulation and the scope and privileges defined\nin the specifications attached to it."
+    },
+    {
+      "ref": "TCO.200(c)",
+      "parent_ref": "TCO.200",
+      "body": "(c) The third country operator shall ensure that an aircraft operated into,\nwithin or out of the United Kingdom has a certificate of\nairworthiness of the aircraft (CofA) issued or validated by:\n\n(1) the State of registry; or\n\n(2) the State of the operator, provided that the State\nof the operator and the State of registry have\nentered into an agreement under Article 83bis of\nthe Convention on International Civil Aviation that\ntransfers the responsibility for the issue of the\nCofA."
+    },
+    {
+      "ref": "TCO.200(d)",
+      "parent_ref": "TCO.200",
+      "body": "(d) The third country operator shall, upon request, provide the\nCAA with any information relevant for verifying compliance with\nPart-TCO."
+    },
+    {
+      "ref": "TCO.200(e)",
+      "parent_ref": "TCO.200",
+      "body": "(e) Without prejudice to Regulation (EU) No 996/2010 of the European\nParliament and of the Council, the third country operator shall\n\nwithout undue delay report to the CAA any accident as defined\nin ICAO Annex 13, involving aircraft used under its AOC."
+    },
+    {
+      "ref": "TCO.205",
+      "heading": "Navigation, communication and surveillance equipment",
+      "body": "When undertaking operations within the airspace above the United Kingdom the third\ncountry operator shall equip its aircraft with and operate such navigation, communication and\nsurveillance equipment as required in that airspace"
+    },
+    {
+      "ref": "TCO.210",
+      "heading": "Documents, manuals and records to be carried",
+      "body": "The third country operator shall ensure that all documents, manuals and records that are\nrequired to be carried on board are valid and-up-to-date."
+    },
+    {
+      "ref": "TCO.215",
+      "heading": "Production of documentation, manuals and records",
+      "body": "Within a reasonable time of being requested to do so by a person authorised by the\nCAA, the pilot-in-command shall produce to that person the documentation, manuals\nand records required to be carried on board."
+    },
+    {
+      "ref": "TCO.300",
+      "heading": "Application for an authorisation",
+      "body": "TCO.300 Application for an authorisation"
+    },
+    {
+      "ref": "TCO.300(a)",
+      "parent_ref": "TCO.300",
+      "body": "(a) Prior to engaging in commercial air transport operations under Part-\nTCO the third country operator shall apply for and obtain an\nauthorisation issued by the CAA."
+    },
+    {
+      "ref": "TCO.300(b)",
+      "parent_ref": "TCO.300",
+      "body": "(b) An application for an authorisation shall be:\n\n(1) submitted at least 30 days before the intended\nstarting date of operation; and\n\n(2) made in a form and manner established by the\nCAA."
+    },
+    {
+      "ref": "TCO.300(c)",
+      "parent_ref": "TCO.300",
+      "body": "(c) Without prejudice to applicable bilateral agreements, the applicant\nshall provide the CAA with any information needed to assess\nwhether the intended operation will be conducted in accordance with\nthe applicable requirements of TCO.200(a). Such information shall\ninclude:\n\n(1) the duly completed application;\n\n(2) the official name, business name, address, and\nmailing address of the applicant;\n\n(3) a copy of the applicant's AOC and associated\noperations specifications, or equivalent document,\nthat attests the capability of the holder to conduct\nthe intended operations, issued by the State of\nthe operator;\n\n(4) the applicant's current certificate of incorporation\nor business registration or similar document\nissued by the Registrar of Companies in the\ncountry of the principal place of business;\n\n(5) the proposed start date, type and geographic\nareas of operation."
+    },
+    {
+      "ref": "TCO.300(d)",
+      "parent_ref": "TCO.300",
+      "body": "(d) When necessary, the CAA may request any other additional\nrelevant documentation, manuals, or specific approvals issued or\napproved by the State of the operator or State of registry."
+    },
+    {
+      "ref": "TCO.300(e)",
+      "parent_ref": "TCO.300",
+      "body": "(e) For those aircraft not registered in the State of the operator the\nCAA may request:\n(1) details of the lease agreement for each aircraft so\noperated; and\n\n(2) if applicable, a copy of the agreement between\nthe State of the operator and the State of registry\npursuant to Article 83bis of the Convention on\nInternational Civil Aviation that covers the aircraft."
+    },
+    {
+      "ref": "TCO.305",
+      "heading": "Non-scheduled Flights — one-off notification",
+      "body": "(a) By way of derogation of TCO.300(a) a third country operator may\nperform air ambulance flights or a non-scheduled flight or a series of\nnon-scheduled flights to overcome an unforeseen, immediate and\nurgent operational need without first obtaining an authorisation,\nprovided that the operator:\n\n(1) notifies the CAA prior to intended date of\nthe first flight in a form and manner established by\nthe CAA;\n\n(2) is not being subject to an operating ban\nunder any relevant enactment; and\n(3) applies for an authorisation within 10 working\ndays after the date of notification to the Agency\npursuant to TCO.300.\n\n(b) The flight(s) specified in the notification prescribed in (a)(1) may be\nperformed for a maximum period of six consecutive weeks after the\ndate of notification or until the Agency has taken a decision on the\napplication in accordance with Part-ART, whichever comes sooner.\n\n(c) A notification may be filed only once every 24 months by an operator."
+    },
+    {
+      "ref": "TCO.310",
+      "heading": "Privileges of an authorisation holder",
+      "body": "The privileges of the operator shall be listed in the specifications to the authorisation and not exceed\nthe privileges granted by the State of the operator."
+    },
+    {
+      "ref": "TCO.315",
+      "heading": "Changes",
+      "body": "(a) Any change, other than those agreed under ART.210(c), affecting the\nterms of an authorisation or associated specifications shall require\nprior authorisation by the CAA.\n\n(b) The application for prior authorisation by the CAA shall be\nsubmitted by the third country operator at least 30 days before the\ndate of implementation of the intended change.\n\nThe third country operator shall provide the CAA with the\ninformation referred to in TCO.300, restricted to the extent of the\nchange.\n\nAfter submission of an application for a change, the third country\noperator shall operate under the conditions prescribed by the\nCAA pursuant to ART.225(b).\n(c) All changes not requiring prior authorisation, as agreed in accordance\nwith ART.210(c), shall be notified to the CAA before the change\ntakes place."
+    },
+    {
+      "ref": "TCO.320",
+      "heading": "Continued validity",
+      "body": "(a) The authorisation shall remain valid subject to:\n\n(1) the third country operator remaining in\ncompliance with the relevant requirements of\nPart-TCO. The provisions related to the handling\nof findings, as specified under TCO.325, shall\nalso be taken into account;\n\n(2) the validity of the AOC or equivalent document\nissued by the State of the operator and the\nrelated operations specifications, if applicable;\n\n(3) the CAA being granted access to the third\ncountry operator as specified in TCO.115;\n\n(4) the third country operator not being subject to an\noperating ban under any relevant\nenactment;\n\n(5) the authorisation not being surrendered,\nsuspended or revoked;\n\n(6) the third country operator having carried out at\nleast one flight every 24 calendar months, into,\nwithin or out of the United Kingdom under\nthe authorisation.\n\n(b) Upon surrender or revocation, the authorisation shall be returned to\nthe CAA."
+    },
+    {
+      "ref": "TCO.325",
+      "heading": "Findings",
+      "body": "After receipt of a notification of findings pursuant to ART.230 raised by the CAA, the third\ncountry operator shall:\n\n(a) identify the root cause of the non-compliance;\n\n(b) establish a corrective action plan to address the root cause of the\nnon-compliance within an acceptable time frame and submit it to the\nCAA;\n(c) demonstrate corrective action implementation to the satisfaction of\nthe CAA within the period agreed with the CAA as\ndefined in ART.230(e)(1)."
+    }
+  ]
+}

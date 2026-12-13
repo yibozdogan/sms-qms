@@ -1,0 +1,190 @@
+{
+  "authority_code": "EASA",
+  "regulation_code": "EU 452/2014",
+  "revision_label": "Konsolide 11.04.2023",
+  "content_sha256": "808c52977701c709624028aa0a6e2e9d1737a7a7ab0b9c26c53ecd51b42a6bd4",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Article 1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Article 2",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Article 3",
+      "suggestion": "applicable",
+      "note": "AB'ye CAT uçuşu için TCO yetkisi şartı; AOC sonrası TCO başvurusunda uygulanır."
+    },
+    {
+      "ref": "Article 4",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Article 4(1)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Article 4(2)",
+      "suggestion": "not_applicable",
+      "note": "2014 yürürlüğüne özgü geçiş hükmü; mevcut izni olmayan yeni başvurana uygulanmaz."
+    },
+    {
+      "ref": "Article 4(3)",
+      "suggestion": "not_applicable",
+      "note": "2014 yürürlüğüne özgü geçiş hükmü; mevcut izni olmayan yeni başvurana uygulanmaz."
+    },
+    {
+      "ref": "Article 4(4)",
+      "suggestion": "not_applicable",
+      "note": "2014 yürürlüğüne özgü geçiş hükmü; mevcut izni olmayan yeni başvurana uygulanmaz."
+    },
+    {
+      "ref": "TCO.100",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "TCO.115",
+      "suggestion": "applicable",
+      "note": "AB rampa denetimi ve EASA erişimi; TCO yetkili işletmeye uygulanır."
+    },
+    {
+      "ref": "TCO.200",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "TCO.200(a)",
+      "suggestion": "applicable",
+      "note": "ICAO Ek 1/2/6/8/18/19 uyumu; TCO kapsamında CAT işletmesine uygulanır (DG eğitim/bildirim dahil)."
+    },
+    {
+      "ref": "TCO.200(b)",
+      "suggestion": "applicable",
+      "note": "AOC/ops specs ve TCO yetkisine uygun işletim; AOC sonrası TCO yetkisiyle uygulanır."
+    },
+    {
+      "ref": "TCO.200(c)",
+      "suggestion": "applicable",
+      "note": "TC-KZU için Türkiye (tescil devleti) düzenlenmiş CofA şartı; uygulanır."
+    },
+    {
+      "ref": "TCO.200(d)",
+      "suggestion": "applicable",
+      "note": "EASA talebinde bilgi sağlama; TCO yetkili işletmeye uygulanır."
+    },
+    {
+      "ref": "TCO.200(e)",
+      "suggestion": "applicable",
+      "note": "AOC kapsamındaki uçak kazalarını EASA'ya bildirme; uygulanır."
+    },
+    {
+      "ref": "TCO.205",
+      "suggestion": "applicable",
+      "note": "AB hava sahası CNS teçhizatı şartı; CL650 AB uçuşlarında uygulanır."
+    },
+    {
+      "ref": "TCO.210",
+      "suggestion": "applicable",
+      "note": "Uçakta taşınacak belge/el kitaplarının geçerliliği; uygulanır."
+    },
+    {
+      "ref": "TCO.215",
+      "suggestion": "applicable",
+      "note": "Kaptan pilotun talep üzerine belge ibrazı; uygulanır."
+    },
+    {
+      "ref": "TCO.300",
+      "suggestion": "applicable",
+      "note": "AOC sonrası EASA TCO başvurusunda uygulanır; OM ve AOC/ops specs dosyasıyla hazırlanır."
+    },
+    {
+      "ref": "TCO.300(a)",
+      "suggestion": "applicable",
+      "note": "AOC sonrası EASA TCO başvurusunda uygulanır; OM ve AOC/ops specs dosyasıyla hazırlanır."
+    },
+    {
+      "ref": "TCO.300(b)",
+      "suggestion": "applicable",
+      "note": "AOC sonrası EASA TCO başvurusunda uygulanır; OM ve AOC/ops specs dosyasıyla hazırlanır."
+    },
+    {
+      "ref": "TCO.300(c)",
+      "suggestion": "applicable",
+      "note": "AOC sonrası EASA TCO başvurusunda uygulanır; OM ve AOC/ops specs dosyasıyla hazırlanır."
+    },
+    {
+      "ref": "TCO.300(d)",
+      "suggestion": "applicable",
+      "note": "AOC sonrası EASA TCO başvurusunda uygulanır; OM ve AOC/ops specs dosyasıyla hazırlanır."
+    },
+    {
+      "ref": "TCO.300(e)",
+      "suggestion": "not_applicable",
+      "note": "TC-KZU işletme devleti Türkiye'de tescilli; tescil devleti farklı (kiralık) uçak eklenirse yeniden değerlendirilir."
+    },
+    {
+      "ref": "TCO.305",
+      "suggestion": "applicable",
+      "note": "Bildirimle istisnai uçuş imkânı; teyit gerekli: ambulans/acil ihtiyaç uçuşu planlanırsa kullanılır."
+    },
+    {
+      "ref": "TCO.305(a)",
+      "suggestion": "applicable",
+      "note": "Bildirimle istisnai uçuş imkânı; teyit gerekli: ambulans/acil ihtiyaç uçuşu planlanırsa kullanılır."
+    },
+    {
+      "ref": "TCO.305(b)",
+      "suggestion": "applicable",
+      "note": "Bildirimle istisnai uçuş imkânı; teyit gerekli: ambulans/acil ihtiyaç uçuşu planlanırsa kullanılır."
+    },
+    {
+      "ref": "TCO.305(c)",
+      "suggestion": "applicable",
+      "note": "Bildirimle istisnai uçuş imkânı; teyit gerekli: ambulans/acil ihtiyaç uçuşu planlanırsa kullanılır."
+    },
+    {
+      "ref": "TCO.305(d)",
+      "suggestion": "applicable",
+      "note": "Bildirimle istisnai uçuş imkânı; teyit gerekli: ambulans/acil ihtiyaç uçuşu planlanırsa kullanılır."
+    },
+    {
+      "ref": "TCO.310",
+      "suggestion": "applicable",
+      "note": "AOC sonrası EASA TCO başvurusunda uygulanır; OM ve AOC/ops specs dosyasıyla hazırlanır."
+    },
+    {
+      "ref": "TCO.315",
+      "suggestion": "applicable",
+      "note": "AOC sonrası EASA TCO başvurusunda uygulanır; OM ve AOC/ops specs dosyasıyla hazırlanır."
+    },
+    {
+      "ref": "TCO.320",
+      "suggestion": "applicable",
+      "note": "TCO yetkisinin geçerliliğinin sürdürülmesi; yetki alındıktan sonra uygulanır."
+    },
+    {
+      "ref": "TCO.320(a)",
+      "suggestion": "applicable",
+      "note": "TCO yetkisinin geçerlilik koşulları; yetki alındıktan sonra uygulanır."
+    },
+    {
+      "ref": "TCO.320(b)",
+      "suggestion": "applicable",
+      "note": "Geçersizleşen yetkinin yenilenmesi; yetki alındıktan sonra uygulanır."
+    },
+    {
+      "ref": "TCO.325",
+      "suggestion": "applicable",
+      "note": "EASA bulgularına kök neden ve düzeltici faaliyet planı; uygulanır."
+    }
+  ]
+}

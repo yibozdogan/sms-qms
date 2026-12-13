@@ -1,0 +1,66 @@
+{
+  "authority_code": "EASA",
+  "regulation_code": "EAR TCO AMC/GM",
+  "revision_label": "Temmuz 2026",
+  "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı",
+  "content_sha256": "60f5ac559edd4474ccfcc6ec98b7c0a71092ada43a455d33cbc43a5598d82203",
+  "missing_refs": [],
+  "results": [
+    {
+      "ref": "GM1 TCO.100",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 TCO.200(a)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 TCO.200(b)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 TCO.200(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 TCO.210",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 TCO.210",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 TCO.300(a)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 TCO.300(b)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 TCO.300(d)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 TCO.300(e)(1)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 TCO.300(e)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 TCO.305",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 TCO.315",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 TCO.325",
+      "result": "match"
+    }
+  ]
+}

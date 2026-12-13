@@ -1,0 +1,150 @@
+{
+  "authority_code": "UK-CAA",
+  "regulation_code": "UK 452/2014",
+  "revision_label": "Revised 31.12.2020",
+  "content_sha256": "3f5d7e58a8f4c1f80f25d51ebd6c455314efa9ff4a1971fdf6a5e2f95bab1423",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Article 1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Article 2",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Article 3",
+      "suggestion": "applicable",
+      "note": "UK'ye CAT uçuşu için TCO yetkisi şartı; AOC sonrası TCO başvurusunda uygulanır."
+    },
+    {
+      "ref": "Article 4",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "TCO.100",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "TCO.105",
+      "suggestion": "applicable",
+      "note": "UK CAA AMC'sine alternatif uyum yöntemi bildirimi; TCO yetkisi sonrası uygulanır."
+    },
+    {
+      "ref": "TCO.110",
+      "suggestion": "applicable",
+      "note": "ICAO farklılıkları için telafi önlemi; Türkiye farklılık bildirdiyse uygulanır, teyit gerekli."
+    },
+    {
+      "ref": "TCO.115",
+      "suggestion": "applicable",
+      "note": "UK rampa denetimi ve UK CAA erişimi; TCO yetkili işletmeye uygulanır."
+    },
+    {
+      "ref": "TCO.200",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "TCO.200(a)",
+      "suggestion": "applicable",
+      "note": "ICAO Ek 1/2/6/8/18/19 uyumu; TCO kapsamında CAT işletmesine uygulanır (DG eğitim/bildirim dahil)."
+    },
+    {
+      "ref": "TCO.200(b)",
+      "suggestion": "applicable",
+      "note": "AOC/ops specs ve TCO yetkisine uygun işletim; AOC sonrası TCO yetkisiyle uygulanır."
+    },
+    {
+      "ref": "TCO.200(c)",
+      "suggestion": "applicable",
+      "note": "TC-KZU için Türkiye (tescil devleti) düzenlenmiş CofA şartı; uygulanır."
+    },
+    {
+      "ref": "TCO.200(d)",
+      "suggestion": "applicable",
+      "note": "UK CAA talebinde bilgi sağlama; TCO yetkili işletmeye uygulanır."
+    },
+    {
+      "ref": "TCO.200(e)",
+      "suggestion": "applicable",
+      "note": "AOC kapsamındaki uçak kazalarını UK CAA'ya bildirme; uygulanır."
+    },
+    {
+      "ref": "TCO.205",
+      "suggestion": "applicable",
+      "note": "UK hava sahası CNS teçhizatı şartı; CL650 UK uçuşlarında uygulanır."
+    },
+    {
+      "ref": "TCO.210",
+      "suggestion": "applicable",
+      "note": "Uçakta taşınacak belge/el kitaplarının geçerliliği; uygulanır."
+    },
+    {
+      "ref": "TCO.215",
+      "suggestion": "applicable",
+      "note": "Kaptan pilotun talep üzerine belge ibrazı; uygulanır."
+    },
+    {
+      "ref": "TCO.300",
+      "suggestion": "applicable",
+      "note": "AOC sonrası UK CAA TCO başvurusunda uygulanır; OM ve AOC/ops specs dosyasıyla hazırlanır."
+    },
+    {
+      "ref": "TCO.300(a)",
+      "suggestion": "applicable",
+      "note": "AOC sonrası UK CAA TCO başvurusunda uygulanır; OM ve AOC/ops specs dosyasıyla hazırlanır."
+    },
+    {
+      "ref": "TCO.300(b)",
+      "suggestion": "applicable",
+      "note": "AOC sonrası UK CAA TCO başvurusunda uygulanır; OM ve AOC/ops specs dosyasıyla hazırlanır."
+    },
+    {
+      "ref": "TCO.300(c)",
+      "suggestion": "applicable",
+      "note": "AOC sonrası UK CAA TCO başvurusunda uygulanır; OM ve AOC/ops specs dosyasıyla hazırlanır."
+    },
+    {
+      "ref": "TCO.300(d)",
+      "suggestion": "applicable",
+      "note": "AOC sonrası UK CAA TCO başvurusunda uygulanır; OM ve AOC/ops specs dosyasıyla hazırlanır."
+    },
+    {
+      "ref": "TCO.300(e)",
+      "suggestion": "not_applicable",
+      "note": "TC-KZU işletme devleti Türkiye'de tescilli; tescil devleti farklı (kiralık) uçak eklenirse yeniden değerlendirilir."
+    },
+    {
+      "ref": "TCO.305",
+      "suggestion": "applicable",
+      "note": "Bildirimle istisnai uçuş imkânı; teyit gerekli: ambulans/acil ihtiyaç uçuşu planlanırsa kullanılır."
+    },
+    {
+      "ref": "TCO.310",
+      "suggestion": "applicable",
+      "note": "AOC sonrası UK CAA TCO başvurusunda uygulanır; OM ve AOC/ops specs dosyasıyla hazırlanır."
+    },
+    {
+      "ref": "TCO.315",
+      "suggestion": "applicable",
+      "note": "AOC sonrası UK CAA TCO başvurusunda uygulanır; OM ve AOC/ops specs dosyasıyla hazırlanır."
+    },
+    {
+      "ref": "TCO.320",
+      "suggestion": "applicable",
+      "note": "TCO yetkisinin geçerliliğinin sürdürülmesi; yetki alındıktan sonra uygulanır."
+    },
+    {
+      "ref": "TCO.325",
+      "suggestion": "applicable",
+      "note": "UK CAA bulgularına kök neden ve düzeltici faaliyet planı; uygulanır."
+    }
+  ]
+}

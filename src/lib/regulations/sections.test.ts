@@ -17,6 +17,18 @@ describe("sectionOf", () => {
     ["SPA.PINS-VFR.100(a)", "SPA.PINS-VFR"],
     ["Tanımlar(1)", "Tanımlar"],
     ["Giriş", "Giriş"],
+    ["Article 4", MAIN_TEXT_SECTION],
+    ["Article 4(1)", MAIN_TEXT_SECTION],
+    ["TCO.200", "TCO"],
+    ["TCO.200(a)", "TCO"],
+    ["AMC1 TCO.200(b)", "AMC/GM TCO"],
+    ["GM1 TCO.100", "AMC/GM TCO"],
+    ["GM1 TCO.300(e)(1)", "AMC/GM TCO"],
+    ["AMC1 ORO.GEN.200", "AMC/GM ORO.GEN"],
+    ["GM2 CAT.POL.A.105(a)", "AMC/GM CAT.POL"],
+    ["§ 129.7", "§ 129.7"],
+    ["§ 129.7(a)", "§ 129.7"],
+    ["Appendix A to Part 212", "Appendix A to Part 212"],
   ])("%s -> %s", (ref, key) => {
     expect(sectionOf(ref)).toBe(key);
   });

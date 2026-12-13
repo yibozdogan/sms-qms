@@ -1,0 +1,33 @@
+{
+  "authority_code": "US-DOT",
+  "regulation_code": "14 CFR 212",
+  "revision_label": "eCFR 10.12.2026",
+  "content_sha256": "0b94d70572c6c3b92ded03f05a215635e97ab9c2c17715d739a6e34a7bbf2e03",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "§ 212.8(a)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.3(g)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.3(l)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.10(c)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.8(b)",
+      "result": "match"
+    },
+    {
+      "ref": "§ 212.9(a)",
+      "result": "match"
+    }
+  ]
+}

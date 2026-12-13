@@ -1,0 +1,280 @@
+{
+  "authority_code": "US-DOT",
+  "regulation_code": "14 CFR 212",
+  "revision_label": "eCFR 10.12.2026",
+  "content_sha256": "0b94d70572c6c3b92ded03f05a215635e97ab9c2c17715d739a6e34a7bbf2e03",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "§ 212.1",
+      "suggestion": "applicable",
+      "note": "Yabancı taşıyıcıların ABD charter uçuşlarına uygulanır; Part 298 hava taksi istisnası ABD taşıyıcılarına özgü."
+    },
+    {
+      "ref": "§ 212.2",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "§ 212.3",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "§ 212.3(a)",
+      "suggestion": "applicable",
+      "note": "Yabancı taşıyıcının charter uçuşu yapabilmesi; yolcu charter'ları için uygulanır."
+    },
+    {
+      "ref": "§ 212.3(b)",
+      "suggestion": "applicable",
+      "note": "Tek yön/gidiş-dönüş charter, asgari grup yok; uygulanır."
+    },
+    {
+      "ref": "§ 212.3(c)",
+      "suggestion": "applicable",
+      "note": "Yazılı, imzalı charter sözleşmesi ve teminat bilgisi; uygulanır."
+    },
+    {
+      "ref": "§ 212.3(d)",
+      "suggestion": "applicable",
+      "note": "Charter kiracısının uygunluğunu doğrulama; uygulanır."
+    },
+    {
+      "ref": "§ 212.3(e)",
+      "suggestion": "applicable",
+      "note": "Charter bedelinin önceden tahsili veya teminat; uygulanır."
+    },
+    {
+      "ref": "§ 212.3(f)",
+      "suggestion": "applicable",
+      "note": "ABD çıkışlı charter yolcusunu geri getirme sorumluluğu; uygulanır."
+    },
+    {
+      "ref": "§ 212.3(g)",
+      "suggestion": "applicable",
+      "note": "Gerekli SOA alınmadan charter yapılamaz; uygulanır."
+    },
+    {
+      "ref": "§ 212.3(h)",
+      "suggestion": "not_applicable",
+      "note": "Yalnız ABD sertifikalı (U.S. certificated) taşıyıcılara özgü; Aeroglobe yabancı taşıyıcıdır."
+    },
+    {
+      "ref": "§ 212.3(i)",
+      "suggestion": "not_applicable",
+      "note": "Yalnız ABD sertifikalı (U.S. certificated) taşıyıcılara özgü; Aeroglobe yabancı taşıyıcıdır."
+    },
+    {
+      "ref": "§ 212.3(j)",
+      "suggestion": "not_applicable",
+      "note": "Yalnız ABD sertifikalı (U.S. certificated) taşıyıcılara özgü; Aeroglobe yabancı taşıyıcıdır."
+    },
+    {
+      "ref": "§ 212.3(k)",
+      "suggestion": "not_applicable",
+      "note": "Yalnız ABD sertifikalı (U.S. certificated) taşıyıcılara özgü; Aeroglobe yabancı taşıyıcıdır."
+    },
+    {
+      "ref": "§ 212.3(l)",
+      "suggestion": "not_applicable",
+      "note": "Yalnız ABD sertifikalı (U.S. certificated) taşıyıcılara özgü; Aeroglobe yabancı taşıyıcıdır."
+    },
+    {
+      "ref": "§ 212.3(m)",
+      "suggestion": "applicable",
+      "note": "Charter yalnız DOT izni/muafiyeti ve ikili anlaşma kapsamında; uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 212.4",
+      "suggestion": "applicable",
+      "note": "İzinli charter türleri (single entity dahil); yabancı taşıyıcıya uygulanır."
+    },
+    {
+      "ref": "§ 212.5",
+      "suggestion": "applicable",
+      "note": "Affinity (pro rata) charter koşulları; teyit gerekli: bu tür charter yapılacaksa uygulanır."
+    },
+    {
+      "ref": "§ 212.5(a)",
+      "suggestion": "applicable",
+      "note": "Affinity (pro rata) charter koşulları; teyit gerekli: bu tür charter yapılacaksa uygulanır."
+    },
+    {
+      "ref": "§ 212.5(b)",
+      "suggestion": "applicable",
+      "note": "Affinity (pro rata) charter koşulları; teyit gerekli: bu tür charter yapılacaksa uygulanır."
+    },
+    {
+      "ref": "§ 212.5(c)",
+      "suggestion": "applicable",
+      "note": "Affinity (pro rata) charter koşulları; teyit gerekli: bu tür charter yapılacaksa uygulanır."
+    },
+    {
+      "ref": "§ 212.5(d)",
+      "suggestion": "applicable",
+      "note": "Affinity (pro rata) charter koşulları; teyit gerekli: bu tür charter yapılacaksa uygulanır."
+    },
+    {
+      "ref": "§ 212.5(e)",
+      "suggestion": "applicable",
+      "note": "Affinity (pro rata) charter koşulları; teyit gerekli: bu tür charter yapılacaksa uygulanır."
+    },
+    {
+      "ref": "§ 212.5(f)",
+      "suggestion": "applicable",
+      "note": "Affinity (pro rata) charter koşulları; teyit gerekli: bu tür charter yapılacaksa uygulanır."
+    },
+    {
+      "ref": "§ 212.6",
+      "suggestion": "applicable",
+      "note": "Kumar turu charter koşulları; teyit gerekli: kumarhane/otel charter'ı yapılacaksa uygulanır."
+    },
+    {
+      "ref": "§ 212.7",
+      "suggestion": "applicable",
+      "note": "Doğrudan halka kamu charter satışı (Part 380); teyit gerekli: doğrudan kamu charter satışı yapılacaksa."
+    },
+    {
+      "ref": "§ 212.7(a)",
+      "suggestion": "applicable",
+      "note": "Doğrudan halka kamu charter satışı (Part 380); teyit gerekli: doğrudan kamu charter satışı yapılacaksa."
+    },
+    {
+      "ref": "§ 212.7(b)",
+      "suggestion": "applicable",
+      "note": "Doğrudan halka kamu charter satışı (Part 380); teyit gerekli: doğrudan kamu charter satışı yapılacaksa."
+    },
+    {
+      "ref": "§ 212.7(c)",
+      "suggestion": "applicable",
+      "note": "Doğrudan halka kamu charter satışı (Part 380); teyit gerekli: doğrudan kamu charter satışı yapılacaksa."
+    },
+    {
+      "ref": "§ 212.8",
+      "suggestion": "applicable",
+      "note": "ABD çıkışlı yolcu charter'ları için escrow/teminat şartı; yabancı taşıyıcıya uygulanır."
+    },
+    {
+      "ref": "§ 212.8(a)",
+      "suggestion": "applicable",
+      "note": "ABD çıkışlı yolcu charter'ları için escrow/teminat şartı; yabancı taşıyıcıya uygulanır."
+    },
+    {
+      "ref": "§ 212.8(b)",
+      "suggestion": "applicable",
+      "note": "ABD çıkışlı yolcu charter'ları için escrow/teminat şartı; yabancı taşıyıcıya uygulanır."
+    },
+    {
+      "ref": "§ 212.8(c)",
+      "suggestion": "applicable",
+      "note": "ABD çıkışlı yolcu charter'ları için escrow/teminat şartı; yabancı taşıyıcıya uygulanır."
+    },
+    {
+      "ref": "§ 212.8(d)",
+      "suggestion": "applicable",
+      "note": "ABD çıkışlı yolcu charter'ları için escrow/teminat şartı; yabancı taşıyıcıya uygulanır."
+    },
+    {
+      "ref": "§ 212.8(e)",
+      "suggestion": "applicable",
+      "note": "ABD çıkışlı yolcu charter'ları için escrow/teminat şartı; yabancı taşıyıcıya uygulanır."
+    },
+    {
+      "ref": "§ 212.9",
+      "suggestion": "applicable",
+      "note": "Yabancı taşıyıcı charter ön izni (SOA) usulü; ABD charter'larında uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 212.9(a)",
+      "suggestion": "not_applicable",
+      "note": "Yalnız ABD sertifikalı (U.S. certificated) taşıyıcılara özgü; Aeroglobe yabancı taşıyıcıdır."
+    },
+    {
+      "ref": "§ 212.9(b)",
+      "suggestion": "applicable",
+      "note": "Yabancı taşıyıcı charter ön izni (SOA) usulü; ABD charter'larında uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 212.9(c)",
+      "suggestion": "applicable",
+      "note": "Yabancı taşıyıcı charter ön izni (SOA) usulü; ABD charter'larında uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 212.9(d)",
+      "suggestion": "applicable",
+      "note": "Yabancı taşıyıcı charter ön izni (SOA) usulü; ABD charter'larında uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 212.9(e)",
+      "suggestion": "applicable",
+      "note": "Yabancı taşıyıcı charter ön izni (SOA) usulü; ABD charter'larında uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 212.10",
+      "suggestion": "applicable",
+      "note": "Yabancı taşıyıcı charter ön izni (SOA) usulü; ABD charter'larında uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 212.10(a)",
+      "suggestion": "applicable",
+      "note": "Yabancı taşıyıcı charter ön izni (SOA) usulü; ABD charter'larında uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 212.10(b)",
+      "suggestion": "applicable",
+      "note": "Yabancı taşıyıcı charter ön izni (SOA) usulü; ABD charter'larında uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 212.10(c)",
+      "suggestion": "applicable",
+      "note": "Yabancı taşıyıcı charter ön izni (SOA) usulü; ABD charter'larında uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 212.10(d)",
+      "suggestion": "applicable",
+      "note": "Yabancı taşıyıcı charter ön izni (SOA) usulü; ABD charter'larında uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 212.10(e)",
+      "suggestion": "applicable",
+      "note": "Yabancı taşıyıcı charter ön izni (SOA) usulü; ABD charter'larında uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 212.10(f)",
+      "suggestion": "applicable",
+      "note": "Yabancı taşıyıcı charter ön izni (SOA) usulü; ABD charter'larında uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 212.11",
+      "suggestion": "applicable",
+      "note": "Yabancı taşıyıcı charter ön izni (SOA) usulü; ABD charter'larında uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 212.11(a)",
+      "suggestion": "applicable",
+      "note": "Yabancı taşıyıcı charter ön izni (SOA) usulü; ABD charter'larında uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 212.11(b)",
+      "suggestion": "applicable",
+      "note": "Yabancı taşıyıcı charter ön izni (SOA) usulü; ABD charter'larında uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 212.11(c)",
+      "suggestion": "applicable",
+      "note": "Yabancı taşıyıcı charter ön izni (SOA) usulü; ABD charter'larında uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 212.11(d)",
+      "suggestion": "applicable",
+      "note": "Yabancı taşıyıcı charter ön izni (SOA) usulü; ABD charter'larında uygulanır, teyit gerekli: DOT izin türü (izin/muafiyet) netleşince."
+    },
+    {
+      "ref": "§ 212.12",
+      "suggestion": "applicable",
+      "note": "Part 212 hükümlerinden muafiyet başvurusu imkânı; uygulanır."
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "authority": {
+    "code": "EASA",
+    "name": "European Union Aviation Safety Agency"
+  },
+  "regulation": {
+    "code": "EU 452/2014",
+    "title": "Commission Regulation (EU) No 452/2014 — Third Country Operators (Part-TCO)",
+    "kind": "diger",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "Konsolide 11.04.2023",
+    "published_on": "2023-04-11",
+    "effective_on": "2023-04-11",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.4_Yabancı Otoriteler/EASA/EU 452-2014 Konsolide (11.04.2023).pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Article 1",
+      "heading": "Subject matter and scope",
+      "body": "This Regulation lays down detailed rules for third country operators of\naircraft referred to in Article 2(1), point (c), of Regulation\n(EU) 2018/1139 of the European Parliament and of the Council\nwho are engaged in commercial air transport operations into, within\nor out of the territory subject to the provisions of the Treaties,\nincluding conditions for issuing, maintaining, amending, limiting,\nsuspending or revoking their authorisations, the privileges and responsibilities of the holders of authorisations as well as conditions under\nwhich operations shall be prohibited, limited or subject to certain\nconditions in the interest of safety."
+    },
+    {
+      "ref": "Article 2",
+      "heading": "Definitions",
+      "body": "For the purposes of this Regulation, the following definitions apply:\n\n(1) ‘flight’ means a departure from a specified aerodrome towards a\nspecified destination aerodrome;\n\n(2) ‘third country operator’ means any operator in respect of which the\nfunctions and duties of the State of the operator are not carried out\nby a Member State or the Agency."
+    },
+    {
+      "ref": "Article 3",
+      "heading": "Authorisations",
+      "body": "Third country operators shall only engage in commercial air transport\noperations into, within, or out of the territory subject to the provisions\nof the Treaties if they comply with the requirements of Annex 1 and\nhold an authorisation issued by the Agency in accordance with Annex 2\nto this Regulation."
+    },
+    {
+      "ref": "Article 4",
+      "heading": "Entry into force",
+      "body": "Article 4 Entry into force"
+    },
+    {
+      "ref": "Article 4(1)",
+      "parent_ref": "Article 4",
+      "body": "1. This Regulation shall enter into force on the 20th day following\nthat of its publication in the Official Journal of the European Union.\nIt shall apply from the 20th day following that of its publication in the\nOfficial Journal of the European Union."
+    },
+    {
+      "ref": "Article 4(2)",
+      "parent_ref": "Article 4",
+      "body": "2. By way of derogation from the second subparagraph of paragraph\n1, Member States that at the date of entry into force of this Regulation\nare issuing operating permits or equivalent documents to third country\noperators in accordance with their national law shall continue to do so.\nThe third country operators shall comply with the scope and privileges\ndefined in the permit or equivalent document granted by the Member\nState until the Agency has taken a decision in accordance with Annex 2\nto this Regulation. Member States shall inform the Agency of the issue\nof such operating permits or equivalent documents.\nAfter the date the Agency has taken a decision for the relevant third\ncountry operator, or after a maximum period of 30 months after entry\ninto force of this Regulation, whichever comes sooner, the Member\nState shall no longer perform a safety assessment of that third country\noperator in accordance with their national law when issuing operating\npermits."
+    },
+    {
+      "ref": "Article 4(3)",
+      "parent_ref": "Article 4",
+      "body": "3. Third country operators that at the date of entry into force hold an\noperating permit or equivalent document, shall submit an application for\nan authorisation to the Agency no later than 6 months after entry into\nforce of this Regulation. The application shall contain information about\nany operating permits granted by a Member State."
+    },
+    {
+      "ref": "Article 4(4)",
+      "parent_ref": "Article 4",
+      "body": "4. Upon receiving an application, the Agency shall assess the third\ncountry operator's compliance with the applicable requirements. The\nassessment shall be completed no later than 30 months after entry\ninto force of this Regulation."
+    },
+    {
+      "ref": "TCO.100",
+      "heading": "Scope",
+      "body": "This Annex (‘Part-TCO’) establishes requirements to be followed by a third\ncountry operator engaged in commercial air transport operations into, within or\nout of the territory subject to the provisions of the Treaties."
+    },
+    {
+      "ref": "TCO.115",
+      "heading": "Access",
+      "body": "(a) The third country operator shall ensure that any person authorised by the\nAgency or the Member State in whose territory one of its aircraft has landed\nwill be permitted to board such aircraft, at any time, with or without prior\nnotice to:\n\n(1) inspect the documents and manuals to be carried on board and to\nperform inspections to ensure compliance with Part-TCO; or\n\n(2) carry out a ramp inspection as referred to in Annex II to Commission\nRegulation (EU) No 965/2012.\n\n(b) The third country operator shall ensure that any person authorised by the\nAgency is granted access to any of its facilities or documents related to its\nactivities, including any subcontracted activities, to determine compliance\nwith Part-TCO."
+    },
+    {
+      "ref": "TCO.200",
+      "heading": "General requirements",
+      "body": "TCO.200 General requirements"
+    },
+    {
+      "ref": "TCO.200(a)",
+      "parent_ref": "TCO.200",
+      "body": "(a) The third country operator shall comply with:\n\n(1) the applicable standards contained in the Annexes to the Convention on\nInternational Civil Aviation, in particular Annexes 1 (Personnel licensing), 2 (Rules of the Air), 6 (Operation of Aircraft), as applicable, 8\n(Airworthiness of Aircraft), 18 (Dangerous Goods), and 19 (Safety\nManagement);\n\n(2) the applicable safety directives issued by the Agency in accordance with\nArticle 76(6) of Regulation (EU) 2018/1139;\n(3) the relevant requirements of Part-TCO; and\n\n(4) the applicable requirements of Regulation (EU) No 923/2012."
+    },
+    {
+      "ref": "TCO.200(b)",
+      "parent_ref": "TCO.200",
+      "body": "(b) The third country operator shall ensure that an aircraft operated into, within\nor out of the territory subject to the provisions of the Treaties is operated in\naccordance with:\n\n(1) its air operator certificate (AOC) and associated operations specifications\nin accordance with ICAO Annex 6; and\n\n(2) the TCO authorisation issued in accordance with this Regulation and the\nscope and privileges contained therein."
+    },
+    {
+      "ref": "TCO.200(c)",
+      "parent_ref": "TCO.200",
+      "body": "(c) The third country operator shall ensure that an aircraft operated into, within\nor out of the territory subject to the provisions of the Treaties has a certificate\nof airworthiness (CofA) issued or validated in accordance with ICAO Annex\n8 by:\n\n(1) the State of registry; or\n\n(2) the State of the third country operator, provided that the State of the third\ncountry operator and the State of registry have entered into an agreement\nunder Article 83bis of the Convention on International Civil Aviation\nthat transfers the responsibility for the issue of the CofA."
+    },
+    {
+      "ref": "TCO.200(d)",
+      "parent_ref": "TCO.200",
+      "body": "(d) The third country operator shall, upon request, provide the Agency with any\ninformation relevant for verifying compliance with Part-TCO."
+    },
+    {
+      "ref": "TCO.200(e)",
+      "parent_ref": "TCO.200",
+      "body": "(e) Without prejudice to Regulation (EU) No 996/2010 of the European\nParliament and of the Council, the third country operator shall without\nundue delay report to the Agency any accident as defined in ICAO Annex\n13, involving aircraft used under its AOC, including those aircraft that are\nnot intended to be flown into, within or out of the territory subject to the\nprovisions of the Treaties."
+    },
+    {
+      "ref": "TCO.205",
+      "heading": "Navigation, communication and surveillance equipment",
+      "body": "When undertaking operations within the airspace above the territory to which the\nTreaties apply the third country operator shall equip its aircraft with and operate\nsuch navigation, communication and surveillance equipment as required in that\nairspace."
+    },
+    {
+      "ref": "TCO.210",
+      "heading": "Documents, manuals and records to be carried",
+      "body": "The third country operator shall ensure that all documents, manuals and records\nthat are required to be carried on board are valid and-up-to-date."
+    },
+    {
+      "ref": "TCO.215",
+      "heading": "Production of documentation, manuals and records",
+      "body": "Upon request by a person authorised by the Agency or the competent authority\nof the Member State where the aircraft operated by a third country operator has\nlanded, the pilot-in-command of that aircraft shall, without undue delay, present\nany documentation, manuals or records required to be carried on board."
+    },
+    {
+      "ref": "TCO.300",
+      "heading": "Application for an authorisation",
+      "body": "TCO.300 Application for an authorisation"
+    },
+    {
+      "ref": "TCO.300(a)",
+      "parent_ref": "TCO.300",
+      "body": "(a) Prior to engaging in commercial air transport operations under Part-TCO the\nthird country operator shall apply for and obtain an authorisation issued by\nthe Agency."
+    },
+    {
+      "ref": "TCO.300(b)",
+      "parent_ref": "TCO.300",
+      "body": "(b) An application for an authorisation shall be:\n\n(1) submitted at least 30 days before the intended starting date of operation;\nand\n\n(2) made in a form and manner established by the Agency."
+    },
+    {
+      "ref": "TCO.300(c)",
+      "parent_ref": "TCO.300",
+      "body": "(c) Without prejudice to applicable bilateral agreements, the applicant shall\nprovide the Agency with any information needed to assess whether the\nintended operation will be conducted in accordance with the applicable\nrequirements of TCO.200(a). Such information shall include:\n\n(1) the duly completed application;\n\n(2) the official name, business name, address, and mailing address of the\napplicant;\n\n(3) a copy of the applicant's AOC and associated operations specifications,\nor equivalent document, that attests the capability of the holder to\nconduct the intended operations, issued by the State of the operator;\n\n(4) the applicant's current certificate of incorporation or business registration\nor similar document issued by the Registrar of Companies in the country\nof the principal place of business;\n\n(5) the proposed start date, type and geographic areas of operation."
+    },
+    {
+      "ref": "TCO.300(d)",
+      "parent_ref": "TCO.300",
+      "body": "(d) When necessary, the Agency may request any other additional relevant documentation, manuals, or specific approvals issued or approved by the State of\nthe operator or State of registry."
+    },
+    {
+      "ref": "TCO.300(e)",
+      "parent_ref": "TCO.300",
+      "body": "(e) For those aircraft not registered in the State of the operator the Agency may\nrequest:\n\n(1) details of the lease agreement for each aircraft so operated; and\n\n(2) if applicable, a copy of the agreement between the State of the operator\nand the State of registry pursuant to Article 83bis of the Convention on\nInternational Civil Aviation that covers the aircraft."
+    },
+    {
+      "ref": "TCO.305",
+      "heading": "One-off notification flights",
+      "body": "TCO.305 One-off notification flights"
+    },
+    {
+      "ref": "TCO.305(a)",
+      "parent_ref": "TCO.305",
+      "body": "(a) By way of derogation from point TCO.300(a), the third country operator may\ncarry out the following flights into, within or out of the territory subject to\nthe provisions of the Treaties without first obtaining an authorisation:\n\n(1) flights that are performed in the public interest, to address an urgent\nneed, such as humanitarian missions and disaster relief operations;\n\n(2) air ambulance flights that are performed to move sick or injured patients\nbetween healthcare facilities or deliver patient medical care."
+    },
+    {
+      "ref": "TCO.305(b)",
+      "parent_ref": "TCO.305",
+      "body": "(b) The provisions of point (a) shall only apply if the third country operator:\n\n(1) notified the Agency prior to the intended date of the first flight in a form\nand manner established by the Agency;\n\n(2) is not subject to an operating ban pursuant to Regulation (EC)\nNo 2111/2005;\n\n(3) is not subject to a suspension or revocation pursuant to point ART.235 of\nAnnex 2;\n\n(4) has not been subject to rejection of an application for TCO authorisation\npursuant to point ART.200(e)(1) of Annex 2; and\n\n(5) applies for an authorisation pursuant to point TCO.300 within 14 days\nafter the date of notification to the Agency pursuant to point (b)(1)\nabove."
+    },
+    {
+      "ref": "TCO.305(c)",
+      "parent_ref": "TCO.305",
+      "body": "(c) The flight(s) specified in the notification prescribed in point (a) may be\nperformed for the period requested by the third country operator, but no\nlonger than for a maximum of 12 consecutive weeks after the date of notification or until the Agency has taken a decision on the application in\naccordance with point ART.200 of Part-ART, whichever comes sooner."
+    },
+    {
+      "ref": "TCO.305(d)",
+      "parent_ref": "TCO.305",
+      "body": "(d) A notification may be filed only once every 24 months by the third country\noperator."
+    },
+    {
+      "ref": "TCO.310",
+      "heading": "Privileges of an authorisation holder",
+      "body": "The privileges of the operator shall be listed in the specifications to the authorisation and not exceed the privileges granted by the State of the operator."
+    },
+    {
+      "ref": "TCO.315",
+      "heading": "Changes",
+      "body": "(a) Any change, other than those agreed under point ART.210(c) of Annex 2,\naffecting the terms of an authorisation shall require prior approval by the\nAgency.\n\n(b) The third country operator shall submit the application for prior approval by\nthe Agency at least 30 days before the date of implementation of the\nintended change.\n\nThe third country operator shall provide the Agency with the information\nreferred to in point TCO.300, restricted to the extent of the change.\n\nAfter submission of an application for a change, the third country operator\nshall operate under the conditions prescribed by the Agency pursuant to point\nART.225(b) of Annex 2.\n\n(c) All changes not requiring prior approval, as agreed in accordance with point\nART.210(c) of Annex 2, shall be notified to the Agency before the change\ntakes place."
+    },
+    {
+      "ref": "TCO.320",
+      "heading": "Continued validity",
+      "body": "TCO.320 Continued validity"
+    },
+    {
+      "ref": "TCO.320(a)",
+      "parent_ref": "TCO.320",
+      "body": "(a) The authorisation shall remain valid subject to:\n\n(1) the third country operator remaining in compliance with the relevant\nrequirements of Part-TCO. The provisions related to the handling of\nfindings, as specified under TCO.325, shall also be taken into account;\n\n(2) the validity of the AOC or equivalent document issued by the State of\nthe operator and the related operations specifications, if applicable;\n\n(3) the Agency being granted access to the third country operator as\nspecified in TCO.115;\n\n(4) the third country operator not being subject to an operating ban pursuant\nto Regulation (EC) No 2111/2005;\n\n(5) the authorisation not being surrendered, suspended or revoked;\n\n(6) the third country operator being able to substantiate, upon request by the\nAgency, its intention to continue to conduct operations under its TCO\nauthorisation;\n\n(7) the third country operator operating at least one aircraft under its TCO\nauthorisation."
+    },
+    {
+      "ref": "TCO.320(b)",
+      "parent_ref": "TCO.320",
+      "body": "(b) If the authorisation has become invalid, the third country operator shall\nobtain a new authorisation from the Agency, prior to recommencing operations into, within or out of the territory subject to the provisions of the\nTreaties. The third country operator shall apply for the new authorisation in a\nform and manner established by the Agency and shall provide any document\nnecessary to determine that the reasons for the authorisation to become\ninvalid are no longer present, and that the third country operator complies\nwith the requirements to obtain the authorisation under Part-TCO."
+    },
+    {
+      "ref": "TCO.325",
+      "heading": "Findings",
+      "body": "After receipt of a notification of findings pursuant to ART.230 raised by the\nAgency, the third country operator shall:\n\n(a) identify the root cause of the non-compliance;\n(b) establish a corrective action plan to address the root cause of the noncompliance within an acceptable time frame and submit it to the Agency;\n(c) demonstrate corrective action implementation to the satisfaction of the\nAgency within the period agreed with the Agency as defined in\nART.230(e)(1)."
+    }
+  ]
+}
