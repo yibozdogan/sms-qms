@@ -153,8 +153,8 @@
     },
     {
       "ref": "Madde 12",
-      "suggestion": "applicable",
-      "note": "İşletmenin sağlık muayenesi istediği diğer personel raporu; teyit gerekli: kapsamdaki personel (ör. kabin hizmet elemanı)."
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi kullanılmıyor (profil 2.2); kabin ekibi kullanılırsa uygulanır (Yusuf, 13.12.2026)."
     },
     {
       "ref": "Madde 13",
@@ -193,8 +193,8 @@
     },
     {
       "ref": "Madde 16",
-      "suggestion": "applicable",
-      "note": "İşletme bünyesindeki havacılık hekimi üzerinden yazışma; teyit gerekli: işletmede havacılık hekimi bulunursa."
+      "suggestion": "not_applicable",
+      "note": "İşletme tabibi yok (Yusuf, 13.12.2026); tabip görevlendirilirse uygulanır."
     },
     {
       "ref": "Geçici Madde 1",
@@ -253,8 +253,8 @@
     },
     {
       "ref": "MED.A.020(e)",
-      "suggestion": "applicable",
-      "note": "Md.12 kapsamı diğer personelin hekime danışması; teyit gerekli: kapsamdaki personel (ör. kabin hizmet elemanı)."
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi kullanılmıyor (profil 2.2); kabin ekibi kullanılırsa uygulanır (Yusuf, 13.12.2026)."
     },
     {
       "ref": "MED.A.025",

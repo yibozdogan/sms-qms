@@ -938,128 +938,128 @@
     },
     {
       "ref": "FCL.905.SFI",
-      "suggestion": "applicable",
-      "note": "SFI kuralı; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+      "suggestion": "not_applicable",
+      "note": "İşletmede SFI/MCCI/SFE rolünde görevli olmayacak (Yusuf, 13.12.2026)."
     },
     {
       "ref": "FCL.905.SFI(a)",
-      "suggestion": "applicable",
-      "note": "SFI kuralı; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+      "suggestion": "not_applicable",
+      "note": "İşletmede SFI/MCCI/SFE rolünde görevli olmayacak (Yusuf, 13.12.2026)."
     },
     {
       "ref": "FCL.905.SFI(b)",
       "suggestion": "not_applicable",
-      "note": "Tek pilotlu uçaklar için SFI imtiyazları; CL650 çok pilotlu."
+      "note": "İşletmede SFI/MCCI/SFE rolünde görevli olmayacak (Yusuf, 13.12.2026)."
     },
     {
       "ref": "FCL.905.SFI(c)",
-      "suggestion": "applicable",
-      "note": "Çok pilotlu uçak SFI imtiyazları; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+      "suggestion": "not_applicable",
+      "note": "İşletmede SFI/MCCI/SFE rolünde görevli olmayacak (Yusuf, 13.12.2026)."
     },
     {
       "ref": "FCL.905.SFI(d)",
       "suggestion": "not_applicable",
-      "note": "SFI(H) helikopterlere özgü; helikopter işletilmiyor."
+      "note": "İşletmede SFI/MCCI/SFE rolünde görevli olmayacak (Yusuf, 13.12.2026)."
     },
     {
       "ref": "FCL.905.SFI(e)",
-      "suggestion": "applicable",
-      "note": "SFI EBT standardizasyonu; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+      "suggestion": "not_applicable",
+      "note": "İşletmede SFI/MCCI/SFE rolünde görevli olmayacak (Yusuf, 13.12.2026)."
     },
     {
       "ref": "FCL.910.SFI",
-      "suggestion": "applicable",
-      "note": "SFI kuralı; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+      "suggestion": "not_applicable",
+      "note": "İşletmede SFI/MCCI/SFE rolünde görevli olmayacak (Yusuf, 13.12.2026)."
     },
     {
       "ref": "FCL.915.SFI",
-      "suggestion": "applicable",
-      "note": "SFI kuralı; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+      "suggestion": "not_applicable",
+      "note": "İşletmede SFI/MCCI/SFE rolünde görevli olmayacak (Yusuf, 13.12.2026)."
     },
     {
       "ref": "FCL.915.SFI(a)",
-      "suggestion": "applicable",
-      "note": "SFI kuralı; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+      "suggestion": "not_applicable",
+      "note": "İşletmede SFI/MCCI/SFE rolünde görevli olmayacak (Yusuf, 13.12.2026)."
     },
     {
       "ref": "FCL.915.SFI(b)",
-      "suggestion": "applicable",
-      "note": "SFI kuralı; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+      "suggestion": "not_applicable",
+      "note": "İşletmede SFI/MCCI/SFE rolünde görevli olmayacak (Yusuf, 13.12.2026)."
     },
     {
       "ref": "FCL.915.SFI(c)",
-      "suggestion": "applicable",
-      "note": "Çok pilotlu uçak SFI(A) ön koşulları; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+      "suggestion": "not_applicable",
+      "note": "İşletmede SFI/MCCI/SFE rolünde görevli olmayacak (Yusuf, 13.12.2026)."
     },
     {
       "ref": "FCL.915.SFI(d)",
       "suggestion": "not_applicable",
-      "note": "Tek pilotlu yüksek performanslı kompleks uçak SFI'sına özgü; CL650 çok pilotlu."
+      "note": "İşletmede SFI/MCCI/SFE rolünde görevli olmayacak (Yusuf, 13.12.2026)."
     },
     {
       "ref": "FCL.915.SFI(e)",
       "suggestion": "not_applicable",
-      "note": "SFI(H) helikopterlere özgü; helikopter işletilmiyor."
+      "note": "İşletmede SFI/MCCI/SFE rolünde görevli olmayacak (Yusuf, 13.12.2026)."
     },
     {
       "ref": "FCL.930.SFI",
-      "suggestion": "applicable",
-      "note": "SFI kuralı; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+      "suggestion": "not_applicable",
+      "note": "İşletmede SFI/MCCI/SFE rolünde görevli olmayacak (Yusuf, 13.12.2026)."
     },
     {
       "ref": "FCL.940.SFI",
-      "suggestion": "applicable",
-      "note": "SFI kuralı; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+      "suggestion": "not_applicable",
+      "note": "İşletmede SFI/MCCI/SFE rolünde görevli olmayacak (Yusuf, 13.12.2026)."
     },
     {
       "ref": "FCL.940.SFI(a)",
-      "suggestion": "applicable",
-      "note": "SFI kuralı; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+      "suggestion": "not_applicable",
+      "note": "İşletmede SFI/MCCI/SFE rolünde görevli olmayacak (Yusuf, 13.12.2026)."
     },
     {
       "ref": "FCL.940.SFI(b)",
-      "suggestion": "applicable",
-      "note": "SFI kuralı; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+      "suggestion": "not_applicable",
+      "note": "İşletmede SFI/MCCI/SFE rolünde görevli olmayacak (Yusuf, 13.12.2026)."
     },
     {
       "ref": "FCL.940.SFI(c)",
-      "suggestion": "applicable",
-      "note": "SFI kuralı; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+      "suggestion": "not_applicable",
+      "note": "İşletmede SFI/MCCI/SFE rolünde görevli olmayacak (Yusuf, 13.12.2026)."
     },
     {
       "ref": "FCL.940.SFI(d)",
-      "suggestion": "applicable",
-      "note": "SFI kuralı; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+      "suggestion": "not_applicable",
+      "note": "İşletmede SFI/MCCI/SFE rolünde görevli olmayacak (Yusuf, 13.12.2026)."
     },
     {
       "ref": "FCL.940.SFI(e)",
-      "suggestion": "applicable",
-      "note": "SFI kuralı; teyit gerekli: işletme bünyesinde SFI görevlendirilirse."
+      "suggestion": "not_applicable",
+      "note": "İşletmede SFI/MCCI/SFE rolünde görevli olmayacak (Yusuf, 13.12.2026)."
     },
     {
       "ref": "FCL.905.MCCI",
-      "suggestion": "applicable",
-      "note": "MCCI kuralı; teyit gerekli: işletme bünyesinde MCCI görevlendirilirse."
+      "suggestion": "not_applicable",
+      "note": "İşletmede SFI/MCCI/SFE rolünde görevli olmayacak (Yusuf, 13.12.2026)."
     },
     {
       "ref": "FCL.910.MCCI",
-      "suggestion": "applicable",
-      "note": "MCCI kuralı; teyit gerekli: işletme bünyesinde MCCI görevlendirilirse."
+      "suggestion": "not_applicable",
+      "note": "İşletmede SFI/MCCI/SFE rolünde görevli olmayacak (Yusuf, 13.12.2026)."
     },
     {
       "ref": "FCL.915.MCCI",
-      "suggestion": "applicable",
-      "note": "MCCI kuralı; teyit gerekli: işletme bünyesinde MCCI görevlendirilirse."
+      "suggestion": "not_applicable",
+      "note": "İşletmede SFI/MCCI/SFE rolünde görevli olmayacak (Yusuf, 13.12.2026)."
     },
     {
       "ref": "FCL.930.MCCI",
-      "suggestion": "applicable",
-      "note": "MCCI kuralı; teyit gerekli: işletme bünyesinde MCCI görevlendirilirse."
+      "suggestion": "not_applicable",
+      "note": "İşletmede SFI/MCCI/SFE rolünde görevli olmayacak (Yusuf, 13.12.2026)."
     },
     {
       "ref": "FCL.940.MCCI",
-      "suggestion": "applicable",
-      "note": "MCCI kuralı; teyit gerekli: işletme bünyesinde MCCI görevlendirilirse."
+      "suggestion": "not_applicable",
+      "note": "İşletmede SFI/MCCI/SFE rolünde görevli olmayacak (Yusuf, 13.12.2026)."
     },
     {
       "ref": "FCL.905.STI",
@@ -1293,23 +1293,23 @@
     },
     {
       "ref": "FCL.1005.SFE",
-      "suggestion": "applicable",
-      "note": "SFE kuralı; teyit gerekli: işletme bünyesinde SFE görevlendirilirse."
+      "suggestion": "not_applicable",
+      "note": "İşletmede SFI/MCCI/SFE rolünde görevli olmayacak (Yusuf, 13.12.2026)."
     },
     {
       "ref": "FCL.1005.SFE(a)",
-      "suggestion": "applicable",
-      "note": "SFE(A) imtiyazları; teyit gerekli: işletme bünyesinde SFE görevlendirilirse."
+      "suggestion": "not_applicable",
+      "note": "İşletmede SFI/MCCI/SFE rolünde görevli olmayacak (Yusuf, 13.12.2026)."
     },
     {
       "ref": "FCL.1005.SFE(b)",
       "suggestion": "not_applicable",
-      "note": "SFE(H) helikopterlere özgü; helikopter işletilmiyor."
+      "note": "İşletmede SFI/MCCI/SFE rolünde görevli olmayacak (Yusuf, 13.12.2026)."
     },
     {
       "ref": "FCL.1010.SFE",
-      "suggestion": "applicable",
-      "note": "SFE(A) çok pilotlu uçak ön koşulları; teyit gerekli: işletme bünyesinde SFE görevlendirilirse."
+      "suggestion": "not_applicable",
+      "note": "İşletmede SFI/MCCI/SFE rolünde görevli olmayacak (Yusuf, 13.12.2026)."
     },
     {
       "ref": "FCL.1005.FIE",
