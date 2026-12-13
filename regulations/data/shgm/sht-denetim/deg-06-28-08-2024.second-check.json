@@ -1,0 +1,29 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-DENETİM",
+  "revision_label": "Değ. 06 (28.08.2024)",
+  "content_sha256": "c3b5595876358f360c2a71b57602b5531bdc20723cd6e8bae4be6553a6d7e910",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "Madde 16",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5/A",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 13",
+      "result": "match"
+    }
+  ]
+}

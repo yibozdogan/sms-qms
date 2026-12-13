@@ -1,0 +1,260 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-DENETİM",
+  "revision_label": "Değ. 06 (28.08.2024)",
+  "content_sha256": "c3b5595876358f360c2a71b57602b5531bdc20723cd6e8bae4be6553a6d7e910",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Aeroglobe SHGM denetimine tabi havacılık işletmesi; Talimat kapsamındadır."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanımlar (denetlenen işletme, ön rapor, kök neden vb.); kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "İşletmenin tüm faaliyetleri ve iç sistemleri (SMS/CMM) SHGM denetimine tabidir."
+    },
+    {
+      "ref": "Madde 5/A",
+      "suggestion": "applicable",
+      "note": "Denetim otomasyon sistemi veya geleneksel yöntemle yürütülür; işletme ilgili sistemde süreçlere katılır."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "applicable",
+      "note": "SHGM usulü (denetçi yetkileri); işletme bilgi ve hazırlık amacıyla izler."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "applicable",
+      "note": "SHGM usulü (denetleme heyetinin oluşumu); işletme bilgi ve hazırlık amacıyla izler."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt fıkralarıyla birlikte kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 8(1)",
+      "suggestion": "applicable",
+      "note": "Planlı/plansız (habersiz) denetimlere hazır bulunma ve denetim takvimini izleme yükümlülüğü; CMM'de planlanır."
+    },
+    {
+      "ref": "Madde 8(2)",
+      "suggestion": "applicable",
+      "note": "SHGM usulü (denetim öncesi hazırlık); işletme bilgi ve hazırlık amacıyla izler (önceki bulgular, el kitabı durumu)."
+    },
+    {
+      "ref": "Madde 8(3)",
+      "suggestion": "applicable",
+      "note": "Denetim aşamaları (açılış, denetim, kapanış) işletmenin katılımıyla yürütülür."
+    },
+    {
+      "ref": "Madde 8(4)",
+      "suggestion": "applicable",
+      "note": "Açılış toplantısına işletmenin ilgili sorumlu yöneticilerinin katılımı sağlanmalıdır."
+    },
+    {
+      "ref": "Madde 8(5)",
+      "suggestion": "applicable",
+      "note": "SHGM kontrol formları denetimde kullanılır; işletme iç denetim/hazırlıkta güncel formları izler."
+    },
+    {
+      "ref": "Madde 8(6)",
+      "suggestion": "applicable",
+      "note": "SHGM usulü (heyet ara toplantıları); işletme bilgi ve hazırlık amacıyla izler."
+    },
+    {
+      "ref": "Madde 8(7)",
+      "suggestion": "applicable",
+      "note": "Kapanış toplantısına işletme sorumlu yöneticileri katılır; bulgular bildirilir, itirazlar tartışılır."
+    },
+    {
+      "ref": "Madde 8(8)",
+      "suggestion": "applicable",
+      "note": "Ön denetim raporu işletme yetkililerince imzalanır ve bir örneği işletmede muhafaza edilir."
+    },
+    {
+      "ref": "Madde 8(9)",
+      "suggestion": "applicable",
+      "note": "Ön rapor imzayla tebliğ sayılır; işletme itiraz gerekçelerini ön rapora yazdırmalıdır."
+    },
+    {
+      "ref": "Madde 8(10)",
+      "suggestion": "applicable",
+      "note": "Ön rapordaki bulguların zaman kaybetmeden giderilmesi işletmenin bulgu yönetimi (CMM) sürecinde izlenir."
+    },
+    {
+      "ref": "Madde 8(11)",
+      "suggestion": "applicable",
+      "note": "Asıl denetim raporu işletmeye gönderilir; işletme nihai bulgu/seviyeleri CMM'de takip eder."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt fıkralarıyla birlikte kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 9(1)",
+      "suggestion": "applicable",
+      "note": "SHGM usulü (denetim raporu içeriği); işletme bilgi ve hazırlık amacıyla izler."
+    },
+    {
+      "ref": "Madde 9(2)",
+      "suggestion": "applicable",
+      "note": "SHGM usulü (rapor ekleri); işletme bilgi ve hazırlık amacıyla izler."
+    },
+    {
+      "ref": "Madde 9(3)",
+      "suggestion": "applicable",
+      "note": "SHGM usulü (birinci seviye bulgunun derhal iletilmesi); işletme bilgi ve hazırlık amacıyla izler."
+    },
+    {
+      "ref": "Madde 9(4)",
+      "suggestion": "applicable",
+      "note": "Denetim raporu ve direktifler 10 iş günü içinde işletmeye tebliğ edilir; CMM'de kayıt altına alınır."
+    },
+    {
+      "ref": "Madde 9(5)",
+      "suggestion": "applicable",
+      "note": "Yol boyu/SANA denetimlerinde farklı rapor kullanılır; işletme bu denetimlere tabi, bilgi amacıyla izler."
+    },
+    {
+      "ref": "Madde 9(6)",
+      "suggestion": "applicable",
+      "note": "SHGM usulü (bulgu açıklığı); işletme düzeltici faaliyet planlamasında rapor ayrıntısını kullanır."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt fıkralarıyla birlikte kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 10(1)",
+      "suggestion": "applicable",
+      "note": "Bulgu seviyeleri (1., 2. seviye, gözlem) işletmenin bulgu yönetimi ve CMM süreçlerinde esas alınır."
+    },
+    {
+      "ref": "Madde 10(2)",
+      "suggestion": "applicable",
+      "note": "İlk AOC yetkilendirme denetiminde bulgu seviyesi verilmez; Aeroglobe AOC başvurusu için doğrudan ilgili."
+    },
+    {
+      "ref": "Madde 10(3)",
+      "suggestion": "applicable",
+      "note": "SHGM usulü (bulgu havuzu); işletme bilgi ve hazırlık amacıyla izler."
+    },
+    {
+      "ref": "Madde 10(4)",
+      "suggestion": "applicable",
+      "note": "Tekrarlanan 2. seviye bulgu 1. seviyeye yükseltilebilir; işletme tekrarı önlemek için kök neden analizi yapar."
+    },
+    {
+      "ref": "Madde 10(5)",
+      "suggestion": "applicable",
+      "note": "Yol boyu/SANA denetimlerinde farklı bulgu seviyeleri kullanılır; işletme bu denetimlere tabidir."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt fıkralarıyla birlikte kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 11(1)",
+      "suggestion": "applicable",
+      "note": "Bulgu kapatma süreleri (10/90 gün) işletmeye uygulanır; CMM bulgu yönetimiyle izlenir."
+    },
+    {
+      "ref": "Madde 11(2)",
+      "suggestion": "applicable",
+      "note": "1. seviye bulguda uçuş/faaliyet durdurma yaptırımı işletmeye uygulanabilir."
+    },
+    {
+      "ref": "Madde 11(3)",
+      "suggestion": "applicable",
+      "note": "Bulgu değerlendirmesi sonucu süre verilmeden faaliyet durdurma yaptırımı işletmeye uygulanabilir."
+    },
+    {
+      "ref": "Madde 11(4)",
+      "suggestion": "applicable",
+      "note": "Süresinde kapatılmayan bulgular için 2920/5431 yaptırımları işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 11(5)",
+      "suggestion": "applicable",
+      "note": "Yol boyu/SANA vb. denetimlerde farklı kapatma süreleri geçerli; işletme bu denetimlere tabidir."
+    },
+    {
+      "ref": "Madde 11(6)",
+      "suggestion": "applicable",
+      "note": "SHY-M denetim bulgularında süreden 15 gün önce rapor; teyit gerekli: CAMO denetimleri SHY-M/SHT-CAM kapsamında mı."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt fıkralarıyla birlikte kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 12(1)",
+      "suggestion": "applicable",
+      "note": "Kök neden analizi ve düzeltici/önleyici faaliyetler Ek-4 formuyla SHGM'ye sunulur; kalite/emniyet yöneticisi izler."
+    },
+    {
+      "ref": "Madde 12(2)",
+      "suggestion": "applicable",
+      "note": "İşletmenin kök neden analizi ve düzeltici işlemleri SHGM'ce değerlendirilir; CMM'de takip edilir."
+    },
+    {
+      "ref": "Madde 12(3)",
+      "suggestion": "applicable",
+      "note": "Ek değerlendirme raporu ve açık bulgulara yeniden süre verilmesi işletmeyi ilgilendirir; CMM'de izlenir."
+    },
+    {
+      "ref": "Madde 12(4)",
+      "suggestion": "applicable",
+      "note": "Ek değerlendirme raporu 15 iş günü içinde işletmeye gönderilir; işletme sonucu CMM'de kaydeder."
+    },
+    {
+      "ref": "Madde 12(5)",
+      "suggestion": "applicable",
+      "note": "Düzeltici işlemlerin yerinde denetimle değerlendirilmesi işletmeye uygulanır; hazırlık gerekir."
+    },
+    {
+      "ref": "Madde 13",
+      "suggestion": "applicable",
+      "note": "SHGM usulü (kontrol formlarının güncellenmesi geçişi); işletme bilgi ve hazırlık amacıyla izler."
+    },
+    {
+      "ref": "Madde 14",
+      "suggestion": "applicable",
+      "note": "Genel hüküm (hüküm bulunmayan haller); kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 15",
+      "suggestion": "applicable",
+      "note": "Genel hüküm (yürürlük/yürütme/kaldırma); diğer mevzuattaki uygulamayla tutarlı olarak uygulanır."
+    },
+    {
+      "ref": "Madde 16",
+      "suggestion": "applicable",
+      "note": "Genel hüküm (yürürlük/yürütme/kaldırma); diğer mevzuattaki uygulamayla tutarlı olarak uygulanır."
+    }
+  ]
+}

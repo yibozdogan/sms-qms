@@ -177,6 +177,40 @@ SIGORTA_3S_TABLE = ['', 'Kategori | Azami Kalkış Ağırlığı | Asgari Temina
     '9 | 200.000 kg (dâhil) – 500.000 kg | 500.000.000', '10 | 500.000 kg ve üstü | 700.000.000',
     '* Özel Çekme Hakkı (SDR), Uluslar Arası Para Fonu tarafından kullanılan kaydi para birimini ifade eder. Özel Çekme Hakkının diğer para birimlerine dönüştürülmesinde Türkiye Cumhuriyet Merkez Bankası tarafından Resmî Gazete’de ilan edilen kurlar esas alınır.']
 
+def uod_2018_3_lines():
+    # Madde 1'in ilk satırı varsayılan pdftotext çıktısında harfleri boşluklu ("( 1 ) B u G e n e l g e n i n …") çıkar; -layout
+    # çıktısında da aynıdır (PDF'te harf aralığı geniş). Kaynak metne sadık düzeltme: "MADDE 1 - (1) Bu Genelgenin amacı, Genel Müdürlükçe
+    # yetkilendirilmiş" (sonraki satır "işleticiler/organizasyonlar …" ile devam eder). Sayfa numaraları (1/3, 2/3, 3/3) atılır.
+    # "EKLER:" ve "EK-1 - ONAY VE DEĞERLENDİRME …" satırları gereklilik değildir; end_marker ile Madde 9'dan sonra kesilir.
+    out = []
+    for l in clean_pages(open(f'{R}/uod-2018-3.txt').read(), drop=[r'\d/3']):
+        if l.startswith('MADDE 1 - ( 1 )'):
+            assert re.sub(r'\s', '', l) == re.sub(r'\s', '', 'MADDE 1 - ( 1 ) Bu Genelgenin amacı, Genel Müdürlükçe yetkilendirilmiş'), l
+            l = 'MADDE 1 - (1) Bu Genelgenin amacı, Genel Müdürlükçe yetkilendirilmiş'
+        out.append(l)
+    return out
+
+def uod_2018_3_ek1(reqs):
+    # Ek-1 ayrı PDF'tedir ("UOD-2018-3 Ek-1 (02.06.2020).pdf", ana PDF ile aynı klasör). Varsayılan pdftotext çıktısı madde numaralarını
+    # satırlardan ayırdığı için -layout çıktısı kullanılır. Sayfa başı (T.C./Bakanlık/Genel Müdürlük, "EK") ve alttaki künye tablosu
+    # ("İlgi Mevzuatlar / Daire/Birim … / Revizyon No - / Revizyon Tarihi -") gövdeye girmez; gövde 1.1–1.19 listesi ve "Not:" paragrafıdır.
+    from parse import tidy
+    L = [l.strip() for l in open(f'{R}/uod-2018-3-ek-1.layout.txt').read().split('\n')]
+    h = next(i for i, l in enumerate(L) if l == 'ONAY VE DEĞERLENDİRME İŞLEMİNE TABİ EL KİTAPLARI')
+    e = next(i for i, l in enumerate(L) if l == 'İlgi Mevzuatlar' or l.startswith('İlgi Mevzuatlar'))
+    assert L[h - 1] == 'EK' or L[h - 2] == 'EK'
+    reqs.append({'ref': 'Ek-1', 'heading': 'Onay ve Değerlendirme İşlemine Tabi El Kitapları', 'body': tidy(L[h + 1:e])})
+    return reqs
+
+def sht_denetim_lines(footer_pages=8):
+    lines = clean_pages(open(f'{R}/sht-denetim.txt').read(), footer_start='SHT – DENETİM', footer_fields=[r'Yayım Tarihi', r'\d\d/\d\d/\d{4}', r'Değişiklik No', r'\d\d', r'Revizyon Tarihi', rf'Sayfa \d+ / {footer_pages}'])
+    lines = [re.sub(r'^Madde 5/A-', 'MADDE 5/A-', l) for l in lines]
+    broken = ['MADDE 9- (1) Denetim', 'şekilde düzenlenir.', '', 'raporu aşağıda belirtilen hususları', '', 'içerecek']
+    i = lines.index(broken[0])
+    assert lines[i:i + 6] == broken
+    lines[i:i + 6] = ['MADDE 9- (1) Denetim raporu aşağıda belirtilen hususları içerecek', 'şekilde düzenlenir.']
+    return lines
+
 docs = {
   'shy-sms': dict(
     lines=lambda: clean_pages(open(f'{R}/shy-sms.txt').read(), header_end='YÖNETMELİK', drop=[r'Sayfa \d+ / \d+']),
@@ -424,6 +458,34 @@ docs = {
          "source_path": BASE + "10.1_Yönetmelikler/10.1.8_Sigorta/Yolcu, Bagaj, Yük ve Posta Mali Sorumluluk Sigortası/Yolcu, Bagaj, Yük ve Posta Mali Sorumluluk Sigortası Yönetmeliği (RG 27.07.2017).pdf"},
     kw={},
     auth={"code": "HMB", "name": "Hazine ve Maliye Bakanlığı"}, out_dir='hmb'),
+  'sht-denetim': dict(
+    # Varsayılan pdftotext çıktısı. İlk 8 sayfada künye tablosu vardır ("SHT – DENETİM / Yayım Tarihi / 23/01/2012 / Değişiklik No / 06 /
+    # Revizyon Tarihi / 28/08/2024 / Sayfa n / 8"); footer_start/footer_fields ile atılır, cümleler sayfa sınırında birleşir.
+    # Madde 5/A kaynakta "Madde 5/A-" (küçük harf) yazılır; ayrıştırıcı tanısın diye "MADDE 5/A-" yapılır, ref "Madde 5/A" olur.
+    # Madde 9(1) kaynakta tablo düzeniyle yazıldığı için varsayılan çıktıda cümle parçaları dağılır; -layout çıktısındaki sıraya göre birleştirilir.
+    # Madde 16'dan sonraki Ek-1… denetim raporu/form şablonları (ilk satır "T.C.") alınmaz: end_marker ile kesilir.
+    lines=sht_denetim_lines,
+    reg={"code": "SHT-DENETİM", "title": "Havacılık İşletmeleri Denetimlerine İlişkin Uygulama Esasları Talimatı", "kind": "talimat", "phase": "faz_1a"},
+    rev={"label": "Değ. 06 (28.08.2024)", "published_on": "2024-08-28", "effective_on": "2024-08-28",
+         "source_path": BASE + "10.2_Talimatlar/10.2.7_Uyumluluk ve Denetim/SHT-DENETİM Havacılık İşletmeleri Denetimleri/SHT-DENETİM v2.pdf"},
+    kw={'end_marker': r'^T\.C\.$'}),
+  'sht-ops-uod-eb': dict(
+    # Baştaki "[E-İmzalıdır.]" ve başlık satırları ilk MADDE'den önce kaldığı için gövdeye girmez; sayfa numaraları (1/2, 2/2) atılır.
+    # "EKLER:" satırından itibaren (EK-1 Uçuş Operasyon Direktifi, EK-2 Emniyet Bülteni form şablonları) alınmaz.
+    lines=lambda: clean_pages(open(f'{R}/sht-ops-uod-eb.txt').read(), drop=[r'\d/2']),
+    reg={"code": "SHT-OPS UOD/EB", "title": "Uçuş Operasyon Direktifi ve Emniyet Bülteni Talimatı", "kind": "talimat", "phase": "faz_1a"},
+    rev={"label": "Değ. 13.12.2019", "published_on": "2019-12-13", "effective_on": "2019-12-13",
+         "source_path": BASE + "10.2_Talimatlar/10.2.2_Operasyon/SHT-OPS UOD-EB Uçuş Operasyon Direktifi ve Emniyet Bülteni/SHT-OPS UOD-EB.pdf"},
+    kw={'end_marker': r'^EKLER:'}),
+  'uod-2018-3': dict(
+    # 02.06.2020 revizyonu; Madde 1'in harfleri boşluklu ilk satırı uod_2018_3_lines'ta düzeltilir. Ek-1 ayrı PDF'ten
+    # ("UOD-2018-3 Ek-1 (02.06.2020).pdf", ana PDF ile aynı klasör; ham metin uod-2018-3-ek-1) post ile eklenir.
+    lines=uod_2018_3_lines,
+    reg={"code": "UOD-2018/3", "title": "El Kitabı İnceleme ve Onay İşlemleri Genelgesi", "kind": "genelge", "phase": "faz_1a"},
+    rev={"label": "Rev. 02.06.2020", "published_on": "2020-06-02", "effective_on": "2020-06-02",
+         "source_path": BASE + "10.3_Genelgeler/10.3.3_Operasyon/UOD-2018-3 El Kitabı İnceleme ve Onay İşlemleri/UOD-2018-3 (02.06.2020).pdf"},
+    kw={'end_marker': r'^EKLER:'},
+    post=uod_2018_3_ek1),
 }
 
 for code, d in docs.items():

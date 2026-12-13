@@ -1,0 +1,55 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-OPS UOD/EB",
+  "revision_label": "Değ. 13.12.2019",
+  "content_sha256": "2a17d09e9250b94771c6756545ec4953a14414ce4901b53b265d8a520f45fdf6",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "SHY-6A kapsamında ruhsatlandırılacak hava taksi işletmesi olarak Aeroglobe Talimat kapsamındadır."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanımlar (işletme, direktif, bülten); kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "SHGM uçuş operasyon direktifleri (UOD) bağlayıcıdır; işletme uyar. Hazırlama usulü SHGM usulü; bilgi amacıyla izlenir."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "applicable",
+      "note": "Emniyet bültenleri tavsiye niteliğinde; işletme ilgili birime ulaştırıp değerlendirir, uluslararası bültenleri de izler."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "applicable",
+      "note": "Genel hüküm (yürürlük/yürütme/kaldırma); diğer mevzuattaki uygulamayla tutarlı olarak uygulanır."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "Genel hüküm (yürürlük/yürütme/kaldırma); diğer mevzuattaki uygulamayla tutarlı olarak uygulanır."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "applicable",
+      "note": "Genel hüküm (yürürlük/yürütme/kaldırma); diğer mevzuattaki uygulamayla tutarlı olarak uygulanır."
+    }
+  ]
+}

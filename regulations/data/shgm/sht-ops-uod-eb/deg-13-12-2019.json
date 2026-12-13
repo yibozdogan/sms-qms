@@ -1,0 +1,65 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "SHT-OPS UOD/EB",
+    "title": "Uçuş Operasyon Direktifi ve Emniyet Bülteni Talimatı",
+    "kind": "talimat",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "Değ. 13.12.2019",
+    "published_on": "2019-12-13",
+    "effective_on": "2019-12-13",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.2_Talimatlar/10.2.2_Operasyon/SHT-OPS UOD-EB Uçuş Operasyon Direktifi ve Emniyet Bülteni/SHT-OPS UOD-EB.pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Amaç",
+      "body": "MADDE 1 - (1) Bu Talimatın amacı, uçuş operasyonlarına yönelik aniden algılanan tehlike\nrisklerinin önlenmesi için uçuş operasyon direktifi, yaşanan ve yaşanması muhtemel hadiselere\nilişkin emniyet risklerini azaltmak için emniyet bülteni yayınlanmasına ilişkin usul ve esasları\ndüzenlemektir."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Kapsam",
+      "body": "MADDE 2 - (1) Bu Talimat, 16.11.2013 tarih ve 28823 sayılı Resmi Gazete'de yayımlanan\nTicari Hava Taşıma İşletmeleri Yönetmeliği (SHY-6A), 14.05.2013 tarih ve 28647 sayılı Resmi\nGazete'de yayımlanan Genel Havacılık Yönetmeliği (SHY-6B) ve 27.05.2017 tarih ve 30078 sayılı\nResmi Gazete'de yayımlanan Çok Hafif Hava Araçları ile Ticari Havacılık Faaliyetleri Yönetmeliği\n(SHY-6A-ÇH) kapsamında ruhsatlandırılan hava taşıma işletmelerini kapsar."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Dayanak",
+      "body": "MADDE 3 - (1) Bu Talimat, 14/10/1983 tarihli ve 2920 Sayılı Türk Sivil Havacılık Kanunu ve\n15/07/2018 tarihli ve 30479 sayılı Resmi Gazete'de yayımlanan Bakanlıklara Bağlı, İlgili, İlişkili\nKurum ve Kuruluşlar ile Diğer Kurum ve Kuruluşların Teşkilatı Hakkında 4 No'lu Cumhurbaşkanlığı\nKararnamesi'nin 437 ve 441 inci maddelerine dayanılarak hazırlanmıştır."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Tanımlar",
+      "body": "MADDE 4 - (1) Bu talimatta yer alan;\na) Genel Müdür: Sivil Havacılık Genel Müdürü'nü,\nb) Genel Müdürlük: Sivil Havacılık Genel Müdürlüğü'nü,\nc) İşletme: SHY-6A veya SHY-6B veya SHY-6A-ÇH kapsamında ruhsatlandırılan hava taşıma\nişletmelerini,\nd) SHY-6A: 16.11.2013 tarih ve 28823 sayılı Resmi Gazete'de yayımlanan Ticari Hava Taşıma\nİşletmeleri Yönetmeliği'ni,\ne) SHY-6B: 14.05.2013 tarih ve 28647 sayılı Resmi Gazete'de yayımlanan Genel Havacılık\nYönetmeliği'ni,\nf) SHY-6A-ÇH; 27.05.2017 tarih ve 30078 sayılı Resmi Gazete'de yayımlanan Çok Hafif\nHava Araçları ile Ticari Havacılık Faaliyetleri Yönetmeliği'ni,\ng) Direktif: Aniden algılanan tehlike risklerinin önlenmesi amacıyla tutulacak yol üzerine\nGenel Müdürlük tarafından verilen emirlerin tümü,\nğ) Bülten: Yaşanan ve yaşanması muhtemel emniyet risklerini azaltmaya yönelik tavsiye\nkararlarının belirlenmesi ve havacılık endüstrisinin mümkün olan en emniyetli seviyede hizmet sunma\nçabalarına yardımcı olmak amacıyla Genel Müdürlük tarafından hazırlanan yayını ifade eder."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "Uçuş operasyon direktifi",
+      "body": "MADDE 5 - (1) Uçuş operasyon direktifi, uçuş operasyonlarına yönelik aniden algılanan\ntehlike risklerinin önlenmesi amacıyla, Ek-1'de yer alan form kullanılarak hazırlanır.\n(2) Genel Müdürlük tarafından hazırlanan direktif, Genel Müdürlük resmi internet adresinde\nyayınlanır, işletmelere resmi yazı ile ayrıca gönderilir.\n(3) Direktif Türkçe olarak yayınlanır. Gerekli durumlarda, İngilizce olarak da hazırlanır."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "Emniyet bülteni",
+      "body": "MADDE 6 - (1) Emniyet bülteni, yaşanan ve yaşanması muhtemel operasyonel konulara\nilişkin emniyet risklerini azaltmaya yönelik tavsiye kararlarının belirlenmesi ve havacılık\nendüstrisinin mümkün olan en emniyetli seviyede hizmet sunma çabalarına yardımcı olmak amacıyla,\nEk-2'de yer alan form kullanılarak hazırlanır ve Genel Müdürlük resmi internet adresinde yayınlanır.\n(2) Emniyet bülteninde yer alan tavsiyeleri, uygulama zorunluluğu bulunmamaktadır. Söz\nkonusu tavsiyeler, değerlendirilmesi amacıyla, uygun birime zamanında ulaştırılmalıdır.\n(3) Bu Talimat kapsamında yayınlanan bültenler ile birlikte, uluslararası kuruluşlar tarafından\nyayınlanan bültenler ayrıca takip edilmelidir."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "Yürürlükten kaldırılan mevzuat",
+      "body": "MADDE 7 - (1) Bu Talimat yayım tarihi itibariyle UOD-2017/4 numaralı Emniyet Bültenleri\ngenelgesi yürürlükten kaldırılmıştır."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "Yürürlük",
+      "body": "MADDE 8 - (1) Bu Talimat yayımlandığı tarihte yürürlüğe girer."
+    },
+    {
+      "ref": "Madde 9",
+      "heading": "Yürütme",
+      "body": "MADDE 9 - (1) Bu Talimat hükümlerini Genel Müdür yürütür."
+    }
+  ]
+}
