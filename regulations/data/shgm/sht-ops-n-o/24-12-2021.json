@@ -1,0 +1,250 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "SHT-OPS-N-O",
+    "title": "Ticari Hava Taşıma ve Genel Havacılık İşletmelerinde Görevli Eğitim ve Kontrol Yapacak Personele İlişkin Asgari Gereklilikler Talimatı",
+    "kind": "talimat",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "24.12.2021",
+    "published_on": "2021-12-24",
+    "effective_on": "2021-12-24",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.2_Talimatlar/10.2.3_Eğitim/SHT-OPS N-O Eğitim ve Kontrol Personeli/SHT-OPS-N-O.pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Amaç",
+      "body": "MADDE 1 - (1) Bu Talimatın amacı, SHY-6A ve SHY-6B kapsamında ruhsatlandırılmış\nişletmelerde görev yapan uçuş ve kabin ekibi üyelerinin eğitim ve kontrollerini gerçekleştirecek\npersonele ilişkin asgari gereklilikleri düzenlemektir."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Kapsam",
+      "body": "MADDE 2 - (1) Bu Talimat; SHY-6A ve SHY-6B kapsamında ruhsatlandırılan işletmeleri ve bu\nTalimat kapsamında görevlendirilen personeli kapsar."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Dayanak",
+      "body": "MADDE 3 - (1) Bu Talimat, 14/10/1983 tarihli ve 2920 sayılı Türk Sivil Havacılık Kanunu'na,\n15/07/2018 tarihli ve 30479 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 4 numaralı\nBakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar ile Diğer Kurum ve Kuruluşların Teşkilatı\nHakkında Cumhurbaşkanlığı Kararnamesi'ne, SHY-6A, SHY-6B, SHT-OPS, SHT-CC ve ICAO\nDoküman 10002'ye dayanılarak hazırlanmıştır."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Tanımlar ve kısaltmalar",
+      "body": "Tanımlar ve kısaltmalar"
+    },
+    {
+      "ref": "Madde 4(1)",
+      "parent_ref": "Madde 4",
+      "body": "(1) Bu Talimatta geçen;\na) Alıştırma uçuşu: Kabin ekibi üyesinin bir uçuşta görev alacak asgari kabin ekibinde yer\nalmadan önce, yer eğitimlerini tamamlamasını müteakip, kabin operasyonu ile ilgili usullerde\ngörevini yerine getirebilecek yeterliliğe ulaşması amacıyla kabin ekibi uçuş eğitmeni gözetimi altında\ngerçekleştirdiği eğitim uçuşunu,\nb) ATPL: Havayolu nakliye pilot lisansını,\nc) CRE: Sınıf yetkisi kontrol pilotluğunu,\nç) CRI: Sınıf yetkisi öğretmenini,\nd) CRM: Ekip kaynak yönetimini,\ne) CRMT: Ekip kaynak yönetimi eğitmenini,\nf) DGR: Tehlikeli maddelerin havayolu ile taşınmasına ilişkin kuralları,\ng) Ekip üyesi: bir işletici tarafından bir hava aracı içerisindeki görevleri yerine getirmekle\ngörevlendirilen bir kişiyi,\nğ) ESET: Acil durum ve emniyet teçhizatı eğitimini,\nh) FE: Uçuş kontrol pilotluğunu,\nı) FI: Uçuş öğretmenini,\ni) Genel Müdür: Sivil Havacılık Genel Müdürü'nü,\nj) Genel Müdürlük: Sivil Havacılık Genel Müdürlüğü'nü,\nk) Helikopter: Belli bir piste ihtiyaç göstermeksizin karada ve denizde bir noktaya inen\nkalkan, motor gücü ile seyreden, havadan ağır hava aracını,\nl) HPL (İnsan Performans Limitleri): Havacılık operasyonlarının etkinliği, güvenliği ve\nemniyeti üzerine etkisi olan insan yetenekleri ve limitlerini,\n\nm) İşletici: 16/11/2013 tarihli ve 28823 sayılı Resmi Gazete'de yayımlanan Ticari Hava\nTaşıma İşletmeleri Yönetmeliği veya 24/04/2020 tarihli ve 31108 sayılı Resmi Gazete'de yayımlanan\nGenel Havacılık Yönetmeliği kapsamında işletme ruhsatı almış gerçek ve tüzel kişileri,\nn) İşletme ruhsatı: İşletmecilere iç ve dış hatlarda tarifeli veya tarifesiz seferlerle ücret\nkarşılığında yolcu ve/veya yük taşımak üzere ticari hava taşımacılığı veya genel havacılık faaliyetleri\nyapabilmeleri için Genel Müdürlük tarafından verilen belgeyi,\no) Kabin amiri: Birden fazla kabin ekibi üyesinin gerekli olduğu durumlarda, kabin ekibi\noluşumunda işletici tarafından tayin edilmiş, Kabin amiri eğitim kursunu ve ilgili kontrolü başarılı bir\nşekilde tamamlamış ve işletme el kitabı içerisinde belirtilen normal ve acil durum prosedürlerinin\nuygulanması ve koordinasyonu hususlarında sorumlu kaptan pilota karşı sorumlu Kıdemli kabin ekibi\nüyesini,\nö) Kabin ekibi hava aracı tipi/serisi sertifikası: Kabin ekibi üyesinin, işletici tarafından\nuygulanan eğitim programını ve kontrolünü başarıyla bitirmesini müteakip görev alacağı hava aracı\ntiplerini/serilerini geçerlilik süreleriyle birlikte gösteren işletici tarafından düzenlenen sertifikayı,\np) Kabin ekibi kontrolörü: Kabin ekibi üyesinin görev ve sorumluluk alanı içerisinde\nyapılması gereken tanımlı işlerin yerine getirildiğini ve buna bağlı olarak performans standartlarının\nbaşarılı bir şekilde elde edildiğini belirlemek amacıyla yer eğitim ve uçuş eğitim değerlendirmesini\nyapan işletici personelini,\nr) Kabin ekibi temel eğitim sertifikası: Onaylı kabin ekibi temel eğitim kuruluşu yetkisine\nsahip işletici tarafından uygulanan kabin ekibi temel eğitim programını başarıyla bitirmiş kişiler için\nSHT CC Talimatı Ek-3'e göre düzenlenen sertifikayı,\ns) Kabin ekibi üyesi: Operasyon esnasında yolcu ve uçuş emniyeti ile ilgili görevler icra\netmek üzere işletici tarafından görevlendirilen uçuş ekibi veya teknik ekip üyesi dışında kalan uygun\nnitelikteki bir ekip üyesini,\nş) Kaptan pilot: Uçuşun emniyetli bir şekilde gerçekleştirilmesi konusunda amir ve sorumlu\nolarak tayin edilen pilotu,\nt) LC: Yol kontrolünü,\nu) Kontrol uçuşu: Kabin ekibi üyesinin, görev almak üzere yetkilendirildiği uçak tiplerinden\nen az birinde, işletici tarafından belirlenmiş operasyonel standartların kabin ekibi üyesi görev ve\nsorumlulukları kapsamında kabin ekibi kontrolörü gözetiminde işletme tarafından belirlenen\nperiyotlarda veya ilgili eğitim sonrası tabi tutulduğu değerlendirme uçuşunu,\nü) LIFUS: Gözetim altında yol eğitimini,\nv) OPC: İşletici yeterlilik kontrolünü,\ny) Ortak gereklilikler: Uçuş ekibi ve kabin ekibi eğitmenleri için tanımlı ortak\ngereklilikleri,\nz) Sanal Eğitim: Eğitim faaliyetlerinin bilgi ve iletişim teknolojilerine dayalı olarak\nplanlandığı ve yürütüldüğü, öğrenci ile öğretmen ve öğrencilerin kendi aralarında karşılıklı\netkileşimine dayalı olarak derslerin bizzat öğretmen tarafından aynı mekânda bulunma zorunluluğu\nolmaksızın eşzamanlı biçimde verildiği eğitimi,\naa) SFE: Sentetik uçuş kontrol pilotluğunu,\nbb) SFI: Sentetik uçuş öğretmenini,\ncc) SHT-CC: 22/11/2016 tarihli Kabin Ekibi Talimatı'nı,\nçç) SHT-OPS: 01/10/2020 tarihinde yayımlanan Uçuş Operasyonlarına Yönelik Usul ve\nEsaslar Talimatı'nı,\ndd) SHY-6A: 16/11/2013 tarihli ve 28823 sayılı Resmi Gazete'de yayımlanan Ticari Hava\nTaşıma İşletmeleri Yönetmeliği'ni,\nee) SHY-6B: 24/04/2020 tarihli ve 31108 sayılı Resmi Gazete'de yayımlanan Genel Havacılık\nYönetmeliği'ni,\nff) TRI: Tip yetkisi öğretmenini,\ngg) Uzaktan eğitim: Eğitim ve öğrenim programının, bilgisayar, tablet, mobil telefon, web\n\ntabanlı yazılım vb. donanım ve yazılım teknolojileri vasıtasıyla bir öğretmene bağlı olmaksızın\nverildiği eğitimi,\nğğ) Uçak: Havadan ağır, motor gücü ile hareket ettirilen ve uçuş sırasında havanın dinamik\ntepkisiyle kanatları desteklenen sabit kanatlı hava aracını,\nifade eder."
+    },
+    {
+      "ref": "Madde 4(2)",
+      "parent_ref": "Madde 4",
+      "body": "(2) Bu Talimatta yer almayan tanımlar için ülkemizin üyesi olduğu veya anlaşma yaptığı\nuluslararası sivil havacılık kuruluşları tarafından yayımlanan dokümanlarda belirtilen tanımlar\ngeçerlidir."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "İşletici sorumluluğu",
+      "body": "MADDE 5 - (1) İşletici, hizmetin uluslararası standartlarda yapılması amacıyla operasyon\ntipine ve bölgesine göre işletmede görev yapan ekip üyelerinin temel, tip, dönüşüm, tazeleme,\nyenileme, yol, alıştırma ve uygulamalı eğitim ile kontrol gerekliliklerini yerine getirmek üzere\nişletme el kitapları içerisinde eğitim ve kontrol programlarını hazırlamak ve hazırlanan programa göre\ngerçekleştirmekten sorumludur."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "Eğitim ve kontrol yapacak personel",
+      "body": "MADDE 6 - (1) İşletme bünyesindeki aşağıda listelenen eğitim ve kontroller, bu Talimatın\nİkinci Bölümü'nde yer alan asgari gerekliliklere uygun olarak, işletici tarafından belirlenmiş ve Genel\nMüdürlük tarafından kabul edilebilecek uygun niteliklere sahip personel tarafından gerçekleştirilir:\na) Yer eğitimleri ve kontrolleri,\nb) LIFUS/LC,\nc) Alıştırma uçuşu ve kontrol uçuşu."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "Yer eğitmenlerine ilişkin gereklilikler",
+      "body": "Yer eğitmenlerine ilişkin gereklilikler"
+    },
+    {
+      "ref": "Madde 7(1)",
+      "parent_ref": "Madde 7",
+      "body": "(1) Uçuş ekibinin yer eğitimleri ve kontrollerini yapacak eğitmenlerin asgari\naşağıdaki yetkinliklere sahip olmalıdır;\na) Sivil havacılık sektöründe asgari bir yıl tecrübeye sahip olması,\nb) Eğiticinin eğitimi konusunda eğitim görmüş olması veya pedagojik formasyon eğitimi\nalmış olması veya uçuş/tip öğretmeni sertifikası sahibi olması,\nc) Vereceği eğitimin kapsamına uygun olarak İnsan faktörleri / CRM konularında eğitim\ngörmüş olması,\nç) Eğitim ve kontrol yapılacak konuda işletme el kitabında tanımlanan mesleki tecrübe ve\nniteliğe sahip olması."
+    },
+    {
+      "ref": "Madde 7(2)",
+      "parent_ref": "Madde 7",
+      "body": "(2) Kabin ekibi yer eğitimleri kapsamında teorik bilgi ve uygulamalı eğitimler için\nyetkilendirilecek kabin ekibi yer eğitmenleri asgari aşağıdaki yetkinliklere sahip olmalıdır;\na) Kabin ekibi üyesi niteliğine sahip olmalı (kabin ekibi temel eğitim sertifikasına ve kabin\nekibi hava aracı tipi/serisi sertifikasına sahip olmalı) veya; konusunun uzmanı olmalı ve uzmanlık alanı\nile ilgili konuda eğitim verme yetkisine sahip olmalı,\nb) Sivil havacılık sektöründe asgari bir yıl tecrübeye sahip olmalı,\nc) İşletici tarafından aşağıda yer alan asgari gereklilikleri içeren bir eğitmen seçim sürecinden\ngeçmeli ve başarılı olmalı,\n1) Aday; işleticinin politikasına, genel prosedürlerine, operasyon tipine ve sahasına aşina\nolmalı,\n2) İdari prosedürler, işletme el kitaplarının içeriği, operasyonel dokümanlar, formlar ve ilgili\n\nkayıtlar hakkında yeterli bilgiye sahip olmalı,\n3) Eğitim verilecek branşa özgü yeterli bilgiye ve yetkinliğe sahip olmalı,\n4) Uygun öğretim tekniklerini kullanabilme yetkinliğine sahip olmalı.\nç) Bu Talimatın Ek-1'inde yer alan Tablo'da belirtilen yeterlilik çerçevesine göre eğitmen\nrolünde yeterlilik kontrolünü başarıyla tamamlamalıdır.\nd) \"Öğretim faaliyeti ve öğrenme davranışı\" ve \"işleticiye özgü unsurlar\" alanlarında işletici\ntemel eğitimi almalıdır;\n1) İşleticiye özgü unsurlar eğitimi asgari şu konuları içerir;\na) Gereklilikler: İlgili mevzuatlar,\nb) Kayıtlar ve formlar, kayıtların kontrolü, analizi ve saklanması, uyumluluk izleme sistemi\ngereğince geri bildirim sistemi gibi eğitim ve kontrol yönetimi,\nc) Adayların istenen standarda ulaşamaması veya devamlılığını sağlayamaması durumunda,\ndüşük performanslı ekibin yönetimine ilişkin uygulanacak prosedürler.\n2) Öğretim faaliyeti ve öğrenme davranışı eğitimi asgari aşağıdakileri konuları içermelidir;\na) Öğrenme süreci: Motivasyon, kavrama ve anlama, öğrenme yöntemleri,\nb) Öğretim süreci: Etkili öğretim unsurları, öğretim yöntemleri, öğretim faaliyetinin\nplanlanması,\nc) Eğitim felsefesi: planlı bir müfredatın önemi, teorik bilgilerin entegrasyonu,\nç) Gözetim teknikleri: kabin ortamı, uçuşta durum farkındalığı, brifing yapısı,\nd) HPL: fizyolojik faktörler, psikolojik faktörler, insan bilgi işleme, davranışsal tutumlar.\nğ) Eğitmenlik için hazırlanan program, aşağıdaki yeterliliklerin geliştirilmesini sağlamalıdır;\n1) Eğitim ortamını emniyetli yönetme,\n2) Eğitim ortamını hazırlama,\n3) Kursiyeri yönetme ve destekleme,\n4) Eğitimi yönetme,\n5) Kursiyeri değerlendirme,\n6) Kursu değerlendirme,\n7) Performansı sürekli iyileştirme."
+    },
+    {
+      "ref": "Madde 7(3)",
+      "parent_ref": "Madde 7",
+      "body": "(3) Eğitmenler eğitim verdiği konudaki güncel gelişmeleri takip etmekten, gereken tazeleme\neğitimlerini almaktan ve eğitim konusunda olan kapsamlı değişiklikler doğrultusunda gerektiğinde\neğitimi yenilemekten sorumludur."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "ESET eğitmenlerine ilişkin gereklilikler",
+      "body": "MADDE 8 - (1) ESET ve kontrolünü yapacak uçuş ekibi eğitmenlerinin;\na) Sivil havacılık sektöründe asgari bir yıl tecrübeye sahip olması,\nb) Eğiticinin eğitimi konusunda eğitim görmüş olması veya pedagojik formasyon eğitimi\nalmış olması veya uçuş/tip yetkisi öğretmeni olması,\nc) Eğitim ve kontrol yapılacak konuda işletme el kitabında tanımlanan mesleki tecrübeye sahip\nolması gerekir.\n(2) ESET eğitimi verecek kabin ekibi eğitmenleri, bu Talimatın 7nci maddesinin ikinci fıkrası\ngerekliliklerini sağlar.\n(3) Bu maddenin ikinci fıkrasında tanımlı kabin ekibi eğitmenleri, aynı zamanda uçuş ekibine\nESET eğitimini verebilir."
+    },
+    {
+      "ref": "Madde 9",
+      "heading": "CRM eğitmenlerine ilişkin gereklilikler",
+      "body": "CRM eğitmenlerine ilişkin gereklilikler"
+    },
+    {
+      "ref": "Madde 9(1)",
+      "parent_ref": "Madde 9",
+      "body": "(1) Uçuş ekibi CRM eğitmenlerinin, SHT-OPS Talimatının 4 üncü maddesinin\nikinci fıkrası gereği AMC3 ORO.FC.115 gerekliliklerini sağlamaları gerekmektedir."
+    },
+    {
+      "ref": "Madde 9(2)",
+      "parent_ref": "Madde 9",
+      "body": "(2) Kabin ekibi CRM eğitmeni;\n\na) İşleticinin hazırladığı eğitim ve standardizasyon programına tabi olmalıdır.\nb) Aşağıda yer alan uygun niteliklere sahip olmalıdır;\n1) Asgari bir yıllık kabin ekibi üyesi tecrübesine sahip olmalı,\n2) HPL konusunda eğitim almış olmalı,\n3) SHT-CC kapsamında başlangıç CRM eğitimi ve SHT-OPS Ek-3 Bölüm ORO kapsamında\nişleticiye özgü CRM eğitimlerini tamamlamış olmalı,\n4) Grup çalışmasını kolaylaştırma becerileri eğitimini tamamlamış olmalı,\n5) Grup yönetimi, grup dinamikleri ve kişisel farkındalık konularını kapsayan eğitimleri\ntamamlamış olmalı,\n6) Operasyon sahası dışında kalan CRM eğitim unsurlarını eğitmek için gerekli bilgi, beceri\nve güvenilirliği kanıtlamış olmalı,\n7) İlk CRM eğitimini verirken bir kalifiye CRM eğitmeni tarafından değerlendirilmeli ve\nbaşarılı olmalı,\n8) Eğiticinin eğitimi konusunda eğitim görmüş olması veya pedagojik formasyon eğitimi\nalmış olmalı,\n9) İlk değerlendirme sonucunda başlayan 3 yıllık geçerlilik süresinin yenilenebilmesi için\nkabin ekibi CRM eğitmeninin;\nc) Tecrübeli bir CRM eğitmeni, işleticinin uçuş operasyonları ve kabin ekibinin çalışma\nortamı hakkında yeterli seviyede bilgiye sahip olur ve bu fıkranın (b) bendi gerekliliklerini yerine\ngetirirse, kabin ekibi CRM eğitmeni olarak görev yapabilir.\nç) Kabin ekibi CRM eğitmeninin eğitimi hem teorik hem de pratik olmalıdır. Pratik unsurlar,\nözel eğitmen becerilerinin geliştirilmesini, özellikle CRM'in günlük operasyonlara entegrasyonunu\niçermelidir.\nd) Kabin ekibi CRM eğitmeni temel eğitimi, kabin ekibi için SHT-OPS Madde 4 AMC1\nORO.CC.115(e) Tablo 1'deki eğitim öğelerini içermelidir. Ayrıca, temel eğitim aşağıdakileri\niçermelidir;\n1) CRM eğitimine giriş,\n2) İşletici yönetim sistemi; ve\n3) Uygulanabilir ise;\na) CRM eğitimlerinin farklı tiplerinin özellikleri;\nb) Karma eğitimin özellikleri; ve\nc) Operasyonla ya da hava aracı tipi ile ilgili özellikler.\ne) Kabin ekibi CRM eğitmeni tazeleme eğitimi yeni yöntemler, prosedürler ve yaşanmış\nolaylardan öğrenilen dersleri içermelidir.\nf) Kabin ekibi CRM eğitmeni eğitimi, en az 3 yıllık deneyime sahip kabin ekibi CRM eğitmeni\ntarafından gerçekleştirilmelidir. Belirli alanların ele alınması için uzmanlar tarafından yardım\nsağlanabilir.\ng) Kabin ekibi CRM eğitmeni, ilk kez CRM eğitimi verirken işletici tarafından\ndeğerlendirmelidir. Yapılacak ilk değerlendirmenin geçerliliği 3 (üç) yıldır.\nğ) Değerlendirme süreci işletme el kitabında tanımlanmalı ve bu süreç kabin ekibi CRM\neğitmenini gözlemleme, kayıt altına alma, yorumlama ve bilgi vermeye dayalı olmalıdır.\nDeğerlendirme sürecinde bulunan tüm personel rollerinde güvenilir ve yetkin olmalıdır.\nh) İlk değerlendirme sonucunda başlayan 3 yıllık geçerlilik süresinin yenilenebilmesi için\nkabin ekibi CRM eğitmeninin;\n1) Herhangi bir 12 aylık periyod içinde en az 2 kez CRM eğitimi vermiş olması,\n2) 3 yıllık geçerlilik süresinin son 12 aylık periyodu içinde işletici tarafından\ndeğerlendirilmiş olması,\n3) CRM eğitmeni tazeleme eğitimini 3 yıllık geçerlilik süresi içinde tamamlamış olması,\n4) Bir sonraki 3 yıllık geçerlilik süresinin bir önceki dönemin sonunda başlaması gerekir.\n\nı) İşletici, kabin ekibi CRM eğitmeni yenilemesi kapsamında bu fıkranın (j) bendi\ngerekliliklerini yerine getirememesi durumunda kabin ekibi CRM eğitmeninin görevine devam\nedebilmesi için aşağıda belirtilen koşulları yerine getirmelidir;\n1) İlgili eğitmenin ikinci fıkranın (b) bendi gerekliliğini sağlaması ve CRM eğitmeni eğitimi\ndeğerlendirmesinde aranan kriterleri sağlaması,\n2) Kabin ekibi CRM eğitmeni tazeleme eğitimini tamamlaması gerekir.\ni) Eğitim programı, aşağıdaki asgari eğitim süreleri dikkate alınarak hazırlanır;\n1) Birden fazla kabin ekibi ile yapılan operasyonlar;\na) Karma CRM eğitimi: 3 yıllık bir periyotta 6 eğitim ders saati;\nb) İşletici CRM eğitimi: 6 eğitim ders saati.\n2) Tek kişilik kabin ekibi operasyonları için işletici CRM eğitimi:\na) 19 veya daha az azami operasyonel yolcu koltuk düzeni (MOPSC) bulunan bir hava aracında\ngörev yapan kabin ekibi üyesi için 4 eğitim ders saati.\n3) Eğitim ders saati, molalar hariç olmak üzere fiili eğitim süresini ifade eder.\nj) Kabin ekibi CRM eğitmeni;\n1) Başlangıç eğitimi:\na) İşleticinin, eğitmen adayının CRM eğitimi verebilmesi için eğitim becerileri hakkında\nyeterli ve uygun eğitimi almış olduğunu gösterebildiği durumda 18 eğitim ders saati veya;\nb) Bu fıkranın (i) bendini karşılamayan eğitmen adayı için 30 eğitim ders saati olmalıdır.\n2) Tazeleme eğitimi 6 eğitim ders saati olmalıdır.\n3) Eğitim ders saati, molalar hariç olmak üzere fiili eğitim süresini ifade eder."
+    },
+    {
+      "ref": "Madde 10",
+      "heading": "DGR ve güvenlik eğitmenlerine ilişkin ortak gereklilikler",
+      "body": "MADDE 10 - (1) DGR eğitimi ve kontrolünü yapacak eğitmenlerine ilişkin gereklilikler\nGenel Müdürlük tarafından ayrıca düzenlenecektir.\n(2) Güvelik eğitmenliği görevini icra edecek personel, 19/09/2018 tarihli Sivil Havacılık\nGüvenliği Eğitim ve Standardizasyon Talimatı gerekliliklerini sağlamalıdır."
+    },
+    {
+      "ref": "Madde 11",
+      "heading": "Yol eğitim ve kontrolleri ile işletici yeterlilik kontrollerini (OPC) yapacak kaptan pilotlara ilişkin gereklilikler",
+      "body": "Yol eğitim ve kontrolleri ile işletici yeterlilik kontrollerini (OPC) yapacak kaptan pilotlara ilişkin gereklilikler"
+    },
+    {
+      "ref": "Madde 11(1)",
+      "parent_ref": "Madde 11",
+      "body": "(1) Yol eğitim ve kontrollerini (LIFUS/ LC) yapacak kaptan pilotların;\na) İşletmenin yaptığı operasyonlar konusunda yeterli bilgiye ve tecrübeye sahip olması,\nb) İşletmede ilgili tipte veya sınıfta ilk defa atanmaları durumunda; işletmecide en az 6\naydır çalışıyor olması,\nc) İlgili tipte veya sınıfta en az 300 saat uçuş yapmış olması,\nç) Son iki OPC'de başarılı olması,\nd) Yol eğitim ve kontrollerine yönelik ekip kaynak yönetimi ve değerlendirmesi (CRM)\nkonusunda bilgilendirilmiş olması,\ne) Uçaklar için sol sandalyedeki pilotlara eğitim verilmesi halinde sağ sandalye eğitimi,\nhelikopterler için sağ sandalyedeki pilotlara eğitim verilmesi halinde sol sandalye eğitimi almış\nolması,\nf) Eğiticinin eğitimi konusunda eğitim görmüş olması veya pedagojik formasyon eğitimi almış\nolması veya uçuş/tip öğretmeni sertifikası sahibi olması,\ng) LIFUS ve LC konularında yer ve uçuş eğitimi başarı ile bitirmiş olması gereklidir."
+    },
+    {
+      "ref": "Madde 11(2)",
+      "parent_ref": "Madde 11",
+      "body": "(2) İşletmenin ilk defa ruhsat alımı veya filosuna farklı tip hava aracı eklenmesi durumunda\nGenel Müdürlükten onay almak koşuluyla bu maddenin birinci fıkrasının (b) ve (ç) bentleri\ngereklilikleri aranmaz."
+    },
+    {
+      "ref": "Madde 11(3)",
+      "parent_ref": "Madde 11",
+      "body": "(3) Hava taksi işletmelerinde birinci fıkranın (b), (ç) ve (g) bentleri gereklilikleri aranmaz."
+    },
+    {
+      "ref": "Madde 11(4)",
+      "parent_ref": "Madde 11",
+      "body": "(4) Hava taksi işletmelerinde birinci fıkranın (c) bendi sabit kanat için 100, döner kanat için\n\n50 saat olarak uygulanır."
+    },
+    {
+      "ref": "Madde 11(5)",
+      "parent_ref": "Madde 11",
+      "body": "(5) İlgili tipte veya sınıfta öğretmenlik imtiyazına sahip olanlar için bu maddenin birinci\nfıkrasının (b) ve (c) bentleri ile dördüncü fıkrasının gereklilikleri aranmaz."
+    },
+    {
+      "ref": "Madde 11(6)",
+      "parent_ref": "Madde 11",
+      "body": "(6) İlgili tipte veya sınıfta Sentetik uçuş öğretmeni (SFI) imtiyazına sahip olanlar sadece yol\nkontrollerinde ve bu kontrolü gözlemci koltuğunda icra etmek şartıyla, bu maddenin birinci fıkrasının\n(b) ve (c) bendi ile dördüncü fıkrasının gereklilikleri aranmaksızın görevlendirilebilir."
+    },
+    {
+      "ref": "Madde 11(7)",
+      "parent_ref": "Madde 11",
+      "body": "(7) İşletici yeterlilik kontrolü yapacak personelin;\na) İlgili tipte veya sınıfta kontrol pilotu yetkisine sahip olması,\nb) İşletme dışından görevlendirilmesi veya işletmeye katılmasını müteakip görevlendirilmesi\ndurumunda, işletme operasyon usulleri hakkında bilgilendirilmiş olması gerekir."
+    },
+    {
+      "ref": "Madde 12",
+      "heading": "Kabin ekibi uçuş eğitmenine ve kabin ekibi kontrolörüne ilişkin gereklilikler",
+      "body": "Kabin ekibi uçuş eğitmenine ve kabin ekibi kontrolörüne ilişkin gereklilikler"
+    },
+    {
+      "ref": "Madde 12(1)",
+      "parent_ref": "Madde 12",
+      "body": "(1) Kabin ekibi uçuş eğitmeni olarak görev yapacak personel:\na) Kabin ekibi üyesi niteliğine sahip olmalı (kabin ekibi temel eğitim sertifikasına ve kabin\nekibi hava aracı tipi/serisi sertifikasına sahip olmalı),\nb) Kabin amiri olarak görev yapıyor olmalı,\nc) Eğitim verilecek konuda yeterli bilgiye ve tecrübeye sahip olmalı,\nç) Uygun öğretim tekniklerini kullanabilme yetkinliğine sahip olmalı,\nd) \"Öğretim faaliyeti ve öğrenme davranışı\" ve \"işleticiye özgü unsurlar\" alanlarında işletici\ntemel eğitimi almalıdır;\n1) İşleticiye özgü unsurlar eğitimi asgari şu konuları içerir:\na) Gereklilikler: İlgili mevzuatlar,\nb) Eğitim ve kontrol yönetimi (kayıtlar ve formlar, kayıtların kontrolü, analizi ve saklanması,\nuyumluluk izleme sistemi gereğince geri bildirim sistemi),\nc) Düşük performanslı ekibin yönetimi (adayların istenen standarda ulaşamaması veya\nsürdürmemesi durumunda uygulanacak prosedürler),\n2) Öğretim faaliyeti ve öğrenme davranışı eğitimi asgari aşağıdakileri konuları içermelidir;\na) Öğrenme süreci: Motivasyon, kavrama ve anlama, öğrenme yöntemleri,\nb) Öğretim süreci: Etkili öğretim unsurları, öğretim yöntemleri, öğretim faaliyetinin\nplanlanması,\nc) Eğitim felsefesi: planlı bir müfredatın önemi, teorik bilgilerin entegrasyonu,\nç) Gözetim teknikleri: kabin ortamı, uçuşta durum farkındalığı, brifing yapısı (konular ve\nhedefler, adayın bireysel değerlendirmesi),\nd) HPL: fizyolojik faktörler, psikolojik faktörler, insan bilgi işleme, davranışsal tutumlar.\ne) İşletici tarafından aşağıda yer alan asgari gereklilikleri içeren bir eğitmen seçim sürecinden\ngeçmeli ve başarılı olmalı;\n1) Aday; işleticinin politikasına, genel prosedürlerine, operasyon tipine ve sahasına aşina\nolmalı,\n2) İdari prosedürler, işletme el kitaplarının içeriği, operasyonel dokümanlar, formlar ve ilgili\nkayıtlar hakkında yeterli bilgiye sahip olmalı,\n3) Eğitim verilecek branşa özgü yeterli bilgiye ve yetkinliğe sahip olmalı,\n4) Uygun öğretim tekniklerini kullanabilme yetkinliğine sahip olmalı.\nf) Bu Talimatın Ek-1'inde yer alan Tablo'ya göre eğitmen rolünde yeterlilik kontrolünü\nbaşarıyla tamamlamalıdır."
+    },
+    {
+      "ref": "Madde 12(2)",
+      "parent_ref": "Madde 12",
+      "body": "(2) Kabin ekibi uçuş eğitmeni temel ve tazeleme eğitimi programı işletici tarafından\nbelirlenir. Eğitim programı ve eğitim sonunda yapılacak değerlendirme, aşağıdaki unsurları içerecek\nbiçimde eğitmenin yetkinliklerinin geliştirilmesine yönelik hazırlanır;\na) Değerlendirme metodolojisinin uygulanması,\n\nb) Eğitime/değerlendirmeye tabi olan kişinin performansının gözlemlenmesi,\nc) Objektif değerlendirme yapılması,\nç) Kısa ve anlaşılır geri bildirim sağlanması,\nd) Eğitim kaydının tutulması ve raporlama performansı."
+    },
+    {
+      "ref": "Madde 12(3)",
+      "parent_ref": "Madde 12",
+      "body": "(3) İşleticinin işletme ruhsatı (AOC) alım sürecinde veya işletme filosuna farklı bir tipte hava\naracı girmesi durumunda, aşağıda yer alan personel Genel Müdürlükten uygunluk alınması şartıyla\nkabin ekibi uçuş eğitmeni olarak görevlendirilebilir;\na) Üretici tarafından ilgili tipte yetkilendirilmiş kabin ekibi uçuş eğitmenleri,\nb) Aynı hava aracı tipiyle operasyon yapan bir başka işletmenin kabin ekibi uçuş eğitmenleri,\nc) Diğer eğitimci personel (eğitmen kaptan, yer eğitmeni vb.)"
+    },
+    {
+      "ref": "Madde 12(4)",
+      "parent_ref": "Madde 12",
+      "body": "(4) Kabin ekibi kontrolörü olarak görev yapacak personel;\na) Kontrolör olarak görev alacağı alanda, kabin ekibi yer eğitmeni veya kabin ekibi uçuş\neğitmeni gerekliliklerini sağlamalı,\nb) Kabin ekibi üyesi niteliğine sahip olmalı (kabin ekibi temel eğitim sertifikasına ve kabin\nekibi hava aracı tipi/serisi sertifikasına sahip olmalı) veya; konusunun uzmanı olmalı ve uzmanlık alanı\nile ilgili konuda eğitim verme yetkisine sahip olmalı,\nc) Sivil havacılık sektöründe asgari bir yıl tecrübeye sahip olmalı,\nç) Eğiticinin eğitimi konusunda eğitim görmüş olmalı veya pedagojik formasyon eğitimi almış\nolmalı,\nd) Kontrolörlük rolüne uygun temel eğitim programını tamamlamalı,\ne) Kontrolör yetkinliği onaylanmadan önce aday, değerlendirici rolü kapsamında uygulamalı\neğitim vermeli ve Ek 1'de yer alan yeterlilik çerçevesine göre eğitmen rolünde yeterlilik kontrolünü\nbaşarıyla tamamlamalı,\nf) Kontrolör rolünün devamlılığı amacıyla üç yılı geçmeyecek periyotlarda tazeleme eğitimi\nalmalıdır."
+    },
+    {
+      "ref": "Madde 12(5)",
+      "parent_ref": "Madde 12",
+      "body": "(5) Eğitmen ve kontrolör rolünün tek bir kişiye verilmesi durumunda işletici;\na) Kabin ekibi eğitmeni ve kabin ekibi kontrolörü görev ve sorumlulukları ile yetkinliklerini\naçıkça tarif etmeli,\nb) Yapılacak kontroller (değerlendirmeler) sırasında tarafsız kalınmasını sağlayacak tedbirler\nalmalıdır."
+    },
+    {
+      "ref": "Madde 12(6)",
+      "parent_ref": "Madde 12",
+      "body": "(6) Genel Müdürlük; kabin ekibi eğitmenlerinin ve kabin ekibi kontrolörlerinin kendilerine\nverilen görevlerindeki yetkinliklerinin devamlılığını kontrol etmek amacıyla bir denetim planı\ndoğrultusunda denetimler yapar."
+    },
+    {
+      "ref": "Madde 13",
+      "heading": "Ortak gereklilikler",
+      "body": "Ortak gereklilikler"
+    },
+    {
+      "ref": "Madde 13(1)",
+      "parent_ref": "Madde 13",
+      "body": "(1) Yer eğitmenlerinin, kabin ekibi uçuş eğitmenlerinin ve kabin ekibi\nkontrolörlerinin işletme eğitim standartlarına uygunluğu ve devamlılığı hususu, eğitimden sorumlu\nyönetici personel tarafından veya oluşturulan eğitim kurulu üyesi/üyeleri tarafından üç yılı\ngeçmeyecek periyotlarda değerlendirmeye tabi tutulmalıdır. Söz konusu değerlendirme:\na) Uçuş ekibi yer eğitmenleri için asgari; konusuna hakimiyeti, eğitim dokümanlarının\ngüncelliği vb. hususları kapsamalıdır.\nb) Kabin ekibi yer eğitmenleri, kabin ekibi uçuş eğitmenleri ve kabin ekibi kontrolörleri\niçin Ek 1'de yer alan yeterlilik çerçevesine göre yapılmalıdır."
+    },
+    {
+      "ref": "Madde 13(2)",
+      "parent_ref": "Madde 13",
+      "body": "(2) Yer eğitimlerini ve kontrollerini yapacak olan eğitmenin, ilgili göreve atanmadan önce\neğitimden sorumlu yönetici personel veya oluşturulan eğitim kurul üyesi / üyeleri gözetiminde asgari\nbir eğitim ve/veya kontrol yapması ve başarılı olması gereklidir. İşletmede, ilgili konuda ilk defa\neğitmen atanması durumunda, eğitmenin yeterliliği eğitimden sorumlu yönetici personel tarafından\ndeğerlendirilir."
+    },
+    {
+      "ref": "Madde 13(3)",
+      "parent_ref": "Madde 13",
+      "body": "(3) Eğitim ve kontrol yapacak personele ilişkin asgari gereklilikler, işletme tarafından ilgili\n\nİşletme El Kitabında tanımlanır."
+    },
+    {
+      "ref": "Madde 13(4)",
+      "parent_ref": "Madde 13",
+      "body": "(4) Eğitim ve kontrol yapmak üzere atanan her personel için işletme içinde ilgili yönetici\npersonel ve Uyumluluk Yönetim Sisteminden sorumlu yönetici personel onayları ile yürürlüğe\ngirecek bir onay formu düzenlenir. Söz konusu formda asgari olarak aşağıdaki bilgiler yer almalıdır:\na) İşleticinin adı,\nb) Atanan eğitmenin adı, soyadı, TC kimlik numarası ve iletişim bilgileri,\nc) Atanan eğitmenin görevlendirildiği eğitim/kontrol konusu,\nç) Atanan eğitmenin görevlendirildiği eğitim/kontrol konusuna ilişkin nitelikleri ve iş\ndeneyimleri,\nd) Atanan eğitmenin imzası, eğitmenliğinin başlangıç ve bitiş tarihleri."
+    },
+    {
+      "ref": "Madde 13(5)",
+      "parent_ref": "Madde 13",
+      "body": "(5) Bu Talimat kapsamında genel havacılık ve hava taksi işletmeleri tarafından bu Talimatta\nbelirtilen asgari gerekliliklerin sağlanması koşuluyla, işletme dışından eğitim ve kontrol yapacak\npersonel görevlendirilebilir. LIFUS, LC ve OPC yapmak üzere bu madde kapsamında işletme dışından\ngörevlendirilen personelin görevlendirme süresi, İşletme El Kitabı Bölüm D içerisinde belirlenmiş\nolan asgari saat veya sektör miktarını aşamaz. İşletme, söz konusu saat veya sektör miktarına ilave\neğitim ihtiyacının ortaya çıkması nedeniyle eğitim ve kontrol yapacak personelin görevlendirme\nsüresini uzatmak istemesi durumunda, Genel Müdürlüğe resmi yazı ile başvuruda bulunur. Söz konusu\nbaşvuru, eğitim ihtiyacının gerekçesine ve ilgili eğitmenin görevlendirme süresinin ne kadar\nuzatılacağına dair bilgi ve belgeleri içerir."
+    },
+    {
+      "ref": "Madde 13(6)",
+      "parent_ref": "Madde 13",
+      "body": "(6) Genel Müdürlükten onay alınması koşuluyla işletmeler tarafından yer dersleri için\nuzaktan/sanal eğitim ve kontrol sistemi kullanılabilir. Buna ilişkin düzenleme Genel Müdürlük\ntarafından ayrıca yapılır."
+    },
+    {
+      "ref": "Madde 13(7)",
+      "parent_ref": "Madde 13",
+      "body": "(7) Bu Talimatın 7, 8, 9 ve 10 uncu maddeleri kapsamında eğitim veren eğitmenler,\nkonularında eğitimin geçerlilik süresine uygun olarak eğitimlerini tazelemiş sayılırlar."
+    },
+    {
+      "ref": "Madde 13(8)",
+      "parent_ref": "Madde 13",
+      "body": "(8) Bu Talimat kapsamında yer almayan ve farklı mevzuatlar çerçevesinde yerine getirilen iş\nsağlığı ve güvenliği vb. eğitimleri icra edecek olan eğitmenler, ilgili mevzuatlarda belirtilen\ngereklilikler çerçevesinde yetkilendirilir."
+    },
+    {
+      "ref": "Madde 13(9)",
+      "parent_ref": "Madde 13",
+      "body": "(9) İlkyardım eğitmenleri için bu Talimatta belirtilen gereklilikler aranmaz. İlkyardım\neğitiminin, Sağlık Bakanlığı tarafından yetkilendirilmiş ilkyardım eğitmenleri tarafından verilmesi\ngerekir."
+    },
+    {
+      "ref": "Madde 14",
+      "heading": "İdari yaptırımlar",
+      "body": "MADDE 14 - (1) Bu Talimat hükümlerine aykırı davranışlarda bulunan işletmeler, eğitim\nkuruluşları ve kabin ekibi üyeleri hakkında 2920 Sayılı Kanun'un 143 üncü Maddesi ve/veya\n29/01/2013 tarihli Sivil Havacılık Genel Müdürlüğü Tarafından Verilecek İdari Para Cezaları\nHakkında Yönetmelik (SHY-İPC) gereğince gerekli idari para cezası uygulanır."
+    },
+    {
+      "ref": "Madde 15",
+      "heading": "Yürürlülükten kaldırılan mevzuat",
+      "body": "MADDE 15 - (1) Bu Talimatın yürürlüğe girdiği tarihten itibaren, 24/06/2013 tarihli Ticari\nHava Taşıma İşletmelerinde Görevli Yer Dersi, Yol Eğitimi, Alıştırma Uçuşu Ve Kontrol Yapacak\nKokpit Ve Kabin Eğitmenlerine İlişkin Asgari Gereklilikler Talimatı yürürlükten kalkar."
+    },
+    {
+      "ref": "Madde 16",
+      "heading": "Yürürlük",
+      "body": "MADDE 16 - (1) Bu Talimat yayımı tarihinde yürürlüğe girer.\n(2) İşleticiler, bu Talimatın yayımı tarihinden itibaren mevcut durumlarını 6 ay içinde bu\nTalimata uygun hale getirmek zorundadır."
+    },
+    {
+      "ref": "Madde 17",
+      "heading": "Yürütme",
+      "body": "MADDE 17 - (1) Bu Talimat hükümlerini Genel Müdür yürütür."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-OPS-N-O",
+  "revision_label": "24.12.2021",
+  "content_sha256": "e02e1ae1588e82dae9872e7238ee10f098c25f90446f7f8074474c3c50626445",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "Madde 11(6)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 4(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 12(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11(7)",
+      "result": "match"
+    }
+  ]
+}

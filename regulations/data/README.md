@@ -83,7 +83,10 @@ npm run record:applicability -- <revizyon>.applicability.json
 | 14 CFR Part 211 (US DOT) | eCFR 10.12.2026 | 45 | 45 | 0 | 5 | 5 |
 | 14 CFR Part 212 (US DOT) | eCFR 10.12.2026 | 54 | 54 | 0 | 6 | 6 |
 | EAR TCO AMC/GM (EASA) | Temmuz 2026 | 14 | 14 | 0 | 3 | 3 |
-| **Toplam** | | **2899** | **2899** | **0** | **315** | **315** |
+| SHY-1 | Konsolide 19.11.2026 | 52 | 52 | 0 | 6 | 6 |
+| SHT-APAM | Değ. 00 (16.04.2019) | 54 | 54 | 0 | 6 | 6 |
+| SHT-OPS-N-O | 24.12.2021 | 46 | 46 | 0 | 5 | 5 |
+| **Toplam** | | **3051** | **3051** | **0** | **332** | **332** |
 
 İlk turda ajanlar iki gerçek ayrıştırma hatası buldu; ikisi de düzeltilip yeni bir ajanla yeniden doğrulandı:
 - SHY-6A: `EK MADDE 1` ve `GEÇİCİ MADDE 1–4` tanınmamış, Madde 50'nin içine karışmıştı (8 uyumsuz, 5 eksik madde).
@@ -202,3 +205,14 @@ npm run record:applicability -- <revizyon>.applicability.json
   - 14 CFR 129 42/112: ABD tescilli uçak hükümleri ve Subpart B, döner kanat ve eski tip hükümleri uygulanmaz; § 129.28(a)–(c) 19 koltuk istisnası "teyit gerekli: TCDS koltuk sayısı".
   - 14 CFR 211 36/45: Serbest Bağlı Devletler (§ 211.30–35) uygulanmaz.
   - 14 CFR 212 48/54: yalnız ABD taşıyıcılarına ait hükümler (§ 212.3(h)–(l), § 212.9(a)) uygulanmaz. § 212.10 charter ön izni hükümleri "teyit gerekli: DOT izin türü" notuyla uygulanır.
+
+### SHY-1, SHT-APAM, SHT-OPS-N-O (lisans ve eğitim, grup 10'un ilk parçası)
+
+- SHY-1: mevzuat.gov.tr konsolide metni (mevzuatNo 23622), 19.11.2026/33435 değişikliği işlenmiş (Madde 4(2)(b),(ö) ve Geçici Madde 1 mülga, Madde 16 değişik). Dropbox'taki eski `SHY-1.pdf` 2022 sürümüdür; yeni dosya `SHY-1_Konsolide (son değ. RG 19.11.2026-33435).pdf` (Yusuf'un isteğiyle 13.12.2026'da indirildi). 52 kayıt. Tarih, diğer konsolidelerdeki gibi son değişiklik tarihi (19.11.2026).
+- SHT-APAM: Madde 1–19 ve Geçici Madde 1–3 (Geçici 2–3 başlıksız). EK-1 ve EK-2 (test sonuç ve itiraz formları) alınmadı. Kaynakta tiresiz "MADDE 4 (1)" ayrıştırıcı için "MADDE 4 - (1)" yapıldı; düz pdftotext'in düşürdüğü satır sonu tireleri (`9654-AN/945`, `5-10 dakika`) -layout metnine göre geri kondu. İkinci ajan, Madde 19'un sonuna EK-1 sayfasının "T.C. / ULAŞTIRMA VE ALTYAPI BAKANLIĞI" başlığının karıştığını buldu; `end_marker` ile düzeltildi, belge yeni ajanla yeniden doğrulandı (54/54) ve yeni örneklem kontrol edildi (6/6).
+- SHT-OPS-N-O: Madde 1–17. Kaynakta tarih künyesi yok; envanterdeki 24.12.2021 kullanıldı (teyit edilmeli). Ek-1 (kabin ekibi eğitmen yeterlilik çerçevesi, ayrı PDF) kabin ekibi bulundurulmadığı için alınmadı.
+- Uygulanabilirlik önerisi (profil 2.2): 152 kaydın 126'sı uygulanır.
+  - SHY-1 40/52: planör, balon, ultra hafif, LAPL/PPL, öğrenci pilot ve eğitim organizasyonu hükümleri, lisans formatı (Genel Müdürlük iç işi) ve mülga Geçici Madde 1 uygulanmaz. Madde 8 (devlet hava aracı pilotları), 10 (işletme içi TRE) ve 29 (test uçuşu) "teyit gerekli".
+  - SHT-APAM 49/54: AeMC usulleri ve süresi dolmuş geçiş hükümleri uygulanmaz. Madde 5(1) "teyit gerekli": kabin hizmet elemanına emniyet görevi verilmezse kontrole tabi personel değildir.
+  - SHT-OPS-N-O 37/46: kabin ekibi eğitmen/kontrolör hükümleri (Madde 7(2), 9(2), 12) uygulanmaz.
+  - Yürürlük, yürütme ve kaldırma maddeleri diğer mevzuattaki gibi "uygulanır" olarak işaretlendi.

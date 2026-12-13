@@ -1,0 +1,288 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "SHT-APAM",
+    "title": "Kontrole Tabi Havacılık Personelinin Alkol ve Psikoaktif Madde Kontrollerine İlişkin Talimat",
+    "kind": "talimat",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "Değ. 00 (16.04.2019)",
+    "published_on": "2019-04-16",
+    "effective_on": "2019-04-16",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.2_Talimatlar/10.2.6_Emniyet (SMS)/SHT-APAM Alkol ve Psikoaktif Madde Kontrolleri/SHT-APAM.pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Amaç",
+      "body": "MADDE 1 - (1) Bu Talimatın amacı, uçuş emniyetinin korunması ve artırılması\nmaksadıyla, sivil havacılık faaliyetlerinde görev yapan kontrole tabi havacılık personelinin\npsikoaktif madde ve limit dışı alkol kullanımının denetlenmesi, önlenmesi ve tespitine ilişkin\nusul ve esasları düzenlemektir."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Kapsam",
+      "body": "MADDE 2 - (1) Bu Talimat; sivil havacılık alanında görev yapan uçuş ekibi üyesi, kabin\nekibi üyesi, hava trafik kontrolörü, hava aracı teknisyeni, uçuş harekât uzmanı ve bunların\nadayları ile bu kişilere eğitim veren veya bu kişileri bünyelerinde bulunduran kurum, kuruluş\nve işletmeler ile bu kişilerin havacılık muayenelerini gerçekleştirmekle yetkilendirilen\nhavacılık tıp merkezleri, uçuş tabipleri ve yetkili tabipleri kapsar."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Dayanak",
+      "body": "MADDE 3 - (1) Bu Talimat, 26/09/2004 tarih ve 5237 sayılı Türk Ceza Kanunu,\n15/07/2018 tarihli ve 30479 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 4 numaralı\nBakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar ile Diğer Kurum ve Kuruluşların\nTeşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin 31 inci Bölümü ve 15/06/2017 tarihli\nHavacılık Sağlık Talimatına dayanılarak hazırlanmıştır.\n(2) Şikago Konvansiyonu Ek-1 Bölüm 6, ICAO Doc 8984-AN/895 ve ICAO Doc 9654-AN/945 gereklilikleri esas alınmıştır."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Avrupa Birliği mevzuatına uyum",
+      "body": "MADDE 4 - (1) Bu Talimatın hazırlanmasında, 216/2008 sayılı Avrupa Parlamentosu ve\nKonsey Tüzüğü’ne göre Sivil Havacılık Personeline İlişkin Teknik Gereklilikleri ve İdari\nUsulleri Düzenleyen 3 Kasım 2011 tarihli ve 1178/2011 sayılı Komisyon Tüzüğü ile Uçuş\nOperasyonlarına İlişkin Teknik Gereklilikleri ve İdari Usulleri Düzenleyen 5 Kasım 2012 tarihli\nve 2012/965 sayılı Komisyon Tüzüğü ve EASA tarafından yayımlanan ilgili kabul edilebilir\nuyumluluk yöntemleri ve yönlendirici notları dikkate alınmıştır."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "Tanımlar ve kısaltmalar",
+      "body": "Tanımlar ve kısaltmalar"
+    },
+    {
+      "ref": "Madde 5(1)",
+      "parent_ref": "Madde 5",
+      "body": "(1) Bu Talimatta geçen;\na) Alkol / Madde zararlı kullanımı: Maddenin ölüme götürecek derecede zararlı olduğu\nzamanda bile sürekli kullanımı, maddenin aşırı kullanımı, madde kullanımına bağlı problemler\n(aile, arkadaşlar, iş) veya kullanımına bağlı yasal sorunlar olmasını,\nb) Alkol: İçinde etil ya da metil alkol bulunan her türlü içkiyi,\nc) Alkolmetre: Solunum havasında promil cinsinden alkol düzeyini ölçen alkol tespitine\nilişkin tarih, saat ve ölçüm sonucu ile cihaza ait seri numarasını gösterir çıktı verebilen ve\nkalibrasyon ayarı yapılmış çalışır durumdaki teknik test cihazını,\nç) Denetçi personel: Genel Müdürlük tarafından 06/03/2013 tarihli ve 28579 sayılı\nResmi Gazete’de yayımlanarak yürürlüğe giren Sivil Havacılık Genel Müdürlüğü Teknik\nDenetçilerin Görev, Yetki ve Sorumlulukları ile Çalışma Usul ve Esasları Hakkında\nYönetmeliğe göre yetkilendirilmiş olan teknik denetçileri veya diğer Ulusal ve Uluslararası\nkuruluşlar veya işletmeler tarafından yetkilendirilmiş denetim yetkisine sahip görevlileri,\nd) Destek programı: Tıbbi uygunluğun azalması durumunda, gerektiğinde kendi\nkendini beyan etme, sevk etme, tavsiye, danışma ve / veya tedaviyi mümkün kılan, “adil kültür”\nilkelerini uygulayıp ilgili sivil havacılık işletmesinin/kuruluşunun üst düzey yönetimi, ruh\nsağlığı uzmanları, eğitimli meslektaşları ve temsilci kuruluşların birlikte çalıştığı 2012/965\nsayılı Komisyon Tüzüğü 4 numaralı ekine ve buna ilişkin EASA tarafından yayımlanan ilgili\nkabul edilebilir uyumluluk yöntemleri ve yönlendirici notlarına uygun proaktif bir destek\nprogramını,\ne) Doğrulama laboratuvarı: Sağlık Bakanlığı’nın 09/10/2013 tarih ve 28790 sayılı\nResmi Gazete'de yayımlanan Tıbbi Laboratuvarlar Yönetmeliği ve yönetmeliğe dayanak\ngösterilerek yayımlanan Talimat ve Genelgeler ile yetkilendirilen laboratuvarı veya\nyetkilendirilen laboratuvar tarafından il sınırları içinde doğrulama testlerinin yapılamadığının\nbelgelenmesi halinde bu Talimat kapsamında istenilen doğrulama yöntemleriyle madde analizi\nyapma yetkisi bulunan ve ruhsat ekinde bunu belgeleyen tıbbi biyokimya laboratuvarını,\nf) Doğrulama testi: Tarama yöntemi ile elde edilen alkol ve psikoaktif madde test\nsonuçlarının doğrulanmasında kullanılan daha özgül ileri analiz yöntemlerini,\ng) EASA: Avrupa Havacılık Emniyet Ajansını,\nğ) Genel Müdür: Sivil Havacılık Genel Müdürünü,\nh) Genel Müdürlük: Sivil Havacılık Genel Müdürlüğünü,\nı) GMP: Ulaştırma ve Altyapı Bakanlığı ile Sağlık Bakanlığı arasında protokol\nyapılmasına bağlı olarak genel havacılık tıbbı alanında geçerli eğitimi almış Genel Müdürlük\ntarafından AeMC bulunmayan il sınırları içerisinde ihtiyaç duyulması halinde\nyetkilendirilebilecek aile hekimini,\ni) Hava aracı: Havalanabilen ve havada seyredebilme kabiliyetine sahip her türlü\naracını,\nj) Havacılık tıp merkezleri (AeMC): Uçuş ekibi, kabin ekibi ve diğer havacılık\npersoneli sağlık muayenelerinin yapılması için Genel Müdürlük tarafından yetkilendirilmiş,\nkamu/özel kurum ve kuruluşları ile gerçek veya tüzel kişilere ait sağlık işletmelerinin\nbünyesinde kurulmuş merkezleri,\nk) ICAO: Uluslararası Sivil Havacılık Organizasyonunu,\nl) İlgili sivil havacılık işletmesi/kuruluşu: Ticari hava taşıma işletmelerini, hava\nseyrüsefer hizmet sağlayıcılarını, hava aracı bakım kuruluşlarını, balonla ticari havacılık\nfaaliyetlerinde bulunan işletmeleri, uçuş operasyon yetkisine sahip işletmeleri ve uçuş eğitim\norganizasyonlarını,\nm) Kabin ekibi üyesi: İşletici tarafından operasyonlar sırasında yolcular ile uçuşun\nemniyetine ilişkin görevler verilen, uçuş ekibi ya da teknik ekip üyesi dışındaki uygun\nniteliklere sahip bir ekip üyesini,\nn) Kaza kırım sonrası havacılık muayeneleri: Uçuş harekatı esnasında, kişilerin tali\nnedenlerle ve veya kendi kendini veya birbirlerini yaralamaları veya uçuş ekibi ve yolcular için\nayrılan yerler dışında saklanarak kaçak seyahat edenlerin yaralanmaları hariç olmak üzere, hava\naracı içinde veya hava aracından kopan parçalar da dahil olmak üzere hava aracının herhangi\nbir parçasının çarpmasıyla veya hava basıncına maruz kalmak suretiyle yaralanması, motor ve\naksesuarlarda meydana gelen arıza ve hafif hasarlar hariç olmak üzere hava aracının fiziksel\nyapısının veya performansının ve uçuş karakteristiğinin menfi yönde etkilendiği ve bunların\ndeğiştirilmesi veya tamirini gerektirecek derecede hasar ve arızalanması ve hava aracının\nkaybolması veya enkaza ulaşılamayacak bir yere düşmesi ile sonuçlanan olaylar sonrası\ngerçekleştirilen havacılık muayenelerini,\no) Kontrole tabi havacılık personeli: Sivil havacılık alanında görev yapan uçuş ekibi,\nkabin ekibi, hava trafik kontrolörü, hava aracı teknisyeni, uçuş harekât uzmanı ve bunların\nadaylarını,\nö) Limit dışı alkol kullanımı: Sivil havacılık mevzuatlarında belirtilen limitlere aykırı\nşekilde alkollü bulunma veya alkol kullanma halini,\np) Madde / Alkol bağımlılığı: Aşırı alkol ve/ya madde kullanımı, komplikasyonlara\nrağmen son verememe, etkilerine tolerans artışı ve çekilme semptomları oluşmasını,\nr) Madde bağımlılığı tedavi merkezleri: 29/12/2013 tarih ve 28866 sayılı Resmî\nGazete’de yayımlanan Madde Bağımlılığı Tedavi Merkezleri Yönetmeliği ile tanımlanan\nmerkezleri,\ns) Makul şüphe: Psikoaktif madde veya alkol etkisini düşündüren; nefeste alkol kokusu,\nkoordinasyon, algı ve muhakemede belirgin bozulma, tepki zamanının, kendini kontrol etme\nbecerisinin zarar görmesi, muhtemel mahcup edici davranışlar, bir an neşeli bir an üzgün olmak\ngibi ruh halinde gidip gelmeler, ayakta durma, yürüme ve konuşmada güçlük çekme, denge ve\nkoordinasyonun kaybedilmesi, ağrı ve diğer fiziksel duyumların azalması, ağlama ve gülme\narasında gidip gelmek gibi belirgin duygusal tutarsızlıklar, reflekslerin azalması, bilinçte\nbulanıklık görülmesi, gönüllü raporlama yöntemi ile bu hususların gözlemlendiğini içeren ihbar\ndurumunu veya laboratuvar tetkiklerinde ilgili değerlerin yüksek çıkması durumunu,\nş) MCL: Yalnızca çok kabin ekibi üyesi operasyonlarında çalışabilir kısıtlamasını,\nt) OHMP: Ulaştırma ve Altyapı Bakanlığı ile Çalışma ve Sosyal Güvenlik Bakanlığı\narasında protokol yapılmasına bağlı olarak genel havacılık tıbbı alanında geçerli eğitimi almış,\nGenel Müdürlük tarafından AeMC bulunmayan il sınırları içerisinde ihtiyaç duyulması halinde\nyetkilendirilebilecek işyeri hekimini,\nu) OML: Operasyonel Çok Pilot Sınırlamasını,\nü) OSL: Operasyonel Emniyet Pilotu Sınırlamasını,\nv) Promil: Alkolün 1000 ml kanda gram cinsinden miktarını,\ny) Psikoaktif madde: Tütün ve kahve hariç olmak üzere bağımlılık veya sorunlu\nkullanıma yol açabilen, bilinçte, algılarda, duygu durumda, bilişsel işlevlerde değişikliklere yol\naçabilen, alkol ayrı olarak değerlendirileceğinden, opioidler, kannabinoidler, hipnotik ve\nsedatifler, kokain, amfetamin ve diğer uyarıcılar, halüsinojenler, uçucu solventler, sentetikler\nve benzeri kimyasal maddeleri,\nz) SSL: Genel Müdürlükçe belirtilen özel kısıtlamaları,\n\naa) Tarama testi: Test numunesinde maddenin olup olmadığını sistematik olarak ölçen,\ngenellikle kalitatif olan ve belirlenmiş kesim değerine göre sonuçların pozitif veya negatif\nolarak raporlandığı ancak kalitatif veya kantitatif olabilen testleri,\nbb) Uçuş ekibi üyesi: Uçuş süresince bir hava aracının operasyonu için gerekli olan\ngörevleri yerine getirmekten sorumlu, Genel Müdürlük tarafından lisanslandırılmış kişileri,\ncc) Uçuş görev süresi: Herhangi bir ekip üyesinin göreve başlamasının gerekli\ngörüldüğü anda başlayan, bir sektör veya sektörler serisini kapsayan ve söz konusu ekip\nüyesinin görevli ekip üyesi olarak hareket ettiği son sektörün sonunda hava aracının nihai olarak\ndurduğu ve motorların kapatıldığı anda sona eren süreyi,\nçç) Uçuş tabibi: ICAO Doc 8984-AN/895 dokümanında yer alan müfredata uygun\nolarak Havacılık tıbbı alanında geçerli eğitimi almış, Genel Müdürlük tarafından yetkili bir\nHavacılık Tıp Merkezinde görev yapan, uçuş ekibi, kabin ekibi ve diğer havacılık personeli\nsağlık muayenelerinin ve değerlendirmelerinin yapılmasından ve sağlık sertifikalarının\ndüzenlenmesinden sorumlu olan, Genel Müdürlükçe yetkilendirilmiş tıp doktorlarını,\ndd) Yetkili tabip: Genel Müdürlük tarafından gerek görülmesi halinde OHMP, GMP\nyetkilerini icra edebilen, 22/02/2016 tarihli İnsansız Hava Aracı Sistemleri Talimatı\nkapsamında havacılık faaliyetlerinde ve 09/01/2016 tarihli ve 29588 sayılı Resmi Gazete’de\nyayımlanarak yürürlüğe giren Amatör Havacılık Faaliyetleri Yönetmeliği kapsamında amatör\nhavacılık faaliyetlerinde bulunmak isteyen pilot adaylarının veya lisans sahiplerinin sağlık\nmuayenelerini yapmak ve sağlık sertifikalarını düzenlemek amacıyla Genel Müdürlük\ntarafından yetkilendirilmiş, havacılık tıbbı alanında geçerli eğitim almış tıp doktorlarını,\nifade eder."
+    },
+    {
+      "ref": "Madde 5(2)",
+      "parent_ref": "Madde 5",
+      "body": "(2) Bu Talimatta belirtilmeyen tanımlar için, 14/10/1983 tarihli ve 2920 sayılı Türk\nSivil Havacılık Kanunu ile 10/11/2005 tarihli ve 4 numaralı Bakanlıklara Bağlı, İlgili, İlişkili\nKurum ve Kuruluşlar ile Diğer Kurum ve Kuruluşların Teşkilatı Hakkında Cumhurbaşkanlığı\nKararnamesinin 31 inci Bölümü, ilgili diğer mevzuatlarda ve ülkemizin üyesi bulunduğu\nuluslararası sivil havacılık kuruluşları tarafından yayımlanan dokümanlarda belirtilen tanımlar\ngeçerlidir."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "Psikoaktif madde ve limit dışı alkol kullanımı tespitine yönelik kontroller",
+      "body": "Psikoaktif madde ve limit dışı alkol kullanımı tespitine yönelik kontroller"
+    },
+    {
+      "ref": "Madde 6(1)",
+      "parent_ref": "Madde 6",
+      "body": "(1) Denetçi personel tarafından, rastgele alkol ve/veya madde tarama\ntestleri denetimin bir parçası olarak veya kullanımı konusunda makul şüphe durumunda;\na) Hava trafik kontrolörü, hava aracı teknisyeni ve uçuş harekât uzmanlarına görevi\nsüresince,\nb) Uçuş ekibi ve kabin ekibine, uçuş görev süresi öncesi, uçuş görev süresince veya uçuş\ngörev süresi sonundan itibaren en geç 1 saat içerisinde, psikoaktif madde ve limit dışı alkol\nkullanımı tespitine yönelik kontroller gerçekleştirilir."
+    },
+    {
+      "ref": "Madde 6(2)",
+      "parent_ref": "Madde 6",
+      "body": "(2) Alkol ve/veya madde tarama testlerinde pozitif sonuç elde edilmesi halinde, test\nuygulanan kişinin sonuca itirazı durumunda veya ilgili sivil havacılık işletmesinin/kuruluşunun\nprosedürlerinde geçmesi halinde doğrulama testlerinin yapılması sağlanır."
+    },
+    {
+      "ref": "Madde 6(3)",
+      "parent_ref": "Madde 6",
+      "body": "(3) Alkol ve/veya madde tarama testleri kontrole tabi havacılık personelinin sağlığını ve\nitibarını tehlikeye düşürmeyecek şekilde, yolcunun bulunmadığı alanlarda yapılır, tıbbi gizliliğe\nriayet edilir."
+    },
+    {
+      "ref": "Madde 6(4)",
+      "parent_ref": "Madde 6",
+      "body": "(4) Bu Talimat kapsamında Alkol ve/veya madde taraması ve doğrulaması amacıyla\naşağıda açıklanan testler uygulanır:\na) İdrar testi: Alkol ve psikoaktif madde tespitinde kullanılır. İdrar testinde opiyat,\nkokain, esrar, benzodiazepinler, amfetaminler ve gerek duyulması halinde diğer psikoaktif\nmaddelere bakılır. Kanda alkol bakılamadığı durumlarda, gecikmeli durumlarda ve olay-kaza\nsonrasında idrar testinde alkol metaboliti bakılır.\nb) Kan testi: Kanda alkol ve psikoaktif madde tespitinde kullanılır. Nefes testine itiraz\nedilmesi halinde alkol değerinin belirlenmesi için, idrar testi yapılamadığı durumlarda\npsikoaktif madde taraması için en geç 2 saat içinde kan numunesi alınır. Sonuç mg/dl cinsinden\ntespit edilir.\nc) Nefes testi: Kişinin solunum havasındaki alkol miktarı ölçülerek kan alkol miktarı\ndolaylı olarak belirlenir. Sonuç promil cinsinden tespit edilir.\nç) Saç testi: Makul şüphe durumunda, tarama test sonucundan bağımsız olarak\nHavacılık Tıp Merkezleri, Uçuş Tabipleri veya Yetkili Tabipler tarafından psikoaktif madde\nkullanımının belirlenmesi amacıyla belirli miktarda saç veya vücut kılı doğrulama laboratuvar\nortamına alınarak incelenir.\nd) Tırnak analizi: Doğrulama laboratuvarı tarafından, saç testinin uygun olmadığı\ndurumlarda geriye dönük psikoaktif madde kullanımının tespiti için kullanılır.\ne) Tükürük testi: Psikoaktif madde kullanımının belirlenmesi amacıyla yapılır. Test 5-10 dakika içinde sonuçlanır. Rastlantısal uygulamalarda ve makul şüphede kullanılır."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "Kontrol gerektiren durumlar",
+      "body": "MADDE 7 – (1) Tarama testleri ve muayeneler;\na) Genel Müdürlük veya ilgili sivil havacılık işletmesi/kuruluşu tarafından talep\nedilmesi durumunda,\nb) Rastgele olarak uçuş - görev süresince veya 1 saat sonrasına kadar,\nc) Makul şüphe durumunda; her türlü havacılık muayenesi ile uçuş görevleri öncesinde\nveya sonunda,\nç) Bağımlılık olsun olmasın, alkol veya madde kullanımından kaynaklanan zihinsel ya\nda davranış bozuklukları nedeni ile suça karışılması durumunda,\nd) Havacılık tıp merkezlerince gerçekleştirilecek kaza kırım sonrası havacılık\nmuayeneleri ve bu Talimatının 11 inci maddesi kapsamında gerçekleştirilen havacılık\nmuayenelerinde yapılır."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "Testler ve materyaller",
+      "body": "Testler ve materyaller"
+    },
+    {
+      "ref": "Madde 8(1)",
+      "parent_ref": "Madde 8",
+      "body": "(1) Bu Talimat kapsamında yapılacak tarama testleri için:\na) Alkol düzeyinin belirlenmesi amacıyla alkolmetre ile ölçüm testi, psikoaktif madde\nkullanımının belirlenmesi amacıyla idrar ve/veya tükürük numunesinde madde tarama testi\nuygulanır.\nb) Havacılık tıp merkezlerince yapılacak psikoaktif madde tarama testleri için idrar\nnumunesi alınarak madde tarama testi yapılır ve alkol düzeyinin belirlenmesi amacıyla kan\nnumunesi alınarak kanda alkol düzeyi tespit edilir.\nc) Numuneler; Sağlık Bakanlığının 09/10/2013 tarih ve 28790 sayılı Resmi Gazete'de\nyayımlanan Tıbbi Laboratuvarlar Yönetmeliği, 13/12/2016 tarihli “İdrar Numunelerinde\nYasadışı ve Kötüye Kullanılan İlaç ve Madde Analizi Yapan Tıbbi Laboratuvarların İşleyiş\nEsasları” hakkında yazısı ve ekine uygun olarak alınır."
+    },
+    {
+      "ref": "Madde 8(2)",
+      "parent_ref": "Madde 8",
+      "body": "(2) Bu Talimat kapsamında yapılacak doğrulama testleri için:\na) Alkol ve psikoaktif madde tarama test sonucuna test uygulanan kişi tarafından itiraz\nedilmesi veya ilgili sivil havacılık işletmesinin/kuruluşunun prosedürlerinde geçmesi halinde\ndoğrulama testi yapılması için test sırasında alınan veya yapılan test ile eş zamanlı olarak\nalınacak kan, idrar, saç veya tırnak numunesi doğrulama numunesi kabul edilerek gözetim\nzincirine uyularak doğrulama laboratuvarına gönderilir.\nb) Makul şüphe durumunda tarama test sonucundan bağımsız olarak havacılık tıp\nmerkezleri, uçuş tabipleri, yetkili tabipler tarafından aynı numune doğrulama testi yapılması\niçin numune gözetim zincirine uyularak doğrulama laboratuvarına gönderilir.\nc) Numuneler; Sağlık Bakanlığının 09/10/2013 tarih ve 28790 sayılı Resmi Gazete'de\nyayımlanan Tıbbi Laboratuvarlar Yönetmeliği ve bu yönetmeliğe dayanak gösterilerek\nyayımlanan Talimat ve Genelgelere uygun olarak alınır."
+    },
+    {
+      "ref": "Madde 8(3)",
+      "parent_ref": "Madde 8",
+      "body": "(3) Bu Talimat kapsamında denetçi personel tarafından alkolmetre ile yapılan alkol\nölçüm sonucuna veya psikoaktif madde tarama test sonucuna test uygulanan kişi tarafından\nitiraz edilmesi veya ilgili sivil havacılık işletmesinin/kuruluşunun prosedürlerinde geçmesi\nhalinde doğrulama laboratuvarlarında doğrulama testi yapılması amacıyla kan ve/veya idrar\nnumunesi alındığı durumlarda:\na) Aynı gün ve aynı numune üzerinden olmak şartıyla, doğrulama testi yapılması\ntalebine ve kendisinden kan ve/veya idrar numunesi alınmasına izin verdiğine dair Genel\nMüdürlük web sayfasında yayınlanan ve Bilgi Yönetim Sistemi (BYS) uygulamasında\npaylaşılan üç kopyalı Alkol/Psikoaktif Madde Tarama Testi İtirazı, Doğrulama Testi İstek ve\nOnam Formu doldurulur. Form, doğrulama testini alan laboratuvar uzmanı, denetçi personel ve\ndoğrulama testi talep eden kişi tarafından imzalanır.\nb) Tarama testleri için havaalanlarında ilgili sivil havacılık işletmesi/kuruluşu\ntarafından ayrı bir alan oluşturulmadığı durumlarda 03/03/2018 tarihli ve 30349 sayılı Resmi\nGazete’de yayımlanarak yürürlüğe giren Sivil Hava Ulaşımına Açık Havaalanlarında Yer Alan\nTerminaller İle Sıhhi İşyerleri İçin İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmeliğin\n13 üncü maddesine göre havaalanlarında görevlendirilen uçuş tabipleri ve havaalanları dışında\nsağlık birimlerinde çalışan sağlık personeli gözetim ve sorumluluğunda kan ve/veya idrar\nnumunesi alınır.\nc) İtiraz eden kişi çalıştığı ilgili sivil havacılık işletmesinde/kuruluşunda görevli denetçi\npersonel ile beraber numuneyi alacak sağlık birimine gider.\nç) Kan numunesi alınması gereken durumlarda sodyum florür/potasyum oksalatlı iki\nayrı tüpe sağlık personeli tarafından kan alınır.\nd) Kan numunesi alınırken alkollü pamuk kullanılmamalı, her iki tüp doldurulacak\nşekilde kan alınmalı, tüplere numune etiketleri yapıştırılmalıdır.\ne) İdrar numunesi alınır alınmaz, idrar miktarı, idrarın sıcaklığı, rengi ve görünüşü,\nherhangi bir kontaminasyon riskine karşı idrar numunesini alan sağlık personeli tarafından\nkontrol edilir, numune etiketi yapıştırılır.\nf) Genel Müdürlük web sayfasında yayınlanan ve Bilgi Yönetim Sistemi\nuygulamasında paylaşılan Alkol/Psikoaktif Madde Tarama Testi İtirazı, Doğrulama Testi İstek\nve Onam Formunun bir kopyası numuneyi alan sağlık birimine, bir kopyası numune sahibine\nteslim edilir.\ng) Alınan numune/numuneler doğrulama testi talep yazısı ile numune gözetim\nzincirine uyularak sağlık görevlileri tarafından doğrulama laboratuvarına gönderilir."
+    },
+    {
+      "ref": "Madde 9",
+      "heading": "Psikoaktif madde testi yapılacak maddeler",
+      "body": "MADDE 9 – (1) Bu Talimat kapsamında psikoaktif madde tarama testi yapılacak\nmaddelerin listesi 2 yılda bir güncellenmek üzere Genel Müdürlük web sayfasında yayınlanır.\nBu listede geçen psikoaktif maddelere eksiksiz olarak bakılır. Gerekli görüldüğü hallerde\nlistede ilave güncellemeler yapılabilir ve ilave testler yaptırılabilir."
+    },
+    {
+      "ref": "Madde 10",
+      "heading": "Test sonuçları",
+      "body": "MADDE 10 – (1) Alkolmetre ile yapılan ölçüm sonucu promil cinsinden tespit edilir.\nAlkol ölçüm sonucu 0,2 promil üstünde olması durumunda test sonucu pozitif olarak ve limit\ndışı alkol kullanımı olarak değerlendirilir.\n(2) Psikoaktif madde tarama testlerinde aranan maddelerden herhangi birisinin\nbulunması halinde tarama test sonucu pozitif olarak ve psikoaktif madde kullanımı olarak\ndeğerlendirilir.\n(3) Tarama test sonuçlarından herhangi birisi pozitif olup doğrulama testi için numune\nalınan durumlarda doğrulama laboratuvarından gelen test sonucu Genel Müdürlük, havacılık\ntıp merkezi, uçuş tabibi veya yetkili tabipçe değerlendirilinceye kadar pozitif olarak kabul\nedilir. Bu gibi durumlarda doğrulama laboratuvarından alınan test sonucu esas alınır.\n(4) Denetçi personelin testi uygulamasına izin vermeyen kontrole tabi havacılık\npersoneli limit dışı alkol ve psikoaktif madde kullanımı kesin olarak belirlenemediği için\nlisanslarına ait imtiyazlarını ve ilgili yetkilerini kullanamazlar.\n(5) Tarama ve/veya doğrulama testi için numune alımını etkileyecek şekilde davrananlar\nile sorumluluklarına aykırı davrananlar limit dışı alkol ve psikoaktif madde kullanımı kesin\nolarak belirlenemediği için lisanslarına ait imtiyazlarını ve ilgili yetkilerini kullanamazlar ve 11\ninci maddenin 7 inci fıkrasına göre işlem başlatılır."
+    },
+    {
+      "ref": "Madde 11",
+      "heading": "Test sonuçlarının bildirilmesi, değerlendirilmesi ve takibi",
+      "body": "Test sonuçlarının bildirilmesi, değerlendirilmesi ve takibi"
+    },
+    {
+      "ref": "Madde 11(1)",
+      "parent_ref": "Madde 11",
+      "body": "(1) Tarama test sonuçları Genel Müdürlük web sayfasında yayınlanan ve\nBilgi Yönetim Sistemi (BYS) uygulamasında paylaşılan üç kopyalı alkol/psikoaktif madde\ntarama test sonuç formuna işlenir. Tarama test sonuç formunun sağ üst kısmında kırmızı renkle\nbelirtilmiş gizli - kişiye özel kaydı yer alır."
+    },
+    {
+      "ref": "Madde 11(2)",
+      "parent_ref": "Madde 11",
+      "body": "(2) Alkol ve psikoaktif madde tarama test sonuç formunun bir nüshası test uygulanan\nkişiye, bir nüshası kişinin çalıştığı ilgili sivil havacılık işletmesine/kuruluşuna, bir nüshası ise\nyetkili Havacılık Tıp Merkezine veya Genel Müdürlüğe gönderilir."
+    },
+    {
+      "ref": "Madde 11(3)",
+      "parent_ref": "Madde 11",
+      "body": "(3) Doğrulama testi için numune alınan durumlarda doğrulama laboratuvarından\ngönderilen sonuçlar numuneyi alan tarafından kişinin çalıştığı ilgili sivil havacılık\nişletmesine/kuruluşuna ve yetkili Havacılık Tıp Merkezine veya Genel Müdürlüğe gönderilir."
+    },
+    {
+      "ref": "Madde 11(4)",
+      "parent_ref": "Madde 11",
+      "body": "(4) Alkol ve psikoaktif madde tarama ve doğrulama testlerine ilişkin tüm kayıtlar testi\ngerçekleştiren kişi/kuruluş tarafından tıbbi gizliliğe riayet edilerek prosedürlere uygun şekilde\nsaklanır."
+    },
+    {
+      "ref": "Madde 11(5)",
+      "parent_ref": "Madde 11",
+      "body": "(5) Doğrulama test sonucu negatif olanlar hariç, alkol ve/veya psikoaktif madde\ntestlerinden herhangi birisinin pozitif olması durumunda kişi, başarılı tedavi veya takip\nprotokolü uygulanana kadar lisanslarına ait imtiyazlarını ve ilgili yetkilerini kullanamaz. Takip\nsürelerinden bağımsız olarak kişilerden makul şüphe durumunda veya rastlantısal olarak alkol\nve psikoaktif madde testleri istenebilir."
+    },
+    {
+      "ref": "Madde 11(6)",
+      "parent_ref": "Madde 11",
+      "body": "(6) Havacılık muayenesine ilk kez başvuran kişilerde muayene sırasında alkol veya\npsikoaktif madde kullanımı tespit edilmiş ise bu kişiler aşağıda belirtilen durumlarda yeniden\nhavacılık muayenesine alınabilirler.\na) Havacılık Sağlık Talimatı uyarınca Sınıf 1 ve Sınıf 3 sağlık sertifikasına başvuranlar\nen erken bir yıl süre ile üçer aylık periyotlarla psikiyatri muayenesi, alkol ve psikoaktif madde\ntarama testlerine girmesi ve tüm sonuçlarının negatif olması durumunda yeniden havacılık\nmuayenesine alınabilir. Bu kişiler bir yıllık süre boyunca alkol ve veya psikoaktif madde\nkullanmadıklarını Madde Bağımlılığı Tedavi Merkezlerinde sağlık kurulu raporu ile\nbelgelendirmeleri halinde belirtilen süre ve takip gerekliliklerine tabi olmadan havacılık\nmuayenesine alınabilirler.\nb) Havacılık Sağlık Talimatı uyarınca Sınıf 2 ve LAPL sağlık sertifikasına başvuranlar\nile kabin ekibi üyesi, hava aracı teknisyeni ve uçuş harekât uzmanı adayları en erken üç ay süre\nile aylık periyotlarla psikiyatri muayenesi, alkol ve psikoaktif madde tarama testlerine girmesi\nve tüm sonuçlarının negatif olması durumunda yeniden havacılık muayenesine alınabilirler. Bu\nkişiler 3 aylık süre boyunca alkol ve veya psikoaktif madde kullanmadıklarını Madde\nBağımlılığı Tedavi Merkezlerinde sağlık kurulu raporu ile belgelendirmeleri halinde havacılık\nmuayenesine alınabilirler."
+    },
+    {
+      "ref": "Madde 11(7)",
+      "parent_ref": "Madde 11",
+      "body": "(7) Kontrole tabi havacılık personeli bu Talimat kapsamında gerçekleştirilen psikiyatri\nmuayenesi, alkol ve psikoaktif madde tarama testlerinin pozitif sonucunu kabul etmesi veya\nilgili sivil havacılık işletmesinin/kuruluşunun prosedürlerinde geçmesi halinde doğrulama\ntestlerinin neticesinin pozitif olması durumlarında lisanslarına ait imtiyazlarını ve ilgili\nyetkilerini tatbik etmemeleri için 3 ay süresince geçici elverişsiz olarak değerlendirilir."
+    },
+    {
+      "ref": "Madde 11(8)",
+      "parent_ref": "Madde 11",
+      "body": "(8) Test sonuçlarına göre kontrole tabi havacılık personeli rutin takip süreçleri:\na) Havacılık Sağlık Talimatı uyarınca Sınıf 1 sağlık sertifikası sahipleri, en az 18 ay\nboyunca OML ile elverişlilik verilecek şekilde, ilk yıl 3 aylık, ikinci yıl 6 aylık periyotlarla\npsikiyatri muayenesi, alkol ve psikoaktif madde tarama testlerine girmesi ve tüm sonuçlarının\nnegatif olması durumunda yeniden havacılık muayenesine alınabilir. Sağlık sertifikası sahibinin\nsertifika sınıfını değiştirmesi ya da sağlık muayene raporu alması halinde de belirtilen takiplerin\nuygulanmasına devam edilir.\nb) Havacılık Sağlık Talimatı uyarınca Sınıf 2 ve LAPL sağlık sertifikası sahipleri, en az\n12 ay OSL ile elverişlilik verilecek şekilde, bir yıl boyunca üçer aylık periyotlarla psikiyatri\nmuayenesi, alkol ve psikoaktif madde tarama testlerine girmesi ve tüm sonuçlarının negatif\nolması durumunda yeniden havacılık muayenesine alınabilir.\nc) Havacılık Sağlık Talimatı uyarınca Sınıf 3 sağlık sertifikası sahipleri, en az 18 ay\nboyunca SSL ile elverişlilik verilecek şekilde, ilk yıl 3 aylık, ikinci yıl 6 aylık periyotlarla\npsikiyatri muayenesi, alkol ve psikoaktif madde tarama testlerine girmesi ve tüm sonuçlarının\nnegatif olması durumunda yeniden havacılık muayenesine alınabilir.\nç) Kabin ekibi üyeleri, hava aracı teknisyenleri, uçuş harekât uzmanları 1 yıl boyunca\n3 aylık periyotlarla psikiyatri muayenesi, alkol ve psikoaktif madde tarama testlerine girmesi\nve tüm sonuçlarının negatif olması durumunda kısıtlamasız veya MCL ile elverişlilik verilecek\nşekilde yeniden havacılık muayenesine alınabilir."
+    },
+    {
+      "ref": "Madde 11(9)",
+      "parent_ref": "Madde 11",
+      "body": "(9) Alkol / Madde bağımlılığı tanılarını almış kontrole tabi havacılık personeli\nlisanslarına ait imtiyazlarını ve ilgili yetkilerini tatbik edemezler. Bu personel, bağımlılık\nalanında tedavi deneyimine sahip Madde Bağımlılığı Tedavi Merkezlerinde ayaktan veya\nyatarak değerlendirilir. İyileşme ile taburcu olduktan sonra ilk yıl içinde üç ay aralıklarla ikinci\nyılda dört ay aralıklarla üçüncü yıl içinde 6 ay aralıkla değerlendirilen personel bedensel, ruhsal\niyileşmenin gerçekleştiği sosyal uyum halinin işlevsel olduğu Madde Bağımlılığı Tedavi\nMerkezlerinde sağlık kurulu raporu ile belgelendikten sonra görevine dönebilir."
+    },
+    {
+      "ref": "Madde 11(10)",
+      "parent_ref": "Madde 11",
+      "body": "(10) Bağımlılık olsun ya da olmasın, alkol veya madde kullanımından kaynaklanan\nzihinsel ya da davranış bozuklukları nedeni ile suça karışılması durumunda kontrole tabi\nhavacılık personeli havacılık muayenesine girmeden ve elverişlilik almadan lisanslarına ait\nimtiyazlarını ve ilgili yetkilerini kullanamaz."
+    },
+    {
+      "ref": "Madde 11(11)",
+      "parent_ref": "Madde 11",
+      "body": "(11) Havacılık tıp merkezi tarafından bu maddenin 7 nci ve 8 inci fıkralarında belirtildiği\nşekilde kontrole tabi havacılık personelinin kısıtlamalı muayenelerinin tamamlanması\nsonrasında Genel Müdürlüğe kısıtlamasız olacak şekilde son muayene neticelerinin bildirimi\nile takip süreci tamamlanır. İstenilen tüm takip sonuçlarının kabul edilebilir olması durumunda\nve istenen son kısıtlamasız geçirilen muayene sonrası tüm sonuçlarının negatif olması ve Genel\nMüdürlüğe şahsın müracaatı olması halinde, kişi bu Talimat kapsamında yürütülen takip\nsürecinden çıkarılır."
+    },
+    {
+      "ref": "Madde 11(12)",
+      "parent_ref": "Madde 11",
+      "body": "(12) Kontrole tabi havacılık personeli bu Talimat kapsamında yapılan takipleri\nsırasında; psikiyatri muayenesi, alkol ve psikoaktif madde tarama testleri neticesinin negatif\nolması durumunda bir sonraki kontrole kadar ilk yıl için 3 ay, ikinci yıl için 6 ay süreyle elverişli\nolarak değerlendirilir."
+    },
+    {
+      "ref": "Madde 11(13)",
+      "parent_ref": "Madde 11",
+      "body": "(13) Kontrole tabi havacılık personeline verilen elverişsizlik süreleri rutin takip\nsürelerine eklenir. Kontrole tabi havacılık personelinin bu madde kapsamında yapılan takipleri\nsırasında sağlık muayene raporu, sınıf 2, 3 ve LAPL sağlık sertifikası sahibi olup sınıf 1 sağlık\nsertifikasına başvurmaları halinde sınıf 1 sağlık sertifikası düzenlenebilmesi için bu maddenin\nsekizinci fıkrasının (a) bendi uygulanır."
+    },
+    {
+      "ref": "Madde 11(14)",
+      "parent_ref": "Madde 11",
+      "body": "(14) 26/09/2004 tarih ve 5237 sayılı Türk Ceza Kanunu uyarınca bu Talimat\nkapsamında gerçekleştirilen işlemler sırasında konusu suç teşkil eden bir durumla\nkarşılaşılması durumunda Türk Ceza Kanunu hükümlerince bildirim sağlanmalıdır."
+    },
+    {
+      "ref": "Madde 12",
+      "heading": "Kontrole tabi havacılık personelinin sorumluluk, yükümlülükleri",
+      "body": "MADDE 12 – (1) Bu Talimat kapsamında, sivil havacılık faaliyetlerinde görev\nyapmakta olan kontrole tabi havacılık personeli:\na) Hastalığı nedeniyle durumu geçerli sağlık raporu ve/veya hekim reçetesi ile\nbelgelendirerek lisanslarına ait imtiyazlarını ve ilgili yetkilerini yapmaya mani olmadığı bilinen\nhastalığına bağlı bildirilen herhangi bir ilacı kullanmak zorunda olduğu ve bu kullanıma\nOHMP, Yetkili Tabip, Uçuş Tabibi veya Havacılık Tıp Merkezi tarafından elverişlilik verilen\ndurumlar hariç içeriğinde psikoaktif madde bulunan herhangi bir ilacı veya maddeyi\nkullanamaz.\nb) Uçuş görev süresi öncesi, uçuş görev süresi boyunca ve uçuş görev süresi sonu itibarı\nile en geç 1 saat içerisinde ölçülen alkol düzeyi 0,2 promilin üstünde olamaz.\nc) Bu Talimatın 7 nci maddesinde belirtilen aşamalarda alkol ve/veya psikoaktif madde\ntarama testlerini yaptırmakla yükümlüdür.\nç) Tarama testi uygulanan hallerde test sonuçlarından herhangi birisine itiraz ettiği\ndurumda Genel Müdürlük web sayfasında yayınlanan ve Bilgi Yönetim Sistemi uygulamasında\npaylaşılan Alkol/Psikoaktif Madde Tarama Testi İtirazı, Doğrulama Testi İstek ve Onam\nFormunu eksiksiz doldurarak imzalamakla yükümlüdür.\nd) Test uygulanacak durumlarda istenen numune veya numuneleri usulüne uygun\nvermekle yükümlüdür.\ne) Doğrulama testi yapılacak durumlarda numune alımı tamamlanıncaya kadar herhangi\nbir şey yememekle, içmemekle ve herhangi bir ilaç kullanmamakla yükümlüdür.\nf) Herhangi bir hastalık sebebiyle ilaç kullanmak zorunda olduğunda durumu geçerli\nsağlık raporu ve/veya hekim reçetesi ile çalıştığı ilgili sivil havacılık işletmesi/kuruluşu sağlık\nbirimine ve Havacılık Sağlık Talimatı uyarınca vakit kaybetmeksizin bir uçuş tabibine veya\nhavacılık tıp merkezine bildirmek ve uçuş tabibi veya havacılık tıp merkezi tarafından\nelverişlilik verilinceye kadar lisanslarına ait imtiyazlarını ve ilgili yetkilerini tatbik etmemekle\nyükümlüdür.\ng) Alkol ve/veya psikoaktif madde testlerinden herhangi birisinin pozitif olması\ndurumunda herhangi bir ilgili sivil havacılık işletmesinde/kuruluşunda çalışmıyorsa istenen\naralıklarla psikiyatri muayenesi, alkol ve psikoaktif madde tarama testlerini içeren kontrol takip\nmuayenelerini Genel Müdürlükçe yetkilendirilen havacılık tıp merkezlerinde oluşacak tüm\nmaliyetini karşılayarak yaptırmakla ve Genel Müdürlüğe istenildiğinde bildirmekle\nyükümlüdür.\nğ) Bağımlılık olsun ya da olmasın, alkol veya madde kullanımından kaynaklanan\nzihinsel ya da davranış bozuklukları nedeni ile suça karışılması durumunda kontrole tabi\nhavacılık personeli havacılık tıp merkezinde havacılık muayenesine girmeden ve elverişlilik\nalmadan lisanslarına ait imtiyazlarını ve ilgili yetkilerini kullanamaz.\nh) Uygulanabilir olması halinde destek programına katılmalıdır."
+    },
+    {
+      "ref": "Madde 13",
+      "heading": "İlgili sivil havacılık işletmesi/kuruluşu sorumluluk ve yükümlülükleri",
+      "body": "MADDE 13 - (1) Bu Talimat kapsamında ilgili sivil havacılık işletmeleri/kuruluşları:\na) Talimatın yayımı tarihinden itibaren en geç 6 ay içerisinde kontrole tabi havacılık\npersonelinin, ayrıca gerek gördüğü hallerde diğer personelin görevi esnasında psikoaktif madde\nveya limit dışı alkol kullanımını tespit etmeye ve önlemeye yönelik gerekli düzenlemeleri\nyapmakla, denetçi personelini bildirmekle, ihtiyaç duyulan tedbirleri almakla ve bu amaçla\nyapılan düzenlemeye ilgili el kitabında yer vermekle yükümlüdür.\nb) Kontrole tabi havacılık personelinin uçuş görev süresinde psikoaktif madde veya\nlimit dışı alkol kullanımını tespit etmeye yönelik yapılacak rastgele tarama testlerinin söz\nkonusu personelin bir takvim yılında en az %10’unu test edecek şekilde olmasını sağlamakla\nve Genel Müdürlüğe bildirmekle yükümlüdür. İlgili sivil havacılık işletmeleri/kuruluşları,\nkontrole tabi havacılık personeli dışında kalan personele de test yapabilir.\nc) Genel Müdürlüğe bildirilen denetçi personel tarafından yapılan tarama testlerinden\nherhangi birisine ilgili kontrole tabi havacılık personelince itiraz edilmesi durumunda veya ilgili\nsivil havacılık işletmesinin/kuruluşunun prosedürlerinde geçmesi halinde doğrulama testi\nyapılabilmesi için havaalanı veya ilgili sağlık biriminde numune alınması, numunenin\ndoğrulama laboratuvarına gönderilmesi ve doğrulama laboratuvarında doğrulama testlerinin\nyapılması gibi oluşacak tüm maliyetleri karşılamakla yükümlüdür. Diğer ilgili sivil havacılık\nişletmesine/kuruluşuna ait denetçi personelden, havaalanlarında görevlendirilen uçuş\ntabiplerinden, yetkili tabiplerden ve havacılık tıp merkezlerinden konuyla ilgili hizmet\nalınabilir.\nç) Alkol ve/veya psikoaktif madde testlerinden herhangi birisinin pozitif olması\ndurumunda ilgili personel işletmede çalıştığı sürece istenilen takip sürelerine uygun psikiyatri\nmuayenesi, alkol ve psikoaktif madde tarama testlerinin Genel Müdürlükçe yetkili havacılık tıp\nmerkezlerince, oluşacak tüm maliyeti karşılayarak takibinin yapılmasını sağlamakla ve Genel\nMüdürlüğe bildirmekle yükümlüdür.\nd) Alkol ve/veya psikoaktif madde testlerinden herhangi birisinin pozitif olması\ndurumunda uçuş görevlerini planlamadan önce ilgili personelin psikoaktif madde veya limit\ndışı alkol kullanımı hususlarında göreve uygun olup olmadığının belirlenebilmesi için Genel\n\nMüdürlükçe yetkili havacılık tıp merkezlerince kontrolünün yapılarak durumunun\nraporlanmasını sağlamakla ve Genel Müdürlüğe bildirmekle yükümlüdür.\ne) Kontrole tabi havacılık personelinin, hastalığı sebebiyle ilaç kullanması gereken\ndurumlarda, uçuş görevlerini emniyetli şekilde yapmaya uygun olup olmadığı hususunun\nbelirlenmesi amacıyla havacılık tıp merkezlerince değerlendirilmesini sağlamakla yükümlüdür.\nf) Alkol ve psikoaktif madde tarama ve doğrulama testlerine ilişkin tüm kayıtları\ngizliliğe ve güvenliğe riayet ederek doküman prosedürlerine uygun şekilde saklamakla\nyükümlüdür.\ng) Uygulanabilir olması halinde ilgili sivil havacılık işletmesi/kuruluşu, kontrole tabi\nhavacılık personelinin lisanslarına ait imtiyazlarını ve ilgili yetkilerini güvenle kullanma\nyeteneğini olumsuz yönde etkileyebilecek herhangi bir sorunun farkına varma, başa çıkma ve\nüstesinden gelmelerine yardımcı olacak ve destek olacak proaktif ve cezai olmayan bir destek\nprogramını kolaylaştırmalı, programa olanak tanımalı ve erişim sağlamalıdır. Bu erişim tüm\nkontrole tabi havacılık personeline sağlanmalıdır.\nğ) Genel Müdürlük veya havacılık tıp merkezi tarafından her değerlendirme ve\nmuayene için istenilmesi ve uygulanabilir olması halinde verilmek üzere destek programı\nraporlarını sağlamalıdır.\nh) Genel Müdürlüğe alkol düzeyi tespiti ve psikoaktif madde tarama testlerini\nuygulamakla görevlendirdiği, test cihazlarının kullanımı, numune alma teknikleri ve raporlama\nusulleri konularında eğitim almış ve eğitim belgesine sahip denetçi personeli bildirmekle\nyükümlüdür.\nı) Alkolmetre cihaz üreticisince veya ISO/IEC 17025 kapsamında akredite olunan\nlaboratuvarlarca alkolmetre kalibrasyon ölçümlerini yaptırmakla yükümlüdür."
+    },
+    {
+      "ref": "Madde 14",
+      "heading": "Havacılık tıp merkezlerinin sorumluluk, yükümlülükleri",
+      "body": "MADDE 14 - (1) Bu Talimat kapsamında havacılık tıp merkezleri:\na) Sağlık Bakanlığının 09/10/2013 tarih ve 28790 sayılı Resmi Gazete'de yayımlanan\nTıbbi Laboratuvarlar Yönetmeliği, 13/12/2016 tarihli “İdrar Numunelerinde Yasadışı ve\nKötüye Kullanılan İlaç ve Madde Analizi Yapan Tıbbi Laboratuvarların İşleyiş Esasları”\nhakkında yazısı ve ekine uygun olarak madde tarama testleri ve alkol düzeyi tespiti yapılması,\nkayıtların tutulması, sonuçlarının raporlanması, madde tarama test sonuçlarının pozitif olduğu\nve itiraz edildiği durumlarda veya ilgili sivil havacılık işletmesinin/kuruluşunun\nprosedürlerinde geçmesi halinde doğrulama laboratuvarına gönderilmek üzere numune\nalınması, numunelerin gönderilmesi, raporlanması ve sonuçların bildirimine ilişkin\nprosedürlerin Talimatın yayımı tarihinden itibaren en geç bir ay içinde oluşturulması ile\nyükümlüdür.\nb) Tarama test sonuçlarının pozitif olduğu ve itiraz edildiği durumlarda veya ilgili sivil\nhavacılık işletmesinin/kuruluşunun prosedürlerinde geçmesi halinde doğrulama\nlaboratuvarlarına doğrulama testi yapılması amacıyla gönderilecek numunenin alınması ve\ndoğrulama laboratuvarlara gönderilmesi sırasında numune gözetim zincirini oluşturmak ve\ngözetmekle yükümlüdür.\nc) Test sonuçlarını ve kararlarını, test uygulanan kişiye, kişinin çalışmakta olduğu ilgili\nsivil havacılık işletmesine/kuruluşuna ve Genel Müdürlüğe bildirmekle yükümlüdür.\n\nç) Alkol ve psikoaktif madde tarama ve doğrulama testlerine ilişkin tüm kayıtları\ngizliliğe riayet ederek doküman prosedürlerine uygun şekilde saklamakla yükümlüdür.\nd) Psikiyatri muayenesi, alkol ve/veya psikoaktif madde testlerinden herhangi birisinin\npozitif olması durumunda ilgili personele ait istenen sürelere uygun takip muayenelerini\nyapmakla, sonuçlarını Genel Müdürlüğe bildirmekle yükümlüdür.\ne) Genel Müdürlükçe her değerlendirme ve muayene için istenilmesi ve uygulanabilir\nolması halinde verilmek üzere destek programı raporları da dahil olacak şekilde sağlamakla\nyükümlüdür."
+    },
+    {
+      "ref": "Madde 15",
+      "heading": "Tarama testlerini uygulayan denetçi personelin sorumluluk, yükümlülükleri",
+      "body": "Tarama testlerini uygulayan denetçi personelin sorumluluk, yükümlülükleri"
+    },
+    {
+      "ref": "Madde 15(1)",
+      "parent_ref": "Madde 15",
+      "body": "(1) Bu Talimat kapsamında, denetçi personel alkol düzeyi tespiti ve\npsikoaktif madde tarama testlerini yapabilir. Denetçi personelin alkol düzeyi tespiti ve\npsikoaktif madde tarama testlerini uygulayabilmesi için;\na) Genel Müdürlüğe alkol düzeyi tespiti ve psikoaktif madde tarama testlerini\nuygulamakla görevlendirildiğinin ilgili sivil havacılık işletmesi/kuruluşu tarafından\nbildirilmesi,\nb) Test cihazlarının kullanımı, numune alma teknikleri ve raporlama usulleri\nkonularında eğitim almış ve eğitim belgesine sahip olması gereklidir."
+    },
+    {
+      "ref": "Madde 15(2)",
+      "parent_ref": "Madde 15",
+      "body": "(2) Denetçi personel, test uygulanan kişi tarafından alkolmetre ile yapılan alkol ölçüm\nsonucuna ve/veya tükürük numunesinde yapılan madde tarama test sonucuna itiraz edilmesi\nhalinde veya ilgili sivil havacılık işletmesinin/kuruluşunun prosedürlerinde geçmesi halinde\nGenel Müdürlük web sayfasında yayınlanan ve Bilgi Yönetim Sistemi uygulamasında\npaylaşılan Alkol/Psikoaktif Madde Tarama Testi İtirazı, Doğrulama Testi İstek ve Onam\nFormunun doldurulmasını ve imzalanması ile ilgili prosedürün uygulanmasını ve bu\nprosedürün uygulanmaması halinde ilgilinin limit dışı alkol ve psikoaktif madde kullanımı\nbelirlenemediği için kişilerin lisanslarına ait imtiyazlarını ve ilgili yetkilerini tatbik etmemeleri\niçin buna göre gerekli işlemlerin yapılacağı konusunda ilgili kişinin bilgilendirilmesinin\nsağlanmasından sorumludur."
+    },
+    {
+      "ref": "Madde 15(3)",
+      "parent_ref": "Madde 15",
+      "body": "(3) Denetçi personel, doğrulama testi yapılacak durumlarda ilgili sivil havacılık\nişletmesi/kuruluşu sağlık birimi, işyeri hekimi ya da havaalanlarında görevlendirilen uçuş tabibi\ngözetimde kan ve/veya idrar numunesi alınmasını sağlamalıdır. Havaalanları dışında, denetçi\npersonel sağlık personeli değilse, sağlık birimlerinde çalışan sağlık personelini gözeterek kan\nve/veya idrar numunesi alınmasını sağlamalıdır."
+    },
+    {
+      "ref": "Madde 15(4)",
+      "parent_ref": "Madde 15",
+      "body": "(4) Denetçi personel, tarama testlerinin uygulanması, kayıtlarının tutulması ve\nraporlanması aşamalarında gizliliğin sağlanmasından sorumludur."
+    },
+    {
+      "ref": "Madde 15(5)",
+      "parent_ref": "Madde 15",
+      "body": "(5) Denetçi personelin Genel Müdürlük personeli olması halinde; yapılan tarama test\nsonucunun pozitif olduğu durumlarda, test sonucunun ve test uygulanan kişinin bu Talimatın\n13 üncü maddesinin 1 inci fıkrasının c) bendine göre kontrole tabi havacılık personelinin bağlı\nolduğu ilgili sivil havacılık işletmesi/kuruluşu tarafından bildirilen denetçi personele bildirimi\nile Genel Müdürlük denetçi personelinin sorumluluğu sona erer."
+    },
+    {
+      "ref": "Madde 15(6)",
+      "parent_ref": "Madde 15",
+      "body": "(6) Denetçi personel, bu maddenin 5 inci fıkrası kapsamında bildirimi yapılan\npersonelin ilgili sivil havacılık işletmesine/kuruluşuna ait denetçi personel tarafından teslim\nalınması sonrası test sonucuna itiraz edilmesi durumunda veya ilgili sivil havacılık\nişletmesinin/kuruluşunun prosedürlerinde geçmesi halinde doğrulama testi yapılabilmesi için\nhavaalanı veya ilgili sağlık biriminde numune alınması, numunenin doğrulama laboratuvarına\ngönderilmesi ve doğrulama laboratuvarında doğrulama testlerinin gönderiminin\nsağlanmasından sorumludur."
+    },
+    {
+      "ref": "Madde 16",
+      "heading": "İdari Yaptırımlar",
+      "body": "İdari Yaptırımlar"
+    },
+    {
+      "ref": "Madde 16(1)",
+      "parent_ref": "Madde 16",
+      "body": "(1) Bu Talimat kapsamında:\na) Denetçi personel tarafından uygulanan tarama testlerinden herhangi birisine ilişkin\npozitif sonuç elde edilirse, test uygulanan kişinin ilgili lisansının imtiyaz ve yetkileri askıya\nalınır, durum çalıştığı ilgili sivil havacılık işletmesine/kuruluşuna bildirilir, 2920 Sayılı Türk\nSivil Havacılık Kanununun 143 üncü maddesi ve 02/06/2017 tarihli ve 30084 sayılı Resmi\nGazete’de yayımlanarak yürürlüğe giren Pilot Lisans Yönetmeliği kapsamında idari yaptırım\nve 29.01.2013 tarihli ve 28543 sayılı Resmi Gazete'de yayımlanan Sivil Havacılık Genel\nMüdürlüğü Tarafından Verilecek İdari Para Cezaları Hakkında Yönetmeliği’nce idari para\ncezası uygulanır ve bu Talimatın 11 inci maddesi kapsamında takibi yapılır.\nb) Denetçi personel tarafından uygulanacak tarama testlerini yaptırmak istemeyen\nkontrole tabi havacılık personelinin limit dışı alkol ve psikoaktif madde kullanımı\nbelirlenemediği için lisanslarına ait imtiyazlarını ve ilgili yetkilerini tatbik etmemeleri için buna\ngöre gerekli işlemler yapılır, lisans imtiyazlarından men edilir, durum çalıştığı ilgili sivil\nhavacılık işletmesine/kuruluşuna bildirilir ve ilgili mevzuat kapsamında idari para cezası\nuygulanır.\nc) Tarama ve/veya doğrulama testi için numune alımı esnasında numuneyi etkileyecek\nşekilde davrananlar ile sorumluluklarına aykırı davrananların test sonuçları pozitif olarak\nvarsayılır, lisansın imtiyazları askıya alınır, durum çalıştığı ilgili sivil havacılık\nişletmesine/kuruluşuna bildirilir ve ilgili mevzuat kapsamında idari para cezası uygulanır."
+    },
+    {
+      "ref": "Madde 16(2)",
+      "parent_ref": "Madde 16",
+      "body": "(2) Bu Talimat kapsamında ilgili kontrole tabi havacılık personelinden doğrulama testi\niçin numune alınan durumlarda:\na) Doğrulama laboratuvarınca yapılan doğrulama testinin sonucu Genel Müdürlük,\nhavacılık tıp merkezi, uçuş tabibi veya yetkili tabibine bildirilene kadar ilgili kontrole tabi\nhavacılık personelinin lisans imtiyazları ve yetkileri askıya alınır ve durumu çalıştığı ilgili sivil\nhavacılık işletmesine/kuruluşuna bildirilir.\nb) Doğrulama laboratuvarınca yapılan doğrulama testinin sonucu pozitif olduğu\ntakdirde ilgili kontrole tabi havacılık personeli lisans imtiyazları askıya alınır, durumu çalıştığı\nilgili sivil havacılık işletmesine/kuruluşuna bildirilir, ilgili mevzuat kapsamında idari para\ncezası uygulanır ve bu Talimatın 11 inci maddesi kapsamında takibi yapılır.\nc) Doğrulama laboratuvarınca yapılan doğrulama testinin sonucu negatif olduğu\ntakdirde ilgili lisansın imtiyazları ve yetkisi geri verilir."
+    },
+    {
+      "ref": "Madde 16(3)",
+      "parent_ref": "Madde 16",
+      "body": "(3) Bu Talimat kapsamında idari yaptırımların uygulanması diğer mevzuatlardan\nkaynaklanan idari ve cezai yaptırımların uygulanmasını engellemez."
+    },
+    {
+      "ref": "Geçici Madde 1",
+      "heading": "Geçiş Hükmü",
+      "body": "GEÇİCİ MADDE 1 – İlgili sivil havacılık işletmesi/kuruluşu Talimatın yayımı\ntarihinden itibaren en geç 6 ay içerisinde kontrole tabi havacılık personelinin, ayrıca gerek\ngördüğü hallerde diğer personelin görevi esnasında psikoaktif madde veya limit dışı alkol\nkullanımını tespit etmeye ve önlemeye yönelik gerekli düzenlemeleri yapmakla, denetçi\npersonelini bildirmekle, ihtiyaç duyulan tedbirleri almakla ve bu amaçla yapılan düzenlemeye\nilgili el kitabında yer vermekle yükümlüdür."
+    },
+    {
+      "ref": "Geçici Madde 2",
+      "body": "GEÇİCİ MADDE 2 – Havacılık tıp merkezleri, Sağlık Bakanlığı’nın 09/10/2013 tarih\nve 28790 sayılı Resmi Gazete'de yayımlanan Tıbbi Laboratuvarlar Yönetmeliği, 13/12/2016\ntarihli “İdrar Numunelerinde Yasadışı ve Kötüye Kullanılan İlaç ve Madde Analizi Yapan Tıbbi\nLaboratuvarların İşleyiş Esasları” hakkında yazısı ve ekine uygun olarak madde tarama testleri\nve alkol düzeyi tespiti yapılması, kayıtların tutulması, sonuçlarının raporlanması, madde tarama\ntest sonuçlarının pozitif olduğu ve itiraz edildiği durumlarda veya ilgili sivil havacılık\nişletmesinin/kuruluşunun prosedürlerinde geçmesi halinde doğrulama laboratuvarına\ngönderilmek üzere numune alınması, numunelerin gönderilmesi, raporlanması ve sonuçların\nbildirimine ilişkin prosedürlerin Talimatın yayımı tarihinden itibaren en geç bir ay içinde\noluşturulması ile yükümlüdür."
+    },
+    {
+      "ref": "Geçici Madde 3",
+      "body": "GEÇİCİ MADDE 3 – Bu Talimatın yürürlük tarihinden önce 12/03/2014 tarihli Uçuş\nPersoneli Alkol ve Psikoaktif Madde Kontrollerine İlişkin Talimat hükümlerine göre\nyürütülmekte olan işlemler, rutin takip süreci toplamda en az 12 ay olacak şekilde 3’er aylık\nperiyotlarla yürütülür. Bahsi geçen rutin takip süreci sırasında bu Talimat uyarınca elverişsizlik\ngerektiren bir durumla karşılaşılması halinde bu Talimatın 11 inci maddesine göre hareket\nedilir."
+    },
+    {
+      "ref": "Madde 17",
+      "heading": "Yürürlükten kaldırılan mevzuat",
+      "body": "MADDE 17 – (1) Bu Talimatın yürürlüğe girmesi ile Uçuş Personeli Alkol ve\nPsikoaktif Madde Kontrollerine İlişkin Talimat yürürlükten kalkar."
+    },
+    {
+      "ref": "Madde 18",
+      "heading": "Yürürlük",
+      "body": "MADDE 18 – (1) Bu Talimat, yayımlandığı tarihte yürürlüğe girer."
+    },
+    {
+      "ref": "Madde 19",
+      "heading": "Yürütme",
+      "body": "MADDE 19 – (1) Bu Talimat hükümlerini Sivil Havacılık Genel Müdürü yürütür."
+    }
+  ]
+}

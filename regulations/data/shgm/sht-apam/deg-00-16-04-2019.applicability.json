@@ -1,0 +1,280 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-APAM",
+  "revision_label": "Değ. 00 (16.04.2019)",
+  "content_sha256": "ed0d5fd4edd960e130d754d0457ab6b274c7baf7488bf193971bd0570dd97ad2",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 5(1)",
+      "suggestion": "applicable",
+      "note": "Tanım; kabin hizmet elemanı kabin ekibi olmadığından kontrole tabi değil; teyit gerekli: emniyet görevi verilmediği."
+    },
+    {
+      "ref": "Madde 5(2)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 6(1)",
+      "suggestion": "applicable",
+      "note": "Uçuş ekibine görev öncesi/sırası/sonrası rastgele ve makul şüphe testleri; işletme denetçisi uygular."
+    },
+    {
+      "ref": "Madde 6(2)",
+      "suggestion": "applicable",
+      "note": "Pozitif sonuç/itirazda doğrulama testi işletme prosedüründe tanımlanmalı."
+    },
+    {
+      "ref": "Madde 6(3)",
+      "suggestion": "applicable",
+      "note": "İşletme testleri yolcusuz alanda ve tıbbi gizlilikle yapılmalı."
+    },
+    {
+      "ref": "Madde 6(4)",
+      "suggestion": "applicable",
+      "note": "İşletme denetçisinin uyguladığı nefes/tükürük testi yöntemleri bu tanımlara uygun olmalı."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "applicable",
+      "note": "İşletme talebi, rastgele ve makul şüphe testleri işletme programına dahil edilir."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 8(1)",
+      "suggestion": "applicable",
+      "note": "İşletme tarama testleri alkolmetre ve tükürük/idrar testiyle yapılır; yöntem el kitabında tanımlanır."
+    },
+    {
+      "ref": "Madde 8(2)",
+      "suggestion": "applicable",
+      "note": "Doğrulama numunesi gözetim zinciriyle laboratuvara gönderilmeli; işletme prosedürüne alınır."
+    },
+    {
+      "ref": "Madde 8(3)",
+      "suggestion": "applicable",
+      "note": "İtirazda işletme denetçisinin kişiyle sağlık birimine gitmesi ve form süreci işletmece uygulanır."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "applicable",
+      "note": "İşletme tarama kitlerinin GM'nin yayımladığı madde listesini kapsaması izlenir."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "applicable",
+      "note": "0,2 promil sınırı ve testi reddedenin görev yapamaması işletme programında uygulanır."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 11(1)",
+      "suggestion": "applicable",
+      "note": "İşletme denetçisi tarama sonuçlarını GM formuna işler."
+    },
+    {
+      "ref": "Madde 11(2)",
+      "suggestion": "applicable",
+      "note": "Tarama sonuç formunun bir nüshası işletmeye gelir; işletme kaydeder ve işlem yapar."
+    },
+    {
+      "ref": "Madde 11(3)",
+      "suggestion": "applicable",
+      "note": "Doğrulama sonuçları işletmeye bildirilir; işletme sonucu izler."
+    },
+    {
+      "ref": "Madde 11(4)",
+      "suggestion": "applicable",
+      "note": "İşletme denetçisinin yaptığı test kayıtları gizlilikle saklanır."
+    },
+    {
+      "ref": "Madde 11(5)",
+      "suggestion": "applicable",
+      "note": "Pozitif sonuçta personel tedavi/takip tamamlanana kadar görevlendirilmez."
+    },
+    {
+      "ref": "Madde 11(6)",
+      "suggestion": "not_applicable",
+      "note": "İlk kez havacılık muayenesine başvuran adaylara ilişkin AeMC usulü; işletme yükümlülüğü içermez."
+    },
+    {
+      "ref": "Madde 11(7)",
+      "suggestion": "applicable",
+      "note": "Pozitif sonuçta 3 ay geçici elverişsizlik ekip planlamasında uygulanır."
+    },
+    {
+      "ref": "Madde 11(8)",
+      "suggestion": "applicable",
+      "note": "Pozitif sonuç sonrası takip periyotları işletmece izlenir ve maliyeti karşılanır (Md.13)."
+    },
+    {
+      "ref": "Madde 11(9)",
+      "suggestion": "applicable",
+      "note": "Bağımlılık tanılı personel tedavi/rapor olmadan göreve alınmaz."
+    },
+    {
+      "ref": "Madde 11(10)",
+      "suggestion": "applicable",
+      "note": "Madde kaynaklı suça karışan personel elverişlilik alınmadan görevlendirilmez."
+    },
+    {
+      "ref": "Madde 11(11)",
+      "suggestion": "applicable",
+      "note": "Takip sürecinin bitişi işletmece izlenir; personel ancak sonra kısıtsız görevlendirilir."
+    },
+    {
+      "ref": "Madde 11(12)",
+      "suggestion": "applicable",
+      "note": "Takipteki personelin elverişlilik süreleri ekip planlamasında izlenir."
+    },
+    {
+      "ref": "Madde 11(13)",
+      "suggestion": "applicable",
+      "note": "Elverişsizlik sürelerinin takip süresine eklenmesi personel kayıtlarında izlenir."
+    },
+    {
+      "ref": "Madde 11(14)",
+      "suggestion": "applicable",
+      "note": "Süreçte suç teşkil eden durumda TCK bildirimi işletme için de geçerlidir."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "Kontrole tabi personel (pilotlar, varsa teknisyen) yükümlülükleri; işletme eğitim ve OM ile güvenceye alır."
+    },
+    {
+      "ref": "Madde 13",
+      "suggestion": "applicable",
+      "note": "İşletici yükümlülükleri: program, %10 rastgele test, denetçi bildirimi, takip, kayıt, destek programı."
+    },
+    {
+      "ref": "Madde 14",
+      "suggestion": "not_applicable",
+      "note": "Havacılık tıp merkezlerinin yükümlülükleri; işletme AeMC değildir."
+    },
+    {
+      "ref": "Madde 15",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 15(1)",
+      "suggestion": "applicable",
+      "note": "İşletme test uygulayacak denetçisini GM'ye bildirir ve eğitim belgesini sağlar."
+    },
+    {
+      "ref": "Madde 15(2)",
+      "suggestion": "applicable",
+      "note": "İşletme denetçisinin itiraz formu ve bilgilendirme sorumluluğu prosedüre alınır."
+    },
+    {
+      "ref": "Madde 15(3)",
+      "suggestion": "applicable",
+      "note": "İşletme denetçisi doğrulama numunesinin sağlık personeli gözetiminde alınmasını sağlar."
+    },
+    {
+      "ref": "Madde 15(4)",
+      "suggestion": "applicable",
+      "note": "İşletme denetçisi test, kayıt ve raporlamada gizliliği sağlar."
+    },
+    {
+      "ref": "Madde 15(5)",
+      "suggestion": "applicable",
+      "note": "GM denetçisinin pozitif sonucu işletme denetçisine devri; işletme teslim alma usulü kurmalı."
+    },
+    {
+      "ref": "Madde 15(6)",
+      "suggestion": "applicable",
+      "note": "Devir sonrası itirazda doğrulama numunesi ve laboratuvar gönderimi işletme denetçisince sağlanır."
+    },
+    {
+      "ref": "Madde 16",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 16(1)",
+      "suggestion": "applicable",
+      "note": "Pozitif/test reddi halinde lisans askısı işletmeye bildirilir; işletme personeli görevden alır."
+    },
+    {
+      "ref": "Madde 16(2)",
+      "suggestion": "applicable",
+      "note": "Doğrulama sonucuna kadar askı ve sonuç bildirimleri işletmece izlenir."
+    },
+    {
+      "ref": "Madde 16(3)",
+      "suggestion": "applicable",
+      "note": "Tanım/genel hüküm; kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Geçici Madde 1",
+      "suggestion": "not_applicable",
+      "note": "2019 yayımından itibaren 6 aylık geçiş süresi dolmuş; esas yükümlülük Md.13'te."
+    },
+    {
+      "ref": "Geçici Madde 2",
+      "suggestion": "not_applicable",
+      "note": "AeMC'lere ilişkin bir aylık geçiş hükmü; süresi dolmuş, işletme AeMC değildir."
+    },
+    {
+      "ref": "Geçici Madde 3",
+      "suggestion": "not_applicable",
+      "note": "2014 Talimatı kapsamındaki eski takiplere ilişkin geçiş hükmü; süresi dolmuş."
+    },
+    {
+      "ref": "Madde 17",
+      "suggestion": "applicable",
+      "note": "Genel hüküm (yürürlük/yürütme/kaldırma); diğer mevzuattaki uygulamayla tutarlı olarak uygulanır."
+    },
+    {
+      "ref": "Madde 18",
+      "suggestion": "applicable",
+      "note": "Genel hüküm (yürürlük/yürütme/kaldırma); diğer mevzuattaki uygulamayla tutarlı olarak uygulanır."
+    },
+    {
+      "ref": "Madde 19",
+      "suggestion": "applicable",
+      "note": "Genel hüküm (yürürlük/yürütme/kaldırma); diğer mevzuattaki uygulamayla tutarlı olarak uygulanır."
+    }
+  ]
+}
