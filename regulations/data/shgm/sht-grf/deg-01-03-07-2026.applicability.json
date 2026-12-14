@@ -1,0 +1,465 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-GRF",
+  "revision_label": "Değ. 01 (03.07.2026)",
+  "content_sha256": "e1d8a25b211c56916bfea2947ed2bd62a979c7a911fa15ad1459503191d7edf1",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Amaç hükmü; GRF havayolu işletmelerini de kapsar, işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Kapsam havayolu operatörlerini içerir; Aeroglobe RCR kullanıcısı olarak kapsamda."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Dayanak maddesi; genel hüküm, kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Tanımlar (RWYCC, RCAM, RCR, kirletici türleri) performans hesabı ve OM için bilinmeli."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "Kısaltmalar (AIREP, SNOWTAM, RCR vb.); genel hüküm, işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt fıkralar ayrıca değerlendirilmiştir."
+    },
+    {
+      "ref": "Madde 6(1)",
+      "suggestion": "applicable",
+      "note": "RWYCC ve yüzey açıklaması uçuş ekibinin performans hesabında kullanılır; bilgi girdisi."
+    },
+    {
+      "ref": "Madde 6(2)",
+      "suggestion": "applicable",
+      "note": "Pist yüzey durumu terimleri RCR/SNOWTAM yorumu ve performans hesabı için bilinmeli."
+    },
+    {
+      "ref": "Madde 6(3)",
+      "suggestion": "applicable",
+      "note": "Uçuş ekibinin uygun performansı elde etmesine ilişkin; performans girdisi."
+    },
+    {
+      "ref": "Madde 6(4)",
+      "suggestion": "applicable",
+      "note": "RWYCC atanma kriterleri performans etkisine dayanır; uçuş ekibi bilgi girdisi."
+    },
+    {
+      "ref": "Madde 6(5)",
+      "suggestion": "applicable",
+      "note": "Durumsal farkındalık terimleri RCR yorumu için uçuş ekibince bilinmeli."
+    },
+    {
+      "ref": "Madde 6(6)",
+      "suggestion": "not_applicable",
+      "note": "Havaalanı işletmecisi yükümlülüğü; işletme RCR/SNOWTAM kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 6(7)",
+      "suggestion": "not_applicable",
+      "note": "Derinlik/yayılım raporlama prosedürü havaalanı işletmecisine yöneliktir; işletme kullanıcıdır."
+    },
+    {
+      "ref": "Madde 6(8)",
+      "suggestion": "applicable",
+      "note": "Yüzey durumu açıklaması RWYCC ve performans hesabının temeli; bilgi girdisi."
+    },
+    {
+      "ref": "Madde 6(9)",
+      "suggestion": "applicable",
+      "note": "Performans gereksinimleri havaalanı, üretici ve uçak işletmecisi arasında belirlenir; işletme taraf."
+    },
+    {
+      "ref": "Madde 6(10)",
+      "suggestion": "applicable",
+      "note": "Kimyasal/diğer kirletici bilgisi RCR'de yer alır; uçuş ekibi durumsal farkındalık girdisi."
+    },
+    {
+      "ref": "Madde 6(11)",
+      "suggestion": "not_applicable",
+      "note": "Yüzey koşulu belirleme prosedürleri havaalanı işletmecisine yöneliktir; işletme RCR kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt fıkralar ayrıca değerlendirilmiştir."
+    },
+    {
+      "ref": "Madde 7(1)",
+      "suggestion": "applicable",
+      "note": "%10/%25 RCR ve performans etki eşikleri performans girdisi; gözlem yükümlülüğü havaalanındadır."
+    },
+    {
+      "ref": "Madde 7(2)",
+      "suggestion": "not_applicable",
+      "note": "Havaalanı işletmecisi yükümlülüğü; işletme RCR/SNOWTAM kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 7(3)",
+      "suggestion": "applicable",
+      "note": "Diğer kirletici türleri (kül, kum, kauçuk vb.) tanımı uçuş ekibi farkındalığı için bilinmeli."
+    },
+    {
+      "ref": "Madde 7(4)",
+      "suggestion": "applicable",
+      "note": "ICAO Doc 10064 performans hesabı rehberliği işletmenin performans prosedürlerine girdi."
+    },
+    {
+      "ref": "Madde 7(5)",
+      "suggestion": "not_applicable",
+      "note": "Havaalanı işletmecisinin sürtünme ölçümü yükümlülüğü; işletme RCR/SNOWTAM kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 7(6)",
+      "suggestion": "not_applicable",
+      "note": "Havaalanı işletmecisi yükümlülüğü; işletme RCR/SNOWTAM kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 7(7)",
+      "suggestion": "not_applicable",
+      "note": "Havaalanı işletmecisi yükümlülüğü; işletme RCR/SNOWTAM kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 7(8)",
+      "suggestion": "not_applicable",
+      "note": "Sürtünme ölçüm cihazı kullanımı havaalanı işletmecisi işidir; işletme RCR kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 7(9)",
+      "suggestion": "applicable",
+      "note": "Sürtünme ölçümlerinin iniş performansında kullanılamayacağı uçuş ekibince bilinmeli."
+    },
+    {
+      "ref": "Madde 7(10)",
+      "suggestion": "not_applicable",
+      "note": "Ölçüm cihazı standardı havaalanı işletmecisi yükümlülüğü; işletme RCR kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 7(11)",
+      "suggestion": "not_applicable",
+      "note": "Havaalanı işletmecisi yükümlülüğü; işletme RCR/SNOWTAM kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 7(12)",
+      "suggestion": "applicable",
+      "note": "Kaygan ıslak pist bilgisinin kullanıcısı; uçuş ekibi raporları değerlendirmede girdi olur."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt fıkralar ayrıca değerlendirilmiştir."
+    },
+    {
+      "ref": "Madde 8(1)",
+      "suggestion": "applicable",
+      "note": "RCR metodolojisine ilişkin genel hüküm; işletme RCR kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 8(2)",
+      "suggestion": "applicable",
+      "note": "RCR kavramı operasyonel performans hesabı ve uçuş ekibi frenleme raporlarını içerir."
+    },
+    {
+      "ref": "Madde 8(3)",
+      "suggestion": "applicable",
+      "note": "RCAM, RWYCC ile uçuş ekibinin beklemesi gereken frenleme etkisini ilişkilendirir; performans girdisi."
+    },
+    {
+      "ref": "Madde 8(4)",
+      "suggestion": "applicable",
+      "note": "Raporlama hatasına karşı operasyonel emniyet payları işletme performans prosedürlerini ilgilendirir."
+    },
+    {
+      "ref": "Madde 8(5)",
+      "suggestion": "not_applicable",
+      "note": "Yayım formatı/sözdizimi havaalanı ve AIS yükümlülüğü; işletme RCR kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 8(6)",
+      "suggestion": "not_applicable",
+      "note": "Bilgi sağlamada standart prosedür havaalanı işletmecisine yöneliktir; işletme kullanıcıdır."
+    },
+    {
+      "ref": "Madde 8(7)",
+      "suggestion": "not_applicable",
+      "note": "Değerlendirme personelinin eğitimi havaalanı işletmecisi yükümlülüğü; işletme RCR kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 8(8)",
+      "suggestion": "not_applicable",
+      "note": "Havaalanı işletmecisi yükümlülüğü; işletme RCR/SNOWTAM kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 8(9)",
+      "suggestion": "not_applicable",
+      "note": "ATS/AIS birimi yükümlülüğü; işletme RCR/SNOWTAM kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 8(10)",
+      "suggestion": "applicable",
+      "note": "RWYCC iniş yönüne göre iletilir ve RCR uçuşun aşamalarında gerekir; uçuş ekibi bilgi girdisi."
+    },
+    {
+      "ref": "Madde 8(11)",
+      "suggestion": "applicable",
+      "note": "RWYCC uçuş ekibinin operasyonel performans hesabı içindir; performans girdisi."
+    },
+    {
+      "ref": "Madde 8(12)",
+      "suggestion": "applicable",
+      "note": "RCAM üretici verisine dayanır; işletme performans hesabında RWYCC kullanır."
+    },
+    {
+      "ref": "Madde 8(13)",
+      "suggestion": "applicable",
+      "note": "RCAM/RWYCC uçuş ekibinin iniş/kalkış öncesi değerlendirmesinde kullanılır; performans girdisi."
+    },
+    {
+      "ref": "Madde 8(14)",
+      "suggestion": "applicable",
+      "note": "RCAM yapısı RWYCC yorumu için uçuş ekibince bilinmeli; bilgi girdisi."
+    },
+    {
+      "ref": "Madde 8(15)",
+      "suggestion": "applicable",
+      "note": "RCAM değerlendirme kriterleri RWYCC yorumu ve performans hesabı için bilgi girdisi."
+    },
+    {
+      "ref": "Madde 8(16)",
+      "suggestion": "applicable",
+      "note": "RCAM pist durumu açıklaması kalkış/iniş performansıyla doğrudan ilişkili; performans girdisi."
+    },
+    {
+      "ref": "Madde 8(17)",
+      "suggestion": "applicable",
+      "note": "RWYCC ile pilot frenleme raporlarının karşılaştırılması uçuş ekibi raporlamasını gerektirir."
+    },
+    {
+      "ref": "Madde 8(18)",
+      "suggestion": "applicable",
+      "note": "RCR'deki RWYCC uçuş ekibinin performans hesabında kullanılır; işletme RCR kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 8(19)",
+      "suggestion": "applicable",
+      "note": "RCR içeriği/sırası uçuş ekibinin RCR/SNOWTAM yorumlaması için bilinmeli; OM'ye yansıtılır."
+    },
+    {
+      "ref": "Madde 8(20)",
+      "suggestion": "applicable",
+      "note": "RCR durumsal farkındalık bölümündeki taksi yolu/apron bilgisi uçuş ekibince kullanılır."
+    },
+    {
+      "ref": "Madde 8(21)",
+      "suggestion": "applicable",
+      "note": "SNOWTAM'ın tüm pistleri kapsaması pilotun pist seçimi kararını destekler; bilgi girdisi."
+    },
+    {
+      "ref": "Madde 8(22)",
+      "suggestion": "applicable",
+      "note": "Kaydırılmış eşik/kavşak kalkışında RCR yorumu doğrudan uçuş ekibine yöneliktir."
+    },
+    {
+      "ref": "Madde 8(23)",
+      "suggestion": "applicable",
+      "note": "%10 altı kaplamada RWYCC 6 raporlanması performans hesabında bilinmeli (Ek-8A)."
+    },
+    {
+      "ref": "Madde 8(24)",
+      "suggestion": "applicable",
+      "note": "%10-25 kaplamada %25/RWYCC 6 raporlanması performans girdisi (Ek-8A)."
+    },
+    {
+      "ref": "Madde 8(25)",
+      "suggestion": "applicable",
+      "note": "%25 üstü kaplamada RWYCC'nin RCAM'a göre belirlenmesi performans girdisi."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt fıkralar ayrıca değerlendirilmiştir."
+    },
+    {
+      "ref": "Madde 9(1)",
+      "suggestion": "not_applicable",
+      "note": "Havaalanı işletmecisi yükümlülüğü; işletme RCR/SNOWTAM kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 9(2)",
+      "suggestion": "not_applicable",
+      "note": "Havaalanı işletmecisi yükümlülüğü; işletme RCR/SNOWTAM kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 9(3)",
+      "suggestion": "applicable",
+      "note": "Bilgi kaynakları (AIS, SNOWTAM, ATIS, ATC) ve SNOWTAM önemli değişiklik kriterleri işletmece bilinmeli."
+    },
+    {
+      "ref": "Madde 9(4)",
+      "suggestion": "applicable",
+      "note": "SNOWTAM'ın 8 saatlik geçerliliği uçuş planlama ve performans hesabında dikkate alınır."
+    },
+    {
+      "ref": "Madde 9(5)",
+      "suggestion": "applicable",
+      "note": "RCR iletim yolları ve pilotun pist yüzeyi AIREP'i uçuş ekibini doğrudan ilgilendirir."
+    },
+    {
+      "ref": "Madde 9(6)",
+      "suggestion": "not_applicable",
+      "note": "Havaalanı işletmecisi yükümlülüğü; işletme RCR/SNOWTAM kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 9(7)",
+      "suggestion": "not_applicable",
+      "note": "Kirletici değerlendirmesi havaalanı işletmecisi yükümlülüğü; işletme RCR kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 9(8)",
+      "suggestion": "not_applicable",
+      "note": "ATS/AIS birimi yükümlülüğü; işletme RCR/SNOWTAM kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 9(9)",
+      "suggestion": "not_applicable",
+      "note": "RWYCC düşürme/yükseltme havaalanı işletmecisi yetkisi; işletme RCR kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "applicable",
+      "note": "Başlık maddesi; alt fıkralar ayrıca değerlendirilmiştir."
+    },
+    {
+      "ref": "Madde 10(1)",
+      "suggestion": "not_applicable",
+      "note": "Havaalanı işletmecisi yükümlülüğü; işletme RCR/SNOWTAM kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 10(2)",
+      "suggestion": "not_applicable",
+      "note": "Havaalanı işletmecisi yükümlülüğü; işletme RCR/SNOWTAM kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 10(3)",
+      "suggestion": "not_applicable",
+      "note": "Sürekli sürtünme ölçüm cihazı kullanımı havaalanı işletmecisi işidir; işletme RCR kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 10(4)",
+      "suggestion": "not_applicable",
+      "note": "Havaalanı işletmecisi yükümlülüğü; işletme RCR/SNOWTAM kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 10(5)",
+      "suggestion": "not_applicable",
+      "note": "Havaalanı işletmecisi yükümlülüğü; işletme RCR/SNOWTAM kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 10(6)",
+      "suggestion": "not_applicable",
+      "note": "Havaalanı işletmecisi yükümlülüğü; işletme RCR/SNOWTAM kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 10(7)",
+      "suggestion": "applicable",
+      "note": "Raporlanan derinlik değerleri ve önemli değişim kriterleri (Ek-8B) performans girdisi; değerlendirme havaalanında."
+    },
+    {
+      "ref": "Madde 10(8)",
+      "suggestion": "not_applicable",
+      "note": "Havaalanı işletmecisi yükümlülüğü; işletme RCR/SNOWTAM kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 10(9)",
+      "suggestion": "not_applicable",
+      "note": "Havaalanı işletmecisi yükümlülüğü; işletme RCR/SNOWTAM kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 10(10)",
+      "suggestion": "not_applicable",
+      "note": "Havaalanı işletmecisi yükümlülüğü; işletme RCR/SNOWTAM kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 10(11)",
+      "suggestion": "applicable",
+      "note": "KÖTÜ/ZAYIF pilot frenleme raporları değerlendirmeyi tetikler; uçuş ekibi raporlama yükümlülüğü."
+    },
+    {
+      "ref": "Madde 10(12)",
+      "suggestion": "not_applicable",
+      "note": "Havaalanı işletmecisi yükümlülüğü; işletme RCR/SNOWTAM kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 10(13)",
+      "suggestion": "not_applicable",
+      "note": "Havaalanı işletmecisi yükümlülüğü; işletme RCR/SNOWTAM kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 10(14)",
+      "suggestion": "not_applicable",
+      "note": "DOL/MPL/MFL sürtünme seviyesi karşılaştırması havaalanı işletmecisi yükümlülüğüdür."
+    },
+    {
+      "ref": "Madde 10(15)",
+      "suggestion": "applicable",
+      "note": "Bilgi zincirinin son kullanıcısına (uçuş ekibi) GRF eğitimi verilmeli; işletme eğitim programına yansır."
+    },
+    {
+      "ref": "Madde 10(16)",
+      "suggestion": "not_applicable",
+      "note": "Eğitim planı havaalanı personeline yöneliktir; havaalanı işletmecisi yükümlülüğü."
+    },
+    {
+      "ref": "Madde 10(17)",
+      "suggestion": "applicable",
+      "note": "Pilot frenleme/pist yüzeyi raporları değerlendirmede doğrudan girdi; uçuş ekibi raporlaması."
+    },
+    {
+      "ref": "Madde 10(18)",
+      "suggestion": "applicable",
+      "note": "İki ardışık KÖTÜ/ZAYIFTAN DÜŞÜK pilot raporu değerlendirmeyi tetikler; uçuş ekibi raporlaması."
+    },
+    {
+      "ref": "Madde 11",
+      "suggestion": "not_applicable",
+      "note": "Sürtünme değerlendirme kayıtları havaalanı işletmecisi yükümlülüğü; işletme RCR kullanıcısıdır."
+    },
+    {
+      "ref": "Madde 12",
+      "suggestion": "applicable",
+      "note": "Yürürlük maddesi; genel hüküm, kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 13",
+      "suggestion": "applicable",
+      "note": "Yürütme maddesi; genel hüküm, kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "Madde 14",
+      "suggestion": "applicable",
+      "note": "Önceki GRF talimatını kaldıran genel hüküm; işletme güncel talimata atıf yapmalı."
+    },
+    {
+      "ref": "Ek-7",
+      "suggestion": "applicable",
+      "note": "Sürtünme seviyeleri tablosu bilgi/performans girdisi olarak işletmece bilinmeli."
+    },
+    {
+      "ref": "Ek-8",
+      "suggestion": "applicable",
+      "note": "Kirletici kaplama yüzdesi ve derinlik tabloları RCR yorumu ve performans hesabında kullanılır."
+    }
+  ]
+}

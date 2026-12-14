@@ -1,0 +1,49 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-GRF",
+  "revision_label": "Değ. 01 (03.07.2026)",
+  "content_sha256": "e1d8a25b211c56916bfea2947ed2bd62a979c7a911fa15ad1459503191d7edf1",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "Madde 6(11)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(12)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(10)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(8)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(6)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6(10)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(21)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(24)",
+      "result": "match"
+    }
+  ]
+}

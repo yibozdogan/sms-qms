@@ -1,0 +1,34 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "HUD-2017/1",
+  "revision_label": "25.08.2017",
+  "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı",
+  "content_sha256": "931cb8d4bcbc6e0d49faebf5ceebac494ec10fdae3cf20369bdac997d0d5abe3",
+  "missing_refs": [],
+  "results": [
+    {
+      "ref": "Giriş",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 1",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 2",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 3",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 4",
+      "result": "match"
+    },
+    {
+      "ref": "Son hüküm",
+      "result": "match"
+    }
+  ]
+}

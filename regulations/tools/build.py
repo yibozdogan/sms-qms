@@ -256,6 +256,91 @@ def shuo4208(lines):
         reqs.append({"ref": f"Gereklilik {n}", "body": f"{n}. {t(g)}\nBirim: {t(org)}\nMevzuat: {t(mev)}\nİstek türü: {t(tur)}\nTahmini cevaplama süresi: {t(sure)}"})
     return reqs
 
+# SHT-GRF PDF'inin her sayfasında çapraz filigran var: 5, 1-, 73, 87, 34, -5, 31, 77, 48, 53 parçaları. Varsayılan pdftotext bunları
+# metnin arasına serpiştirir ve bent harflerini ("a)", "b)") metinden ayırır; -layout çıktısı okuma sırasını korur, bu yüzden -layout kullanılır.
+# Filigran parçaları ya tek başına satırdır ya da satır sonuna sütun boşluğuyla eklenmiştir (squash_layout inline_drop); yalnız bu iki
+# biçim atılır, gövdedeki sayılar (ör. "RWYCC 5", Ek tablolarındaki değerler) satır içinde kaldığı için etkilenmez.
+GRF_WM = r'5|1-|-5|73|87|34|31|77|48|53'
+GRF_PAGE = [r'Yayım Tarihi Değişiklik No Değişiklik Tarihi Sayfa', r'SHT – GRF', r'08/09/2024 01 03/07/2026 \d+ / 29']
+def grf_lines():
+    lines = squash_layout(open(f'{R}/sht-grf.layout.txt').read(), inline_drop=GRF_WM).split('\n')
+    lines = [l for l in lines if not re.fullmatch(GRF_WM, l) and not any(re.fullmatch(d, l) for d in GRF_PAGE)]
+    lines = [l for l in lines if l.strip()]  # sayfa sonu/filigran boşlukları atılır; kaynak satırları korunur
+    lines = [l.replace(' ', '- ') for l in lines]  # Madde 6(2) madde işareti (Symbol yazı tipi karakteri) "- " olur
+    # Bent harfi metnin ilk satırından ayrılıp bir alt satıra düşmüş (4 yer): Madde 4(1)(t), Madde 8(18)(a) ve (c), Madde 9(3)(a).
+    # Harf, kaynak sırasına göre ait olduğu satırın başına alınır.
+    out, n = [], 0
+    for i, l in enumerate(lines):
+        if re.fullmatch(r'[a-zçğıöşü]\)', l):
+            n += 1
+            if lines[i + 1].startswith('Havaalanlarındaki Havacılık Bilgi Yönetimi'):  # Madde 9(3)(a): harf sonraki satırın başına
+                lines[i + 1] = l + ' ' + lines[i + 1]
+            elif l == 'c)':  # Madde 8(18)(c): harf (b) bendinin satırları arasına düşmüş
+                j = next(k for k in range(i, len(lines)) if lines[k].startswith('Kirletici maddelerin türüne, derinliğine'))
+                lines[j] = 'c) ' + lines[j]
+            else:  # t) ve a): harf üstteki satırın başına
+                out[-1] = l + ' ' + out[-1]
+        else:
+            out.append(l)
+    assert n == 4, n
+    return out
+
+GRF_EK7 = ['Ölçüm Cihazı | Test Lastik Tipi | Lastik Basıncı (kPa) | Ölçüm Hızı (km/h) | Su Filmi Derinliği (mm) | Yeni Yüzey Tasarım Seviyesi | Bakım Planlama Seviyesi | Minimum Sürtünme Seviyesi']
+for _n, _t, _k, _l, _a, _m in [('Mu-meter Trailer', 'A', 70, 65, '0.72', ('0.52', '0.42')), ('Mu-meter Trailer', 'A', 70, 95, '0.66', ('0.38', '0.26')),
+        ('Skiddometer Trailer', 'B', 210, 65, '0.82', ('0.60', '0.50')), ('Skiddometer Trailer', 'B', 210, 95, '0.74', ('0.47', '0.34')),
+        ('Surface Friction Tester Vehicle', 'B', 210, 65, '0.82', ('0.60', '0.50')), ('Surface Friction Tester Vehicle', 'B', 210, 95, '0.74', ('0.47', '0.34')),
+        ('Runway Friction Tester Vehicle', 'B', 210, 65, '0.82', ('0.60', '0.50')), ('Runway Friction Tester Vehicle', 'B', 210, 95, '0.74', ('0.54', '0.41')),
+        ('TATRA Friction Tester Vehicle', 'B', 210, 65, '0.76', ('0.57', '0.48')), ('TATRA Friction Tester Vehicle', 'B', 210, 95, '0.67', ('0.52', '0.42')),
+        ('RUNAR Trailer', 'B', 210, 65, '0.69', ('0.52', '0.45')), ('RUNAR Trailer', 'B', 210, 95, '0.63', ('0.42', '0.32')),
+        ('Grip Tester Trailer', 'C', 140, 65, '0.74', ('0.53', '0.43')), ('Grip Tester Trailer', 'C', 140, 95, '0.64', ('0.36', '0.24'))]:
+    GRF_EK7.append(f'{_n} | {_t} | {_k} | {_l} | 1.00 | {_a} | {_m[0]} | {_m[1]}')
+GRF_EK8 = ['A) Kirletici Kaplama Yüzdesi', 'Değerlendirilen Yüzde (%) | Raporlanan Yüzde (%)', '10 - 25 | 25', '26 - 50 | 50', '51- 75 | 75', '76 - 100 | 100', '',
+    'B) Kirleticiler İçin Derinlik Değerlendirmesi', 'Kirletici Türü | Raporlanacak Geçerli Değerler | Önemli Değişim Kriteri',
+    'DURGUN SU | 04, ardından değerlendirilen değer | 3 mm’den 15 mm’ye kadar ve 15 mm dahil', 'SULU KAR | 03, ardından değerlendirilen değer | 3 mm’den 15 mm’ye kadar ve 15 mm dahil',
+    'ISLAK KAR | 03, ardından değerlendirilen değer | 5 mm', 'KURU KAR | 03, ardından değerlendirilen değer | Değerlendirilen değerdeki değişim', '']
+
+def grf_ekler(reqs):
+    # Ek-1…Ek-5 (bilgi akışı ve akış şemaları, pistin üçte birlik bölümleri örneği) PDF'te görüntüdür, metin içermez: alınmaz.
+    # Ek-6 (RCAM) tek görüntüdür (27. sayfa, 1198x823 piksel; metin katmanında yalnız "EK-6 RCAM" başlığı vardır): matris metin olarak
+    # okunamadığından alınmaz. Ek-7 ve Ek-8 metin tablolarıdır: -layout satırlarındaki hücre kırılmaları (ör. "Vehicle" alt satırı, çok satırlı
+    # hücreler) birleştirilip sütunlar " | " ile ayrılır; her sözcüğün kaynak satırlarında bulunduğu aşağıda doğrulanır. Tablo altındaki
+    # "Kaynak/Not" satırları kaynaktaki gibi alınır.
+    from parse import tidy
+    L = grf_lines()
+    e7 = next(i for i, l in enumerate(L) if l.startswith('Ek-7 Islak Pist'))
+    e8 = next(i for i, l in enumerate(L) if l.startswith('Ek-8 (A-B)'))
+    k7 = next(i for i in range(e7, e8) if L[i].startswith('Kaynak:'))
+    k8 = next(i for i in range(e8, len(L)) if L[i].startswith('Not 1.'))
+    for rows, src in ((GRF_EK7, ' '.join(L[e7 + 1:k7])), (GRF_EK8, ' '.join(L[e8 + 1:k8]))):
+        words = re.findall(r'[^\s|]+', ' '.join(rows))
+        for w in words:
+            assert w in src.split(), w
+    reqs.append({'ref': 'Ek-7', 'heading': L[e7][len('Ek-7 '):], 'body': tidy(GRF_EK7 + [''] + L[k7:e8])})
+    reqs.append({'ref': 'Ek-8', 'heading': L[e8][len('Ek-8 '):], 'body': tidy(GRF_EK8 + L[k8:])})
+    return reqs
+
+def hud_2017_1(lines):
+    # HUD 2017/1'de MADDE yapısı yoktur: "HUD 2017/1" başlığından sonra giriş paragrafları, ardından 1.–4. numaralı paragraflar,
+    # sonra uyum süresini bildiren numarasız kapanış paragrafı gelir. Giriş -> "Giriş"; numaralı paragraf (a), b), c) alt bentleriyle) -> "Madde N";
+    # "İşletmelerin Genelge hükümlerine uyumunu …" paragrafı -> "Son hüküm". "Gereğini rica ederim.", imza bloğu, dağıtım listesi ve e-imza notu alınmaz.
+    # Sayı/tarih/Konu üst bilgisi giriş dışında kalır. Ek-1/Ek-2 (AIP GEN 1.2'deki sigorta belge formatları) bu PDF'te yoktur; metne atıf yapılır, ayrıca alınmaz.
+    from parse import tidy
+    L = [l.strip() for l in lines if l.strip()]
+    s = next(i for i, l in enumerate(L) if l == 'HUD 2017/1') + 1
+    e = next(i for i, l in enumerate(L) if l.startswith('Gereğini rica ederim'))
+    t = next(i for i in range(s, e) if L[i].startswith('İşletmelerin Genelge hükümlerine'))
+    heads, expect = [], 1
+    for i in range(s, t):
+        if re.match(rf'^{expect}\.\s+\S', L[i]):
+            heads.append(i); expect += 1
+    assert len(heads) == 4, heads
+    reqs = [{'ref': 'Giriş', 'heading': 'Giriş', 'body': tidy(L[s:heads[0]])}]
+    for k, h in enumerate(heads):
+        reqs.append({'ref': f'Madde {k + 1}', 'body': tidy(L[h:heads[k + 1] if k + 1 < len(heads) else t])})
+    reqs.append({'ref': 'Son hüküm', 'heading': 'Uyum süresi', 'body': tidy(L[t:e])})
+    return reqs
+
+
 docs = {
   'shy-sms': dict(
     lines=lambda: clean_pages(open(f'{R}/shy-sms.txt').read(), header_end='YÖNETMELİK', drop=[r'Sayfa \d+ / \d+']),
@@ -548,6 +633,43 @@ docs = {
     reg={"code": "SHUO4208", "title": "Hava Taksi Ön İzin Başvurusu e-Devlet Hizmet Gereklilikleri (SHUO4208)", "kind": "diger", "phase": "faz_1a"},
     rev={"label": "e-Devlet listesi 07.11.2026", "published_on": "2026-11-07", "effective_on": "2026-11-07",
          "source_path": BASE + "10.1_Yönetmelikler/10.1.1_Lisanslandırma/SHY-6A Ticari Hava Taşıma İşletmeleri/SHUO4208 Hizmet Gereklilikleri (07.11.2026).xlsx"}),
+  'sht-grf': dict(
+    # Filigran ve bent harfi düzeltmeleri grf_lines'ta; Ek-1…Ek-6 görüntüdür (alınmaz), Ek-7 ve Ek-8 grf_ekler ile eklenir.
+    # Kaynakta Madde 7 ve Madde 9'da fıkra numaraları tekrar eder (Madde 7: (4),(5) iki kez; Madde 9: (2),(3) iki kez); metin olduğu gibi bırakılır,
+    # fıkra bölmesi sıralı numarayı izler, yinelenen numaralı fıkralar bir önceki fıkranın gövdesinde kalır.
+    # Yürürlük (Madde 12): "yayımlandığı tarihte"; SHGM yayım tarihi 27.07.2026 kabul edilir (künyedeki Yayım Tarihi 08/09/2024 ilk yayımdır).
+    lines=grf_lines,
+    reg={"code": "SHT-GRF", "title": "Küresel Raporlama Formatı Uygulamalarına İlişkin Talimat", "kind": "talimat", "phase": "faz_1a"},
+    rev={"label": "Değ. 01 (03.07.2026)", "published_on": "2026-07-27", "effective_on": "2026-07-27",
+         "source_path": BASE + "10.2_Talimatlar/10.2.2_Operasyon/SHT-GRF Küresel Raporlama Formatı/SHT-GRF Değ.01 (03.07.2026).pdf"},
+    kw={'end_marker': r'^EKLER$'},
+    post=grf_ekler),
+  'hud-2022-1': dict(
+    # Üst bilgi (T.C./Bakanlık/Sayı/tarih/Konu/GENELGE/HUD 2022/1) MADDE 1'den önce olduğundan ayrıştırıcı tarafından atlanır; "n/3" sayfa numaraları atılır.
+    # "Bilgilerinizi ve gereğini rica ederim", e-onay/imza bloğu ve "EKLER: EK-1 - İş Uçuşu Bildirme Formu" (form şablonu) alınmaz.
+    # Yürürlük (Madde 10): 15 Haziran 2022.
+    lines=lambda: clean_pages(open(f'{R}/hud-2022-1.txt').read(), drop=[r'\d/3']),
+    reg={"code": "HUD-2022/1", "title": "İş Uçuşları Genelgesi", "kind": "genelge", "phase": "faz_1a"},
+    rev={"label": "31.05.2022", "published_on": "2022-05-31", "effective_on": "2022-06-15",
+         "source_path": BASE + "10.3_Genelgeler/10.3.3_Operasyon/HUD-2022-1 İş Uçuşları/HUD-2022-1 (31.05.2022).pdf"},
+    kw={'end_marker': r'^Bilgilerinizi ve gereğini'}),
+  'hud-2020-1': dict(
+    # Rev01 (28.07.2021): değişiklik notları "( Değişik: 28/07/2021 - 5278 )" / "( Ek: … )" kaynaktaki gibi kalır. Üst bilgi ve "n/3" sayfa numaraları atılır;
+    # "Bilgilerinizi ve gereğini rica ederim", e-onay bloğu ve "EKLER: EK-1 - Yabancı Tescilli Hava Aracı Uçuş İzin Talep Formu" (form şablonu) alınmaz.
+    # Yürürlük (Madde 9): "yayımlandığı tarihte" -> 28.07.2021 (Rev01 tarihi).
+    lines=lambda: clean_pages(open(f'{R}/hud-2020-1.txt').read(), drop=[r'\d/3']),
+    reg={"code": "HUD-2020/1", "title": "Türkiye Hava Sahasında Uçuş Gerçekleştirecek Yabancı Tescilli Hava Araçları Genelgesi", "kind": "genelge", "phase": "faz_1a"},
+    rev={"label": "Rev01 (28.07.2021)", "published_on": "2021-07-28", "effective_on": "2021-07-28",
+         "source_path": BASE + "10.3_Genelgeler/10.3.3_Operasyon/HUD-2020-1 Yabancı Tescilli Hava Araçları/HUD-2020-1 Rev01 (28.07.2021).pdf"},
+    kw={'end_marker': r'^Bilgilerinizi ve gereğini'}),
+  'hud-2017-1': dict(
+    # MADDE yapısı yok; hud_2017_1 numaralı paragrafları ayrıştırır. "n/4" sayfa numaraları atılır. Yürürlük tarihi metinde belirtilmemiştir
+    # (uyum süresi 15 Eylül 2017); genelge tarihi 25.08.2017 kullanılır.
+    lines=lambda: clean_pages(open(f'{R}/hud-2017-1.txt').read(), drop=[r'\d/4']),
+    parser=hud_2017_1,
+    reg={"code": "HUD-2017/1", "title": "Uçuş İzni İşlemlerinde Gönderilen Sigorta Belgeleri Genelgesi", "kind": "genelge", "phase": "faz_1a"},
+    rev={"label": "25.08.2017", "published_on": "2017-08-25", "effective_on": "2017-08-25",
+         "source_path": BASE + "10.3_Genelgeler/10.3.3_Operasyon/HUD-2017-1 Uçuş İzni Sigorta Belgeleri/HUD-2017-1 (25.08.2017).pdf"}),
 }
 
 for code, d in docs.items():
