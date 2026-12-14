@@ -1,0 +1,1954 @@
+{
+ "authority_code": "EASA",
+ "regulation_code": "EAR Air OPS AMC/GM CAT",
+ "revision_label": "Mart 2026",
+ "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı",
+ "content_sha256": "83673f26d3033af1f9227bf00daf9efbe38a1e36a5375e947f08f57126d1aa02",
+ "missing_refs": [],
+ "results": [
+  {
+   "ref": "AMC1 CAT.GEN.MPA.100(b)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.GEN.MPA.100(c)(1)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.GEN.MPA.100(c)(2)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.GEN.MPA.105(a)(10)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.GEN.MPA.115(a)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.GEN.MPA.115",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.GEN.MPA.124",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.GEN.MPA.125",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.GEN.MPA.125",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.GEN.MPA.130",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.GEN.MPA.135(a)(3)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.GEN.MPA.140",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.GEN.MPA.140",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.GEN.MPA.140",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.GEN.MPA.140",
+   "result": "match"
+  },
+  {
+   "ref": "GM3 CAT.GEN.MPA.140",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.GEN.MPA.141",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.GEN.MPA.141",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.GEN.MPA.141(a)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.GEN.MPA.141(a)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.GEN.MPA.141(b)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.GEN.MPA.141(b)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC3 CAT.GEN.MPA.141(b)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.GEN.MPA.141(b)",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.GEN.MPA.141(b)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.GEN.MPA.145",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.GEN.MPA.155",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.GEN.MPA.160",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.GEN.MPA.161",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.GEN.MPA.170(b)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.GEN.MPA.170(b)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.GEN.MPA.170(b)",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.GEN.MPA.170(b)",
+   "result": "match"
+  },
+  {
+   "ref": "GM3 CAT.GEN.MPA.170(b)",
+   "result": "match"
+  },
+  {
+   "ref": "GM4 CAT.GEN.MPA.170(b)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.GEN.MPA.170(c)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.GEN.MPA.175(b)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.GEN.MPA.175(b)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.GEN.MPA.175(c)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.GEN.MPA.180",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.GEN.MPA.180(a)(1)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.GEN.MPA.180(a)(5)(6)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.GEN.MPA.180(a)(9)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.GEN.MPA.180(a)(13)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.GEN.MPA.180(a)(14)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.GEN.MPA.180(a)(18)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.GEN.MPA.180(a)(18)",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.GEN.MPA.180(a)(18)",
+   "result": "match"
+  },
+  {
+   "ref": "GM3 CAT.GEN.MPA.180(a)(18)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.GEN.MPA.180(a)(23)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.GEN.MPA.195(a)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.GEN.MPA.195(a)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.GEN.MPA.195(b)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.GEN.MPA.195(b)",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.GEN.MPA.195(b)",
+   "result": "match"
+  },
+  {
+   "ref": "GM3 CAT.GEN.MPA.195(b)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.GEN.MPA.195(f)(1)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.GEN.MPA.195(f)(1a)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.GEN.MPA.195(f)(2)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.GEN.MPA.195(f)(3)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.GEN.MPA.195(f)(3a)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.GEN.MPA.195(f)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.GEN.MPA.200",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.GEN.MPA.200",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.GEN.MPA.200(e)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.GEN.MPA.205",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.GEN.MPA.205",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.GEN.MPA.205",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.GEN.MPA.205",
+   "result": "match"
+  },
+  {
+   "ref": "GM3 CAT.GEN.MPA.205",
+   "result": "match"
+  },
+  {
+   "ref": "GM4 CAT.GEN.MPA.205",
+   "result": "match"
+  },
+  {
+   "ref": "GM5 CAT.GEN.MPA.205",
+   "result": "match"
+  },
+  {
+   "ref": "GM6 CAT.GEN.MPA.205",
+   "result": "match"
+  },
+  {
+   "ref": "GM7 CAT.GEN.MPA.205",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.GEN.MPA.210",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.GEN.MPA.210",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.GEN.MPA.210",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.GEN.MPA.215",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.GEN.MPA.215",
+   "result": "match"
+  },
+  {
+   "ref": "AMC3 CAT.GEN.MPA.215",
+   "result": "match"
+  },
+  {
+   "ref": "AMC4 CAT.GEN.MPA.215",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.GEN.MPA.215",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.GEN.MPA.215",
+   "result": "match"
+  },
+  {
+   "ref": "GM3 CAT.GEN.MPA.215",
+   "result": "match"
+  },
+  {
+   "ref": "GM4 CAT.GEN.MPA.215",
+   "result": "match"
+  },
+  {
+   "ref": "GM5 CAT.GEN.MPA.215",
+   "result": "match"
+  },
+  {
+   "ref": "GM6 CAT.GEN.MPA.215",
+   "result": "match"
+  },
+  {
+   "ref": "GM7 CAT.GEN.MPA.215",
+   "result": "match"
+  },
+  {
+   "ref": "GM8 CAT.GEN.MPA.215",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.GEN.MPA.220(a)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.GEN.MPA.220(b)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.100(a)(2)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.101(b)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.105",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.107",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.107",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.110",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.OP.MPA.110",
+   "result": "match"
+  },
+  {
+   "ref": "AMC3 CAT.OP.MPA.110",
+   "result": "match"
+  },
+  {
+   "ref": "AMC4 CAT.OP.MPA.110",
+   "result": "match"
+  },
+  {
+   "ref": "AMC5 CAT.OP.MPA.110",
+   "result": "match"
+  },
+  {
+   "ref": "AMC6 CAT.OP.MPA.110",
+   "result": "match"
+  },
+  {
+   "ref": "AMC7 CAT.OP.MPA.110",
+   "result": "match"
+  },
+  {
+   "ref": "AMC8 CAT.OP.MPA.110",
+   "result": "match"
+  },
+  {
+   "ref": "AMC9 CAT.OP.MPA.110",
+   "result": "match"
+  },
+  {
+   "ref": "AMC10 CAT.OP.MPA.110",
+   "result": "match"
+  },
+  {
+   "ref": "AMC11 CAT.OP.MPA.110",
+   "result": "match"
+  },
+  {
+   "ref": "AMC12 CAT.OP.MPA.110",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.110",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.OP.MPA.110",
+   "result": "match"
+  },
+  {
+   "ref": "GM3 CAT.OP.MPA.110",
+   "result": "match"
+  },
+  {
+   "ref": "GM4 CAT.OP.MPA.110",
+   "result": "match"
+  },
+  {
+   "ref": "GM5 CAT.OP.MPA.110",
+   "result": "match"
+  },
+  {
+   "ref": "GM6 CAT.OP.MPA.110",
+   "result": "match"
+  },
+  {
+   "ref": "GM7 CAT.OP.MPA.110",
+   "result": "match"
+  },
+  {
+   "ref": "GM8 CAT.OP.MPA.110",
+   "result": "match"
+  },
+  {
+   "ref": "GM9 CAT.OP.MPA.110",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.110(b)(6)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.115",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.OP.MPA.115",
+   "result": "match"
+  },
+  {
+   "ref": "AMC3 CAT.OP.MPA.115",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.115(a)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.115(a)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.115(b)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.126",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.OP.MPA.126",
+   "result": "match"
+  },
+  {
+   "ref": "AMC3 CAT.OP.MPA.126",
+   "result": "match"
+  },
+  {
+   "ref": "AMC4 CAT.OP.MPA.126",
+   "result": "match"
+  },
+  {
+   "ref": "AMC5 CAT.OP.MPA.126",
+   "result": "match"
+  },
+  {
+   "ref": "AMC6 CAT.OP.MPA.126",
+   "result": "match"
+  },
+  {
+   "ref": "AMC7 CAT.OP.MPA.126",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.126",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.130",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.130",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.135",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.137(b)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.140(d)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.140(c)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.140(d)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.145(a)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1.1 CAT.OP.MPA.145(a)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.145(a)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.155(b)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.OP.MPA.155(b)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC3 CAT.OP.MPA.155(b)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.155(b)",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.OP.MPA.155(b)",
+   "result": "match"
+  },
+  {
+   "ref": "GM3 CAT.OP.MPA.155(b)",
+   "result": "match"
+  },
+  {
+   "ref": "GM4 CAT.OP.MPA.155(b)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.155(c)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.OP.MPA.155(c)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.155(c)",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.OP.MPA.155(c)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.160",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.OP.MPA.160",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.165",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.OP.MPA.165",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.165",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.OP.MPA.165",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.170",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1.1 CAT.OP.MPA.170",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.OP.MPA.170",
+   "result": "match"
+  },
+  {
+   "ref": "AMC3 CAT.OP.MPA.170",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.170(a)",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.OP.MPA.170",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.175",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.OP.MPA.175",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.175(a)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.175(b)(5)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.177",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.180",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.180",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.OP.MPA.180",
+   "result": "match"
+  },
+  {
+   "ref": "GM3 CAT.OP.MPA.180",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.181",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.OP.MPA.181",
+   "result": "match"
+  },
+  {
+   "ref": "AMC3 CAT.OP.MPA.181",
+   "result": "match"
+  },
+  {
+   "ref": "AMC4 CAT.OP.MPA.181",
+   "result": "match"
+  },
+  {
+   "ref": "AMC5 CAT.OP.MPA.181",
+   "result": "match"
+  },
+  {
+   "ref": "AMC6 CAT.OP.MPA.181",
+   "result": "match"
+  },
+  {
+   "ref": "AMC7 CAT.OP.MPA.181",
+   "result": "match"
+  },
+  {
+   "ref": "AMC8 CAT.OP.MPA.181",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.181",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.OP.MPA.181",
+   "result": "match"
+  },
+  {
+   "ref": "GM3 CAT.OP.MPA.181",
+   "result": "match"
+  },
+  {
+   "ref": "GM4 CAT.OP.MPA.181",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.182",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.OP.MPA.182",
+   "result": "match"
+  },
+  {
+   "ref": "AMC3 CAT.OP.MPA.182",
+   "result": "match"
+  },
+  {
+   "ref": "AMC4 CAT.OP.MPA.182",
+   "result": "match"
+  },
+  {
+   "ref": "AMC5 CAT.OP.MPA.182",
+   "result": "match"
+  },
+  {
+   "ref": "AMC6 CAT.OP.MPA.182",
+   "result": "match"
+  },
+  {
+   "ref": "AMC7 CAT.OP.MPA.182",
+   "result": "match"
+  },
+  {
+   "ref": "AMC8 CAT.OP.MPA.182",
+   "result": "match"
+  },
+  {
+   "ref": "AMC9 CAT.OP.MPA.182",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.182",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.OP.MPA.182",
+   "result": "match"
+  },
+  {
+   "ref": "GM3 CAT.OP.MPA.182",
+   "result": "match"
+  },
+  {
+   "ref": "GM4 CAT.OP.MPA.182",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.182(d)(1)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.182(f)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.182(f)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.185",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.185(a)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.OP.MPA.185(a)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC3 CAT.OP.MPA.185(a)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.191(b)&(c)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.192",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.192(a)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.192(c)&(d)",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.OP.MPA.192(c)&(d)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.192(d)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.192(d)",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.OP.MPA.192(d)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.195",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.195",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.200",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.OP.MPA.200",
+   "result": "match"
+  },
+  {
+   "ref": "AMC3 CAT.OP.MPA.200",
+   "result": "match"
+  },
+  {
+   "ref": "AMC4 CAT.OP.MPA.200",
+   "result": "match"
+  },
+  {
+   "ref": "AMC5 CAT.OP.MPA.200",
+   "result": "match"
+  },
+  {
+   "ref": "AMC6 CAT.OP.MPA.200",
+   "result": "match"
+  },
+  {
+   "ref": "AMC7 CAT.OP.MPA.200",
+   "result": "match"
+  },
+  {
+   "ref": "AMC8 CAT.OP.MPA.200",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.200",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.OP.MPA.200",
+   "result": "match"
+  },
+  {
+   "ref": "GM3 CAT.OP.MPA.200",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.205",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.210(b)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.210",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.250",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.OP.MPA.250",
+   "result": "match"
+  },
+  {
+   "ref": "GM3 CAT.OP.MPA.250",
+   "result": "match"
+  },
+  {
+   "ref": "GM4 CAT.OP.MPA.250",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.255",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.OP.MPA.255",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.265(a)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.290",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.295",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.300(a)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.303",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.303",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.OP.MPA.303",
+   "result": "match"
+  },
+  {
+   "ref": "GM3 CAT.OP.MPA.303",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.303(e)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.305",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.305(a)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.305(b)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.305(c)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.311",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.311",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.303 & CAT.OP.MPA.311",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.303 & CAT.OP.MPA.311",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.312",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.312(a)(1)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.312(a)(2)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.OP.MPA.312(a)(2)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.312(a)(3)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.OP.MPA.312(a)(3)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC3 CAT.OP.MPA.312(a)(3)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC4 CAT.OP.MPA.312(a)(3)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC5 CAT.OP.MPA.312(a)(3)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.312(a)(3)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.312(a)(4)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.312(a)(8)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.OP.MPA.312(c)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.312(c)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.OP.MPA.315",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.200",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.205",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.205",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.210",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.POL.A.210",
+   "result": "match"
+  },
+  {
+   "ref": "AMC3 CAT.POL.A.210",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.210",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.215",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.225",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.POL.A.225",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.225",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.230",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.POL.A.230",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.230",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.230 & CAT.POL.A.235",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.POL.A.230 & CAT.POL.A.235",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.230(a)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.230(d)(2)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.235",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.POL.A.235",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.235(a)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.235(a)(1)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.235(a)(3)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.255(a)(2)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.255(a)(3)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.255(b)(1)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.255(b)(2)(iv)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.POL.A.255(b)(2)(iv)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.255(b)(2)(iv)",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.POL.A.255(b)(2)(iv)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.255(b)(2)(v)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.255(b)(2)(v)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.255(b)(2)(vi)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.255(b)(2)(vi)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.255(b)(2)(vii)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.255(b)(2)(ix)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.305",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.POL.A.305",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.305",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.310",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.POL.A.310",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.310",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.POL.A.310",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.315",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.320",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.320",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.POL.A.320",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.325",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.330",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.POL.A.330",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.330",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.330(a)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.335",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.335",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.POL.A.335",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.335(a)(1)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.335(a)(3)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.330 & CAT.POL.A.335",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.345(a)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.355(b)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.355(b)(4)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.355(b)(5)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.355(b)(7)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.355(b)(7) #2",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.355(b)(8)(i)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.355(b)(8)(i)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.355(b)(8)(ii)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.355(b)(9)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.355(b)(11)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.400",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.POL.A.400",
+   "result": "match"
+  },
+  {
+   "ref": "AMC3 CAT.POL.A.400",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.400",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.405",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.POL.A.405",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.415",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.425",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.430",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.POL.A.430",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.430",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.430(a)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.A.435",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.435",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.435(a)(1)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.A.430 & CAT.POL.A.435",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.MAB.100(a)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.MAB.100(b)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.POL.MAB.100(b)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.MAB.100(d)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.POL.MAB.100(d)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.MAB.100(e)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.POL.MAB.100(e)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.MAB.100(e)",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.POL.MAB.100(e)",
+   "result": "match"
+  },
+  {
+   "ref": "GM3 CAT.POL.MAB.100(e)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.MAB.100(g)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.MAB.100(i)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.MAB.105(a)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.MAB.105(b)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.MAB.105(c)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.POL.MAB.105(c)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.MAB.105(d)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.POL.MAB.110",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.POL.MAB.110",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.POL.MAB.110",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.IDE.A.100(a)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.IDE.A.100(b)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.IDE.A.100(d)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.105",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.IDE.A.105",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.IDE.A.110",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.120",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.125 & CAT.IDE.A.130",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.IDE.A.125",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.125(a)(1)(i) & CAT.IDE.A.130(a)(1)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.125(a)(1)(ii) & CAT.IDE.A.130(a)(2)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.125(a)(1)(iii) & CAT.IDE.A.130(b)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.125(a)(1)(iv) & CAT.IDE.A.130(a)(3)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.125(a)(1)(ix) & CAT.IDE.A.130(a)(8)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.125(b) & CAT.IDE.A.130(h)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.125(c) & CAT.IDE.A.130(d)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.IDE.A.125 & CAT.IDE.A.130",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.130(a)(5)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.IDE.A.130(b)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.130(e)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.130(i)(5)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.130(j)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.150",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.IDE.A.150",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.160",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.170",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.175",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.180",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.185",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.IDE.A.185",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1.1 CAT.IDE.A.190",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1.2 CAT.IDE.A.190",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.IDE.A.190",
+   "result": "match"
+  },
+  {
+   "ref": "AMC3 CAT.IDE.A.190",
+   "result": "match"
+  },
+  {
+   "ref": "AMC4 CAT.IDE.A.190",
+   "result": "match"
+  },
+  {
+   "ref": "AMC5 CAT.IDE.A.190",
+   "result": "match"
+  },
+  {
+   "ref": "AMC6 CAT.IDE.A.190",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.IDE.A.190",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.191",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.IDE.A.191",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.IDE.A.191",
+   "result": "match"
+  },
+  {
+   "ref": "GM3 CAT.IDE.A.191",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.IDE.A.191(e)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.195",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.IDE.A.195",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.IDE.A.195(a)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.200",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.IDE.A.200",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.205",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.IDE.A.205",
+   "result": "match"
+  },
+  {
+   "ref": "AMC3 CAT.IDE.A.205",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.IDE.A.205",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.IDE.A.205",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.220",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.IDE.A.220",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.IDE.A.220",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.IDE.A.220",
+   "result": "match"
+  },
+  {
+   "ref": "GM3 CAT.IDE.A.220",
+   "result": "match"
+  },
+  {
+   "ref": "GM4 CAT.IDE.A.220",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.225",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.IDE.A.225",
+   "result": "match"
+  },
+  {
+   "ref": "AMC3 CAT.IDE.A.225",
+   "result": "match"
+  },
+  {
+   "ref": "AMC4 CAT.IDE.A.225",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.IDE.A.225",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.IDE.A.225",
+   "result": "match"
+  },
+  {
+   "ref": "GM3 CAT.IDE.A.225",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.IDE.A.230",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.230(d)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.235",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.IDE.A.235",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.IDE.A.235(b)(1)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.235(c)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.IDE.A.235(c)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.235(e)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.240",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.245",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.250",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.255",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.260",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.270",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.280",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.IDE.A.280",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.IDE.A.280",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.IDE.A.280",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.285",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.285(e)(4) & CAT.IDE.A.305(a)(2)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.285(a)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.IDE.A.285(a)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.IDE.A.285(a)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.285(f)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.IDE.A.285(f)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.IDE.A.285(f)(2)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.305",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.305(b)(2)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.IDE.A.305",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.IDE.A.305",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.325",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.IDE.A.325",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.345",
+   "result": "match"
+  },
+  {
+   "ref": "AMC2 CAT.IDE.A.345",
+   "result": "match"
+  },
+  {
+   "ref": "AMC3 CAT.IDE.A.345",
+   "result": "match"
+  },
+  {
+   "ref": "AMC4 CAT.IDE.A.345",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.IDE.A.345",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.IDE.A.345",
+   "result": "match"
+  },
+  {
+   "ref": "GM3 CAT.IDE.A.345",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.IDE.A.345(c)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.345(a)",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.IDE.A.345(a)",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.350",
+   "result": "match"
+  },
+  {
+   "ref": "AMC1 CAT.IDE.A.355",
+   "result": "match"
+  },
+  {
+   "ref": "GM1 CAT.IDE.A.355",
+   "result": "match"
+  },
+  {
+   "ref": "GM2 CAT.IDE.A.355",
+   "result": "match"
+  },
+  {
+   "ref": "GM3 CAT.IDE.A.355",
+   "result": "match"
+  }
+ ]
+}

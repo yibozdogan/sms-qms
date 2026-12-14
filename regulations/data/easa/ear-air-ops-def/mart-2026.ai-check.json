@@ -1,0 +1,162 @@
+{
+  "authority_code": "EASA",
+  "regulation_code": "EAR Air OPS AMC/GM Annex I",
+  "revision_label": "Mart 2026",
+  "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı",
+  "content_sha256": "53f06b3c687e447045cbe37d3ae8007bac8c831d3c25c89b3c4492f8ce3cc682",
+  "missing_refs": [],
+  "results": [
+    {
+      "ref": "GM1 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM3 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM4 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM5 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM6 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM7 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM8 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM9 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM10 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM11 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM12 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM13 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM14 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM15 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM16 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM17 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM18 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM19 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM20 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM21 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM22 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM23 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM24 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM25 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM26 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM27 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM28 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM29 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM30 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM31 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM32 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM33 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM34 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM35 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM36 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM37 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM38 Annex I",
+      "result": "match"
+    }
+  ]
+}

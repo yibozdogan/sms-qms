@@ -1,0 +1,25 @@
+{
+  "authority_code": "EASA",
+  "regulation_code": "EAR Air OPS AMC/GM Annex I",
+  "revision_label": "Mart 2026",
+  "content_sha256": "53f06b3c687e447045cbe37d3ae8007bac8c831d3c25c89b3c4492f8ce3cc682",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "GM36 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM38 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM29 Annex I",
+      "result": "match"
+    },
+    {
+      "ref": "GM14 Annex I",
+      "result": "match"
+    }
+  ]
+}

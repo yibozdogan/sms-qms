@@ -1,0 +1,454 @@
+{
+  "authority_code": "EASA",
+  "regulation_code": "EAR Air OPS AMC/GM SPA",
+  "revision_label": "Mart 2026",
+  "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı",
+  "content_sha256": "de0e39bbdaa82ba0aeff110650065b498fb39a382977170f7fb7f9c8bd6ec57e",
+  "missing_refs": [],
+  "results": [
+    {
+      "ref": "GM1 SPA.GEN.100(a)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 SPA.GEN.105(a)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 SPA.PBN.100",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 SPA.PBN.105(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 SPA.PBN.105(c)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 SPA.PBN.105(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 SPA.PBN.105(d)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 SPA.PBN.105(d)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC3 SPA.PBN.105(d)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 SPA.PBN.105(e)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 SPA.PBN.105(f)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 SPA.MNPS.100",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 SPA.MNPS.105",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 SPA.RVSM.105",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 SPA.RVSM.105",
+      "result": "match"
+    },
+    {
+      "ref": "AMC3 SPA.RVSM.105",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 SPA.RVSM.105(d)(9)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 SPA.RVSM.110(a)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 SPA.LVO.100",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 SPA.LVO.100",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 SPA.LVO.100(a)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 SPA.LVO.100(a)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 SPA.LVO.100(a)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 SPA.LVO.100(a)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 SPA.LVO.100(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 SPA.LVO.100(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC3 SPA.LVO.100(b)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 SPA.LVO.100(b)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 SPA.LVO.100(b)",
+      "result": "match"
+    },
+    {
+      "ref": "GM3 SPA.LVO.100(b)",
+      "result": "match"
+    },
+    {
+      "ref": "GM4 SPA.LVO.100(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 SPA.LVO.100(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 SPA.LVO.100(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC3 SPA.LVO.100(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC4 SPA.LVO.100(c)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 SPA.LVO.100(c)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 SPA.LVO.100(c)",
+      "result": "match"
+    },
+    {
+      "ref": "GM3 SPA.LVO.100(c)",
+      "result": "match"
+    },
+    {
+      "ref": "GM4 SPA.LVO.100(c)",
+      "result": "match"
+    },
+    {
+      "ref": "GM5 SPA.LVO.100(c)",
+      "result": "match"
+    },
+    {
+      "ref": "GM6 SPA.LVO.100(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 SPA.LVO.105(a)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 SPA.LVO.105(a)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 SPA.LVO.105(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 SPA.LVO.105(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC3 SPA.LVO.105(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC4 SPA.LVO.105(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC5 SPA.LVO.105(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC6 SPA.LVO.105(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC7 SPA.LVO.105(c)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 SPA.LVO.105(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 SPA.LVO.105(g)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 SPA.LVO.105(g)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 SPA.LVO.105(g)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 SPA.LVO.105(g)",
+      "result": "match"
+    },
+    {
+      "ref": "GM3 SPA.LVO.105(g)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 SPA.LVO.110",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 SPA.LVO.110",
+      "result": "match"
+    },
+    {
+      "ref": "AMC3 SPA.LVO.110",
+      "result": "match"
+    },
+    {
+      "ref": "AMC4 SPA.LVO.110",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 SPA.LVO.110",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 SPA.LVO.110",
+      "result": "match"
+    },
+    {
+      "ref": "GM3 SPA.LVO.110",
+      "result": "match"
+    },
+    {
+      "ref": "GM4 SPA.LVO.110",
+      "result": "match"
+    },
+    {
+      "ref": "GM5 SPA.LVO.110",
+      "result": "match"
+    },
+    {
+      "ref": "GM6 SPA.LVO.110",
+      "result": "match"
+    },
+    {
+      "ref": "GM7 SPA.LVO.110",
+      "result": "match"
+    },
+    {
+      "ref": "GM8 SPA.LVO.110",
+      "result": "match"
+    },
+    {
+      "ref": "GM9 SPA.LVO.110",
+      "result": "match"
+    },
+    {
+      "ref": "GM10 SPA.LVO.110",
+      "result": "match"
+    },
+    {
+      "ref": "GM11 SPA.LVO.110",
+      "result": "match"
+    },
+    {
+      "ref": "GM12 SPA.LVO.110",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 SPA.LVO.120(a)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 SPA.LVO.120(a)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC3 SPA.LVO.120(a)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 SPA.LVO.120(a)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 SPA.LVO.120(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 SPA.LVO.120(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC3 SPA.LVO.120(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC4 SPA.LVO.120(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC5 SPA.LVO.120(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC6 SPA.LVO.120(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC7 SPA.LVO.120(b)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 SPA.LVO.120(b)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 SPA.LVO.120(b)",
+      "result": "match"
+    },
+    {
+      "ref": "GM3 SPA.LVO.120(b)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 SPA.ETOPS.105",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 SPA.EFB.100(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 SPA.EFB.100(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC3 SPA.EFB.100(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC4 SPA.EFB.100(b)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 SPA.EFB.100(b)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 SPA.EFB.100(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 SPA.EFB.100(b)(1)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 SPA.EFB.100(b)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 SPA.EFB.100(b)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 SPA.EFB.100(b)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC3 SPA.EFB.100(b)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC4 SPA.EFB.100(b)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC5 SPA.EFB.100(b)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC6 SPA.EFB.100(b)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC7 SPA.EFB.100(b)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC8 SPA.EFB.100(b)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC9 SPA.EFB.100(b)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC10 SPA.EFB.100(b)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 SPA.EFB.100(b)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 SPA.EFB.100(b)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "GM3 SPA.EFB.100(b)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "GM4 SPA.EFB.100(b)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "GM5 SPA.EFB.100(b)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "GM6 SPA.EFB.100(b)(3)",
+      "result": "match"
+    }
+  ]
+}

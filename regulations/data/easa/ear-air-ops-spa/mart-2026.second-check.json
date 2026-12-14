@@ -1,0 +1,57 @@
+{
+  "authority_code": "EASA",
+  "regulation_code": "EAR Air OPS AMC/GM SPA",
+  "revision_label": "Mart 2026",
+  "content_sha256": "de0e39bbdaa82ba0aeff110650065b498fb39a382977170f7fb7f9c8bd6ec57e",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "AMC2 SPA.LVO.105(g)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 SPA.LVO.105(a)",
+      "result": "match"
+    },
+    {
+      "ref": "GM6 SPA.EFB.100(b)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 SPA.LVO.100(a)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC3 SPA.RVSM.105",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 SPA.PBN.105(c)",
+      "result": "match"
+    },
+    {
+      "ref": "GM4 SPA.LVO.110",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 SPA.EFB.100(b)(1)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC6 SPA.LVO.105(c)",
+      "result": "match"
+    },
+    {
+      "ref": "GM7 SPA.LVO.110",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 SPA.PBN.105(d)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 SPA.LVO.100",
+      "result": "match"
+    }
+  ]
+}

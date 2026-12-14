@@ -1,0 +1,1538 @@
+{
+  "authority_code": "EASA",
+  "regulation_code": "EAR Air OPS AMC/GM ORO",
+  "revision_label": "Mart 2026",
+  "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı",
+  "content_sha256": "78ce83e794c0c3901745355c8b5c3b8d9dceeeea042206b1774379818afbf88c",
+  "missing_refs": [],
+  "results": [
+    {
+      "ref": "AMC1 ORO.GEN.110(a)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.GEN.110(a)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.GEN.110(a)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.GEN.110(c)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.GEN.110(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.GEN.110(c)&(e)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.GEN.110(e)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.GEN.110(e)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.GEN.110(e)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.GEN.110(e)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.GEN.110(f)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.GEN.110(f)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC3 ORO.GEN.110(f)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.GEN.110(f)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.GEN.110(f)",
+      "result": "match"
+    },
+    {
+      "ref": "GM3 ORO.GEN.110(f)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.GEN.110(f)(h)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.GEN.120(a)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.GEN.125",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.GEN.130",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.GEN.130(a)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.GEN.130(a)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.GEN.130(b)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.GEN.130(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.GEN.150(b)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.GEN.150",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.GEN.160",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.GEN.160",
+      "result": "match"
+    },
+    {
+      "ref": "AMC3 ORO.GEN.160",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.GEN.160",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.GEN.200(a)(1);(2);(3);(5)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.GEN.200(a)(1)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.GEN.200(a)(1)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.GEN.200(a)(1)",
+      "result": "match"
+    },
+    {
+      "ref": "GM3 ORO.GEN.200(a)(1)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.GEN.200(a)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.GEN.200(a)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.GEN.200(a)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.GEN.200(a)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.GEN.200(a)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.GEN.200(a)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.GEN.200(a)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "GM3 ORO.GEN.200(a)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "GM4 ORO.GEN.200(a)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "GM5 ORO.GEN.200(a)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.GEN.200(a)(4)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.GEN.200(a)(4)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.GEN.200(a)(5)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.GEN.200(a)(5)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.GEN.200(a)(5)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.GEN.200(a)(6)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.GEN.200(a)(6)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.GEN.200(a)(6)",
+      "result": "match"
+    },
+    {
+      "ref": "GM3 ORO.GEN.200(a)(6)",
+      "result": "match"
+    },
+    {
+      "ref": "GM4 ORO.GEN.200(a)(6)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.GEN.200(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.GEN.205",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.GEN.205",
+      "result": "match"
+    },
+    {
+      "ref": "AMC3 ORO.GEN.205",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.GEN.205",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.GEN.205",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.GEN.210(a)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.GEN.210(a)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.GEN.220(b)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.GEN.220(b)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.GEN.310",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.GEN.310",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.GEN.310(a)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.GEN.310(b);(e)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.GEN.310(d)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.GEN.310(b);(d);(f)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.GEN.315",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.GEN.315(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.GEN.315(b);(c)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.GEN.315(c)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.AOC.100",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.AOC.100(a)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.AOC.100(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.AOC.110",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.AOC.110(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.AOC.110(c)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.AOC.110(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.AOC.110(f)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.AOC.115(a)(1)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.AOC.115(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.AOC.115(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.AOC.125(a)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.AOC.125(a)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.AOC.125(a)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.AOC.125(a)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.AOC.125(a)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.AOC.130",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.AOC.130",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.AOC.130",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.AOC.130",
+      "result": "match"
+    },
+    {
+      "ref": "GM3 ORO.AOC.130",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.AOC.135(a)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.AOC.135(a)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.AOC.135(a)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.AOC.135(a)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.AOC.140(b);(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.MLR.100",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.MLR.100",
+      "result": "match"
+    },
+    {
+      "ref": "AMC3 ORO.MLR.100",
+      "result": "match"
+    },
+    {
+      "ref": "AMC4 ORO.MLR.100",
+      "result": "match"
+    },
+    {
+      "ref": "AMC5 ORO.MLR.100",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.MLR.100(k)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.MLR.105(a)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.MLR.105(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.MLR.105(d)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.MLR.105(d)(1)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.MLR.105(d)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.MLR.105(d)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.MLR.105(d)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.MLR.105(d)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.MLR.105(e);(f)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.MLR.105(f)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.MLR.105(f)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.MLR.105(g)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.MLR.105(g)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.MLR.105(h)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.MLR.105(j)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.MLR.105(j)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.MLR.110",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.MLR.110",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.MLR.115",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.MLR.115(c)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.MLR.115(d)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.005",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.100(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.105(b)(2);(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.FC.105(b)(2);(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC3 ORO.FC.105(b)(2);(c)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.105(b)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.FC.105(b)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.105(b)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.105(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.FC.105(c)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.105(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.105(d)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.105(d)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.115",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.FC.115",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.115",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.FC.115",
+      "result": "match"
+    },
+    {
+      "ref": "GM3 ORO.FC.115",
+      "result": "match"
+    },
+    {
+      "ref": "GM4 ORO.FC.115",
+      "result": "match"
+    },
+    {
+      "ref": "GM5 ORO.FC.115",
+      "result": "match"
+    },
+    {
+      "ref": "GM6 ORO.FC.115",
+      "result": "match"
+    },
+    {
+      "ref": "GM7 ORO.FC.115",
+      "result": "match"
+    },
+    {
+      "ref": "GM8 ORO.FC.115",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.120",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.FC.120",
+      "result": "match"
+    },
+    {
+      "ref": "AMC3 ORO.FC.120",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.120",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.120&130",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.125",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.FC.125",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.125",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.125(b)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.125(b)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.FC.125(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.130",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.130",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.130(a)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.135",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.140",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.140(a)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.140(a)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.140(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.140(d)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.145",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.145",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.145(a)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.145(a)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.145(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.145(d)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.FC.145(d)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.145(d)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.145(g)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.146",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.FC.146",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.146(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.146(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.FC.146(c)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.146(c)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.FC.146(c)",
+      "result": "match"
+    },
+    {
+      "ref": "GM3 ORO.FC.146(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.146(e);(f)&(g)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.200(a)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.A.201(a)(2)(ii)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.A.201(a)(2)(ii)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.A.201(a)(2)(ii);(iii)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.A.201(b)(2)(iii)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.205",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.215",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.220",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.FC.220",
+      "result": "match"
+    },
+    {
+      "ref": "AMC3 ORO.FC.220",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.220(b)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.220(b)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.220(c)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.220(d)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.220(f)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.220(f)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.220&230",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.FC.220&230",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.220&230",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.FC.220&230",
+      "result": "match"
+    },
+    {
+      "ref": "GM3 ORO.FC.220&230",
+      "result": "match"
+    },
+    {
+      "ref": "GM4 ORO.FC.220&230",
+      "result": "match"
+    },
+    {
+      "ref": "GM5 ORO.FC.220&230",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.230",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.FC.230",
+      "result": "match"
+    },
+    {
+      "ref": "AMC3 ORO.FC.230",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.230",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.230(a);(b);(f)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(a)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.FC.231(a)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC3 ORO.FC.231(a)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.231(a)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.FC.231(a)",
+      "result": "match"
+    },
+    {
+      "ref": "GM3 ORO.FC.231(a)",
+      "result": "match"
+    },
+    {
+      "ref": "GM4 ORO.FC.231(a)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(a)(1)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(a)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.FC.231(a)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.231(a)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.FC.231(a)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "GM3 ORO.FC.231(a)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(a)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.231(a)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(a)(4)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.231(a)(4)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(a)(5)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.231(a)(5)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.FC.231(b)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.231(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.FC.231(c)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.231(c)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.FC.231(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(d)(1)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.FC.231(d)(1)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC3 ORO.FC.231(d)(1)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC4 ORO.FC.231(d)(1)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.231(d)(1)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.FC.231(d)(1)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(d)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.231(d)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.FC.231(d)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(e)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(f)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(f)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.231(f)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.FC.231(f)",
+      "result": "match"
+    },
+    {
+      "ref": "GM3 ORO.FC.231(f)",
+      "result": "match"
+    },
+    {
+      "ref": "GM4 ORO.FC.231(f)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(g)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.FC.231(g)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.231(g)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.FC.231(g)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(h)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.FC.231(h)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(h)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.231(h)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.231(h)(4)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(i)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.231(i)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.FC.231(i)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.232",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.FC.232",
+      "result": "match"
+    },
+    {
+      "ref": "AMC3 ORO.FC.232",
+      "result": "match"
+    },
+    {
+      "ref": "AMC4 ORO.FC.232",
+      "result": "match"
+    },
+    {
+      "ref": "AMC5 ORO.FC.232",
+      "result": "match"
+    },
+    {
+      "ref": "AMC6 ORO.FC.232",
+      "result": "match"
+    },
+    {
+      "ref": "AMC7 ORO.FC232",
+      "result": "match"
+    },
+    {
+      "ref": "AMC8 ORO.FC.232",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.232",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.FC.232",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.232(b)(1)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.232(b)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.235(e);(f)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.236",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.236",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.240",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.A.245",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.A.245",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.FC.A.245",
+      "result": "match"
+    },
+    {
+      "ref": "GM3 ORO.FC.A.245",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.A.245(a)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.A.245(d);(e)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.A.245(e)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.A.245(g)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.320",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.325",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.330",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.330",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.415",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.420",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.FC.420",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.420(b)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.420(d)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.420(e)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.420; 430",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.430",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.FC.430",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.430",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.440",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.440",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.CC.100",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.CC.100",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.CC.100(d)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.CC.100(d)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.CC.115",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.CC.115(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.CC.115(d)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.CC.115(e)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.CC.115(e)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC3 ORO.CC.115(e)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.CC.115(e)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.CC.115(e)",
+      "result": "match"
+    },
+    {
+      "ref": "GM3 ORO.CC.115(e)",
+      "result": "match"
+    },
+    {
+      "ref": "GM4 ORO.CC.115(e)",
+      "result": "match"
+    },
+    {
+      "ref": "GM5 ORO.CC.115(e)",
+      "result": "match"
+    },
+    {
+      "ref": "GM6 ORO.CC.115(e)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.CC.120(a)(1)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.CC.125(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.CC.125(d)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.CC.125 & ORO.CC.130",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.CC.125(b) & ORO.CC.130(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.CC.135",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.CC.140",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.CC.145",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.CC.145",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.CC.200(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.CC.200(d)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.CC.200(e)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.CC.200(e)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.CC.200(e)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.CC.200(e)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.CC.205(a)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.CC.205(b)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.CC.205(c)(1)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.CC.205(d)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.CC.205(d)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.CC.210(d)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.CC.215(b)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.CC.250(b)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.CC.250",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FTL.105(1)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.FTL.105(1)",
+      "result": "match"
+    },
+    {
+      "ref": "GM3 ORO.FTL.105(1)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FTL.105(2)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FTL.105(3)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FTL.105(8)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FTL.105(10)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FTL.105(17)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FTL.110",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FTL.110(a)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FTL.110(j)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FTL.110(j)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FTL.120",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FTL.120(b)(1)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.FTL.120(b)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FTL.120(b)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FTL.120(b)(4)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.FTL.120(b)(4)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FTL.120(b)(5)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FTL.120(b)(6)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FTL.120(b)(7)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FTL.205(a)(1)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FTL.205(b)(1)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FTL.205(f)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FTL.205(f)(1)(i)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FTL.210(c)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FTL.230(a)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FTL.235(a)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FTL.235(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FTL.240",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FTL.250",
+      "result": "match"
+    }
+  ]
+}

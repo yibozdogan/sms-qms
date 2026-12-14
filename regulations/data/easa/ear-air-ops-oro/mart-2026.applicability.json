@@ -1,0 +1,1920 @@
+{
+  "authority_code": "EASA",
+  "regulation_code": "EAR Air OPS AMC/GM ORO",
+  "revision_label": "Mart 2026",
+  "content_sha256": "78ce83e794c0c3901745355c8b5c3b8d9dceeeea042206b1774379818afbf88c",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "AMC1 ORO.GEN.110(a)",
+      "suggestion": "applicable",
+      "note": "CAT işletmesi; uçuş ekibi güvenlik eğitimi programı gerekir (kabin ekibi maddesi hariç)."
+    },
+    {
+      "ref": "AMC2 ORO.GEN.110(a)",
+      "suggestion": "applicable",
+      "note": "CAT işletmesi; yer personeli güvenlik eğitimi programı gerekir."
+    },
+    {
+      "ref": "GM1 ORO.GEN.110(a)",
+      "suggestion": "applicable",
+      "note": "Ekip güvenlik eğitimi programına açıklayıcı rehber; CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.GEN.110(c)",
+      "suggestion": "applicable",
+      "note": "Operasyonel kontrol yöntemi OM'de tanımlanmalı; CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.GEN.110(c)",
+      "suggestion": "applicable",
+      "note": "Operasyonel kontrol ve FOO/dispatcher kullanımı; dışarıdan dispatch hizmeti alınıyor."
+    },
+    {
+      "ref": "AMC1 ORO.GEN.110(c)&(e)",
+      "suggestion": "applicable",
+      "note": "Uçuş takibi sözleşmeli dispatch ile; teyit gerekli: flight monitoring/watch kapsamı ve FOO eğitimi."
+    },
+    {
+      "ref": "AMC1 ORO.GEN.110(e)",
+      "suggestion": "applicable",
+      "note": "MEL kullanan yer personeli için eğitim programı; CAMO/OM kapsamında uygulanır."
+    },
+    {
+      "ref": "AMC2 ORO.GEN.110(e)",
+      "suggestion": "applicable",
+      "note": "Uçuş ekibi yokken yolcu bulunan yer operasyonları; yolcu taşıyan CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.GEN.110(e)",
+      "suggestion": "applicable",
+      "note": "MEL eğitimi kapsamındaki yer personeli tanımı; uygulanır."
+    },
+    {
+      "ref": "GM2 ORO.GEN.110(e)",
+      "suggestion": "applicable",
+      "note": "Meydan hizmetleri tanımı; CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.GEN.110(f)",
+      "suggestion": "applicable",
+      "note": "Steril kokpit prosedürleri iki pilotlu CAT ekibine uygulanır."
+    },
+    {
+      "ref": "AMC2 ORO.GEN.110(f)",
+      "suggestion": "applicable",
+      "note": "Sözleşmeli dispatch FOO/FD görev öncesi brifingi; teyit gerekli: flight following kapsamı."
+    },
+    {
+      "ref": "AMC3 ORO.GEN.110(f)",
+      "suggestion": "applicable",
+      "note": "Takviyeli ekip değişim prosedürleri; teyit gerekli: takviyeli ekip planı; yeni sürüm 27.03.2028'den itibaren."
+    },
+    {
+      "ref": "GM1 ORO.GEN.110(f)",
+      "suggestion": "applicable",
+      "note": "Steril kokpit prosedürlerine rehber; uçuş ekibine uygulanır."
+    },
+    {
+      "ref": "GM2 ORO.GEN.110(f)",
+      "suggestion": "applicable",
+      "note": "FOO/FD görev öncesi brifing unsurları; sözleşmeli dispatch kapsamında izlenir."
+    },
+    {
+      "ref": "GM3 ORO.GEN.110(f)",
+      "suggestion": "applicable",
+      "note": "Uzun menzilli CL650'de takviyeli ekip olası; teyit gerekli: takviyeli ekip planı."
+    },
+    {
+      "ref": "AMC1 ORO.GEN.110(f)(h)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi prosedürleri; Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "AMC1 ORO.GEN.120(a)",
+      "suggestion": "applicable",
+      "note": "Alternatif uyum yöntemi için risk değerlendirmesi; işletmeye uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.GEN.125",
+      "suggestion": "applicable",
+      "note": "AOC imtiyaz ve faaliyet kapsamı yönetim sistemi dokümanında; uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.GEN.130",
+      "suggestion": "applicable",
+      "note": "AOC değişikliği başvuru süreleri; otorite SHGM olarak uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.GEN.130(a)",
+      "suggestion": "applicable",
+      "note": "AOC/Ops Specs'i etkileyen değişiklik örnekleri; SHGM'ye bildirim kapsamında uygulanır."
+    },
+    {
+      "ref": "GM2 ORO.GEN.130(a)",
+      "suggestion": "applicable",
+      "note": "İsim değişikliğinde yeni başvuru; AOC sahibi işletmeye uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.GEN.130(b)",
+      "suggestion": "applicable",
+      "note": "Ön onaylı değişikliklerde emniyet risk değerlendirmesi; uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.GEN.130(b)",
+      "suggestion": "applicable",
+      "note": "Ön onay gerektiren değişiklik listesi; SHGM onay süreçleri için uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.GEN.150(b)",
+      "suggestion": "applicable",
+      "note": "Bulgu düzeltici faaliyet planı kök nedeni ele almalı; uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.GEN.150",
+      "suggestion": "applicable",
+      "note": "Önleyici/düzeltici faaliyet tanımları; uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.GEN.160",
+      "suggestion": "applicable",
+      "note": "Olay raporlama (376/2014, AMC 20-8); CAT işletmesine uygulanır."
+    },
+    {
+      "ref": "AMC2 ORO.GEN.160",
+      "suggestion": "applicable",
+      "note": "Temel PBN operasyonları planlanıyor; PBN raporlanabilir olayları uygulanır."
+    },
+    {
+      "ref": "AMC3 ORO.GEN.160",
+      "suggestion": "not_applicable",
+      "note": "LVO planlanmıyor (varsayım); LVO raporlanabilir olayları uygulanmaz — teyit gerekli."
+    },
+    {
+      "ref": "GM1 ORO.GEN.160",
+      "suggestion": "not_applicable",
+      "note": "LVO planlanmıyor (varsayım); LVO tekrarlayan olay rehberi uygulanmaz — teyit gerekli."
+    },
+    {
+      "ref": "AMC1 ORO.GEN.200(a)(1);(2);(3);(5)",
+      "suggestion": "applicable",
+      "note": "Karmaşık olmayan işletme SMS esasları; teyit gerekli: karmaşıklık sınıflandırması (≤20 FTE)."
+    },
+    {
+      "ref": "AMC1 ORO.GEN.200(a)(1)",
+      "suggestion": "applicable",
+      "note": "Karmaşık işletme SMS organizasyonu; teyit gerekli: karmaşıklık sınıfı; yeni sürüm 01.01.2028'den itibaren."
+    },
+    {
+      "ref": "GM1 ORO.GEN.200(a)(1)",
+      "suggestion": "applicable",
+      "note": "Emniyet müdürü rehberi; yönetim sistemine uygulanır."
+    },
+    {
+      "ref": "GM2 ORO.GEN.200(a)(1)",
+      "suggestion": "applicable",
+      "note": "Karmaşık işletme emniyet eylem grubu; teyit gerekli: karmaşıklık sınıflandırması."
+    },
+    {
+      "ref": "GM3 ORO.GEN.200(a)(1)",
+      "suggestion": "applicable",
+      "note": "Hesap verebilirlik/sorumluluk terimleri; yönetim sistemine uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.GEN.200(a)(2)",
+      "suggestion": "applicable",
+      "note": "Karmaşık işletme emniyet politikası; teyit gerekli: karmaşıklık sınıflandırması."
+    },
+    {
+      "ref": "GM1 ORO.GEN.200(a)(2)",
+      "suggestion": "applicable",
+      "note": "Emniyet politikası rehberi; yönetim sistemine uygulanır."
+    },
+    {
+      "ref": "GM2 ORO.GEN.200(a)(2)",
+      "suggestion": "applicable",
+      "note": "Verinin emniyet dışı kullanımına ilişkin politika; yeni sürüm 01.01.2028'den itibaren."
+    },
+    {
+      "ref": "AMC1 ORO.GEN.200(a)(3)",
+      "suggestion": "applicable",
+      "note": "Karmaşık işletme risk yönetimi; teyit gerekli: karmaşıklık sınıfı; yeni sürüm 01.01.2028'den itibaren."
+    },
+    {
+      "ref": "AMC2 ORO.GEN.200(a)(3)",
+      "suggestion": "applicable",
+      "note": "Çatışma bölgeleri risk değerlendirmesi; uluslararası CAT uçak operasyonuna uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.GEN.200(a)(3)",
+      "suggestion": "applicable",
+      "note": "İç emniyet raporlama sistemi rehberi; uygulanır."
+    },
+    {
+      "ref": "GM2 ORO.GEN.200(a)(3)",
+      "suggestion": "applicable",
+      "note": "Volkanik kül risk yönetimi; uluslararası CAT uçuşlarına uygulanır."
+    },
+    {
+      "ref": "GM3 ORO.GEN.200(a)(3)",
+      "suggestion": "applicable",
+      "note": "Risk kaydı örneği; SMS risk yönetiminde uygulanır."
+    },
+    {
+      "ref": "GM4 ORO.GEN.200(a)(3)",
+      "suggestion": "applicable",
+      "note": "Kuruluşlar arası arayüz risk yönetimi; sözleşmeli dispatch/bakım nedeniyle uygulanır."
+    },
+    {
+      "ref": "GM5 ORO.GEN.200(a)(3)",
+      "suggestion": "applicable",
+      "note": "Yer hizmetleri ve meydan işletmecisi arayüzleri; yeni sürüm 27.03.2028'den itibaren."
+    },
+    {
+      "ref": "AMC1 ORO.GEN.200(a)(4)",
+      "suggestion": "applicable",
+      "note": "Emniyet eğitimi ve iletişimi; tüm personele uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.GEN.200(a)(4)",
+      "suggestion": "applicable",
+      "note": "Emniyet eğitimi yöntemleri rehberi; uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.GEN.200(a)(5)",
+      "suggestion": "applicable",
+      "note": "Yönetim sistemi dokümantasyonu içeriği; uygulanır."
+    },
+    {
+      "ref": "AMC2 ORO.GEN.200(a)(5)",
+      "suggestion": "applicable",
+      "note": "Karmaşık işletme SMM; teyit gerekli: karmaşıklık sınıflandırması."
+    },
+    {
+      "ref": "GM1 ORO.GEN.200(a)(5)",
+      "suggestion": "applicable",
+      "note": "Yönetim sistemi dokümantasyonu rehberi; uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.GEN.200(a)(6)",
+      "suggestion": "applicable",
+      "note": "Uygunluk izleme fonksiyonu; yeni sürüm 01.01.2028'den itibaren."
+    },
+    {
+      "ref": "GM1 ORO.GEN.200(a)(6)",
+      "suggestion": "applicable",
+      "note": "Uygunluk izleme organizasyonu rehberi; uygulanır."
+    },
+    {
+      "ref": "GM2 ORO.GEN.200(a)(6)",
+      "suggestion": "applicable",
+      "note": "Karmaşık işletme uygunluk izleme programı; teyit gerekli: karmaşıklık sınıflandırması."
+    },
+    {
+      "ref": "GM3 ORO.GEN.200(a)(6)",
+      "suggestion": "applicable",
+      "note": "Karmaşık olmayan işletme uygunluk izleme; teyit gerekli: karmaşıklık sınıflandırması."
+    },
+    {
+      "ref": "GM4 ORO.GEN.200(a)(6)",
+      "suggestion": "applicable",
+      "note": "Denetim ve teftiş tanımları; uygunluk izlemeye uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.GEN.200(b)",
+      "suggestion": "applicable",
+      "note": "Karmaşıklık kriterleri (20 FTE, SPA); Aeroglobe sınıflandırması için uygulanır — teyit gerekli."
+    },
+    {
+      "ref": "AMC1 ORO.GEN.205",
+      "suggestion": "applicable",
+      "note": "Sözleşmeli faaliyetler (dispatch, bakım); yeni sürüm 27.03.2028'den itibaren."
+    },
+    {
+      "ref": "AMC2 ORO.GEN.205",
+      "suggestion": "applicable",
+      "note": "Sözleşmeli kuruluşların üçüncü taraf ile denetimi; uygulanır."
+    },
+    {
+      "ref": "AMC3 ORO.GEN.205",
+      "suggestion": "applicable",
+      "note": "Yer hizmeti kuruluşu sözleşmesi; yeni sürüm 27.03.2028'den itibaren."
+    },
+    {
+      "ref": "GM1 ORO.GEN.205",
+      "suggestion": "applicable",
+      "note": "Sözleşmeli faaliyet örnekleri; yeni sürüm 27.03.2028'den itibaren."
+    },
+    {
+      "ref": "GM2 ORO.GEN.205",
+      "suggestion": "applicable",
+      "note": "Sözleşmeli faaliyetlerde işletme sorumluluğu; yeni sürüm 27.03.2028'den itibaren."
+    },
+    {
+      "ref": "AMC1 ORO.GEN.210(a)",
+      "suggestion": "applicable",
+      "note": "Sorumlu müdür bilgileri AOC başvurusunda SHGM'ye sunulur; uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.GEN.210(a)",
+      "suggestion": "applicable",
+      "note": "Sorumlu müdürün işlevi; AOC başvurusu kapsamında uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.GEN.220(b)",
+      "suggestion": "applicable",
+      "note": "Kayıt tutma sistemi; uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.GEN.220(b)",
+      "suggestion": "applicable",
+      "note": "Kayıtların elektronik/optik saklanması; uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.GEN.310",
+      "suggestion": "applicable",
+      "note": "AOC'deki uçağın ticari olmayan/başka işletmeci kullanımı; teyit gerekli: böyle kullanım planı."
+    },
+    {
+      "ref": "GM2 ORO.GEN.310",
+      "suggestion": "applicable",
+      "note": "AOC SPA'larının ticari olmayan kullanıma yayılması; teyit gerekli: NCC/SPO kullanım planı."
+    },
+    {
+      "ref": "GM1 ORO.GEN.310(a)(2)",
+      "suggestion": "applicable",
+      "note": "AOC'deki uçağın ticari olmayan/başka işletmeci kullanımı; teyit gerekli: böyle kullanım planı."
+    },
+    {
+      "ref": "AMC1 ORO.GEN.310(b);(e)",
+      "suggestion": "applicable",
+      "note": "AOC sahibinin sorumlulukları; teyit gerekli: uçağın başka işletmeci kullanımı planı."
+    },
+    {
+      "ref": "GM1 ORO.GEN.310(d)",
+      "suggestion": "applicable",
+      "note": "Başka kullanımda sürdürülebilir uçuşa elverişlilik yönetimi; teyit gerekli: kullanım planı."
+    },
+    {
+      "ref": "AMC1 ORO.GEN.310(b);(d);(f)",
+      "suggestion": "not_applicable",
+      "note": "Uçağı kullanan diğer (NCC/SPO/ATO) işletmecinin yükümlülüğü; teyit gerekli: başka işletmeci kullanımı."
+    },
+    {
+      "ref": "GM1 ORO.GEN.315",
+      "suggestion": "applicable",
+      "note": "Yer hizmetleri operasyonel prosedürleri; yeni sürüm 27.03.2028'den itibaren."
+    },
+    {
+      "ref": "AMC1 ORO.GEN.315(b)",
+      "suggestion": "applicable",
+      "note": "Hareket kısıtlı yolcu yer hizmeti bilgisi; yeni sürüm 27.03.2028'den itibaren."
+    },
+    {
+      "ref": "AMC1 ORO.GEN.315(b);(c)",
+      "suggestion": "applicable",
+      "note": "Sözleşmeli yer hizmetine prosedür sağlanması; yeni sürüm 27.03.2028'den itibaren."
+    },
+    {
+      "ref": "GM1 ORO.GEN.315(c)(3)",
+      "suggestion": "applicable",
+      "note": "Yer hizmeti kuruluşu prosedürlerinin kullanımı; yeni sürüm 27.03.2028'den itibaren."
+    },
+    {
+      "ref": "AMC1 ORO.AOC.100",
+      "suggestion": "applicable",
+      "note": "İlk AOC başvurusu süreleri (90 gün); SHGM'ye başvuruda uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.AOC.100(a)",
+      "suggestion": "applicable",
+      "note": "İşletme güvenlik programı AOC kapsamında sunulur; tarama hizmeti dışarıdan alınsa da uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.AOC.100(c)",
+      "suggestion": "applicable",
+      "note": "Uçuşa elverişlilik sertifikası anlamı; TC-KZU için uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.AOC.110",
+      "suggestion": "applicable",
+      "note": "Kiralama bilgilerinin otoriteye sunulması; TC-KZU kiralama düzenine göre uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.AOC.110(c)",
+      "suggestion": "applicable",
+      "note": "Üçüncü ülke işletmeciden wet lease-in; teyit gerekli: ikame uçak kiralama planı."
+    },
+    {
+      "ref": "AMC2 ORO.AOC.110(c)",
+      "suggestion": "applicable",
+      "note": "Wet lease-in kayıtları; teyit gerekli: wet lease-in kullanımı."
+    },
+    {
+      "ref": "GM1 ORO.AOC.110(c)",
+      "suggestion": "applicable",
+      "note": "Kısa süreli wet lease-in çerçeve anlaşması; teyit gerekli: ikame uçak planı."
+    },
+    {
+      "ref": "AMC1 ORO.AOC.110(f)",
+      "suggestion": "applicable",
+      "note": "Wet lease-out bildirimi; teyit gerekli: uçağın wet lease-out planı."
+    },
+    {
+      "ref": "AMC1 ORO.AOC.115(a)(1)",
+      "suggestion": "applicable",
+      "note": "Code-share ilk doğrulaması; teyit gerekli: hava taksi işletmesinde code-share planı yok."
+    },
+    {
+      "ref": "AMC1 ORO.AOC.115(b)",
+      "suggestion": "applicable",
+      "note": "Code-share denetim programı; teyit gerekli: code-share planı yok."
+    },
+    {
+      "ref": "AMC2 ORO.AOC.115(b)",
+      "suggestion": "applicable",
+      "note": "Code-share denetiminde üçüncü taraf; teyit gerekli: code-share planı yok."
+    },
+    {
+      "ref": "AMC1 ORO.AOC.125(a)",
+      "suggestion": "applicable",
+      "note": "Ticari olmayan (ferry/eğitim/konumlandırma) uçuşlarla karma FTL; uygulanır."
+    },
+    {
+      "ref": "AMC2 ORO.AOC.125(a)",
+      "suggestion": "applicable",
+      "note": "AOC sahibinin ticari olmayan uçuşlarında prosedür seçimi; uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.AOC.125(a)(2)",
+      "suggestion": "applicable",
+      "note": "Ticari olmayan uçuşlarda farklı prosedür geliştirme; teyit gerekli: seçilen seçenek."
+    },
+    {
+      "ref": "AMC2 ORO.AOC.125(a)(2)",
+      "suggestion": "applicable",
+      "note": "Yüksek riskli ticari olmayan uçuşların planlanması (ferry, test); uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.AOC.125(a)(2)",
+      "suggestion": "applicable",
+      "note": "Ticari olmayan uçuş prosedürü örnekleri; uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.AOC.130",
+      "suggestion": "not_applicable",
+      "note": "MTOM 21.863 kg < 27.000 kg; FDM zorunlu değil (yeni sürüm 01.01.2028) — teyit gerekli: gönüllü FDM."
+    },
+    {
+      "ref": "AMC2 ORO.AOC.130",
+      "suggestion": "not_applicable",
+      "note": "MTOM 21.863 kg < 27.000 kg; FDM zorunlu değil (yeni sürüm 01.01.2028) — teyit gerekli: gönüllü FDM."
+    },
+    {
+      "ref": "GM1 ORO.AOC.130",
+      "suggestion": "not_applicable",
+      "note": "MTOM 21.863 kg < 27.000 kg; FDM zorunlu değil (yeni sürüm 01.01.2028) — teyit gerekli: gönüllü FDM."
+    },
+    {
+      "ref": "GM2 ORO.AOC.130",
+      "suggestion": "not_applicable",
+      "note": "MTOM 21.863 kg < 27.000 kg; FDM zorunlu değil (yeni sürüm 01.01.2028) — teyit gerekli: gönüllü FDM."
+    },
+    {
+      "ref": "GM3 ORO.AOC.130",
+      "suggestion": "not_applicable",
+      "note": "MTOM 21.863 kg < 27.000 kg; FDM zorunlu değil (yeni sürüm 01.01.2028) — teyit gerekli: gönüllü FDM."
+    },
+    {
+      "ref": "AMC1 ORO.AOC.135(a)",
+      "suggestion": "applicable",
+      "note": "Sorumlu yöneticiler (nominated persons); AOC işletmesine uygulanır."
+    },
+    {
+      "ref": "AMC2 ORO.AOC.135(a)",
+      "suggestion": "applicable",
+      "note": "Sorumlu yöneticiler (nominated persons); AOC işletmesine uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.AOC.135(a)",
+      "suggestion": "applicable",
+      "note": "Sorumlu yöneticiler (nominated persons); AOC işletmesine uygulanır."
+    },
+    {
+      "ref": "GM2 ORO.AOC.135(a)",
+      "suggestion": "applicable",
+      "note": "Sorumlu yöneticiler (nominated persons); AOC işletmesine uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.AOC.140(b);(c)",
+      "suggestion": "not_applicable",
+      "note": "MOPSC<7 VFR gündüz aynı meydan operasyonu için; IFR CL650 işletmesine uygulanmaz."
+    },
+    {
+      "ref": "AMC1 ORO.MLR.100",
+      "suggestion": "applicable",
+      "note": "İşletme el kitabı genel esasları; uygulanır."
+    },
+    {
+      "ref": "AMC2 ORO.MLR.100",
+      "suggestion": "not_applicable",
+      "note": "NCC ve tek motorlu VFR gündüz CAT için basit OM; çok motorlu IFR CL650'ye uygulanmaz."
+    },
+    {
+      "ref": "AMC3 ORO.MLR.100",
+      "suggestion": "applicable",
+      "note": "CAT uçak OM içeriği; yeni sürüm 27.03.2028'den itibaren."
+    },
+    {
+      "ref": "AMC4 ORO.MLR.100",
+      "suggestion": "not_applicable",
+      "note": "SPO (özel operasyon) yapılmıyor; CAT hava taksi işletmesi."
+    },
+    {
+      "ref": "AMC5 ORO.MLR.100",
+      "suggestion": "applicable",
+      "note": "OM Kısım B yan rüzgâr sınırları; CL650 için uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.MLR.100(k)",
+      "suggestion": "applicable",
+      "note": "OM'de insan faktörleri ilkeleri; uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.MLR.105(a)",
+      "suggestion": "applicable",
+      "note": "MEL hükmü; CL650 MEL'i için uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.MLR.105(c)",
+      "suggestion": "applicable",
+      "note": "MEL hükmü; CL650 MEL'i için uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.MLR.105(d)",
+      "suggestion": "applicable",
+      "note": "MEL hükmü; CL650 MEL'i için uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.MLR.105(d)(1)",
+      "suggestion": "applicable",
+      "note": "MEL hükmü; CL650 MEL'i için uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.MLR.105(d)(3)",
+      "suggestion": "applicable",
+      "note": "MEL hükmü; CL650 MEL'i için uygulanır."
+    },
+    {
+      "ref": "AMC2 ORO.MLR.105(d)(3)",
+      "suggestion": "applicable",
+      "note": "MEL hükmü; CL650 MEL'i için uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.MLR.105(d)(3)",
+      "suggestion": "applicable",
+      "note": "MEL hükmü; CL650 MEL'i için uygulanır."
+    },
+    {
+      "ref": "GM2 ORO.MLR.105(d)(3)",
+      "suggestion": "applicable",
+      "note": "MEL hükmü; CL650 MEL'i için uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.MLR.105(e);(f)",
+      "suggestion": "applicable",
+      "note": "MEL hükmü; CL650 MEL'i için uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.MLR.105(f)",
+      "suggestion": "applicable",
+      "note": "MEL hükmü; CL650 MEL'i için uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.MLR.105(f)",
+      "suggestion": "applicable",
+      "note": "MEL hükmü; CL650 MEL'i için uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.MLR.105(g)",
+      "suggestion": "applicable",
+      "note": "MEL hükmü; CL650 MEL'i için uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.MLR.105(g)",
+      "suggestion": "applicable",
+      "note": "MEL hükmü; CL650 MEL'i için uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.MLR.105(h)",
+      "suggestion": "applicable",
+      "note": "MEL hükmü; CL650 MEL'i için uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.MLR.105(j)",
+      "suggestion": "applicable",
+      "note": "MEL hükmü; CL650 MEL'i için uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.MLR.105(j)",
+      "suggestion": "applicable",
+      "note": "MEL hükmü; CL650 MEL'i için uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.MLR.110",
+      "suggestion": "applicable",
+      "note": "Uçuş seyir defteri; CAT uçuşlarına uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.MLR.110",
+      "suggestion": "applicable",
+      "note": "Uçuş seyir defteri; CAT uçuşlarına uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.MLR.115",
+      "suggestion": "applicable",
+      "note": "Ekip eğitim/kalifikasyon kayıtları; uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.MLR.115(c)",
+      "suggestion": "applicable",
+      "note": "Ekip eğitim/kalifikasyon kayıtları; uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.MLR.115(d)",
+      "suggestion": "applicable",
+      "note": "Ekip eğitim/kalifikasyon kayıtları; uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.FC.005",
+      "suggestion": "applicable",
+      "note": "Uçuş ekibi kalifikasyonu kapsamı; uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.FC.100(c)",
+      "suggestion": "applicable",
+      "note": "Ekip kompozisyonunda lisans/yetkiler; iki pilotlu ekibe uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FC.105(b)(2);(c)",
+      "suggestion": "applicable",
+      "note": "Ticari uçak operasyonu güzergâh/bölge/meydan bilgisi; uygulanır."
+    },
+    {
+      "ref": "AMC2 ORO.FC.105(b)(2);(c)",
+      "suggestion": "not_applicable",
+      "note": "Ticari olmayan operasyon güzergâh bilgisi; NCC'ye özgü; ticari olmayan uçuşlarda CAT prosedürü uygulanacağı varsayımıyla — teyit gerekli."
+    },
+    {
+      "ref": "AMC3 ORO.FC.105(b)(2);(c)",
+      "suggestion": "not_applicable",
+      "note": "IAM/VCA (VTOL) operasyonu yok; CL650 ile CAT uçak işletmesi."
+    },
+    {
+      "ref": "GM1 ORO.FC.105(b)(2)",
+      "suggestion": "applicable",
+      "note": "Uçak upset önlemeye ilişkin çevresel bilgi; uygulanır."
+    },
+    {
+      "ref": "GM2 ORO.FC.105(b)(2)",
+      "suggestion": "not_applicable",
+      "note": "Ticari olmayan operasyon meydan kategorizasyonu; NCC'ye özgü; ticari olmayan uçuşlarda CAT prosedürü uygulanacağı varsayımıyla — teyit gerekli."
+    },
+    {
+      "ref": "AMC1 ORO.FC.105(b)(3)",
+      "suggestion": "not_applicable",
+      "note": "NCC kaptan kursu; NCC'ye özgü; ticari olmayan uçuşlarda CAT prosedürü uygulanacağı varsayımıyla — teyit gerekli."
+    },
+    {
+      "ref": "AMC1 ORO.FC.105(c)",
+      "suggestion": "applicable",
+      "note": "Güzergâh/meydan bilgisi geçerlilik süreleri; uygulanır."
+    },
+    {
+      "ref": "AMC2 ORO.FC.105(c)",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B uçaklara özgü; CL650 performans sınıfı A."
+    },
+    {
+      "ref": "GM1 ORO.FC.105(c)",
+      "suggestion": "applicable",
+      "note": "Bölge/güzergâh tanıtım eğitimi yöntemi; uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FC.105(d)",
+      "suggestion": "not_applicable",
+      "note": "Helikoptere özgü hüküm; Aeroglobe yalnız CL650 uçak işletiyor."
+    },
+    {
+      "ref": "GM1 ORO.FC.105(d)",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B VFR gündüz CAT için; CL650 performans sınıfı A."
+    },
+    {
+      "ref": "AMC1 ORO.FC.115",
+      "suggestion": "applicable",
+      "note": "Çok pilotlu operasyon CRM eğitimi; iki pilotlu ekibe uygulanır."
+    },
+    {
+      "ref": "AMC2 ORO.FC.115",
+      "suggestion": "not_applicable",
+      "note": "Tek pilotlu operasyon CRM'i; Aeroglobe çok pilotlu ekiple uçar."
+    },
+    {
+      "ref": "GM1 ORO.FC.115",
+      "suggestion": "applicable",
+      "note": "CRM eğitimi rehberi; çok pilotlu CAT uçuş ekibine uygulanır."
+    },
+    {
+      "ref": "GM2 ORO.FC.115",
+      "suggestion": "applicable",
+      "note": "CRM eğitimi rehberi; çok pilotlu CAT uçuş ekibine uygulanır."
+    },
+    {
+      "ref": "GM3 ORO.FC.115",
+      "suggestion": "applicable",
+      "note": "CRM eğitimi rehberi; çok pilotlu CAT uçuş ekibine uygulanır."
+    },
+    {
+      "ref": "GM4 ORO.FC.115",
+      "suggestion": "applicable",
+      "note": "CRM eğitimi rehberi; çok pilotlu CAT uçuş ekibine uygulanır."
+    },
+    {
+      "ref": "GM5 ORO.FC.115",
+      "suggestion": "applicable",
+      "note": "CRM eğitimi rehberi; çok pilotlu CAT uçuş ekibine uygulanır."
+    },
+    {
+      "ref": "GM6 ORO.FC.115",
+      "suggestion": "applicable",
+      "note": "CRM eğitimi rehberi; çok pilotlu CAT uçuş ekibine uygulanır."
+    },
+    {
+      "ref": "GM7 ORO.FC.115",
+      "suggestion": "applicable",
+      "note": "CRM eğitimi rehberi; çok pilotlu CAT uçuş ekibine uygulanır."
+    },
+    {
+      "ref": "GM8 ORO.FC.115",
+      "suggestion": "not_applicable",
+      "note": "Tek pilotlu operasyonlarda sanal sınıf CRM; Aeroglobe çok pilotlu ekiple uçar."
+    },
+    {
+      "ref": "AMC1 ORO.FC.120",
+      "suggestion": "not_applicable",
+      "note": "NCC operatör intibak eğitimi; NCC'ye özgü; ticari olmayan uçuşlarda CAT prosedürü uygulanacağı varsayımıyla — teyit gerekli."
+    },
+    {
+      "ref": "AMC2 ORO.FC.120",
+      "suggestion": "not_applicable",
+      "note": "Helikoptere özgü hüküm; Aeroglobe yalnız CL650 uçak işletiyor."
+    },
+    {
+      "ref": "AMC3 ORO.FC.120",
+      "suggestion": "not_applicable",
+      "note": "SPO (özel operasyon) yapılmıyor; CAT hava taksi işletmesi."
+    },
+    {
+      "ref": "GM1 ORO.FC.120",
+      "suggestion": "not_applicable",
+      "note": "Tek pilotlu helikopter SOP eğitimi; Helikoptere özgü hüküm; Aeroglobe yalnız CL650 uçak işletiyor."
+    },
+    {
+      "ref": "AMC1 ORO.FC.120&130",
+      "suggestion": "applicable",
+      "note": "FL300 üstü uçan uçaklar için yüksek irtifa eğitimi; CL650 (FL410) uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FC.125",
+      "suggestion": "applicable",
+      "note": "Farklılık/tanıtım eğitimi; uygulanır."
+    },
+    {
+      "ref": "AMC2 ORO.FC.125",
+      "suggestion": "applicable",
+      "note": "İşletme farklılık gereklilikleri (ODR); uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.FC.125",
+      "suggestion": "applicable",
+      "note": "ODR tabloları rehberi; uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FC.125(b)",
+      "suggestion": "not_applicable",
+      "note": "SPO (özel operasyon) yapılmıyor; CAT hava taksi işletmesi."
+    },
+    {
+      "ref": "GM1 ORO.FC.125(b)",
+      "suggestion": "applicable",
+      "note": "Ekipman/prosedür değişikliği eğitimi; uygulanır."
+    },
+    {
+      "ref": "GM2 ORO.FC.125(b)",
+      "suggestion": "not_applicable",
+      "note": "Tek pilotlu helikopter SOP eğitimi; Helikoptere özgü hüküm; Aeroglobe yalnız CL650 uçak işletiyor."
+    },
+    {
+      "ref": "AMC1 ORO.FC.130",
+      "suggestion": "not_applicable",
+      "note": "NCC tazeleme eğitimi; NCC'ye özgü; ticari olmayan uçuşlarda CAT prosedürü uygulanacağı varsayımıyla — teyit gerekli."
+    },
+    {
+      "ref": "GM1 ORO.FC.130",
+      "suggestion": "applicable",
+      "note": "CAT periyodik kontrolleri (OPC, hat kontrolü); uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FC.130(a)",
+      "suggestion": "applicable",
+      "note": "Konfigürasyon farklılıklarında tazeleme eğitimi; uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FC.135",
+      "suggestion": "applicable",
+      "note": "Her iki koltukta görev kalifikasyonu (genel kısım); uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.FC.140",
+      "suggestion": "applicable",
+      "note": "Tek CL650 işletiliyor; teyit gerekli: ekip başka tip/varyant uçarsa geçerli."
+    },
+    {
+      "ref": "AMC1 ORO.FC.140(a)",
+      "suggestion": "applicable",
+      "note": "Tek CL650 işletiliyor; teyit gerekli: ekip başka tip/varyant uçarsa geçerli."
+    },
+    {
+      "ref": "GM1 ORO.FC.140(a)",
+      "suggestion": "applicable",
+      "note": "Tek CL650 işletiliyor; teyit gerekli: ekip başka tip/varyant uçarsa geçerli."
+    },
+    {
+      "ref": "AMC1 ORO.FC.140(b)",
+      "suggestion": "not_applicable",
+      "note": "Tek motorlu pistonlu helikopter grupları; Helikoptere özgü hüküm; Aeroglobe yalnız CL650 uçak işletiyor."
+    },
+    {
+      "ref": "AMC1 ORO.FC.140(d)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter ve VCA hat kontrolleri; CL650 uçak işletmesine uygulanmaz."
+    },
+    {
+      "ref": "AMC1 ORO.FC.145",
+      "suggestion": "not_applicable",
+      "note": "NCC önceki eğitimin kabulü; NCC'ye özgü; ticari olmayan uçuşlarda CAT prosedürü uygulanacağı varsayımıyla — teyit gerekli."
+    },
+    {
+      "ref": "GM1 ORO.FC.145",
+      "suggestion": "not_applicable",
+      "note": "CAT dışı (NCC) önceki eğitim kabul politikası; NCC'ye özgü; ticari olmayan uçuşlarda CAT prosedürü uygulanacağı varsayımıyla — teyit gerekli."
+    },
+    {
+      "ref": "AMC1 ORO.FC.145(a)",
+      "suggestion": "applicable",
+      "note": "Eğitim ve kontrol program/müfredatı; uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.FC.145(a)",
+      "suggestion": "applicable",
+      "note": "Eğitim müfredatı rehberi; uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FC.145(b)",
+      "suggestion": "applicable",
+      "note": "OSD tavsiye unsurlarının eğitime dahil edilmesi; CL650 için uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FC.145(d)",
+      "suggestion": "applicable",
+      "note": "FFS farklılık sınıflandırması; CL650 simülatör eğitimi için uygulanır."
+    },
+    {
+      "ref": "AMC2 ORO.FC.145(d)",
+      "suggestion": "applicable",
+      "note": "FSTD pilot verisi erişim/güvenlik politikası; uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.FC.145(d)",
+      "suggestion": "applicable",
+      "note": "CAT uçak eğitim verisinin gizliliği; uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FC.145(g)",
+      "suggestion": "applicable",
+      "note": "Tazeleme eğitim/kontrol geçerlilik süresi; uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FC.146",
+      "suggestion": "applicable",
+      "note": "Eğitim/kontrol personeli; uygulanır."
+    },
+    {
+      "ref": "AMC2 ORO.FC.146",
+      "suggestion": "applicable",
+      "note": "Uçuş ekibi CRM eğitmeni; uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FC.146(b)",
+      "suggestion": "applicable",
+      "note": "Part-FCL kalifiye eğitmen/denetçiler; uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FC.146(c)",
+      "suggestion": "not_applicable",
+      "note": "EBT eğitmeni; EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC2 ORO.FC.146(c)",
+      "suggestion": "not_applicable",
+      "note": "EBT eğitmeni; EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM1 ORO.FC.146(c)",
+      "suggestion": "not_applicable",
+      "note": "EBT eğitmeni; EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM2 ORO.FC.146(c)",
+      "suggestion": "not_applicable",
+      "note": "EBT eğitmeni; EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM3 ORO.FC.146(c)",
+      "suggestion": "not_applicable",
+      "note": "EBT eğitmeni yetkinlik çerçevesi; EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC1 ORO.FC.146(e);(f)&(g)",
+      "suggestion": "applicable",
+      "note": "İşletmece görevlendirilen kaptanın eğitim/kontrol yapması; yeni AOC'de uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FC.200(a)",
+      "suggestion": "applicable",
+      "note": "Deneyimsiz uçuş ekibi eşleştirme prosedürü; uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FC.A.201(a)(2)(ii)",
+      "suggestion": "applicable",
+      "note": "Uzun menzilli CL650'de takviyeli ekip olası; teyit gerekli: takviyeli ekip planı."
+    },
+    {
+      "ref": "GM1 ORO.FC.A.201(a)(2)(ii)",
+      "suggestion": "applicable",
+      "note": "Uzun menzilli CL650'de takviyeli ekip olası; teyit gerekli: takviyeli ekip planı."
+    },
+    {
+      "ref": "GM1 ORO.FC.A.201(a)(2)(ii);(iii)",
+      "suggestion": "applicable",
+      "note": "Uzun menzilli CL650'de takviyeli ekip olası; teyit gerekli: takviyeli ekip planı."
+    },
+    {
+      "ref": "GM1 ORO.FC.A.201(b)(2)(iii)",
+      "suggestion": "applicable",
+      "note": "Seyir değişim yardımcı pilotu; teyit gerekli: takviyeli ekip planı."
+    },
+    {
+      "ref": "AMC1 ORO.FC.205",
+      "suggestion": "not_applicable",
+      "note": "Helikopter birleşik kaptanlık/intibak kursu; Helikoptere özgü hüküm; Aeroglobe yalnız CL650 uçak işletiyor."
+    },
+    {
+      "ref": "AMC1 ORO.FC.215",
+      "suggestion": "applicable",
+      "note": "İşletmenin ilk CRM eğitimi; CAT uçuş ekibine uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FC.220",
+      "suggestion": "applicable",
+      "note": "CAT operatör intibak eğitimi müfredatı; uygulanır."
+    },
+    {
+      "ref": "AMC2 ORO.FC.220",
+      "suggestion": "not_applicable",
+      "note": "Uçuş mühendisi intibak eğitimi; CL650'de uçuş mühendisi yok."
+    },
+    {
+      "ref": "AMC3 ORO.FC.220",
+      "suggestion": "applicable",
+      "note": "Eğitim programlarına yönetim sistemi geri bildirimi; uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FC.220(b)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter tip grupları; Helikoptere özgü hüküm; Aeroglobe yalnız CL650 uçak işletiyor."
+    },
+    {
+      "ref": "GM1 ORO.FC.220(b)",
+      "suggestion": "applicable",
+      "note": "Operatör intibak kursunun tamamlanması; uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.FC.220(c)",
+      "suggestion": "applicable",
+      "note": "MPL sahipleri için intibak kursu; MPL'li pilot istihdamında uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.FC.220(d)",
+      "suggestion": "applicable",
+      "note": "Gözetim altında hat uçuşu (LIFUS); uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FC.220(f)",
+      "suggestion": "applicable",
+      "note": "Geçici katılan hat kontrol pilotları için kurs; yeni AOC'de uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.FC.220(f)",
+      "suggestion": "applicable",
+      "note": "Yeni AOC için geçici özel intibak kursu; Aeroglobe'a doğrudan uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FC.220&230",
+      "suggestion": "applicable",
+      "note": "MOPSC>19 başlıklı; Tablo 1'ine AMC2 ile atıf yapıldığından CL650 UPRT'si için izlenir."
+    },
+    {
+      "ref": "AMC2 ORO.FC.220&230",
+      "suggestion": "applicable",
+      "note": "MOPSC ≤19 karmaşık uçak UPRT'si; CL650'ye uygulanır — teyit gerekli: MOPSC (varsayım)."
+    },
+    {
+      "ref": "GM1 ORO.FC.220&230",
+      "suggestion": "applicable",
+      "note": "Karmaşık uçak UPRT rehberi; uygulanır."
+    },
+    {
+      "ref": "GM2 ORO.FC.220&230",
+      "suggestion": "applicable",
+      "note": "Upset önleme eğitimi rehberi; uygulanır."
+    },
+    {
+      "ref": "GM3 ORO.FC.220&230",
+      "suggestion": "applicable",
+      "note": "Upset kurtarma eğitimi rehberi; uygulanır."
+    },
+    {
+      "ref": "GM4 ORO.FC.220&230",
+      "suggestion": "applicable",
+      "note": "Silinmiş GM; içerik yok, UPRT grubu bütünlüğü için izlenir."
+    },
+    {
+      "ref": "GM5 ORO.FC.220&230",
+      "suggestion": "applicable",
+      "note": "FSTD UPRT eğitmenleri; uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FC.230",
+      "suggestion": "applicable",
+      "note": "CAT tazeleme eğitim ve kontrol müfredatı; uygulanır."
+    },
+    {
+      "ref": "AMC2 ORO.FC.230",
+      "suggestion": "not_applicable",
+      "note": "Uçuş mühendisi tazeleme eğitimi; CL650'de uçuş mühendisi yok."
+    },
+    {
+      "ref": "AMC3 ORO.FC.230",
+      "suggestion": "applicable",
+      "note": "Tazeleme eğitim programına geri bildirim; uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.FC.230",
+      "suggestion": "applicable",
+      "note": "Hat kontrolü ve yeterlilik eğitimi/kontrolü; uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.FC.230(a);(b);(f)",
+      "suggestion": "applicable",
+      "note": "ORO.FC.230 kapsamında karma EBT rehberi; teyit gerekli: karma EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(a)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC2 ORO.FC.231(a)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC3 ORO.FC.231(a)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM1 ORO.FC.231(a)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM2 ORO.FC.231(a)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM3 ORO.FC.231(a)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM4 ORO.FC.231(a)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(a)(1)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(a)(2)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC2 ORO.FC.231(a)(2)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM1 ORO.FC.231(a)(2)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM2 ORO.FC.231(a)(2)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM3 ORO.FC.231(a)(2)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(a)(3)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM1 ORO.FC.231(a)(3)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(a)(4)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM1 ORO.FC.231(a)(4)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(a)(5)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM1 ORO.FC.231(a)(5)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(b)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC2 ORO.FC.231(b)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM1 ORO.FC.231(b)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(c)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC2 ORO.FC.231(c)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM1 ORO.FC.231(c)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM2 ORO.FC.231(c)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(d)(1)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC2 ORO.FC.231(d)(1)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC3 ORO.FC.231(d)(1)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC4 ORO.FC.231(d)(1)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM1 ORO.FC.231(d)(1)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM2 ORO.FC.231(d)(1)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(d)(2)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM1 ORO.FC.231(d)(2)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM2 ORO.FC.231(d)(2)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(e)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(f)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(f)(3)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM1 ORO.FC.231(f)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM2 ORO.FC.231(f)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM3 ORO.FC.231(f)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM4 ORO.FC.231(f)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(g)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC2 ORO.FC.231(g)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM1 ORO.FC.231(g)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM2 ORO.FC.231(g)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(h)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC2 ORO.FC.231(h)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(h)(3)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM1 ORO.FC.231(h)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM1 ORO.FC.231(h)(4)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC1 ORO.FC.231(i)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM1 ORO.FC.231(i)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM2 ORO.FC.231(i)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC1 ORO.FC.232",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC2 ORO.FC.232",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC3 ORO.FC.232",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC4 ORO.FC.232",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC5 ORO.FC.232",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC6 ORO.FC.232",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC7 ORO.FC232",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC8 ORO.FC.232",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM1 ORO.FC.232",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM2 ORO.FC.232",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC1 ORO.FC.232(b)(1)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "AMC1 ORO.FC.232(b)(3)",
+      "suggestion": "not_applicable",
+      "note": "EBT programı küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: EBT uygulanmayacağı."
+    },
+    {
+      "ref": "GM1 ORO.FC.235(e);(f)",
+      "suggestion": "applicable",
+      "note": "Sol/sağ koltuk farkları; iki pilotlu CAT uçak ekibine uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FC.236",
+      "suggestion": "not_applicable",
+      "note": "Helikopterde her iki koltukta görev; Helikoptere özgü hüküm; Aeroglobe yalnız CL650 uçak işletiyor."
+    },
+    {
+      "ref": "GM1 ORO.FC.236",
+      "suggestion": "not_applicable",
+      "note": "Helikopterde her iki koltukta görev; Helikoptere özgü hüküm; Aeroglobe yalnız CL650 uçak işletiyor."
+    },
+    {
+      "ref": "AMC1 ORO.FC.240",
+      "suggestion": "applicable",
+      "note": "Tek CL650 işletiliyor; teyit gerekli: ekip başka tip/varyant uçarsa geçerli."
+    },
+    {
+      "ref": "AMC1 ORO.FC.A.245",
+      "suggestion": "not_applicable",
+      "note": "ATQP küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: ATQP uygulanmayacağı."
+    },
+    {
+      "ref": "GM1 ORO.FC.A.245",
+      "suggestion": "not_applicable",
+      "note": "ATQP küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: ATQP uygulanmayacağı."
+    },
+    {
+      "ref": "GM2 ORO.FC.A.245",
+      "suggestion": "not_applicable",
+      "note": "ATQP küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: ATQP uygulanmayacağı."
+    },
+    {
+      "ref": "GM3 ORO.FC.A.245",
+      "suggestion": "not_applicable",
+      "note": "ATQP küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: ATQP uygulanmayacağı."
+    },
+    {
+      "ref": "AMC1 ORO.FC.A.245(a)",
+      "suggestion": "not_applicable",
+      "note": "ATQP küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: ATQP uygulanmayacağı."
+    },
+    {
+      "ref": "AMC1 ORO.FC.A.245(d);(e)(2)",
+      "suggestion": "not_applicable",
+      "note": "ATQP küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: ATQP uygulanmayacağı."
+    },
+    {
+      "ref": "GM1 ORO.FC.A.245(e)(2)",
+      "suggestion": "not_applicable",
+      "note": "ATQP küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: ATQP uygulanmayacağı."
+    },
+    {
+      "ref": "AMC1 ORO.FC.A.245(g)",
+      "suggestion": "not_applicable",
+      "note": "ATQP küçük tek uçaklı işletmede beklenmiyor; teyit gerekli: ATQP uygulanmayacağı."
+    },
+    {
+      "ref": "AMC1 ORO.FC.320",
+      "suggestion": "not_applicable",
+      "note": "SPO (özel operasyon) yapılmıyor; CAT hava taksi işletmesi."
+    },
+    {
+      "ref": "AMC1 ORO.FC.325",
+      "suggestion": "not_applicable",
+      "note": "SPO (özel operasyon) yapılmıyor; CAT hava taksi işletmesi."
+    },
+    {
+      "ref": "AMC1 ORO.FC.330",
+      "suggestion": "not_applicable",
+      "note": "SPO (özel operasyon) yapılmıyor; CAT hava taksi işletmesi."
+    },
+    {
+      "ref": "GM1 ORO.FC.330",
+      "suggestion": "not_applicable",
+      "note": "SPO (özel operasyon) yapılmıyor; CAT hava taksi işletmesi."
+    },
+    {
+      "ref": "AMC1 ORO.FC.415",
+      "suggestion": "not_applicable",
+      "note": "IAM/VCA (VTOL) operasyonu yok; CL650 ile CAT uçak işletmesi."
+    },
+    {
+      "ref": "AMC1 ORO.FC.420",
+      "suggestion": "not_applicable",
+      "note": "IAM/VCA (VTOL) operasyonu yok; CL650 ile CAT uçak işletmesi."
+    },
+    {
+      "ref": "AMC2 ORO.FC.420",
+      "suggestion": "not_applicable",
+      "note": "IAM/VCA (VTOL) operasyonu yok; CL650 ile CAT uçak işletmesi."
+    },
+    {
+      "ref": "GM1 ORO.FC.420(b)",
+      "suggestion": "not_applicable",
+      "note": "IAM/VCA (VTOL) operasyonu yok; CL650 ile CAT uçak işletmesi."
+    },
+    {
+      "ref": "GM1 ORO.FC.420(d)",
+      "suggestion": "not_applicable",
+      "note": "IAM/VCA (VTOL) operasyonu yok; CL650 ile CAT uçak işletmesi."
+    },
+    {
+      "ref": "AMC1 ORO.FC.420(e)",
+      "suggestion": "not_applicable",
+      "note": "IAM/VCA (VTOL) operasyonu yok; CL650 ile CAT uçak işletmesi."
+    },
+    {
+      "ref": "GM1 ORO.FC.420; 430",
+      "suggestion": "not_applicable",
+      "note": "IAM/VCA (VTOL) operasyonu yok; CL650 ile CAT uçak işletmesi."
+    },
+    {
+      "ref": "AMC1 ORO.FC.430",
+      "suggestion": "not_applicable",
+      "note": "IAM/VCA (VTOL) operasyonu yok; CL650 ile CAT uçak işletmesi."
+    },
+    {
+      "ref": "AMC2 ORO.FC.430",
+      "suggestion": "not_applicable",
+      "note": "IAM/VCA (VTOL) operasyonu yok; CL650 ile CAT uçak işletmesi."
+    },
+    {
+      "ref": "GM1 ORO.FC.430",
+      "suggestion": "not_applicable",
+      "note": "IAM/VCA (VTOL) operasyonu yok; CL650 ile CAT uçak işletmesi."
+    },
+    {
+      "ref": "AMC1 ORO.FC.440",
+      "suggestion": "not_applicable",
+      "note": "IAM/VCA (VTOL) operasyonu yok; CL650 ile CAT uçak işletmesi."
+    },
+    {
+      "ref": "GM1 ORO.FC.440",
+      "suggestion": "not_applicable",
+      "note": "Helikopter tip grupları; IAM/VCA ve helikopter operasyonu yok."
+    },
+    {
+      "ref": "AMC1 ORO.CC.100",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "GM1 ORO.CC.100",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "AMC1 ORO.CC.100(d)(2)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "GM1 ORO.CC.100(d)(2)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "GM1 ORO.CC.115",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "AMC1 ORO.CC.115(c)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "AMC1 ORO.CC.115(d)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "AMC1 ORO.CC.115(e)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "AMC2 ORO.CC.115(e)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "AMC3 ORO.CC.115(e)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "GM1 ORO.CC.115(e)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "GM2 ORO.CC.115(e)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "GM3 ORO.CC.115(e)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "GM4 ORO.CC.115(e)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "GM5 ORO.CC.115(e)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "GM6 ORO.CC.115(e)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "AMC1 ORO.CC.120(a)(1)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "AMC1 ORO.CC.125(c)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "AMC1 ORO.CC.125(d)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "AMC1 ORO.CC.125 & ORO.CC.130",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "AMC1 ORO.CC.125(b) & ORO.CC.130(c)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "AMC1 ORO.CC.135",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "AMC1 ORO.CC.140",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "AMC1 ORO.CC.145",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "GM1 ORO.CC.145",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "AMC1 ORO.CC.200(c)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "AMC1 ORO.CC.200(d)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "AMC1 ORO.CC.200(e)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "AMC2 ORO.CC.200(e)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "GM1 ORO.CC.200(e)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "GM2 ORO.CC.200(e)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "GM1 ORO.CC.205(a)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "GM1 ORO.CC.205(b)(2)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "AMC1 ORO.CC.205(c)(1)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "AMC1 ORO.CC.205(d)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "AMC2 ORO.CC.205(d)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "GM1 ORO.CC.210(d)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "GM1 ORO.CC.215(b)(2)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "AMC1 ORO.CC.250(b)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "GM1 ORO.CC.250",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "GM1 ORO.FTL.105(1)",
+      "suggestion": "applicable",
+      "note": "FTL hükmü; CAT uçuş ekibine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "GM2 ORO.FTL.105(1)",
+      "suggestion": "applicable",
+      "note": "FTL hükmü; CAT uçuş ekibine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "GM3 ORO.FTL.105(1)",
+      "suggestion": "applicable",
+      "note": "FTL hükmü; CAT uçuş ekibine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.FTL.105(2)",
+      "suggestion": "applicable",
+      "note": "FTL hükmü; CAT uçuş ekibine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.FTL.105(3)",
+      "suggestion": "applicable",
+      "note": "FTL hükmü; CAT uçuş ekibine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.FTL.105(8)",
+      "suggestion": "applicable",
+      "note": "FTL hükmü; CAT uçuş ekibine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.FTL.105(10)",
+      "suggestion": "applicable",
+      "note": "FTL hükmü; CAT uçuş ekibine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.FTL.105(17)",
+      "suggestion": "applicable",
+      "note": "FTL hükmü; CAT uçuş ekibine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FTL.110",
+      "suggestion": "applicable",
+      "note": "FTL hükmü; CAT uçuş ekibine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FTL.110(a)",
+      "suggestion": "applicable",
+      "note": "FTL hükmü; CAT uçuş ekibine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FTL.110(j)",
+      "suggestion": "applicable",
+      "note": "FTL hükmü; CAT uçuş ekibine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.FTL.110(j)",
+      "suggestion": "applicable",
+      "note": "FTL hükmü; CAT uçuş ekibine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.FTL.120",
+      "suggestion": "applicable",
+      "note": "FRM hükmü; CAT işletmesine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FTL.120(b)(1)",
+      "suggestion": "applicable",
+      "note": "FRM hükmü; CAT işletmesine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "AMC2 ORO.FTL.120(b)(2)",
+      "suggestion": "applicable",
+      "note": "FRM hükmü; CAT işletmesine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.FTL.120(b)(3)",
+      "suggestion": "applicable",
+      "note": "FRM hükmü; CAT işletmesine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FTL.120(b)(4)",
+      "suggestion": "applicable",
+      "note": "FRM hükmü; CAT işletmesine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "AMC2 ORO.FTL.120(b)(4)",
+      "suggestion": "applicable",
+      "note": "FRM hükmü; CAT işletmesine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FTL.120(b)(5)",
+      "suggestion": "applicable",
+      "note": "FRM hükmü; CAT işletmesine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FTL.120(b)(6)",
+      "suggestion": "applicable",
+      "note": "FRM hükmü; CAT işletmesine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FTL.120(b)(7)",
+      "suggestion": "applicable",
+      "note": "FRM hükmü; CAT işletmesine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.FTL.205(a)(1)",
+      "suggestion": "applicable",
+      "note": "FTL hükmü; CAT uçuş ekibine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.FTL.205(b)(1)",
+      "suggestion": "applicable",
+      "note": "FTL hükmü; CAT uçuş ekibine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FTL.205(f)",
+      "suggestion": "applicable",
+      "note": "FTL hükmü; CAT uçuş ekibine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.FTL.205(f)(1)(i)",
+      "suggestion": "applicable",
+      "note": "FTL hükmü; CAT uçuş ekibine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FTL.210(c)",
+      "suggestion": "applicable",
+      "note": "FTL hükmü; CAT uçuş ekibine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.FTL.230(a)",
+      "suggestion": "applicable",
+      "note": "FTL hükmü; CAT uçuş ekibine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "GM1 ORO.FTL.235(a)(2)",
+      "suggestion": "applicable",
+      "note": "FTL hükmü; CAT uçuş ekibine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FTL.235(b)",
+      "suggestion": "applicable",
+      "note": "FTL hükmü; CAT uçuş ekibine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FTL.240",
+      "suggestion": "applicable",
+      "note": "FTL hükmü; CAT uçuş ekibine SHT-FTL/HG ile birlikte uygulanır."
+    },
+    {
+      "ref": "AMC1 ORO.FTL.250",
+      "suggestion": "applicable",
+      "note": "FTL hükmü; CAT uçuş ekibine SHT-FTL/HG ile birlikte uygulanır."
+    }
+  ]
+}
