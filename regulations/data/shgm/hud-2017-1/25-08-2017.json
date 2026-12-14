@@ -1,0 +1,46 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "HUD-2017/1",
+    "title": "Uçuş İzni İşlemlerinde Gönderilen Sigorta Belgeleri Genelgesi",
+    "kind": "genelge",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "25.08.2017",
+    "published_on": "2017-08-25",
+    "effective_on": "2017-08-25",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.3_Genelgeler/10.3.3_Operasyon/HUD-2017-1 Uçuş İzni Sigorta Belgeleri/HUD-2017-1 (25.08.2017).pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Giriş",
+      "heading": "Giriş",
+      "body": "Malumları olduğu üzere ülkemizin taraf olduğu Uluslararası Antlaşmalar, 2920 sayılı Türk\nSivil Havacılık Kanunu, Türkiye’de Faaliyet Gösteren Hava Araçları İçin Yolcu, Bagaj, Yük Ve\nPosta Malî Sorumluluk Sigortası Hakkında Yönetmelik, Sivil Hava Araçları Üçüncü Şahıs Mali\nSorumluluk Sigortası Hakkında Yönetmelik ve Türkiye Havacılık Bilgi Yayını AIP GEN 1.2\nbölümünde açıklanan usul ve esaslara göre uçuş izni işlemlerinin tesis edilmesinde havayolu ve\nüçüncü şahıs mali sorumluluk sigortaları Genel Müdürlüğümüze gönderilmektedir.\nSivil havacılık kuruluşları tarafından yaptırılacak mali sorumluluk sigortalarının usul ve\nesaslarını belirleyen Türkiye’de Faaliyet Gösteren Hava Araçları İçin Yolcu, Bagaj, Yük Ve Posta\nMalî Sorumluluk Sigortası Hakkında Yönetmelik ile Sivil Hava Araçları Üçüncü Şahıs Mali\nSorumluluk Sigortası Hakkında Yönetmelik 27 Temmuz 2017 tarihli ve 30136 sayılı Resmî\nGazete'de yayımlanmıştır. Söz konusu iki Yönetmelik'te asgari sigorta teminat tutarları\ngüncellenmiş, Genel Müdürlüğümüzce istenen sigorta belgelerinde yetkili sigortacı tarafından\nimzalanmış olması koşulu getirilmiş ve sigorta olmadan uçuş yapılması halinde işletmelere\nuygulanacak yaptırımlar belirlenmiştir.\nUçuş izni kapsamındaki işlerin daha etkin ve verimli yürütülmesini temin etmek üzere\naçıklama yapılması hâsıl olmuştur."
+    },
+    {
+      "ref": "Madde 1",
+      "body": "1. Havayolu işletmeleri arasında yapılan wet-lease kiralamalarında kurumumuza\nsunulmakta olan sigorta belgelerinde kiraya veren ile kiracının sigorta sorumluluğunu\npaylaştıkları malumlarıdır. Bu hususta kiraya verenin ve kiracının yaptırması gereken\nsigortaların düzenlenmediği ve/veya düzenlenmesine rağmen Genel Müdürlüğümüze\ngönderilmediği tespit edilmiştir. Bu çerçevede konunun aşağıdaki usul ve esaslara göre\ntakip edilmesi uygun görülmüştür.\na) Kiraya verenin, kullanacağı hava araçları için üçüncü taraflara verilecek hasar ve\nkayıpları koruma altına alan üçüncü şahıs mali sorumluluk sigortasını AIP GEN 1.2\nEk-2’deki formata göre yaptırması ve Genel Müdürlüğe imzalı/kaşeli göndermesi,\nb) Kiracının, wet-lease kiralama dönemi boyunca ticari sorumluluğunda bulunacak hava\naraçları için yolcu, bagaj, yük üzerinde meydana gelecek zararları ve gecikmeye bağlı\nortaya çıkacak maddi kayıpları teminat altına alan havayolu mali sorumluluk sigortasını\nAIP GEN 1.2 Ek-1’deki formata göre yaptırması ve Genel Müdürlüğe imzalı/kaşeli\ngöndermesi,\nc) Genelge yayımından önce düzenlenen sigortalarda (a) ve (b) fıkralarında sayılan\nhususların bulunmaması durumunda sigorta belgelerinin tekrar düzenlenmesi ve Genel\nMüdürlüğe imzalı/kaşeli ibrazı,\nsağlanacaktır."
+    },
+    {
+      "ref": "Madde 2",
+      "body": "2. Wet-lease anlaşmasına taraf işletmelerin kiralama sözleşmesinden doğan yükümlülükleri\nuyarınca yaptırmak zorunda oldukları sigortaya ilişkin belgeler, SH-BYS’deki kuyruk/tescil\nbaşvurusuna eklenecektir."
+    },
+    {
+      "ref": "Madde 3",
+      "body": "3. İki havayolu işletmesi arasında yapılan wet-lease kiralamalarına ilişkin ilgili sivil\nhavacılık otoritelerince onay verildiğini gösterir belgeler, görevli personelin talebi halinde\nkuyruk/tescil başvurusunda ibraz edilecektir."
+    },
+    {
+      "ref": "Madde 4",
+      "body": "4. Havayolu işletmeleri adına hazırlanan sigorta belgeleri Genel Müdürlük Evrak Birimine\nteslim edilecektir. Genel Müdürlük Temsilciliklerinden faks veya sigorta şirketlerinden\ne-posta ile yapılan gönderimler dikkate alınmayacaktır."
+    },
+    {
+      "ref": "Son hüküm",
+      "heading": "Uyum süresi",
+      "body": "İşletmelerin Genelge hükümlerine uyumunu tesis etmek üzere 15 Eylül 2017 tarihine kadar\nsüre verilmiştir."
+    }
+  ]
+}

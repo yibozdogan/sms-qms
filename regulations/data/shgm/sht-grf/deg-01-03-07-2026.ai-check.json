@@ -1,0 +1,376 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "SHT-GRF",
+  "revision_label": "Değ. 01 (03.07.2026)",
+  "checker": "Claude Sonnet 5.5 bağımsız doğrulama ajanı",
+  "content_sha256": "e1d8a25b211c56916bfea2947ed2bd62a979c7a911fa15ad1459503191d7edf1",
+  "missing_refs": [],
+  "results": [
+    {
+      "ref": "Madde 1",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 2",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 3",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 4",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 5",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6(6)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6(7)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6(8)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6(9)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6(10)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 6(11)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(5)",
+      "result": "match",
+      "note": "Eşleşti; kaynaktaki tekrarlanan (4) ve (5) numaralı metin bilinçli olarak bu alt kayıtta tutulmuş, eksiksiz."
+    },
+    {
+      "ref": "Madde 7(6)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(7)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(8)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(9)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(10)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(11)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 7(12)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(6)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(7)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(8)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(9)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(10)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(11)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(12)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(13)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(14)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(15)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(16)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(17)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(18)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(19)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(20)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(21)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(22)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(23)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(24)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 8(25)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(3)",
+      "result": "match",
+      "note": "Eşleşti; kaynaktaki tekrarlanan (2) ve (3) numaralı metin bilinçli olarak bu alt kayıtta tutulmuş, eksiksiz."
+    },
+    {
+      "ref": "Madde 9(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(6)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(7)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(8)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 9(9)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10(1)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10(2)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10(3)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10(4)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10(5)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10(6)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10(7)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10(8)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10(9)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10(10)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10(11)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10(12)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10(13)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10(14)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10(15)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10(16)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10(17)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 10(18)",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 11",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 12",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 13",
+      "result": "match"
+    },
+    {
+      "ref": "Madde 14",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-7",
+      "result": "match"
+    },
+    {
+      "ref": "Ek-8",
+      "result": "match"
+    }
+  ]
+}

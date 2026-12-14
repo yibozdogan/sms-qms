@@ -1,0 +1,60 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "HUD-2020/1",
+  "revision_label": "Rev01 (28.07.2021)",
+  "content_sha256": "5e054706742284fc29b9c34b6de2d59566a18a1dac459c91179a590a027517b6",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Madde 1",
+      "suggestion": "not_applicable",
+      "note": "Yabancı tescilli hava araçlarına ilişkin; TC-KZU Türk tescilli."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "not_applicable",
+      "note": "Yabancı tescilli hava araçlarına ilişkin; TC-KZU Türk tescilli."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "not_applicable",
+      "note": "Dayanak maddesi; genelge yabancı tescilli hava araçlarına ilişkin, TC-KZU Türk tescilli."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "not_applicable",
+      "note": "İzin başvuru usulü yabancı tescilli hava araçları içindir; TC-KZU Türk tescilli."
+    },
+    {
+      "ref": "Madde 5",
+      "suggestion": "applicable",
+      "note": "Ticari taşımada Türk sicilli uçak esası işletmeyi de ilgilendirir; teyit gerekli: yabancı tescilli uçak kiralanırsa."
+    },
+    {
+      "ref": "Madde 6",
+      "suggestion": "not_applicable",
+      "note": "Yabancı tescilli hava aracı izin süreci SHGM/ANSP işidir; TC-KZU Türk tescilli."
+    },
+    {
+      "ref": "Madde 7",
+      "suggestion": "not_applicable",
+      "note": "DHMİ bildirimi ve münferit izinler yabancı tescilli hava araçlarına ilişkin; TC-KZU Türk tescilli."
+    },
+    {
+      "ref": "Madde 8",
+      "suggestion": "applicable",
+      "note": "Genel yaptırım hükmü; teyit gerekli: yabancı tescilli uçak kiralanırsa Madde 5 yönünden uygulanır."
+    },
+    {
+      "ref": "Madde 9",
+      "suggestion": "not_applicable",
+      "note": "Yürürlük maddesi; genelge yabancı tescilli hava araçlarına ilişkin, TC-KZU Türk tescilli."
+    },
+    {
+      "ref": "Madde 10",
+      "suggestion": "not_applicable",
+      "note": "Yürütme maddesi; genelge yabancı tescilli hava araçlarına ilişkin, TC-KZU Türk tescilli."
+    }
+  ]
+}

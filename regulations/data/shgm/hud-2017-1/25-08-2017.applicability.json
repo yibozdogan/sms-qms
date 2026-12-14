@@ -1,0 +1,40 @@
+{
+  "authority_code": "SHGM",
+  "regulation_code": "HUD-2017/1",
+  "revision_label": "25.08.2017",
+  "content_sha256": "931cb8d4bcbc6e0d49faebf5ceebac494ec10fdae3cf20369bdac997d0d5abe3",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "Giriş",
+      "suggestion": "applicable",
+      "note": "Uçuş izni işlemlerinde havayolu ve 3. şahıs sigorta belgelerinin SHGM'ye sunulması; dış hat izinleri için geçerli."
+    },
+    {
+      "ref": "Madde 1",
+      "suggestion": "applicable",
+      "note": "Wet-lease kiraya veren/kiracı sigorta belgesi yükümlülüğü; teyit gerekli: wet-lease yapılırsa (kiralama bugün planlanmıyor)."
+    },
+    {
+      "ref": "Madde 2",
+      "suggestion": "applicable",
+      "note": "Wet-lease sigorta belgelerinin SH-BYS kuyruk/tescil başvurusuna eklenmesi; teyit gerekli: wet-lease yapılırsa (kiralama bugün planlanmıyor)."
+    },
+    {
+      "ref": "Madde 3",
+      "suggestion": "applicable",
+      "note": "Wet-lease otorite onay belgelerinin ibrazı; teyit gerekli: wet-lease yapılırsa (kiralama bugün planlanmıyor)."
+    },
+    {
+      "ref": "Madde 4",
+      "suggestion": "applicable",
+      "note": "Sigorta belgeleri SHGM Evrak Birimine teslim edilir; işletmenin uçuş izni sigorta sunumuna uygulanır."
+    },
+    {
+      "ref": "Son hüküm",
+      "suggestion": "not_applicable",
+      "note": "Geçiş süresi dolmuş (15 Eylül 2017)."
+    }
+  ]
+}

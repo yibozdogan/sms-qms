@@ -1,0 +1,70 @@
+{
+  "authority": {
+    "code": "SHGM",
+    "name": "Sivil Havacılık Genel Müdürlüğü"
+  },
+  "regulation": {
+    "code": "HUD-2020/1",
+    "title": "Türkiye Hava Sahasında Uçuş Gerçekleştirecek Yabancı Tescilli Hava Araçları Genelgesi",
+    "kind": "genelge",
+    "phase": "faz_1a"
+  },
+  "revision": {
+    "label": "Rev01 (28.07.2021)",
+    "published_on": "2021-07-28",
+    "effective_on": "2021-07-28",
+    "source_path": "/A000_Aeroglobe/10_Mevzuat/10.3_Genelgeler/10.3.3_Operasyon/HUD-2020-1 Yabancı Tescilli Hava Araçları/HUD-2020-1 Rev01 (28.07.2021).pdf"
+  },
+  "requirements": [
+    {
+      "ref": "Madde 1",
+      "heading": "Amaç",
+      "body": "MADDE 1 - (1) Bu Genelgenin amacı; Türkiye hava sahasında uçuş gerçekleştirecek yabancı\ntescilli hava araçlarının uçuş şartları, uçuş izinleri, başvuru usul ve esaslarının belirlenmesidir."
+    },
+    {
+      "ref": "Madde 2",
+      "heading": "Kapsam",
+      "body": "MADDE 2 - (1) Bu Genelge, Türkiye hava sahası içinde iş seyahati maksadıyla uçuş\ngerçekleştirecek yabancı tescilli hava araçları ile hava seyrüsefer hizmet sağlayıcı kuruluşları kapsar.\n(2) ( Ek: 28/07/2021 - 5278 ) Kişisel ve amatör amaçlı faaliyetler kapsamında azami kalkış\nağırlığı iki bin kg ve altında olan hava araçları bu Genelge kapsamı dışındadır.\n(3) ( Ek: 28/07/2021 - 5278 ) Turistik amaçlı olarak Türkiye'de bulunan ve yata iniş/kalkış\nfaaliyeti gösterecek döner kanatlı hava araçları bu Genelgenin kapsamı dışındadır."
+    },
+    {
+      "ref": "Madde 3",
+      "heading": "Dayanak",
+      "body": "MADDE 3 - (1) Bu Genelge, 14/10/1983 tarih ve 2920 sayılı Türk Sivil Havacılık Kanununa,\n15/07/2018 tarih ve 4 sayılı Cumhurbaşkanlığı Kararnamesinin 441 inci maddesine dayanılarak\nhazırlanmıştır."
+    },
+    {
+      "ref": "Madde 4",
+      "heading": "Başvuru Usulleri",
+      "body": "MADDE 4 - (1) Sadece ülkemizde yatırımı bulunan yerli/yabancı gerçek ve tüzel kişilere ait\nhava araçları ile VIP devlet görevlilerinin taşındığı uçuşlar için başvuru yapılabilir.\n(2) ( Değişik: 28/07/2021 - 5278 ) Başvurular bu Genelgenin Ek-1'inde yer alan \"Yabancı\nTescilli Hava Araçları Uçuş İzin Talep Formu\" ve içeriğinde belirtilen belgeler ile Sivil Havacılık\nGenel Müdürlüğüne yapılır.\n(3) Başvuru esnasında Ülkemizde yapılan yatırımlara ilişkin ve talep formunda istenen\nbelgelerin başvuru formuna eklenmesi zorunludur. Söz konusu belgeler eklenmeden yapılan\nbaşvurular reddedilir.\n(4) ( Değişik: 28/07/2021 - 5278 ) Başvurular en fazla 1 yıllık süre için yapılabilir ve\nyatırım sonuna kadar yenilenebilir.\n\n(5) ( Değişik: 28/07/2021 - 5278 ) Sivil Havacılık Genel Müdürlüğü Hizmet Tarifesi Ödeme\nSistemi üzerinden izin başvurusunda bulunulan her hava aracı için başvuru ücreti ödenir.\n(6) ( Değişik: 28/07/2021 - 5278 ) Başvurular uçuş tarihinden en az 20 gün önceden Sivil\nHavacılık Genel Müdürlüğüne gönderilir. Süre koşuluna uymayan başvurular reddedilir.\n(7) ( Değişik: 28/07/2021 - 5278 ) Sivil Havacılık Genel Müdürlüğü tarafından yapılan\ninceleme sonucu belgelerde eksiklik tespit edilmesi veya ek bilgi/belge istenmesi durumunda başvuru\nsahibi 10 gün içinde söz konusu talebi yerine getirir.\n(8) Blok izin alındıktan sonra normal uçuş planı çekilerek uçuşlar gerçekleştirilir."
+    },
+    {
+      "ref": "Madde 5",
+      "heading": "Uçuş Şartları",
+      "body": "MADDE 5 - (1) Türkiye hava sahasında uçuş gerçekleştirecek hava araçları Türkiye AIP'sinde\nve meri mevzuatta yer alan tüm hükümlere riayet etmelidir.\n(2) Sivil Havacılık Genel Müdürlüğü tarafından tüm şartları sağladığı tespit edilen yabancı\ntescilli hava araçlarına verilecek uçuş izinleri sadece Türkiye hava sahası içerisinde yer alan tanımlı\nalanlar (havaalanları, heliportlar, helipedler, iniş şeritleri vb.) arasında gerçekleştirilecek uçuşlarda\ngeçerlidir.\n(3) Türk hava sahası içinde ticari hava taşımacılığında Türk sivil hava aracı siciline kayıtlı hava\naraçlarının kullanılması esastır. Bununla birlikte, kapalı charter uçuşlar, diplomatik uçuşlar ile bu\ngenelge kapsamındaki yabancı tescilli uçuşlara izin verilebilecektir."
+    },
+    {
+      "ref": "Madde 6",
+      "heading": "Uçuş İzinleri",
+      "body": "MADDE 6 - (1) Sivil Havacılık Genel Müdürlüğüne yapılan başvurular bilgi ve belgeler\neksiksiz olması şartıyla 15 gün içerisinde sonuçlandırılır.\n(2) Uygun görülen başvurulara ilişkin bilgilendirme Sivil Havacılık Genel Müdürlüğü\ntarafından hava seyrüsefer hizmet sağlayıcısı ve başvuru sahibine yapılır."
+    },
+    {
+      "ref": "Madde 7",
+      "heading": "Diğer Hususlar",
+      "body": "MADDE 7 - (1) Bu Genelge kapsamında izin verilen yabancı tescilli hava araçlarının\nuçuşlarına ilişkin bilgiler Devlet Hava Meydanları İşletmesi Genel Müdürlüğü tarafından her yılın\nOcak ve Temmuz aylarında Sivil Havacılık Genel Müdürlüğüne gönderilir.\n(2) Müsaadeli kullanıma açık askeri havaalanlarına yönelik uçuşlar bu Genelge kapsamı\ndışındadır. Uçuş talebi olması durumunda münferit izin başvurusu Sivil Havacılık Genel Müdürlüğüne\nyapılır.\n(3) ( Ek: 28/07/2021 - 5278 ) Bu Genelge şartlarını taşımayan yabancı tescilli hava\naraçlarının münferit uçuş izin başvuruları, Türkiye AIP'si ve mer'i mevzuatta yer alan tüm hükümler\nçerçevesinde Sivil Havacılık Genel Müdürlüğünce ayrıca değerlendirilir."
+    },
+    {
+      "ref": "Madde 8",
+      "heading": "İdari Yaptırımlar",
+      "body": "MADDE 8 - (1) Bu Genelge hükümlerine aykırılıkta bulunan gerçek ve tüzel kişiler hakkında\n2920 Sayılı Kanunun 143 üncü maddesi ile SHY-İPC gereğince gerekli idari işlem uygulanır."
+    },
+    {
+      "ref": "Madde 9",
+      "heading": "Yürürlük",
+      "body": "MADDE 9 - (1) Bu Genelge, yayımlandığı tarihte yürürlüğe girer."
+    },
+    {
+      "ref": "Madde 10",
+      "heading": "Yürütme",
+      "body": "MADDE 10 - (1) Bu Genelge hükümlerini Sivil Havacılık Genel Müdürü yürütür."
+    }
+  ]
+}
