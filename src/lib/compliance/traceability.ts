@@ -53,6 +53,8 @@ export type Coverage = { durum: CellState; yerler: [number, string][] };
 export type TraceItem = {
   belge: string;
   slug: string;
+  /** Mevzuatın otoritesi (regulations/data klasörü): shgm, easa, faa, … */
+  otorite: string;
   ref: string;
   baslik: string;
   oneri: string | null;
@@ -86,7 +88,7 @@ export function cellLabel(column: string, places: ResolvedPlace[], max = 40): st
   return `${cut.slice(0, Math.max(cut.lastIndexOf(","), 0)) || cut} …`;
 }
 
-export type Filters = { durum: ItemState | null; kolon: string | null; belge: string | null; q: string };
+export type Filters = { durum: ItemState | null; kolon: string | null; belge: string | null; q: string; yetki: string; kapsam: Scope };
 
 function pick(v: string | string[] | undefined): string {
   return (Array.isArray(v) ? v[0] : v)?.trim() ?? "";
@@ -101,6 +103,8 @@ export function parseFilters(params: Record<string, string | string[] | undefine
     kolon: columns.includes(kolon) ? kolon : null,
     belge: docs.includes(belge) ? belge : null,
     q: pick(params.q).slice(0, 100),
+    yetki: pick(params.yetki) in JURISDICTIONS ? pick(params.yetki) : DEFAULT_JURISDICTION,
+    kapsam: (SCOPES as readonly string[]).includes(pick(params.kapsam)) ? (pick(params.kapsam) as Scope) : "atifli",
   };
 }
 
@@ -136,8 +140,10 @@ export function stateOf(it: TraceItem, kolon: string | null): ItemState {
 /** El kitabı süzgeci satırları elemez: tüm maddeler kalır, durum o el kitabına göre hesaplanır, tablo yalnız o kolonu gösterir. */
 export function filterItems(items: TraceItem[], f: Filters): TraceItem[] {
   const q = f.q.toLocaleLowerCase("tr");
+  const j = JURISDICTIONS[f.yetki] ?? JURISDICTIONS[DEFAULT_JURISDICTION];
   return items.filter(
     (it) =>
+      inScope(it, j, f.kapsam, f.kolon) &&
       (!f.durum || stateOf(it, f.kolon) === f.durum) &&
       (!f.belge || it.belge === f.belge) &&
       (!q || `${it.ref} ${it.baslik}`.toLocaleLowerCase("tr").includes(q)),
@@ -158,4 +164,46 @@ export function paginate<T>(rows: T[], page: number, size: number): { rows: T[];
   const pages = Math.max(1, Math.ceil(rows.length / size));
   const p = Math.min(Math.max(1, Number.isFinite(page) ? Math.floor(page) : 1), pages);
   return { rows: rows.slice((p - 1) * size, p * size), page: p, pages };
+}
+
+// ---- Yetki alanı (jurisdiction): hangi mevzuat asıl, hangisi ikincil, hangisi yabancı otorite.
+export type Role = "birincil" | "ikincil" | "yabanci";
+export type Jurisdiction = { label: string; birincil: string[]; ikincilSlugPrefixes: string[] };
+
+export const JURISDICTIONS: Record<string, Jurisdiction> = {
+  // Türkiye: SHGM/UAB/HMB mevzuatı asıl; EASA Air OPS AMC/GM ve tanımlar SHT-OPS'un ikincil (yorum/kabul edilebilir yöntem) kaynağı;
+  // EU/UK TCO, FAA ve DOT kuralları o ülkelere uçarken uygulanan yabancı otorite mevzuatı.
+  TR: { label: "Türkiye (SHGM)", birincil: ["shgm", "uab", "hmb"], ikincilSlugPrefixes: ["ear-air-ops-"] },
+};
+export const DEFAULT_JURISDICTION = "TR";
+
+export const ROLE_LABEL: Record<Role, string> = { birincil: "Birincil", ikincil: "İkincil", yabanci: "Yabancı otorite" };
+
+export function roleOf(it: TraceItem, j: Jurisdiction): Role {
+  if (j.birincil.includes(it.otorite)) return "birincil";
+  if (j.ikincilSlugPrefixes.some((p) => it.slug.startsWith(p))) return "ikincil";
+  return "yabanci";
+}
+
+export const SCOPES = ["atifli", "birincil", "tumu"] as const;
+export type Scope = (typeof SCOPES)[number];
+export const SCOPE_LABEL: Record<Scope, string> = {
+  atifli: "Birincil + el kitabının atıf verdiği ikincil/yabancı",
+  birincil: "Yalnız birincil mevzuat",
+  tumu: "Tüm mevzuat",
+};
+
+/** Kapsam süzgeci: birincil her zaman; ikincil/yabancı yalnız el kitabında (seçiliyse o el kitabında) anılıyorsa ya da 'tümü'nde. */
+export function inScope(it: TraceItem, j: Jurisdiction, scope: Scope, kolon: string | null): boolean {
+  if (scope === "tumu" || roleOf(it, j) === "birincil") return true;
+  if (scope === "birincil") return false;
+  const covs = kolon ? [it.kapsama[kolon]].filter(Boolean) : Object.values(it.kapsama);
+  // Yalnız temel kurala (IR) atıf üzerinden gelen dolaylı kapsama, el kitabının bu ikincil maddeyi andığı anlamına gelmez.
+  return covs.some((c) => c.durum !== "kirmizi" && c.durum !== "omb" && c.yerler.some(([, tur]) => tur !== "dolaylı"));
+}
+
+const ROLE_ORDER: Record<Role, number> = { birincil: 0, ikincil: 1, yabanci: 2 };
+/** Birincil mevzuat önce; aynı roldeki maddelerin sırası korunur. */
+export function sortByRole(items: TraceItem[], j: Jurisdiction): TraceItem[] {
+  return items.map((it, i) => ({ it, i })).sort((a, b) => ROLE_ORDER[roleOf(a.it, j)] - ROLE_ORDER[roleOf(b.it, j)] || a.i - b.i).map((x) => x.it);
 }

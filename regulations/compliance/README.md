@@ -25,3 +25,9 @@ karşılanmıyorsa kesik çizgili "atıf yok" gösterir. Bir el kitabı seçildi
 çelişkili 69 madde `karar: null` (karar bekler); 4a'da "operasyon gereği uygulanmaz" çıkan 372 madde `not_applicable`;
 diğerleri AI önerisi (uygulanır maddelerin notuna el kitabı yeri eklenir). Uyum matrisi ekranındaki **Baseline kararlarını onayla**
 düğmesi bunları kütüphane düzenleyicisinin kendi oturumuyla, yalnız "karar bekliyor" maddelere yazar.
+
+## Yetki alanı
+
+`otorite` alanı (regulations/data klasörü) ile her madde seçilen yetki alanında birincil, ikincil ya da yabancı otorite rolü alır.
+Türkiye (SHGM): SHGM/UAB/HMB birincil; EASA Air OPS AMC/GM ve tanımlar ikincil; EU/UK TCO, FAA ve DOT yabancı otorite.
+Ekran varsayılan olarak birincil mevzuatı ve el kitabının doğrudan atıf verdiği ikincil/yabancı maddeleri gösterir; bunların hücreleri mavi tondadır.

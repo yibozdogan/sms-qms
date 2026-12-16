@@ -2,13 +2,13 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import {
-  CELL_STATES, ITEM_STATES, cellLabel, cellView, stateOf, countByState, documents, filterItems, paginate, parseFilters, placesOf,
+  CELL_STATES, ITEM_STATES, JURISDICTIONS, cellLabel, cellView, roleOf, sortByRole, stateOf, countByState, documents, filterItems, paginate, parseFilters, placesOf,
   type Baseline, type TraceItem,
 } from "./traceability";
 
 const item = (over: Partial<TraceItem>): TraceItem => ({
   belge: "SHT-OPS", slug: "sht-ops", ref: "ORO.GEN.110", baslik: "İşletici sorumlulukları", oneri: "applicable",
-  durum: "karsilaniyor", not: "", hedef: null, kapsama: {}, ...over,
+  durum: "karsilaniyor", not: "", hedef: null, otorite: "shgm", kapsama: {}, ...over,
 });
 
 describe("izlenebilirlik süzme", () => {
@@ -19,7 +19,7 @@ describe("izlenebilirlik süzme", () => {
   ];
 
   it("durum, kolon, belge ve metinle süzer", () => {
-    const f = (o: Partial<ReturnType<typeof parseFilters>>) => filterItems(items, { durum: null, kolon: null, belge: null, q: "", ...o });
+    const f = (o: Partial<ReturnType<typeof parseFilters>>) => filterItems(items, { durum: null, kolon: null, belge: null, q: "", yetki: "TR", kapsam: "atifli", ...o });
     expect(f({ durum: "eksik" }).map((i) => i.ref)).toEqual(["M.A.201"]);
     expect(f({ kolon: "OM-A" })).toHaveLength(3);
     expect(f({ kolon: "OM-A", durum: "karsilaniyor" }).map((i) => i.ref)).toEqual(["ORO.GEN.110"]);
@@ -31,8 +31,9 @@ describe("izlenebilirlik süzme", () => {
 
   it("geçersiz parametreleri yok sayar", () => {
     expect(parseFilters({ durum: "x", kolon: "OM-Z", belge: ["SHT-OPS", "y"], q: " ab " }, ["OM-A"], ["SHT-OPS"])).toEqual({
-      durum: null, kolon: null, belge: "SHT-OPS", q: "ab",
+      durum: null, kolon: null, belge: "SHT-OPS", q: "ab", yetki: "TR", kapsam: "atifli",
     });
+    expect(parseFilters({ kapsam: "tumu", yetki: "XX" }, [], []).kapsam).toBe("tumu");
   });
 
   it("durum sayılarını ve belge listesini verir", () => {
@@ -53,6 +54,32 @@ describe("izlenebilirlik süzme", () => {
     expect(cellLabel("Prosedürler", [p("5.2", "P-FO-001")])).toBe("P-FO-001 5.2");
     expect(cellLabel("OM-A", [p("")])).toBe("✓");
     expect(cellLabel("OM-A", [p("01.01.01"), p("02.02.02"), p("03.03.03"), p("04.04.04")], 20)).toBe("01.01.01, 02.02.02 …");
+  });
+});
+
+describe("yetki alanı ve kapsam", () => {
+  const tr = JURISDICTIONS.TR;
+  const g = (durum: "yesil" | "sari") => ({ durum, yerler: [[0, "tam"]] as [number, string][] });
+  const shgm = item({ ref: "ORO.GEN.110" });
+  const amcCited = item({ slug: "ear-air-ops-oro", otorite: "easa", ref: "AMC1 ORO.GEN.110", kapsama: { "OM-A": g("yesil") } });
+  const amcNot = item({ slug: "ear-air-ops-oro", otorite: "easa", ref: "GM1 ORO.GEN.110" });
+  const faa = item({ slug: "cfr-129", otorite: "faa", ref: "§ 129.7", kapsama: { CMM: { durum: "sari", yerler: [[0, "konu"]] } } });
+  const amcViaIr = item({ slug: "ear-air-ops-oro", otorite: "easa", ref: "GM2 ORO.GEN.110", kapsama: { "OM-A": { durum: "acik_yesil", yerler: [[0, "dolaylı"]] } } });
+
+  it("SHGM birincil, EASA AMC/GM ikincil, FAA/TCO yabancı", () => {
+    expect([shgm, amcCited, faa].map((i) => roleOf(i, tr))).toEqual(["birincil", "ikincil", "yabanci"]);
+    expect(roleOf(item({ slug: "eu-452-2014", otorite: "easa" }), tr)).toBe("yabanci");
+  });
+
+  it("varsayılan kapsam birincil + atıf verilen ikincil/yabancı; el kitabı seçiliyse o el kitabındaki atıf", () => {
+    const all = [shgm, amcCited, amcNot, faa, amcViaIr];
+    const f = (o: Partial<ReturnType<typeof parseFilters>>) =>
+      filterItems(all, { durum: null, kolon: null, belge: null, q: "", yetki: "TR", kapsam: "atifli", ...o }).map((i) => i.ref);
+    expect(f({})).toEqual(["ORO.GEN.110", "AMC1 ORO.GEN.110", "§ 129.7"]);
+    expect(f({ kolon: "OM-A" })).toEqual(["ORO.GEN.110", "AMC1 ORO.GEN.110"]);
+    expect(f({ kapsam: "birincil" })).toEqual(["ORO.GEN.110"]);
+    expect(f({ kapsam: "tumu" })).toHaveLength(5);
+    expect(sortByRole([faa, amcCited, shgm], tr).map((i) => i.ref)).toEqual(["ORO.GEN.110", "AMC1 ORO.GEN.110", "§ 129.7"]);
   });
 });
 
