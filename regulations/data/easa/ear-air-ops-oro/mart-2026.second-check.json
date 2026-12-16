@@ -1,0 +1,165 @@
+{
+  "authority_code": "EASA",
+  "regulation_code": "EAR Air OPS AMC/GM ORO",
+  "revision_label": "Mart 2026",
+  "content_sha256": "78ce83e794c0c3901745355c8b5c3b8d9dceeeea042206b1774379818afbf88c",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "AMC1 ORO.FC.115",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.220(b)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.231(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.MLR.100",
+      "result": "match"
+    },
+    {
+      "ref": "GM3 ORO.FC.231(a)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.AOC.110(c)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.GEN.110(e)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.MLR.115",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.231(d)(1)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.236",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.CC.145",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.231(a)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.105(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FTL.120(b)(6)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.230",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.GEN.130(b)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FTL.230(a)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.MLR.110",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.232",
+      "result": "match"
+    },
+    {
+      "ref": "GM3 ORO.FC.115",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.CC.125(c)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.FC.232",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.220",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.145(d)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.GEN.160",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.105(d)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FTL.120(b)(1)",
+      "result": "match"
+    },
+    {
+      "ref": "GM3 ORO.FC.231(f)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FTL.120(b)(4)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.236",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.AOC.130",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 ORO.FC.231(d)(2)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.205",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.AOC.125(a)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.230",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 ORO.GEN.200(a)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 ORO.FC.220(f)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 ORO.FC.232",
+      "result": "match"
+    },
+    {
+      "ref": "AMC5 ORO.MLR.100",
+      "result": "match"
+    }
+  ]
+}

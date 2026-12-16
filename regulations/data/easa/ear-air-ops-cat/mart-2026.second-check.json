@@ -1,0 +1,205 @@
+{
+  "authority_code": "EASA",
+  "regulation_code": "EAR Air OPS AMC/GM CAT",
+  "revision_label": "Mart 2026",
+  "content_sha256": "83673f26d3033af1f9227bf00daf9efbe38a1e36a5375e947f08f57126d1aa02",
+  "checker": "Claude Opus 5.5 ikinci bağımsız doğrulama ajanı",
+  "results": [
+    {
+      "ref": "GM1 CAT.GEN.MPA.180(a)(5)(6)",
+      "result": "match"
+    },
+    {
+      "ref": "GM3 CAT.IDE.A.355",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.305(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.105",
+      "result": "match"
+    },
+    {
+      "ref": "AMC3 CAT.GEN.MPA.215",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 CAT.GEN.MPA.141(a)",
+      "result": "match"
+    },
+    {
+      "ref": "GM5 CAT.GEN.MPA.205",
+      "result": "match"
+    },
+    {
+      "ref": "GM4 CAT.GEN.MPA.170(b)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.220",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 CAT.POL.A.400",
+      "result": "match"
+    },
+    {
+      "ref": "AMC3 CAT.OP.MPA.110",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.250",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 CAT.POL.A.405",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1.1 CAT.OP.MPA.170",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.225",
+      "result": "match"
+    },
+    {
+      "ref": "AMC3 CAT.OP.MPA.115",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.305",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.230",
+      "result": "match"
+    },
+    {
+      "ref": "AMC3 CAT.OP.MPA.170",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.345(a)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 CAT.GEN.MPA.141",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.180",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 CAT.IDE.A.190",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.175(b)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 CAT.GEN.MPA.140",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 CAT.POL.MAB.105(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC4 CAT.OP.MPA.312(a)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 CAT.GEN.MPA.141(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.312(a)(4)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.312(a)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.355(b)(11)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.345(c)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.250",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.335",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.235",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.245",
+      "result": "match"
+    },
+    {
+      "ref": "GM3 CAT.GEN.MPA.195(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.185",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.220",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.330",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.312(a)(3)",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.125 & CAT.IDE.A.130",
+      "result": "match"
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.170(b)",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.225",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.255",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.240",
+      "result": "match"
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.230(d)",
+      "result": "match"
+    },
+    {
+      "ref": "GM2 CAT.OP.MPA.110",
+      "result": "match"
+    },
+    {
+      "ref": "AMC2 CAT.POL.A.210",
+      "result": "match"
+    }
+  ]
+}

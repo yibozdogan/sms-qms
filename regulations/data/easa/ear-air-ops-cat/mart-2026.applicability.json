@@ -1,0 +1,2440 @@
+{
+  "authority_code": "EASA",
+  "regulation_code": "EAR Air OPS AMC/GM CAT",
+  "revision_label": "Mart 2026",
+  "content_sha256": "83673f26d3033af1f9227bf00daf9efbe38a1e36a5375e947f08f57126d1aa02",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "AMC1 CAT.GEN.MPA.100(b)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.100(b) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.GEN.MPA.100(c)(1)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.100(c)(1) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.100(c)(2)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.100(c)(2) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.105(a)(10)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.105(a)(10) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.GEN.MPA.115(a)",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi dışındaki personel (kabin hizmet elemanı) taşınacağından uygulanır (profil 2.2)."
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.115",
+      "suggestion": "not_applicable",
+      "note": "Konumlanan kabin ekibi üniforması; Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "AMC1 CAT.GEN.MPA.124",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.124 genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.125",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.125 genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM2 CAT.GEN.MPA.125",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.125 genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.130",
+      "suggestion": "not_applicable",
+      "note": "Yalnız helikopterlere yönelik; Aeroglobe CL650 uçağı işletir, helikopter yok."
+    },
+    {
+      "ref": "AMC1 CAT.GEN.MPA.135(a)(3)",
+      "suggestion": "not_applicable",
+      "note": "Tek pilotlu VFR gündüz talimatı; CL650 iki pilotlu IFR işletilir."
+    },
+    {
+      "ref": "AMC1 CAT.GEN.MPA.140",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.140 genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "AMC2 CAT.GEN.MPA.140",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.140 genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.140",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.140 genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM2 CAT.GEN.MPA.140",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.140 genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM3 CAT.GEN.MPA.140",
+      "suggestion": "not_applicable",
+      "note": "Kargo takip cihazı değerlendirmesi; kargo/posta kabul edilmez (profil 2.2)."
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.141",
+      "suggestion": "applicable",
+      "note": "EFB tanımları; teyit gerekli: EFB kullanımı AOC sonrası planlanıyor (profil)."
+    },
+    {
+      "ref": "GM2 CAT.GEN.MPA.141",
+      "suggestion": "applicable",
+      "note": "EFB arka plan bilgisi; teyit gerekli: EFB kullanımı AOC sonrası planlanıyor."
+    },
+    {
+      "ref": "AMC1 CAT.GEN.MPA.141(a)",
+      "suggestion": "applicable",
+      "note": "Taşınabilir EFB donanım değerlendirmesi; teyit gerekli: EFB kullanımı AOC sonrası planlanıyor."
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.141(a)",
+      "suggestion": "applicable",
+      "note": "EFB görünür yerleştirme; teyit gerekli: EFB kullanımı AOC sonrası planlanıyor."
+    },
+    {
+      "ref": "AMC1 CAT.GEN.MPA.141(b)",
+      "suggestion": "applicable",
+      "note": "EFB uygulama sınıflandırması; teyit gerekli: EFB kullanımı AOC sonrası planlanıyor."
+    },
+    {
+      "ref": "AMC2 CAT.GEN.MPA.141(b)",
+      "suggestion": "applicable",
+      "note": "Tip A EFB uygulamaları onay gerektirmez; teyit gerekli: EFB kullanım planı."
+    },
+    {
+      "ref": "AMC3 CAT.GEN.MPA.141(b)",
+      "suggestion": "not_applicable",
+      "note": "Tip B EFB uygulamaları SPA.EFB onayı gerektirir; onay yok, AOC sonrası onay planlanırsa uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.141(b)",
+      "suggestion": "applicable",
+      "note": "EFB taktik kullanım açıklaması; teyit gerekli: EFB kullanımı AOC sonrası planlanıyor."
+    },
+    {
+      "ref": "GM2 CAT.GEN.MPA.141(b)",
+      "suggestion": "applicable",
+      "note": "Tip A EFB HMI açıklaması; teyit gerekli: EFB kullanımı AOC sonrası planlanıyor."
+    },
+    {
+      "ref": "AMC1 CAT.GEN.MPA.145",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.145 genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.155",
+      "suggestion": "applicable",
+      "note": "Savaş silahı/mühimmat taşıma kuralları yolcu operasyonunda izlenir; uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.160",
+      "suggestion": "applicable",
+      "note": "Spor silahı ve mühimmatı taşıma; yolcu bagajı kapsamında uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.GEN.MPA.161",
+      "suggestion": "not_applicable",
+      "note": "Yalnız helikopterlere yönelik; Aeroglobe CL650 uçağı işletir, helikopter yok."
+    },
+    {
+      "ref": "AMC1 CAT.GEN.MPA.170(b)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.170(b) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "AMC2 CAT.GEN.MPA.170(b)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.170(b) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.170(b)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.170(b) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM2 CAT.GEN.MPA.170(b)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.170(b) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM3 CAT.GEN.MPA.170(b)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.170(b) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM4 CAT.GEN.MPA.170(b)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.170(b) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.GEN.MPA.170(c)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.170(c) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.GEN.MPA.175(b)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.175(b) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.175(b)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.175(b) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.GEN.MPA.175(c)",
+      "suggestion": "applicable",
+      "note": "Karmaşık olmayan işletme iç değerlendirmesi; teyit gerekli: işgücü 20 FTE ve altı mı."
+    },
+    {
+      "ref": "AMC1 CAT.GEN.MPA.180",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.180 genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.180(a)(1)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.180(a)(1) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.180(a)(5)(6)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.180(a)(5)(6) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.180(a)(9)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.180(a)(9) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.GEN.MPA.180(a)(13)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.180(a)(13) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.180(a)(14)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.180(a)(14) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.GEN.MPA.180(a)(18)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.180(a)(18) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.180(a)(18)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.180(a)(18) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM2 CAT.GEN.MPA.180(a)(18)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.180(a)(18) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM3 CAT.GEN.MPA.180(a)(18)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.180(a)(18) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.180(a)(23)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.180(a)(23) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.GEN.MPA.195(a)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.195(a) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.195(a)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.195(a) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.GEN.MPA.195(b)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.195(b) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.195(b)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.195(b) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM2 CAT.GEN.MPA.195(b)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.195(b) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM3 CAT.GEN.MPA.195(b)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.195(b) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.GEN.MPA.195(f)(1)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.195(f)(1) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.GEN.MPA.195(f)(1a)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.195(f)(1a) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.195(f)(2)",
+      "suggestion": "not_applicable",
+      "note": "FDM zorunlu değil (MTOM<27.000 kg, ORO.AOC.130); teyit gerekli: gönüllü FDM."
+    },
+    {
+      "ref": "AMC1 CAT.GEN.MPA.195(f)(3)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.195(f)(3) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.GEN.MPA.195(f)(3a)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.195(f)(3a) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.195(f)",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.195(f) genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.GEN.MPA.200",
+      "suggestion": "not_applicable",
+      "note": "NOTOC/DG yükleme yeri değişikliği DG taşıma onayı gerektirir; teyit gerekli: DG onayı yok varsayımı; yeni sürüm 27.03.2028'den itibaren."
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.200",
+      "suggestion": "applicable",
+      "note": "DG Teknik Talimatlara uyum onaydan bağımsızdır; yolcu/bagaj DG istisnaları için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.GEN.MPA.200(e)",
+      "suggestion": "applicable",
+      "note": "DG kaza/olay bildirimi onaydan bağımsız işletme yükümlülüğüdür; uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.GEN.MPA.205",
+      "suggestion": "not_applicable",
+      "note": "Uçak izleme MCTOM>27.000 kg ve MOPSC>19 uçaklar için; CL650 (21.863 kg) kapsam dışı."
+    },
+    {
+      "ref": "AMC2 CAT.GEN.MPA.205",
+      "suggestion": "not_applicable",
+      "note": "Uçak izleme MCTOM>27.000 kg ve MOPSC>19 uçaklar için; CL650 (21.863 kg) kapsam dışı."
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.205",
+      "suggestion": "not_applicable",
+      "note": "Uçak izleme MCTOM>27.000 kg ve MOPSC>19 uçaklar için; CL650 (21.863 kg) kapsam dışı."
+    },
+    {
+      "ref": "GM2 CAT.GEN.MPA.205",
+      "suggestion": "not_applicable",
+      "note": "Uçak izleme MCTOM>27.000 kg ve MOPSC>19 uçaklar için; CL650 (21.863 kg) kapsam dışı."
+    },
+    {
+      "ref": "GM3 CAT.GEN.MPA.205",
+      "suggestion": "not_applicable",
+      "note": "Uçak izleme MCTOM>27.000 kg ve MOPSC>19 uçaklar için; CL650 (21.863 kg) kapsam dışı."
+    },
+    {
+      "ref": "GM4 CAT.GEN.MPA.205",
+      "suggestion": "not_applicable",
+      "note": "Uçak izleme MCTOM>27.000 kg ve MOPSC>19 uçaklar için; CL650 (21.863 kg) kapsam dışı."
+    },
+    {
+      "ref": "GM5 CAT.GEN.MPA.205",
+      "suggestion": "not_applicable",
+      "note": "Uçak izleme MCTOM>27.000 kg ve MOPSC>19 uçaklar için; CL650 (21.863 kg) kapsam dışı."
+    },
+    {
+      "ref": "GM6 CAT.GEN.MPA.205",
+      "suggestion": "not_applicable",
+      "note": "Uçak izleme MCTOM>27.000 kg ve MOPSC>19 uçaklar için; CL650 (21.863 kg) kapsam dışı."
+    },
+    {
+      "ref": "GM7 CAT.GEN.MPA.205",
+      "suggestion": "not_applicable",
+      "note": "Uçak izleme MCTOM>27.000 kg ve MOPSC>19 uçaklar için; CL650 (21.863 kg) kapsam dışı."
+    },
+    {
+      "ref": "AMC1 CAT.GEN.MPA.210",
+      "suggestion": "not_applicable",
+      "note": "Arızalı uçak konum tespiti MCTOM>27.000 kg uçaklar için; CL650 (21.863 kg) kapsam dışı."
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.210",
+      "suggestion": "not_applicable",
+      "note": "Arızalı uçak konum tespiti MCTOM>27.000 kg uçaklar için; CL650 (21.863 kg) kapsam dışı."
+    },
+    {
+      "ref": "GM2 CAT.GEN.MPA.210",
+      "suggestion": "not_applicable",
+      "note": "Arızalı uçak konum tespiti MCTOM>27.000 kg uçaklar için; CL650 (21.863 kg) kapsam dışı."
+    },
+    {
+      "ref": "AMC1 CAT.GEN.MPA.215",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.215 genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "AMC2 CAT.GEN.MPA.215",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.215 genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "AMC3 CAT.GEN.MPA.215",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.215 genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "AMC4 CAT.GEN.MPA.215",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.215 genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.215",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.215 genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM2 CAT.GEN.MPA.215",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.215 genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM3 CAT.GEN.MPA.215",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.215 genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM4 CAT.GEN.MPA.215",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.215 genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM5 CAT.GEN.MPA.215",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.215 genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM6 CAT.GEN.MPA.215",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.215 genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM7 CAT.GEN.MPA.215",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.215 genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM8 CAT.GEN.MPA.215",
+      "suggestion": "applicable",
+      "note": "CAT.GEN.MPA.215 genel işletme hükmü; CL650 yolcu taşıyan hava taksi işletmesine uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.220(a)",
+      "suggestion": "applicable",
+      "note": "Kendi yer hizmeti (self-handling) halinde; teyit gerekli: yer hizmeti alımı; yeni sürüm 27.03.2028'den itibaren."
+    },
+    {
+      "ref": "GM1 CAT.GEN.MPA.220(b)",
+      "suggestion": "applicable",
+      "note": "Self-handling yer hizmeti eğitimi; teyit gerekli: yer hizmeti alımı; yeni sürüm 27.03.2028'den itibaren."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.100(a)(2)",
+      "suggestion": "applicable",
+      "note": "ATS kullanımı; IFR yurt içi/uluslararası CL650 uçuşlarına uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.101(b)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.101(b) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.105",
+      "suggestion": "not_applicable",
+      "note": "Yalnız helikopterlere yönelik; Aeroglobe CL650 uçağı işletir, helikopter yok."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.107",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.107 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.107",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.107 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.110",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.110 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC2 CAT.OP.MPA.110",
+      "suggestion": "not_applicable",
+      "note": "Yalnız helikopterlere yönelik; Aeroglobe CL650 uçağı işletir, helikopter yok."
+    },
+    {
+      "ref": "AMC3 CAT.OP.MPA.110",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.110 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC4 CAT.OP.MPA.110",
+      "suggestion": "not_applicable",
+      "note": "Yalnız helikopterlere yönelik; Aeroglobe CL650 uçağı işletir, helikopter yok."
+    },
+    {
+      "ref": "AMC5 CAT.OP.MPA.110",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.110 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC6 CAT.OP.MPA.110",
+      "suggestion": "not_applicable",
+      "note": "Yalnız helikopterlere yönelik; Aeroglobe CL650 uçağı işletir, helikopter yok."
+    },
+    {
+      "ref": "AMC7 CAT.OP.MPA.110",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.110 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC8 CAT.OP.MPA.110",
+      "suggestion": "not_applicable",
+      "note": "Yalnız helikopterlere yönelik; Aeroglobe CL650 uçağı işletir, helikopter yok."
+    },
+    {
+      "ref": "AMC9 CAT.OP.MPA.110",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.110 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC10 CAT.OP.MPA.110",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.110 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC11 CAT.OP.MPA.110",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.110 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC12 CAT.OP.MPA.110",
+      "suggestion": "not_applicable",
+      "note": "Karmaşık olmayan motorlu hava aracı VFR minimaları; CL650 karmaşık motorlu uçak."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.110",
+      "suggestion": "not_applicable",
+      "note": "Yalnız helikopterlere yönelik; Aeroglobe CL650 uçağı işletir, helikopter yok."
+    },
+    {
+      "ref": "GM2 CAT.OP.MPA.110",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.110 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM3 CAT.OP.MPA.110",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.110 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM4 CAT.OP.MPA.110",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.110 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM5 CAT.OP.MPA.110",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.110 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM6 CAT.OP.MPA.110",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.110 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM7 CAT.OP.MPA.110",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.110 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM8 CAT.OP.MPA.110",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.110 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM9 CAT.OP.MPA.110",
+      "suggestion": "not_applicable",
+      "note": "Yalnız helikopterlere yönelik; Aeroglobe CL650 uçağı işletir, helikopter yok."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.110(b)(6)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.110(b)(6) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.115",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.115 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC2 CAT.OP.MPA.115",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.115 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC3 CAT.OP.MPA.115",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.115 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.115(a)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.115(a) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.115(a)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.115(a) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.115(b)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.115(b) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.126",
+      "suggestion": "applicable",
+      "note": "Temel PBN operasyonları (RNP AR hariç) profil kapsamında; uygulanır."
+    },
+    {
+      "ref": "AMC2 CAT.OP.MPA.126",
+      "suggestion": "applicable",
+      "note": "PBN izleme/doğrulama; temel RNAV/RNP operasyonlarına uygulanır."
+    },
+    {
+      "ref": "AMC3 CAT.OP.MPA.126",
+      "suggestion": "applicable",
+      "note": "PBN navigasyon veritabanı yönetimi; temel RNAV/RNP operasyonlarına uygulanır."
+    },
+    {
+      "ref": "AMC4 CAT.OP.MPA.126",
+      "suggestion": "applicable",
+      "note": "PBN gösterge/otomasyon; temel RNAV/RNP operasyonlarına uygulanır."
+    },
+    {
+      "ref": "AMC5 CAT.OP.MPA.126",
+      "suggestion": "applicable",
+      "note": "PBN vektörleme; temel RNAV/RNP operasyonlarına uygulanır."
+    },
+    {
+      "ref": "AMC6 CAT.OP.MPA.126",
+      "suggestion": "applicable",
+      "note": "PBN uyarı/yarıda kesme; temel RNAV/RNP operasyonlarına uygulanır."
+    },
+    {
+      "ref": "AMC7 CAT.OP.MPA.126",
+      "suggestion": "applicable",
+      "note": "PBN olağandışı prosedürler; temel RNAV/RNP operasyonlarına uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.126",
+      "suggestion": "applicable",
+      "note": "PBN tanımları; temel RNAV/RNP (RNP AR hariç) operasyonlarına uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.130",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.130 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.130",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.130 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.135",
+      "suggestion": "applicable",
+      "note": "RNAV 10 zaman sınırı; okyanus/NAT operasyonlarına uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.137(b)",
+      "suggestion": "not_applicable",
+      "note": "Yalnız helikopterlere yönelik; Aeroglobe CL650 uçağı işletir, helikopter yok."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.140(d)",
+      "suggestion": "applicable",
+      "note": "ETOPS onaysız MOPSC≤19 çift turbojet 120–180 dk; CL650 için doğrudan uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.140(c)",
+      "suggestion": "applicable",
+      "note": "ETOPS onaysız azami mesafe OEI hızı; çift motorlu CL650 için uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.140(d)",
+      "suggestion": "applicable",
+      "note": "ETOPS onaysız önemli sistemler; çift motorlu CL650 için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.145(a)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.145(a) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC1.1 CAT.OP.MPA.145(a)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.145(a) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.145(a)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.145(a) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.155(b)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.155(b) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC2 CAT.OP.MPA.155(b)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.155(b) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC3 CAT.OP.MPA.155(b)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.155(b) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.155(b)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.155(b) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM2 CAT.OP.MPA.155(b)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.155(b) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM3 CAT.OP.MPA.155(b)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.155(b) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM4 CAT.OP.MPA.155(b)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.155(b) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.155(c)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.155(c) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC2 CAT.OP.MPA.155(c)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.155(c) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.155(c)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.155(c) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM2 CAT.OP.MPA.155(c)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.155(c) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.160",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.160 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC2 CAT.OP.MPA.160",
+      "suggestion": "not_applicable",
+      "note": "Yolcu kabininde kargo taşıma; kargo/posta kabul edilmez (profil 2.2)."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.165",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.165 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC2 CAT.OP.MPA.165",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.165 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.165",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.165 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM2 CAT.OP.MPA.165",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.165 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.170",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.170 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC1.1 CAT.OP.MPA.170",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.170 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC2 CAT.OP.MPA.170",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekipsiz tek pilotlu operasyon brifingi; CL650 iki pilotla işletilir."
+    },
+    {
+      "ref": "AMC3 CAT.OP.MPA.170",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.170 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.170(a)",
+      "suggestion": "applicable",
+      "note": "Kabin ekibi olmayan acil çıkış koltuk brifingi; kabin ekibi bulunmadığından doğrudan uygulanır."
+    },
+    {
+      "ref": "GM2 CAT.OP.MPA.170",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.170 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.175",
+      "suggestion": "applicable",
+      "note": "PBN uçuş hazırlığı; temel RNAV/RNP operasyonlarına uygulanır."
+    },
+    {
+      "ref": "AMC2 CAT.OP.MPA.175",
+      "suggestion": "applicable",
+      "note": "PBN veritabanı uygunluğu; temel RNAV/RNP operasyonlarına uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.175(a)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.175(a) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.175(b)(5)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.175(b)(5) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.177",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.177 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.180",
+      "suggestion": "applicable",
+      "note": "Yakıt politikası OM-A'da izlenir; teyit gerekli: onaylı bireysel yakıt şeması seçilirse."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.180",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.180 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM2 CAT.OP.MPA.180",
+      "suggestion": "applicable",
+      "note": "Yakıt politikası OM-A'da izlenir; teyit gerekli: onaylı bireysel yakıt şeması seçilirse."
+    },
+    {
+      "ref": "GM3 CAT.OP.MPA.180",
+      "suggestion": "applicable",
+      "note": "Yakıt politikası OM-A'da izlenir; teyit gerekli: onaylı bireysel yakıt şeması seçilirse."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.181",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.181 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC2 CAT.OP.MPA.181",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "AMC3 CAT.OP.MPA.181",
+      "suggestion": "not_applicable",
+      "note": "ELA2 uçaklar için yakıt hesabı; CL650 ELA2 değildir, uygulanmaz."
+    },
+    {
+      "ref": "AMC4 CAT.OP.MPA.181",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.181 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC5 CAT.OP.MPA.181",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.181 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC6 CAT.OP.MPA.181",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.181 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC7 CAT.OP.MPA.181",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.181 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC8 CAT.OP.MPA.181",
+      "suggestion": "applicable",
+      "note": "Yakıt politikası OM-A'da izlenir; teyit gerekli: onaylı bireysel yakıt şeması seçilirse."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.181",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.181 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM2 CAT.OP.MPA.181",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.181 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM3 CAT.OP.MPA.181",
+      "suggestion": "applicable",
+      "note": "Yakıt politikası OM-A'da izlenir; teyit gerekli: onaylı bireysel yakıt şeması seçilirse."
+    },
+    {
+      "ref": "GM4 CAT.OP.MPA.181",
+      "suggestion": "applicable",
+      "note": "Yakıt politikası OM-A'da izlenir; teyit gerekli: onaylı bireysel yakıt şeması seçilirse."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.182",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.182 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC2 CAT.OP.MPA.182",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.182 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC3 CAT.OP.MPA.182",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.182 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC4 CAT.OP.MPA.182",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.182 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC5 CAT.OP.MPA.182",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.182 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC6 CAT.OP.MPA.182",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.182 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC7 CAT.OP.MPA.182",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.182 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC8 CAT.OP.MPA.182",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.182 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC9 CAT.OP.MPA.182",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.182 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.182",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.182 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM2 CAT.OP.MPA.182",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.182 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM3 CAT.OP.MPA.182",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.182 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM4 CAT.OP.MPA.182",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.182 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.182(d)(1)",
+      "suggestion": "applicable",
+      "note": "Yakıt politikası OM-A'da izlenir; teyit gerekli: onaylı bireysel yakıt şeması seçilirse."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.182(f)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.182(f) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.182(f)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.182(f) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.185",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.185 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.185(a)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.185(a) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC2 CAT.OP.MPA.185(a)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.185(a) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC3 CAT.OP.MPA.185(a)",
+      "suggestion": "applicable",
+      "note": "Yakıt politikası OM-A'da izlenir; teyit gerekli: onaylı bireysel yakıt şeması seçilirse."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.191(b)&(c)",
+      "suggestion": "not_applicable",
+      "note": "Yalnız helikopterlere yönelik; Aeroglobe CL650 uçağı işletir, helikopter yok."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.192",
+      "suggestion": "not_applicable",
+      "note": "Yalnız helikopterlere yönelik; Aeroglobe CL650 uçağı işletir, helikopter yok."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.192(a)",
+      "suggestion": "not_applicable",
+      "note": "Yalnız helikopterlere yönelik; Aeroglobe CL650 uçağı işletir, helikopter yok."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.192(c)&(d)",
+      "suggestion": "not_applicable",
+      "note": "Yalnız helikopterlere yönelik; Aeroglobe CL650 uçağı işletir, helikopter yok."
+    },
+    {
+      "ref": "GM2 CAT.OP.MPA.192(c)&(d)",
+      "suggestion": "not_applicable",
+      "note": "Yalnız helikopterlere yönelik; Aeroglobe CL650 uçağı işletir, helikopter yok."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.192(d)",
+      "suggestion": "not_applicable",
+      "note": "Yalnız helikopterlere yönelik; Aeroglobe CL650 uçağı işletir, helikopter yok."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.192(d)",
+      "suggestion": "not_applicable",
+      "note": "Yalnız helikopterlere yönelik; Aeroglobe CL650 uçağı işletir, helikopter yok."
+    },
+    {
+      "ref": "GM2 CAT.OP.MPA.192(d)",
+      "suggestion": "not_applicable",
+      "note": "Yalnız helikopterlere yönelik; Aeroglobe CL650 uçağı işletir, helikopter yok."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.195",
+      "suggestion": "not_applicable",
+      "note": "Yalnız helikopterlere yönelik; Aeroglobe CL650 uçağı işletir, helikopter yok."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.195",
+      "suggestion": "not_applicable",
+      "note": "Yalnız helikopterlere yönelik; Aeroglobe CL650 uçağı işletir, helikopter yok."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.200",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.200 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC2 CAT.OP.MPA.200",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.200 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC3 CAT.OP.MPA.200",
+      "suggestion": "not_applicable",
+      "note": "Yalnız helikopterlere yönelik; Aeroglobe CL650 uçağı işletir, helikopter yok."
+    },
+    {
+      "ref": "AMC4 CAT.OP.MPA.200",
+      "suggestion": "not_applicable",
+      "note": "Yalnız helikopterlere yönelik; Aeroglobe CL650 uçağı işletir, helikopter yok."
+    },
+    {
+      "ref": "AMC5 CAT.OP.MPA.200",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.200 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC6 CAT.OP.MPA.200",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.200 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC7 CAT.OP.MPA.200",
+      "suggestion": "not_applicable",
+      "note": "Yalnız helikopterlere yönelik; Aeroglobe CL650 uçağı işletir, helikopter yok."
+    },
+    {
+      "ref": "AMC8 CAT.OP.MPA.200",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.200 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.200",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.200 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM2 CAT.OP.MPA.200",
+      "suggestion": "not_applicable",
+      "note": "Yalnız helikopterlere yönelik; Aeroglobe CL650 uçağı işletir, helikopter yok."
+    },
+    {
+      "ref": "GM3 CAT.OP.MPA.200",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.200 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.205",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.205 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.210(b)",
+      "suggestion": "not_applicable",
+      "note": "Kabin ekibi oturma yerleri; Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.210",
+      "suggestion": "applicable",
+      "note": "Kontrollü dinlenme; iki pilotlu CL650 uçuş ekibine uygulanır (FTL ile birlikte)."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.250",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.250 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM2 CAT.OP.MPA.250",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.250 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM3 CAT.OP.MPA.250",
+      "suggestion": "applicable",
+      "note": "Buzlanma arka plan GM; 26.03.2028'e kadar ve yeni sürüm 27.03.2028'den itibaren birlikte izlenir."
+    },
+    {
+      "ref": "GM4 CAT.OP.MPA.250",
+      "suggestion": "applicable",
+      "note": "Buz giderme koordinasyonu; yeni sürüm 27.03.2028'den itibaren uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.255",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.255 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC2 CAT.OP.MPA.255",
+      "suggestion": "not_applicable",
+      "note": "Yalnız helikopterlere yönelik; Aeroglobe CL650 uçağı işletir, helikopter yok."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.265(a)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.265(a) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.290",
+      "suggestion": "applicable",
+      "note": "TAWS uçuş ekibi eğitimi; CL650 Class A TAWS ile uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.295",
+      "suggestion": "applicable",
+      "note": "ACAS prosedür ve eğitimi; CL650 TCAS II ile uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.300(a)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.300(a) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.303",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.303 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.303",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.303 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM2 CAT.OP.MPA.303",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.303 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM3 CAT.OP.MPA.303",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.303 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.303(e)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.303(e) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.305",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.305 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.305(a)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.305(a) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.305(b)",
+      "suggestion": "not_applicable",
+      "note": "Yalnız helikopterlere yönelik; Aeroglobe CL650 uçağı işletir, helikopter yok."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.305(c)",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.305(c) operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.311",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.311 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.311",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.311 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.303 & CAT.OP.MPA.311",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.303 & CAT.OP.MPA.311 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.303 & CAT.OP.MPA.311",
+      "suggestion": "applicable",
+      "note": "CAT.OP.MPA.303 & CAT.OP.MPA.311 operasyon prosedürü; CL650 IFR/gece CAT işletmesinde OM'de karşılanır."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.312",
+      "suggestion": "applicable",
+      "note": "EFVS 200 prosedürleri; teyit gerekli: TC-KZU EFVS/HUD donanımı ve kullanım planı."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.312(a)(1)",
+      "suggestion": "applicable",
+      "note": "EFVS 200 prosedürleri; teyit gerekli: TC-KZU EFVS/HUD donanımı ve kullanım planı."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.312(a)(2)",
+      "suggestion": "applicable",
+      "note": "EFVS 200 prosedürleri; teyit gerekli: TC-KZU EFVS/HUD donanımı ve kullanım planı."
+    },
+    {
+      "ref": "AMC2 CAT.OP.MPA.312(a)(2)",
+      "suggestion": "applicable",
+      "note": "EFVS 200 prosedürleri; teyit gerekli: TC-KZU EFVS/HUD donanımı ve kullanım planı."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.312(a)(3)",
+      "suggestion": "applicable",
+      "note": "EFVS 200 prosedürleri; teyit gerekli: TC-KZU EFVS/HUD donanımı ve kullanım planı."
+    },
+    {
+      "ref": "AMC2 CAT.OP.MPA.312(a)(3)",
+      "suggestion": "applicable",
+      "note": "EFVS 200 prosedürleri; teyit gerekli: TC-KZU EFVS/HUD donanımı ve kullanım planı."
+    },
+    {
+      "ref": "AMC3 CAT.OP.MPA.312(a)(3)",
+      "suggestion": "applicable",
+      "note": "EFVS 200 prosedürleri; teyit gerekli: TC-KZU EFVS/HUD donanımı ve kullanım planı."
+    },
+    {
+      "ref": "AMC4 CAT.OP.MPA.312(a)(3)",
+      "suggestion": "applicable",
+      "note": "EFVS 200 prosedürleri; teyit gerekli: TC-KZU EFVS/HUD donanımı ve kullanım planı."
+    },
+    {
+      "ref": "AMC5 CAT.OP.MPA.312(a)(3)",
+      "suggestion": "applicable",
+      "note": "EFVS 200 prosedürleri; teyit gerekli: TC-KZU EFVS/HUD donanımı ve kullanım planı."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.312(a)(3)",
+      "suggestion": "applicable",
+      "note": "EFVS 200 prosedürleri; teyit gerekli: TC-KZU EFVS/HUD donanımı ve kullanım planı."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.312(a)(4)",
+      "suggestion": "applicable",
+      "note": "EFVS 200 prosedürleri; teyit gerekli: TC-KZU EFVS/HUD donanımı ve kullanım planı."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.312(a)(8)",
+      "suggestion": "applicable",
+      "note": "EFVS 200 prosedürleri; teyit gerekli: TC-KZU EFVS/HUD donanımı ve kullanım planı."
+    },
+    {
+      "ref": "AMC1 CAT.OP.MPA.312(c)",
+      "suggestion": "applicable",
+      "note": "EFVS 200 prosedürleri; teyit gerekli: TC-KZU EFVS/HUD donanımı ve kullanım planı."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.312(c)",
+      "suggestion": "applicable",
+      "note": "EFVS yetkili otorite açıklaması; teyit gerekli: TC-KZU EFVS donanımı ve kullanım planı."
+    },
+    {
+      "ref": "GM1 CAT.OP.MPA.315",
+      "suggestion": "not_applicable",
+      "note": "Yalnız helikopterlere yönelik; Aeroglobe CL650 uçağı işletir, helikopter yok."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.200",
+      "suggestion": "applicable",
+      "note": "CAT.POL.A.200 performans sınıfı A hükmü; CL650 sınıf A uçak, uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.205",
+      "suggestion": "applicable",
+      "note": "CAT.POL.A.205 performans sınıfı A hükmü; CL650 sınıf A uçak, uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.205",
+      "suggestion": "applicable",
+      "note": "CAT.POL.A.205 performans sınıfı A hükmü; CL650 sınıf A uçak, uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.210",
+      "suggestion": "applicable",
+      "note": "CAT.POL.A.210 performans sınıfı A hükmü; CL650 sınıf A uçak, uygulanır."
+    },
+    {
+      "ref": "AMC2 CAT.POL.A.210",
+      "suggestion": "applicable",
+      "note": "CAT.POL.A.210 performans sınıfı A hükmü; CL650 sınıf A uçak, uygulanır."
+    },
+    {
+      "ref": "AMC3 CAT.POL.A.210",
+      "suggestion": "applicable",
+      "note": "CAT.POL.A.210 performans sınıfı A hükmü; CL650 sınıf A uçak, uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.210",
+      "suggestion": "applicable",
+      "note": "CAT.POL.A.210 performans sınıfı A hükmü; CL650 sınıf A uçak, uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.215",
+      "suggestion": "applicable",
+      "note": "CAT.POL.A.215 performans sınıfı A hükmü; CL650 sınıf A uçak, uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.225",
+      "suggestion": "applicable",
+      "note": "CAT.POL.A.225 performans sınıfı A hükmü; CL650 sınıf A uçak, uygulanır."
+    },
+    {
+      "ref": "AMC2 CAT.POL.A.225",
+      "suggestion": "applicable",
+      "note": "CAT.POL.A.225 performans sınıfı A hükmü; CL650 sınıf A uçak, uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.225",
+      "suggestion": "applicable",
+      "note": "CAT.POL.A.225 performans sınıfı A hükmü; CL650 sınıf A uçak, uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.230",
+      "suggestion": "applicable",
+      "note": "CAT.POL.A.230 performans sınıfı A hükmü; CL650 sınıf A uçak, uygulanır."
+    },
+    {
+      "ref": "AMC2 CAT.POL.A.230",
+      "suggestion": "applicable",
+      "note": "CAT.POL.A.230 performans sınıfı A hükmü; CL650 sınıf A uçak, uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.230",
+      "suggestion": "applicable",
+      "note": "CAT.POL.A.230 performans sınıfı A hükmü; CL650 sınıf A uçak, uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.230 & CAT.POL.A.235",
+      "suggestion": "applicable",
+      "note": "CAT.POL.A.230 & CAT.POL.A.235 performans sınıfı A hükmü; CL650 sınıf A uçak, uygulanır."
+    },
+    {
+      "ref": "GM2 CAT.POL.A.230 & CAT.POL.A.235",
+      "suggestion": "applicable",
+      "note": "CAT.POL.A.230 & CAT.POL.A.235 performans sınıfı A hükmü; CL650 sınıf A uçak, uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.230(a)",
+      "suggestion": "applicable",
+      "note": "CAT.POL.A.230(a) performans sınıfı A hükmü; CL650 sınıf A uçak, uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.230(d)(2)",
+      "suggestion": "applicable",
+      "note": "CAT.POL.A.230(d)(2) performans sınıfı A hükmü; CL650 sınıf A uçak, uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.235",
+      "suggestion": "applicable",
+      "note": "CAT.POL.A.235 performans sınıfı A hükmü; CL650 sınıf A uçak, uygulanır."
+    },
+    {
+      "ref": "AMC2 CAT.POL.A.235",
+      "suggestion": "applicable",
+      "note": "CAT.POL.A.235 performans sınıfı A hükmü; CL650 sınıf A uçak, uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.235(a)",
+      "suggestion": "applicable",
+      "note": "CAT.POL.A.235(a) performans sınıfı A hükmü; CL650 sınıf A uçak, uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.235(a)(1)",
+      "suggestion": "applicable",
+      "note": "CAT.POL.A.235(a)(1) performans sınıfı A hükmü; CL650 sınıf A uçak, uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.235(a)(3)",
+      "suggestion": "applicable",
+      "note": "CAT.POL.A.235(a)(3) performans sınıfı A hükmü; CL650 sınıf A uçak, uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.255(a)(2)",
+      "suggestion": "applicable",
+      "note": "CL650 sınıf A; azaltılmış iniş mesafesi onayı profilde yok; teyit gerekli: RRLD onayı planı."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.255(a)(3)",
+      "suggestion": "applicable",
+      "note": "CL650 sınıf A; azaltılmış iniş mesafesi onayı profilde yok; teyit gerekli: RRLD onayı planı."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.255(b)(1)",
+      "suggestion": "applicable",
+      "note": "CL650 sınıf A; azaltılmış iniş mesafesi onayı profilde yok; teyit gerekli: RRLD onayı planı."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.255(b)(2)(iv)",
+      "suggestion": "applicable",
+      "note": "CL650 sınıf A; azaltılmış iniş mesafesi onayı profilde yok; teyit gerekli: RRLD onayı planı."
+    },
+    {
+      "ref": "AMC2 CAT.POL.A.255(b)(2)(iv)",
+      "suggestion": "applicable",
+      "note": "CL650 sınıf A; azaltılmış iniş mesafesi onayı profilde yok; teyit gerekli: RRLD onayı planı."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.255(b)(2)(iv)",
+      "suggestion": "applicable",
+      "note": "CL650 sınıf A; azaltılmış iniş mesafesi onayı profilde yok; teyit gerekli: RRLD onayı planı."
+    },
+    {
+      "ref": "GM2 CAT.POL.A.255(b)(2)(iv)",
+      "suggestion": "applicable",
+      "note": "RRLD izlemesi (FDM önerisi); teyit gerekli: RRLD onayı planı ve gönüllü FDM."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.255(b)(2)(v)",
+      "suggestion": "applicable",
+      "note": "CL650 sınıf A; azaltılmış iniş mesafesi onayı profilde yok; teyit gerekli: RRLD onayı planı."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.255(b)(2)(v)",
+      "suggestion": "applicable",
+      "note": "CL650 sınıf A; azaltılmış iniş mesafesi onayı profilde yok; teyit gerekli: RRLD onayı planı."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.255(b)(2)(vi)",
+      "suggestion": "applicable",
+      "note": "CL650 sınıf A; azaltılmış iniş mesafesi onayı profilde yok; teyit gerekli: RRLD onayı planı."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.255(b)(2)(vi)",
+      "suggestion": "applicable",
+      "note": "CL650 sınıf A; azaltılmış iniş mesafesi onayı profilde yok; teyit gerekli: RRLD onayı planı."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.255(b)(2)(vii)",
+      "suggestion": "applicable",
+      "note": "CL650 sınıf A; azaltılmış iniş mesafesi onayı profilde yok; teyit gerekli: RRLD onayı planı."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.255(b)(2)(ix)",
+      "suggestion": "applicable",
+      "note": "CL650 sınıf A; azaltılmış iniş mesafesi onayı profilde yok; teyit gerekli: RRLD onayı planı."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.305",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "AMC2 CAT.POL.A.305",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.305",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.310",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "AMC2 CAT.POL.A.310",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.310",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "GM2 CAT.POL.A.310",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.315",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.320",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.320",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "GM2 CAT.POL.A.320",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.325",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.330",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "AMC2 CAT.POL.A.330",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.330",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.330(a)",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.335",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.335",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "GM2 CAT.POL.A.335",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.335(a)(1)",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.335(a)(3)",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.330 & CAT.POL.A.335",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.345(a)",
+      "suggestion": "not_applicable",
+      "note": "Dik yaklaşma onayı (CAT.POL.A.345) performans sınıfı B hükmü; CL650 sınıf A."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.355(b)",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.355(b)(4)",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.355(b)(5)",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.355(b)(7)",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.355(b)(7) #2",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.355(b)(8)(i)",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.355(b)(8)(i)",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.355(b)(8)(ii)",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.355(b)(9)",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.355(b)(11)",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.400",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "AMC2 CAT.POL.A.400",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "AMC3 CAT.POL.A.400",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.400",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.405",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "AMC2 CAT.POL.A.405",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.415",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.425",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.430",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "AMC2 CAT.POL.A.430",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.430",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.430(a)",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "AMC1 CAT.POL.A.435",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.435",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.435(a)(1)",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "GM1 CAT.POL.A.430 & CAT.POL.A.435",
+      "suggestion": "not_applicable",
+      "note": "Performans sınıfı B/C hükmü; CL650 performans sınıfı A uçak, uygulanmaz."
+    },
+    {
+      "ref": "AMC1 CAT.POL.MAB.100(a)",
+      "suggestion": "applicable",
+      "note": "CAT.POL.MAB.100(a) kütle ve denge hükmü; TC-KZU yolcu/bagaj yüklemesine uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.POL.MAB.100(b)",
+      "suggestion": "applicable",
+      "note": "CAT.POL.MAB.100(b) kütle ve denge hükmü; TC-KZU yolcu/bagaj yüklemesine uygulanır."
+    },
+    {
+      "ref": "AMC2 CAT.POL.MAB.100(b)",
+      "suggestion": "applicable",
+      "note": "Filo kütle/CG değerleri; teyit gerekli: tek uçakta (TC-KZU) bireysel tartım esas alınabilir."
+    },
+    {
+      "ref": "AMC1 CAT.POL.MAB.100(d)",
+      "suggestion": "applicable",
+      "note": "CAT.POL.MAB.100(d) kütle ve denge hükmü; TC-KZU yolcu/bagaj yüklemesine uygulanır."
+    },
+    {
+      "ref": "AMC2 CAT.POL.MAB.100(d)",
+      "suggestion": "applicable",
+      "note": "CAT.POL.MAB.100(d) kütle ve denge hükmü; TC-KZU yolcu/bagaj yüklemesine uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.POL.MAB.100(e)",
+      "suggestion": "applicable",
+      "note": "CAT.POL.MAB.100(e) kütle ve denge hükmü; TC-KZU yolcu/bagaj yüklemesine uygulanır."
+    },
+    {
+      "ref": "AMC2 CAT.POL.MAB.100(e)",
+      "suggestion": "applicable",
+      "note": "CAT.POL.MAB.100(e) kütle ve denge hükmü; TC-KZU yolcu/bagaj yüklemesine uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.POL.MAB.100(e)",
+      "suggestion": "applicable",
+      "note": "Standart kütle ayarlaması; TC-KZU yolcu/bagaj yüklemesine uygulanır."
+    },
+    {
+      "ref": "GM2 CAT.POL.MAB.100(e)",
+      "suggestion": "applicable",
+      "note": "CAT.POL.MAB.100(e) kütle ve denge hükmü; TC-KZU yolcu/bagaj yüklemesine uygulanır."
+    },
+    {
+      "ref": "GM3 CAT.POL.MAB.100(e)",
+      "suggestion": "applicable",
+      "note": "CAT.POL.MAB.100(e) kütle ve denge hükmü; TC-KZU yolcu/bagaj yüklemesine uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.POL.MAB.100(g)",
+      "suggestion": "applicable",
+      "note": "CAT.POL.MAB.100(g) kütle ve denge hükmü; TC-KZU yolcu/bagaj yüklemesine uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.POL.MAB.100(i)",
+      "suggestion": "not_applicable",
+      "note": "Helikopter vinç (hoist) operasyonlarında yükleme değişikliği; helikopter yok."
+    },
+    {
+      "ref": "AMC1 CAT.POL.MAB.105(a)",
+      "suggestion": "applicable",
+      "note": "CAT.POL.MAB.105(a) kütle ve denge hükmü; TC-KZU yolcu/bagaj yüklemesine uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.POL.MAB.105(b)",
+      "suggestion": "applicable",
+      "note": "CAT.POL.MAB.105(b) kütle ve denge hükmü; TC-KZU yolcu/bagaj yüklemesine uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.POL.MAB.105(c)",
+      "suggestion": "applicable",
+      "note": "CAT.POL.MAB.105(c) kütle ve denge hükmü; TC-KZU yolcu/bagaj yüklemesine uygulanır."
+    },
+    {
+      "ref": "AMC2 CAT.POL.MAB.105(c)",
+      "suggestion": "applicable",
+      "note": "CAT.POL.MAB.105(c) kütle ve denge hükmü; TC-KZU yolcu/bagaj yüklemesine uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.POL.MAB.105(d)",
+      "suggestion": "applicable",
+      "note": "Son dakika değişiklikleri; yolcu/bagaj yüklemesine uygulanır; yeni sürüm 27.03.2028'den itibaren."
+    },
+    {
+      "ref": "AMC1 CAT.POL.MAB.110",
+      "suggestion": "applicable",
+      "note": "Yük kontrol süreci; yeni sürüm 27.03.2028'den itibaren uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.POL.MAB.110",
+      "suggestion": "applicable",
+      "note": "Yükleme talimatı/raporu (LIR); yeni sürüm 27.03.2028'den itibaren uygulanır."
+    },
+    {
+      "ref": "GM2 CAT.POL.MAB.110",
+      "suggestion": "applicable",
+      "note": "Yükleme gözetimi ve planlaması; yeni sürüm 27.03.2028'den itibaren uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.100(a)",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.100(a) teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.100(b)",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.100(b) teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.100(d)",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.100(d) teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.105",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.105 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.105",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.105 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.110",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.110 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.120",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.120 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.125 & CAT.IDE.A.130",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.125 & CAT.IDE.A.130 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC2 CAT.IDE.A.125",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.125 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.125(a)(1)(i) & CAT.IDE.A.130(a)(1)",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.125(a)(1)(i) & CAT.IDE.A.130(a)(1) teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.125(a)(1)(ii) & CAT.IDE.A.130(a)(2)",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.125(a)(1)(ii) & CAT.IDE.A.130(a)(2) teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.125(a)(1)(iii) & CAT.IDE.A.130(b)",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.125(a)(1)(iii) & CAT.IDE.A.130(b) teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.125(a)(1)(iv) & CAT.IDE.A.130(a)(3)",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.125(a)(1)(iv) & CAT.IDE.A.130(a)(3) teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.125(a)(1)(ix) & CAT.IDE.A.130(a)(8)",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.125(a)(1)(ix) & CAT.IDE.A.130(a)(8) teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.125(b) & CAT.IDE.A.130(h)",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.125(b) & CAT.IDE.A.130(h) teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.125(c) & CAT.IDE.A.130(d)",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.125(c) & CAT.IDE.A.130(d) teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.125 & CAT.IDE.A.130",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.125 & CAT.IDE.A.130 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.130(a)(5)",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.130(a)(5) teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC2 CAT.IDE.A.130(b)",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.130(b) teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.130(e)",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.130(e) teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.130(i)(5)",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.130(i)(5) teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.130(j)",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.130(j) teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.150",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.150 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.150",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.150 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.160",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.160 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.170",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.170 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.175",
+      "suggestion": "applicable",
+      "note": "Ekip interfon sistemi MCTOM>15.000 kg uçaklarda zorunlu; CL650 (21.863 kg) uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.180",
+      "suggestion": "not_applicable",
+      "note": "Yolcu anons sistemi MOPSC>19 uçaklarda zorunlu; CL650 MOPSC≤19."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.185",
+      "suggestion": "applicable",
+      "note": "CVR performans şartları; CL650 için CofA tarihine göre uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.185",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.185 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1.1 CAT.IDE.A.190",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.190 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1.2 CAT.IDE.A.190",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.190 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC2 CAT.IDE.A.190",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.190 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC3 CAT.IDE.A.190",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.190 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC4 CAT.IDE.A.190",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.190 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC5 CAT.IDE.A.190",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.190 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC6 CAT.IDE.A.190",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.190 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.190",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.190 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.191",
+      "suggestion": "not_applicable",
+      "note": "Hafif uçuş kaydedici MCTOM≤5.700 kg uçaklar için; CL650 (21.863 kg) FDR/CVR taşır."
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.191",
+      "suggestion": "not_applicable",
+      "note": "Hafif uçuş kaydedici MCTOM≤5.700 kg uçaklar için; CL650 (21.863 kg) kapsam dışı."
+    },
+    {
+      "ref": "GM2 CAT.IDE.A.191",
+      "suggestion": "not_applicable",
+      "note": "Hafif uçuş kaydedici MCTOM≤5.700 kg uçaklar için; CL650 (21.863 kg) kapsam dışı."
+    },
+    {
+      "ref": "GM3 CAT.IDE.A.191",
+      "suggestion": "not_applicable",
+      "note": "Hafif uçuş kaydedici MCTOM≤5.700 kg uçaklar için; CL650 (21.863 kg) kapsam dışı."
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.191(e)",
+      "suggestion": "not_applicable",
+      "note": "Hafif uçuş kaydedici MCTOM≤5.700 kg uçaklar için; CL650 (21.863 kg) kapsam dışı."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.195",
+      "suggestion": "applicable",
+      "note": "Veri bağlantısı kaydı; CL650 CPDLC/FANS kullanımına göre uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.195",
+      "suggestion": "applicable",
+      "note": "Veri bağlantısı kaydı tanımları; CL650 CPDLC/FANS kullanımına göre uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.195(a)",
+      "suggestion": "applicable",
+      "note": "Veri bağlantısı kaydı uygulanabilirliği; CL650 veri bağlantısı donanımına göre uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.200",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.200 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.200",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.200 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.205",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.205 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC2 CAT.IDE.A.205",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.205 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC3 CAT.IDE.A.205",
+      "suggestion": "not_applicable",
+      "note": "Asgari kabin ekibi koltukları; Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.205",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.205 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "GM2 CAT.IDE.A.205",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.205 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.220",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.220 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC2 CAT.IDE.A.220",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.220 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.220",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.220 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "GM2 CAT.IDE.A.220",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.220 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "GM3 CAT.IDE.A.220",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.220 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "GM4 CAT.IDE.A.220",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.220 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.225",
+      "suggestion": "not_applicable",
+      "note": "Acil tıbbi kit MOPSC>30 uçaklarda zorunlu; CL650 MOPSC≤19, uygulanmaz."
+    },
+    {
+      "ref": "AMC2 CAT.IDE.A.225",
+      "suggestion": "not_applicable",
+      "note": "Acil tıbbi kit MOPSC>30 uçaklarda zorunlu; CL650 MOPSC≤19, uygulanmaz."
+    },
+    {
+      "ref": "AMC3 CAT.IDE.A.225",
+      "suggestion": "not_applicable",
+      "note": "Acil tıbbi kit MOPSC>30 uçaklarda zorunlu; CL650 MOPSC≤19, uygulanmaz."
+    },
+    {
+      "ref": "AMC4 CAT.IDE.A.225",
+      "suggestion": "not_applicable",
+      "note": "Acil tıbbi kit MOPSC>30 uçaklarda zorunlu; CL650 MOPSC≤19, uygulanmaz."
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.225",
+      "suggestion": "not_applicable",
+      "note": "Acil tıbbi kit MOPSC>30 uçaklarda zorunlu; CL650 MOPSC≤19, uygulanmaz."
+    },
+    {
+      "ref": "GM2 CAT.IDE.A.225",
+      "suggestion": "not_applicable",
+      "note": "Acil tıbbi kit MOPSC>30 uçaklarda zorunlu; CL650 MOPSC≤19, uygulanmaz."
+    },
+    {
+      "ref": "GM3 CAT.IDE.A.225",
+      "suggestion": "not_applicable",
+      "note": "Acil tıbbi kit MOPSC>30 uçaklarda zorunlu; CL650 MOPSC≤19, uygulanmaz."
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.230",
+      "suggestion": "not_applicable",
+      "note": "İlk yardım oksijeni kabin ekibi gerektiren operasyonlarda zorunlu; Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.230(d)",
+      "suggestion": "not_applicable",
+      "note": "İlk yardım oksijeni kabin ekibi gerektiren operasyonlarda zorunlu; Kabin ekibi bugün bulundurulmuyor (profil 2.2)."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.235",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.235 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC2 CAT.IDE.A.235",
+      "suggestion": "applicable",
+      "note": "Uçuş ekibi kompartımanı koltuk oksijeni; CL650 basınçlı uçak, uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.235(b)(1)",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.235(b)(1) teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.235(c)",
+      "suggestion": "not_applicable",
+      "note": "SPA.SET-IMC (tek motor) onaylı operasyonlar için; CL650 çok motorlu, uygulanmaz."
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.235(c)",
+      "suggestion": "not_applicable",
+      "note": "SPA.SET-IMC (tek motor) onaylı operasyonlar için; CL650 çok motorlu, uygulanmaz."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.235(e)",
+      "suggestion": "not_applicable",
+      "note": "25.000 ft üstüne sertifikalı olmayan uçaklar için; CL650 41.000 ft'e sertifikalı."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.240",
+      "suggestion": "not_applicable",
+      "note": "Basınçsız uçaklarda ek oksijen; CL650 basınçlı kabinli uçak."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.245",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.245 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.250",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.250 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.255",
+      "suggestion": "applicable",
+      "note": "Yangın baltası/levye MCTOM>5.700 kg uçaklarda zorunlu; CL650 için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.260",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.260 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.270",
+      "suggestion": "not_applicable",
+      "note": "Megafon MOPSC>60 uçaklarda zorunlu; CL650 MOPSC≤19, uygulanmaz."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.280",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.280 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC2 CAT.IDE.A.280",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.280 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.280",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.280 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "GM2 CAT.IDE.A.280",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.280 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.285",
+      "suggestion": "applicable",
+      "note": "Su üzerinde uçuş can salı/işaret ekipmanı; NAT dahil uzun su üstü uçuşlara uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.285(e)(4) & CAT.IDE.A.305(a)(2)",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.285(e)(4) & CAT.IDE.A.305(a)(2) teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.285(a)",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.285(a) teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC2 CAT.IDE.A.285(a)",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.285(a) teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.285(a)",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.285(a) teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.285(f)",
+      "suggestion": "not_applicable",
+      "note": "Düşük frekanslı su altı konum cihazı MCTOM>27.000 kg uçaklar için; CL650 21.863 kg."
+    },
+    {
+      "ref": "AMC2 CAT.IDE.A.285(f)",
+      "suggestion": "not_applicable",
+      "note": "Uçuş sonu noktası tespiti MCTOM>27.000 kg uçaklar için; CL650 21.863 kg."
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.285(f)(2)",
+      "suggestion": "not_applicable",
+      "note": "Uçuş sonu noktası tespiti MCTOM>27.000 kg uçaklar için; CL650 21.863 kg."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.305",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.305 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.305(b)(2)",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.305(b)(2) teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.305",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.305 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "GM2 CAT.IDE.A.305",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.305 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.325",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.325 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.325",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.325 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.345",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.345 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC2 CAT.IDE.A.345",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.345 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC3 CAT.IDE.A.345",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.345 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC4 CAT.IDE.A.345",
+      "suggestion": "applicable",
+      "note": "Uzun menzil haberleşme; NAT/okyanus operasyonlarına uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.345",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.345 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "GM2 CAT.IDE.A.345",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.345 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "GM3 CAT.IDE.A.345",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.345 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.345(c)",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.345(c) teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.345(a)",
+      "suggestion": "applicable",
+      "note": "PBCS operasyonları; NAT HLA dahil veri bağlantılı operasyonlara uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.345(a)",
+      "suggestion": "applicable",
+      "note": "PBCS genel GM; NAT HLA dahil veri bağlantılı operasyonlara uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.350",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.350 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "AMC1 CAT.IDE.A.355",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.355 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "GM1 CAT.IDE.A.355",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.355 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "GM2 CAT.IDE.A.355",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.355 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    },
+    {
+      "ref": "GM3 CAT.IDE.A.355",
+      "suggestion": "applicable",
+      "note": "CAT.IDE.A.355 teçhizat hükmü; CL650 (MTOM 21.863 kg, IFR) için uygulanır."
+    }
+  ]
+}

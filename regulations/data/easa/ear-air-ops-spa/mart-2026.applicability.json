@@ -1,0 +1,565 @@
+{
+  "authority_code": "EASA",
+  "regulation_code": "EAR Air OPS AMC/GM SPA",
+  "revision_label": "Mart 2026",
+  "content_sha256": "de0e39bbdaa82ba0aeff110650065b498fb39a382977170f7fb7f9c8bd6ec57e",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "GM1 SPA.GEN.100(a)",
+      "suggestion": "applicable",
+      "note": "Yetkili otorite/ikamet yeri genel hükmü; otorite SHGM olarak okunur, genel hüküm olarak uygulanır."
+    },
+    {
+      "ref": "AMC1 SPA.GEN.105(a)",
+      "suggestion": "applicable",
+      "note": "Özel onay başvurusu prosedür dokümantasyonu (OM); RVSM/NAT HLA/EDTO başvurularında uygulanır."
+    },
+    {
+      "ref": "GM1 SPA.PBN.100",
+      "suggestion": "applicable",
+      "note": "PBN genel açıklaması ve spesifikasyon tablosu; temel RNAV/RNP operasyonlarında uygulanır."
+    },
+    {
+      "ref": "AMC1 SPA.PBN.105(b)",
+      "suggestion": "not_applicable",
+      "note": "RNP AR APCH uçuş ekibi eğitimi; RNP AR APCH onayına özgü; RNP AR planlanmıyor (teyit gerekli: RNP AR yok varsayımı)."
+    },
+    {
+      "ref": "AMC1 SPA.PBN.105(c)",
+      "suggestion": "not_applicable",
+      "note": "RNP AR APCH FOSA; RNP AR APCH onayına özgü; RNP AR planlanmıyor (teyit gerekli: RNP AR yok varsayımı)."
+    },
+    {
+      "ref": "GM1 SPA.PBN.105(c)",
+      "suggestion": "not_applicable",
+      "note": "RNP AR APCH FOSA açıklaması; RNP AR APCH onayına özgü; RNP AR planlanmıyor (teyit gerekli: RNP AR yok varsayımı)."
+    },
+    {
+      "ref": "AMC1 SPA.PBN.105(d)",
+      "suggestion": "not_applicable",
+      "note": "RNP AR APCH operasyonel hususları (MEL, TAWS); RNP AR APCH onayına özgü; RNP AR planlanmıyor (teyit gerekli: RNP AR yok varsayımı)."
+    },
+    {
+      "ref": "AMC2 SPA.PBN.105(d)",
+      "suggestion": "not_applicable",
+      "note": "RNP AR APCH uçuş hususları; RNP AR APCH onayına özgü; RNP AR planlanmıyor (teyit gerekli: RNP AR yok varsayımı)."
+    },
+    {
+      "ref": "AMC3 SPA.PBN.105(d)",
+      "suggestion": "not_applicable",
+      "note": "RNP AR APCH navigasyon veritabanı validasyonu; RNP AR APCH onayına özgü; RNP AR planlanmıyor (teyit gerekli: RNP AR yok varsayımı)."
+    },
+    {
+      "ref": "AMC1 SPA.PBN.105(e)",
+      "suggestion": "not_applicable",
+      "note": "PBN özel onayı (RNP AR) olay bildirimi; genel bildirim ORO.GEN.160 ile; teyit gerekli: RNP AR yok."
+    },
+    {
+      "ref": "AMC1 SPA.PBN.105(f)",
+      "suggestion": "not_applicable",
+      "note": "RNP AR APCH RNP izleme programı; RNP AR APCH onayına özgü; RNP AR planlanmıyor (teyit gerekli: RNP AR yok varsayımı)."
+    },
+    {
+      "ref": "GM1 SPA.MNPS.100",
+      "suggestion": "applicable",
+      "note": "MNPS/NAT HLA dokümantasyonu (ICAO Doc 7030); planlanan NAT HLA onayı için uygulanır."
+    },
+    {
+      "ref": "AMC1 SPA.MNPS.105",
+      "suggestion": "applicable",
+      "note": "NAT HLA için iki bağımsız LRNS şartı; Kuzey Atlantik uçuşları planlandığından uygulanır."
+    },
+    {
+      "ref": "AMC1 SPA.RVSM.105",
+      "suggestion": "applicable",
+      "note": "RVSM onay başvurusu içeriği; planlanan RVSM onayı için SHGM'ye başvuruda uygulanır."
+    },
+    {
+      "ref": "AMC2 SPA.RVSM.105",
+      "suggestion": "applicable",
+      "note": "RVSM işletme prosedürleri; TC-KZU RVSM operasyonunda uygulanır."
+    },
+    {
+      "ref": "AMC3 SPA.RVSM.105",
+      "suggestion": "applicable",
+      "note": "RVSM sürdürülebilir uçuşa elverişlilik; işletme içi CAMO programında uygulanır."
+    },
+    {
+      "ref": "GM1 SPA.RVSM.105(d)(9)",
+      "suggestion": "applicable",
+      "note": "Bölgesel RVSM prosedürleri (Doc 7030); AB/NAT/ABD uçuşlarında uygulanır."
+    },
+    {
+      "ref": "AMC1 SPA.RVSM.110(a)",
+      "suggestion": "applicable",
+      "note": "RVSM için iki bağımsız irtifa ölçüm sistemi; TC-KZU donanımına uygulanır."
+    },
+    {
+      "ref": "GM1 SPA.LVO.100",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM2 SPA.LVO.100",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC1 SPA.LVO.100(a)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC2 SPA.LVO.100(a)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM1 SPA.LVO.100(a)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM2 SPA.LVO.100(a)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC1 SPA.LVO.100(b)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC2 SPA.LVO.100(b)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC3 SPA.LVO.100(b)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM1 SPA.LVO.100(b)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM2 SPA.LVO.100(b)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM3 SPA.LVO.100(b)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM4 SPA.LVO.100(b)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC1 SPA.LVO.100(c)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC2 SPA.LVO.100(c)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC3 SPA.LVO.100(c)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC4 SPA.LVO.100(c)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM1 SPA.LVO.100(c)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM2 SPA.LVO.100(c)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM3 SPA.LVO.100(c)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM4 SPA.LVO.100(c)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM5 SPA.LVO.100(c)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM6 SPA.LVO.100(c)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC1 SPA.LVO.105(a)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM1 SPA.LVO.105(a)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC1 SPA.LVO.105(c)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC2 SPA.LVO.105(c)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC3 SPA.LVO.105(c)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC4 SPA.LVO.105(c)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC5 SPA.LVO.105(c)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC6 SPA.LVO.105(c)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC7 SPA.LVO.105(c)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM1 SPA.LVO.105(c)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC1 SPA.LVO.105(g)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC2 SPA.LVO.105(g)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM1 SPA.LVO.105(g)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM2 SPA.LVO.105(g)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM3 SPA.LVO.105(g)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC1 SPA.LVO.110",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC2 SPA.LVO.110",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC3 SPA.LVO.110",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC4 SPA.LVO.110",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM1 SPA.LVO.110",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM2 SPA.LVO.110",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM3 SPA.LVO.110",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM4 SPA.LVO.110",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM5 SPA.LVO.110",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM6 SPA.LVO.110",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM7 SPA.LVO.110",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM8 SPA.LVO.110",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM9 SPA.LVO.110",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM10 SPA.LVO.110",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM11 SPA.LVO.110",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM12 SPA.LVO.110",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC1 SPA.LVO.120(a)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC2 SPA.LVO.120(a)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC3 SPA.LVO.120(a)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM1 SPA.LVO.120(a)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC1 SPA.LVO.120(b)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC2 SPA.LVO.120(b)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC3 SPA.LVO.120(b)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC4 SPA.LVO.120(b)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC5 SPA.LVO.120(b)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC6 SPA.LVO.120(b)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "AMC7 SPA.LVO.120(b)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM1 SPA.LVO.120(b)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM2 SPA.LVO.120(b)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM3 SPA.LVO.120(b)",
+      "suggestion": "not_applicable",
+      "note": "LVO onayı planlanmıyor; SPA.LVO hükmü uygulanmaz (teyit gerekli: LVO planlanmıyor varsayımı)."
+    },
+    {
+      "ref": "GM1 SPA.ETOPS.105",
+      "suggestion": "applicable",
+      "note": "ETOPS/EDTO onay kriterleri (AMC 20-6); teyit gerekli: EDTO onay planı."
+    },
+    {
+      "ref": "AMC1 SPA.EFB.100(b)",
+      "suggestion": "not_applicable",
+      "note": "EFB operasyonel onayı bugün yok; AOC sonrası onay planlanırsa uygulanır."
+    },
+    {
+      "ref": "AMC2 SPA.EFB.100(b)",
+      "suggestion": "not_applicable",
+      "note": "EFB operasyonel onayı bugün yok; AOC sonrası onay planlanırsa uygulanır."
+    },
+    {
+      "ref": "AMC3 SPA.EFB.100(b)",
+      "suggestion": "not_applicable",
+      "note": "EFB operasyonel onayı bugün yok; AOC sonrası onay planlanırsa uygulanır."
+    },
+    {
+      "ref": "AMC4 SPA.EFB.100(b)",
+      "suggestion": "not_applicable",
+      "note": "EFB operasyonel onayı bugün yok; AOC sonrası onay planlanırsa uygulanır."
+    },
+    {
+      "ref": "GM1 SPA.EFB.100(b)",
+      "suggestion": "not_applicable",
+      "note": "EFB operasyonel onayı bugün yok; AOC sonrası onay planlanırsa uygulanır."
+    },
+    {
+      "ref": "GM2 SPA.EFB.100(b)",
+      "suggestion": "not_applicable",
+      "note": "EFB operasyonel onayı bugün yok; AOC sonrası onay planlanırsa uygulanır."
+    },
+    {
+      "ref": "AMC1 SPA.EFB.100(b)(1)",
+      "suggestion": "not_applicable",
+      "note": "EFB operasyonel onayı bugün yok; AOC sonrası onay planlanırsa uygulanır."
+    },
+    {
+      "ref": "AMC1 SPA.EFB.100(b)(2)",
+      "suggestion": "not_applicable",
+      "note": "EFB operasyonel onayı bugün yok; AOC sonrası onay planlanırsa uygulanır."
+    },
+    {
+      "ref": "AMC1 SPA.EFB.100(b)(3)",
+      "suggestion": "not_applicable",
+      "note": "EFB operasyonel onayı bugün yok; AOC sonrası onay planlanırsa uygulanır."
+    },
+    {
+      "ref": "AMC2 SPA.EFB.100(b)(3)",
+      "suggestion": "not_applicable",
+      "note": "EFB operasyonel onayı bugün yok; AOC sonrası onay planlanırsa uygulanır."
+    },
+    {
+      "ref": "AMC3 SPA.EFB.100(b)(3)",
+      "suggestion": "not_applicable",
+      "note": "EFB operasyonel onayı bugün yok; AOC sonrası onay planlanırsa uygulanır."
+    },
+    {
+      "ref": "AMC4 SPA.EFB.100(b)(3)",
+      "suggestion": "not_applicable",
+      "note": "EFB operasyonel onayı bugün yok; AOC sonrası onay planlanırsa uygulanır."
+    },
+    {
+      "ref": "AMC5 SPA.EFB.100(b)(3)",
+      "suggestion": "not_applicable",
+      "note": "EFB operasyonel onayı bugün yok; AOC sonrası onay planlanırsa uygulanır."
+    },
+    {
+      "ref": "AMC6 SPA.EFB.100(b)(3)",
+      "suggestion": "not_applicable",
+      "note": "EFB operasyonel onayı bugün yok; AOC sonrası onay planlanırsa uygulanır."
+    },
+    {
+      "ref": "AMC7 SPA.EFB.100(b)(3)",
+      "suggestion": "not_applicable",
+      "note": "EFB operasyonel onayı bugün yok; AOC sonrası onay planlanırsa uygulanır."
+    },
+    {
+      "ref": "AMC8 SPA.EFB.100(b)(3)",
+      "suggestion": "not_applicable",
+      "note": "EFB operasyonel onayı bugün yok; AOC sonrası onay planlanırsa uygulanır."
+    },
+    {
+      "ref": "AMC9 SPA.EFB.100(b)(3)",
+      "suggestion": "not_applicable",
+      "note": "EFB operasyonel onayı bugün yok; AOC sonrası onay planlanırsa uygulanır."
+    },
+    {
+      "ref": "AMC10 SPA.EFB.100(b)(3)",
+      "suggestion": "not_applicable",
+      "note": "EFB operasyonel onayı bugün yok; AOC sonrası onay planlanırsa uygulanır."
+    },
+    {
+      "ref": "GM1 SPA.EFB.100(b)(3)",
+      "suggestion": "not_applicable",
+      "note": "EFB operasyonel onayı bugün yok; AOC sonrası onay planlanırsa uygulanır."
+    },
+    {
+      "ref": "GM2 SPA.EFB.100(b)(3)",
+      "suggestion": "not_applicable",
+      "note": "EFB operasyonel onayı bugün yok; AOC sonrası onay planlanırsa uygulanır."
+    },
+    {
+      "ref": "GM3 SPA.EFB.100(b)(3)",
+      "suggestion": "not_applicable",
+      "note": "EFB operasyonel onayı bugün yok; AOC sonrası onay planlanırsa uygulanır."
+    },
+    {
+      "ref": "GM4 SPA.EFB.100(b)(3)",
+      "suggestion": "not_applicable",
+      "note": "EFB operasyonel onayı bugün yok; AOC sonrası onay planlanırsa uygulanır."
+    },
+    {
+      "ref": "GM5 SPA.EFB.100(b)(3)",
+      "suggestion": "not_applicable",
+      "note": "EFB operasyonel onayı bugün yok; AOC sonrası onay planlanırsa uygulanır."
+    },
+    {
+      "ref": "GM6 SPA.EFB.100(b)(3)",
+      "suggestion": "not_applicable",
+      "note": "EFB operasyonel onayı bugün yok; AOC sonrası onay planlanırsa uygulanır."
+    }
+  ]
+}

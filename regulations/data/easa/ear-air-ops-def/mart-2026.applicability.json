@@ -1,0 +1,200 @@
+{
+  "authority_code": "EASA",
+  "regulation_code": "EAR Air OPS AMC/GM Annex I",
+  "revision_label": "Mart 2026",
+  "content_sha256": "53f06b3c687e447045cbe37d3ae8007bac8c831d3c25c89b3c4492f8ce3cc682",
+  "profile_version": "2.2",
+  "suggester": "Claude Opus 5.5 uygulanabilirlik ajanı",
+  "results": [
+    {
+      "ref": "GM1 Annex I",
+      "suggestion": "applicable",
+      "note": "Tanım GM'i; ATS, PBN, uçuş takibi vb. terimler kapsamdaki CAT uçak işletmesine uygulanır."
+    },
+    {
+      "ref": "GM2 Annex I",
+      "suggestion": "applicable",
+      "note": "Kısaltmalar listesi; genel hüküm, kapsamdaki işletmeye uygulanır."
+    },
+    {
+      "ref": "GM3 Annex I",
+      "suggestion": "not_applicable",
+      "note": "Helideck terimi yalnız helikopter operasyonlarına ilişkin; filoda helikopter yok."
+    },
+    {
+      "ref": "GM4 Annex I",
+      "suggestion": "applicable",
+      "note": "HUDLS tanımı uçak yaklaşma rehberliğine ilişkin; CL650 için izlenir (teyit gerekli: HUD/HGS donanımı)."
+    },
+    {
+      "ref": "GM5 Annex I",
+      "suggestion": "not_applicable",
+      "note": "HEMS uçuşu tanımı; helikopter acil tıbbi hizmet operasyonu profil dışında."
+    },
+    {
+      "ref": "GM6 Annex I",
+      "suggestion": "not_applicable",
+      "note": "Hostile environment tanımı helikopter performans/offshore hükümlerine ilişkin; helikopter yok."
+    },
+    {
+      "ref": "GM7 Annex I",
+      "suggestion": "not_applicable",
+      "note": "NVIS helikopter bileşenleri tanımı; NVIS operasyonu profil dışında."
+    },
+    {
+      "ref": "GM8 Annex I",
+      "suggestion": "not_applicable",
+      "note": "Offshore location tanımı (helideck, gemi heliportu); helikopter offshore profil dışında."
+    },
+    {
+      "ref": "GM9 Annex I",
+      "suggestion": "not_applicable",
+      "note": "Offshore operasyon tanımı helikopter uçuşlarına özgü; profil dışında."
+    },
+    {
+      "ref": "GM10 Annex I",
+      "suggestion": "not_applicable",
+      "note": "Coastline tanımı helikopter offshore/hostile environment hükümleri için; helikopter yok."
+    },
+    {
+      "ref": "GM11 Annex I",
+      "suggestion": "not_applicable",
+      "note": "Public interest site helikopter performans sınıfı 1 istisnasına ilişkin; helikopter yok."
+    },
+    {
+      "ref": "GM12 Annex I",
+      "suggestion": "applicable",
+      "note": "Technical Instructions (ICAO Doc 9284) tanımı; DG eğitim/bildirim yükümlülükleri için uygulanır."
+    },
+    {
+      "ref": "GM13 Annex I",
+      "suggestion": "applicable",
+      "note": "V1 tanımı; CL650 performans sınıfı A kalkış hesaplarında uygulanır."
+    },
+    {
+      "ref": "GM14 Annex I",
+      "suggestion": "not_applicable",
+      "note": "Task specialist tanımı SPO (özel operasyon) kapsamında; işletme yalnız CAT yapar."
+    },
+    {
+      "ref": "GM15 Annex I",
+      "suggestion": "applicable",
+      "note": "UPRT tanımları; uçuş ekibi UPRT eğitimi kapsamında uygulanır."
+    },
+    {
+      "ref": "GM16 Annex I",
+      "suggestion": "applicable",
+      "note": "Minor failure condition tanımı; MEL/arıza değerlendirmesinde kapsamdaki uçağa uygulanır."
+    },
+    {
+      "ref": "GM17 Annex I",
+      "suggestion": "not_applicable",
+      "note": "PCDS tanımı helikopter HEC/HHO operasyonlarına özgü; profil dışında."
+    },
+    {
+      "ref": "GM18 Annex I",
+      "suggestion": "applicable",
+      "note": "Ana faaliyet yeri tanımı; AOC sahibi işletmeye genel hüküm olarak uygulanır."
+    },
+    {
+      "ref": "GM19 Annex I",
+      "suggestion": "not_applicable",
+      "note": "EBT terimleri; küçük tek uçaklı işletmede EBT beklenmiyor (teyit gerekli: EBT/ATQP programı yok)."
+    },
+    {
+      "ref": "GM20 Annex I",
+      "suggestion": "applicable",
+      "note": "Kontamine pist tanımı; CL650 iniş/kalkış performans hesaplarında uygulanır."
+    },
+    {
+      "ref": "GM21 Annex I",
+      "suggestion": "applicable",
+      "note": "Kuru/ıslak pist tanımı; performans sınıfı A uçak hesaplarında uygulanır."
+    },
+    {
+      "ref": "GM22 Annex I",
+      "suggestion": "applicable",
+      "note": "RWYCC tanımı; uçuş ekibinin iniş performans hesabında uygulanır."
+    },
+    {
+      "ref": "GM23 Annex I",
+      "suggestion": "applicable",
+      "note": "Pist yüzey durumu (RCR) tanımı; kapsamdaki uçak operasyonunda uygulanır."
+    },
+    {
+      "ref": "GM24 Annex I",
+      "suggestion": "applicable",
+      "note": "Pist yüzey durumu tanımlayıcıları; RCR/iniş performansı değerlendirmesinde uygulanır."
+    },
+    {
+      "ref": "GM25 Annex I",
+      "suggestion": "applicable",
+      "note": "Varışta iniş mesafesi tanımı; CL650 varış performans değerlendirmesinde uygulanır."
+    },
+    {
+      "ref": "GM26 Annex I",
+      "suggestion": "applicable",
+      "note": "Kaygan ıslak pist tanımı; performans hesaplarında uygulanır."
+    },
+    {
+      "ref": "GM27 Annex I",
+      "suggestion": "applicable",
+      "note": "Uçuş kaydedici tanımı; TC-KZU FDR/CVR gereklilikleri için uygulanır."
+    },
+    {
+      "ref": "GM28 Annex I",
+      "suggestion": "applicable",
+      "note": "Uçuş izleme/flight watch ilgili emniyet bilgisi tanımı; dışarıdan alınan flight following için uygulanır."
+    },
+    {
+      "ref": "GM29 Annex I",
+      "suggestion": "applicable",
+      "note": "Yakıt/enerji terimi tanımı; yakıt planlama hükümlerinde uygulanır."
+    },
+    {
+      "ref": "GM30 Annex I",
+      "suggestion": "applicable",
+      "note": "Yakıt ERA meydanı tanımı; CAT.OP.MPA.181 yakıt planlamasında uygulanır."
+    },
+    {
+      "ref": "GM31 Annex I",
+      "suggestion": "applicable",
+      "note": "Tüm hava koşulu operasyonu terimleri; temel yaklaşma/minima hükümlerinde uygulanır (LVO onayı yok)."
+    },
+    {
+      "ref": "GM32 Annex I",
+      "suggestion": "applicable",
+      "note": "EVS/EFVS farkları tanımı; teyit gerekli: TC-KZU'da EVS/EFVS kullanımı ve operasyonel kredi planı."
+    },
+    {
+      "ref": "GM33 Annex I",
+      "suggestion": "applicable",
+      "note": "Aletli yaklaşma operasyonu tanımı (2D/3D, CDFA); IFR operasyonda uygulanır."
+    },
+    {
+      "ref": "GM34 Annex I",
+      "suggestion": "applicable",
+      "note": "DA/DH tanımı; aletli yaklaşma minimalarında uygulanır."
+    },
+    {
+      "ref": "GM35 Annex I",
+      "suggestion": "applicable",
+      "note": "MDA/MDH tanımı; aletli yaklaşma minimalarında uygulanır."
+    },
+    {
+      "ref": "GM36 Annex I",
+      "suggestion": "applicable",
+      "note": "Yer gözetimi (ground supervision) tanımı; yer hizmeti sözleşmelerinde uygulanır, yeni sürüm 29.03.2028'den itibaren."
+    },
+    {
+      "ref": "GM37 Annex I",
+      "suggestion": "not_applicable",
+      "note": "VEMS operasyon sahası tanımı VTOL acil tıbbi hizmetine özgü; profil dışında."
+    },
+    {
+      "ref": "GM38 Annex I",
+      "suggestion": "not_applicable",
+      "note": "Vertiport tanımı VTOL kapasiteli hava araçlarına özgü; filoda yok."
+    }
+  ]
+}
