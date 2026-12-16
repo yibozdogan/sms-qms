@@ -110,9 +110,12 @@ for slug in lib:
             if col and col not in status: status[col] = 'omb' if col == 'OM-B' else 'kirmizi'
         if not status and a.get('sugg') != 'applicable': continue
         tg = (k4 or {}).get('tgt') or a.get('tgt') or ''
-        hedef = 'OM-B' if (k4 or {}).get('omb') else (col_of(MAN_RE.findall(tg)[0]) if MAN_RE.findall(tg) and not tg.startswith('İdari') else None)
+        sinif = (k4 or {}).get('sinif', '') or ''
+        el_kitabi_disi = ('uygulanmaz' if sinif.startswith('1') else 'idari' if sinif.startswith('İdari')
+                          else 'genel' if (a.get('mark') or '').startswith('Uygulanabilir — genel/çerçeve') else None)
+        hedef = None if el_kitabi_disi else 'OM-B' if (k4 or {}).get('omb') else (col_of(MAN_RE.findall(tg)[0]) if MAN_RE.findall(tg) and not tg.startswith('İdari') else None)
         rows.append(dict(slug=slug, code=code, ref=ref, heading=rec['heading'], sugg=a.get('sugg'), mark=a.get('mark'),
-                         sinif=(k4 or {}).get('sinif', ''), status=status, cells=cells, hedef=hedef))
+                         sinif=(k4 or {}).get('sinif', ''), status=status, cells=cells, hedef=hedef, disi=el_kitabi_disi))
 
 # ---- Excel
 for t in ('0 İzlenebilirlik', '0b Paragraf detayı'):
@@ -181,7 +184,9 @@ def durum_of(r):
     if 'acik_yesil' in st: return 'kismen'
     if 'sari' in st: return 'konu_var'
     if 'kirmizi' in st: return 'eksik'
-    if 'omb' in st or r['hedef'] == 'OM-B': return 'omb'
+    if 'omb' in st: return 'omb'
+    if r['disi']: return r['disi']
+    if r['hedef'] == 'OM-B': return 'omb'
     return 'atif_yok'
 places = []; pidx = {}
 def pid(x):

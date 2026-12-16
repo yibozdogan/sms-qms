@@ -3,7 +3,11 @@
 export const CELL_STATES = ["yesil", "acik_yesil", "sari", "kirmizi", "omb"] as const;
 export type CellState = (typeof CELL_STATES)[number];
 
-export const ITEM_STATES = ["karsilaniyor", "kismen", "konu_var", "eksik", "omb", "baska", "atif_yok", "kapsam_disi"] as const;
+export const ITEM_STATES = [
+  "karsilaniyor", "kismen", "konu_var", "eksik", "omb", "baska", "atif_yok", "idari", "genel", "uygulanmaz", "kapsam_disi",
+] as const;
+/** El kitabında yer alması beklenmeyen maddeler: uyumsuzluk sayılmaz. */
+export const NO_MANUAL_STATES: readonly string[] = ["idari", "genel", "uygulanmaz"];
 /** Yalnız tek el kitabı görünümünde anlamlı durumlar. */
 export const COLUMN_ONLY_STATES: readonly ItemState[] = ["baska", "kapsam_disi"];
 export type ItemState = (typeof ITEM_STATES)[number];
@@ -16,6 +20,9 @@ export const ITEM_STATE_LABEL: Record<ItemState, string> = {
   omb: "OM-B bekleniyor",
   baska: "Başka el kitabında",
   atif_yok: "El kitabı atfı yok",
+  idari: "Otorite / idari süreç",
+  genel: "Genel hüküm (atıf beklenmez)",
+  uygulanmaz: "Operasyon gereği uygulanmaz",
   kapsam_disi: "Bu el kitabının konusu değil",
 };
 
@@ -120,7 +127,7 @@ export function cellView(it: TraceItem, kolon: string): CellView {
 export function stateOf(it: TraceItem, kolon: string | null): ItemState {
   if (!kolon) return it.durum;
   const v = cellView(it, kolon);
-  if (!v) return "kapsam_disi";
+  if (!v) return NO_MANUAL_STATES.includes(it.durum) ? it.durum : "kapsam_disi";
   if (v.kind === "baska") return "baska";
   if (v.kind === "hedef_bos") return "atif_yok";
   return CELL_TO_ITEM[v.kind];

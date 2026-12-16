@@ -10,7 +10,7 @@ import { DecisionPanel } from "./decision-panel";
 import { AutoSelect } from "./auto-select";
 import {
   CELL_STATES, CELL_STATE_LABEL, COVERAGE_KIND_LABEL, ITEM_STATES, ITEM_STATE_LABEL,
-  cellLabel, cellView, countByState, stateOf, COLUMN_ONLY_STATES, EXTRA_CELL_LABEL, type TraceItem, documents, filterItems, paginate, parseFilters, placesOf,
+  cellLabel, cellView, countByState, stateOf, COLUMN_ONLY_STATES, NO_MANUAL_STATES, EXTRA_CELL_LABEL, type TraceItem, documents, filterItems, paginate, parseFilters, placesOf,
   type Baseline, type CellState, type Filters,
 } from "@/lib/compliance/traceability";
 
@@ -170,8 +170,14 @@ async function MatrixContent({ searchParams }: { searchParams: Promise<Record<st
         <Link href={query({ ...filters, durum: null }, 1)} className={`rounded border px-2 py-1 ${!filters.durum ? "bg-slate-800 text-white" : ""}`}>
           Tümü ({Object.values(counts).reduce((a, b) => a + b, 0)})
         </Link>
-        {ITEM_STATES.filter((s) => filters.kolon || !COLUMN_ONLY_STATES.includes(s)).map((s) => (
+        {ITEM_STATES.filter((s) => (filters.kolon || !COLUMN_ONLY_STATES.includes(s)) && !NO_MANUAL_STATES.includes(s)).map((s) => (
           <Link key={s} href={query({ ...filters, durum: s }, 1)} className={`rounded border px-2 py-1 ${filters.durum === s ? "bg-slate-800 text-white" : ""}`}>
+            {ITEM_STATE_LABEL[s]} ({counts[s]})
+          </Link>
+        ))}
+        <span className="ml-2 self-center text-xs text-slate-500">El kitabı gerekmez:</span>
+        {ITEM_STATES.filter((s) => NO_MANUAL_STATES.includes(s)).map((s) => (
+          <Link key={s} href={query({ ...filters, durum: s }, 1)} className={`rounded border border-dashed px-2 py-1 text-slate-600 ${filters.durum === s ? "bg-slate-800 text-white" : ""}`}>
             {ITEM_STATE_LABEL[s]} ({counts[s]})
           </Link>
         ))}

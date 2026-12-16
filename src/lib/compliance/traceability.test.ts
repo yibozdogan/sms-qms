@@ -72,6 +72,10 @@ describe("hedef el kitabına göre hücre görünümü", () => {
     const ombPartly = item({ hedef: "OM-B", kapsama: { "OM-D": cov("sari") } });
     expect(cellView(ombPartly, "OM-B")).toEqual({ kind: "baska", others: ["OM-D"] });
 
+    const idari = item({ hedef: null, durum: "idari" });
+    expect(cellView(idari, "OM-A")).toBeNull();
+    expect(stateOf(idari, "OM-A")).toBe("idari");
+
     const empty = item({ hedef: "SMM", durum: "atif_yok" });
     expect(cellView(empty, "SMM")).toEqual({ kind: "hedef_bos" });
     expect(stateOf(empty, "SMM")).toBe("atif_yok");
@@ -97,6 +101,13 @@ describe("repodaki baseline dosyası", () => {
     const cells = b.items.flatMap((i) => Object.values(i.kapsama));
     expect(cells.filter((c) => c.durum === "kirmizi")).toHaveLength(18);
     expect(cells.filter((c) => c.durum === "omb")).toHaveLength(53);
+  });
+
+  it("el kitabı gerektirmeyen maddeler hedefsizdir ve ayrı durumdadır", () => {
+    const disi = b.items.filter((i) => ["idari", "genel", "uygulanmaz"].includes(i.durum));
+    expect(disi.length).toBeGreaterThan(900);
+    for (const i of disi) expect(i.hedef).toBeNull();
+    expect(b.items.find((i) => i.belge === "SHUO4208")?.durum).toBe("idari");
   });
 
   it("örnek: SHT-OPS CAT.IDE.A.250 OM-B konusu; OM-B kolonunda OM-D/AMP'ye işaret eder", () => {
