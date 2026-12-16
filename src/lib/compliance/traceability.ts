@@ -82,20 +82,29 @@ export function parseFilters(params: Record<string, string | string[] | undefine
   };
 }
 
+const CELL_TO_ITEM: Record<CellState, ItemState> = { yesil: "karsilaniyor", acik_yesil: "kismen", sari: "konu_var", kirmizi: "eksik" };
+
+/** Maddenin durumu; el kitabı seçiliyse yalnız o el kitabının kolonuna göre. */
+export function stateOf(it: TraceItem, kolon: string | null): ItemState {
+  if (!kolon) return it.durum;
+  const cov = it.kapsama[kolon];
+  return cov ? CELL_TO_ITEM[cov.durum] : "atif_yok";
+}
+
+/** El kitabı süzgeci satırları elemez: tüm maddeler kalır, durum o el kitabına göre hesaplanır, tablo yalnız o kolonu gösterir. */
 export function filterItems(items: TraceItem[], f: Filters): TraceItem[] {
   const q = f.q.toLocaleLowerCase("tr");
   return items.filter(
     (it) =>
-      (!f.durum || it.durum === f.durum) &&
-      (!f.kolon || it.kapsama[f.kolon] !== undefined) &&
+      (!f.durum || stateOf(it, f.kolon) === f.durum) &&
       (!f.belge || it.belge === f.belge) &&
       (!q || `${it.ref} ${it.baslik}`.toLocaleLowerCase("tr").includes(q)),
   );
 }
 
-export function countByState(items: TraceItem[]): Record<ItemState, number> {
+export function countByState(items: TraceItem[], kolon: string | null = null): Record<ItemState, number> {
   const out = Object.fromEntries(ITEM_STATES.map((s) => [s, 0])) as Record<ItemState, number>;
-  for (const it of items) out[it.durum] += 1;
+  for (const it of items) out[stateOf(it, kolon)] += 1;
   return out;
 }
 

@@ -21,7 +21,10 @@ describe("izlenebilirlik süzme", () => {
   it("durum, kolon, belge ve metinle süzer", () => {
     const f = (o: Partial<ReturnType<typeof parseFilters>>) => filterItems(items, { durum: null, kolon: null, belge: null, q: "", ...o });
     expect(f({ durum: "eksik" }).map((i) => i.ref)).toEqual(["M.A.201"]);
-    expect(f({ kolon: "OM-A" }).map((i) => i.ref)).toEqual(["ORO.GEN.110"]);
+    expect(f({ kolon: "OM-A" })).toHaveLength(3);
+    expect(f({ kolon: "OM-A", durum: "karsilaniyor" }).map((i) => i.ref)).toEqual(["ORO.GEN.110"]);
+    expect(f({ kolon: "OM-A", durum: "atif_yok" }).map((i) => i.ref)).toEqual(["M.A.201", "CAT.OP.MPA.311"]);
+    expect(f({ kolon: "CAME", durum: "eksik" }).map((i) => i.ref)).toEqual(["M.A.201"]);
     expect(f({ belge: "SHT-OPS" })).toHaveLength(2);
     expect(f({ q: "İNİŞ" }).map((i) => i.ref)).toEqual(["CAT.OP.MPA.311"]);
   });
@@ -34,6 +37,7 @@ describe("izlenebilirlik süzme", () => {
 
   it("durum sayılarını ve belge listesini verir", () => {
     expect(countByState(items)).toMatchObject({ karsilaniyor: 1, eksik: 1, konu_var: 1, kismen: 0 });
+    expect(countByState(items, "OM-A")).toMatchObject({ karsilaniyor: 1, atif_yok: 2 });
     expect(documents(items)).toEqual(["SHT-CAM", "SHT-OPS"]);
   });
 
