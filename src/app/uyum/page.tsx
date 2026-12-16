@@ -4,7 +4,8 @@ import { redirect } from "next/navigation";
 import { io } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
 import { AppNav } from "@/components/app-nav";
-import { loadBaseline } from "@/lib/compliance/load";
+import { loadBaseline, loadDecisions } from "@/lib/compliance/load";
+import { DecisionPanel } from "./decision-panel";
 import {
   CELL_STATES, CELL_STATE_LABEL, COVERAGE_KIND_LABEL, ITEM_STATES, ITEM_STATE_LABEL,
   cellLabel, countByState, documents, filterItems, paginate, parseFilters, placesOf,
@@ -94,6 +95,8 @@ async function MatrixContent({ searchParams }: { searchParams: Promise<Record<st
     .neq("status", "superseded")
     .returns<{ revision_id: string; code: string; status: string }[]>();
   const revisionOf = new Map((revs ?? []).map((r) => [r.code, r.revision_id]));
+  const editor = await supabase.rpc("is_library_editor");
+  const decisions = editor.data === true ? await loadDecisions().catch(() => null) : null;
 
   return (
     <>
@@ -101,6 +104,19 @@ async function MatrixContent({ searchParams }: { searchParams: Promise<Record<st
         Baseline {baseline.meta.baseline} · {baseline.items.length} madde · Kaynak: {baseline.meta.kaynak}. Renkli hücreye tıklayınca el
         kitabındaki bölüm ve paragraflar açılır. Eşleme otomatiktir; kesin hüküm değil, gözden geçirme listesidir.
       </p>
+
+      {decisions && (
+        <DecisionPanel
+          counts={{
+            applicable: decisions.items.filter((d) => d.karar === "applicable").length,
+            notApplicable: decisions.items.filter((d) => d.karar === "not_applicable").length,
+            conflicts: decisions.items.filter((d) => d.karar === null).length,
+          }}
+          conflicts={decisions.items
+            .filter((d) => d.karar === null)
+            .map((d) => ({ belge: d.belge, ref: d.ref, href: revisionOf.has(d.belge) ? `/mevzuat/${revisionOf.get(d.belge)}` : null }))}
+        />
+      )}
 
       <div className="mb-4 flex flex-wrap gap-3 text-xs">
         {CELL_STATES.map((s) => (
