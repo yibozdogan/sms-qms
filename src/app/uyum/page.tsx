@@ -6,9 +6,10 @@ import { createClient } from "@/lib/supabase/server";
 import { AppNav } from "@/components/app-nav";
 import { loadBaseline, loadDecisions } from "@/lib/compliance/load";
 import { DecisionPanel } from "./decision-panel";
+import { AutoSelect } from "./auto-select";
 import {
   CELL_STATES, CELL_STATE_LABEL, COVERAGE_KIND_LABEL, ITEM_STATES, ITEM_STATE_LABEL,
-  cellLabel, countByState, documents, filterItems, paginate, parseFilters, placesOf,
+  cellLabel, countByState, stateOf, documents, filterItems, paginate, parseFilters, placesOf,
   type Baseline, type CellState, type Coverage, type Filters,
 } from "@/lib/compliance/traceability";
 
@@ -34,7 +35,7 @@ function query(f: Filters, page: number): string {
   return s ? `/uyum?${s}` : "/uyum";
 }
 
-function CoverageCell({ baseline, column, cov }: { baseline: Baseline; column: string; cov: Coverage }) {
+function CoverageCell({ baseline, column, cov, wide }: { baseline: Baseline; column: string; cov: Coverage; wide: boolean }) {
   const places = placesOf(baseline, cov);
   const cls = `border px-1 py-1 align-top text-xs ${CELL_CLASS[cov.durum]}`;
   if (cov.durum === "kirmizi") return <td className={cls} title={CELL_STATE_LABEL.kirmizi}>EKSİK</td>;
@@ -42,7 +43,7 @@ function CoverageCell({ baseline, column, cov }: { baseline: Baseline; column: s
     <td className={cls}>
       <details className="relative">
         <summary className="cursor-pointer list-none" title={`${CELL_STATE_LABEL[cov.durum]} — ayrıntı için tıkla`}>
-          {cellLabel(column, places)}
+          {cellLabel(column, places, wide ? 120 : 40)}
         </summary>
         <div className="absolute right-0 z-10 mt-1 w-[28rem] rounded border bg-white p-3 text-left text-xs text-slate-800 shadow-lg">
           <p className="mb-2 font-semibold">{column} · {CELL_STATE_LABEL[cov.durum]}</p>
@@ -84,7 +85,8 @@ async function MatrixContent({ searchParams }: { searchParams: Promise<Record<st
   const columns = baseline.meta.kolonlar;
   const docs = documents(baseline.items);
   const filters = parseFilters(params, columns, docs);
-  const counts = countByState(filterItems(baseline.items, { ...filters, durum: null }));
+  const counts = countByState(filterItems(baseline.items, { ...filters, durum: null }), filters.kolon);
+  const shown = filters.kolon ? [filters.kolon] : columns;
   const filtered = filterItems(baseline.items, filters);
   const sayfa = Number(Array.isArray(params.sayfa) ? params.sayfa[0] : params.sayfa);
   const { rows, page, pages } = paginate(filtered, sayfa, PAGE_SIZE);
@@ -140,16 +142,16 @@ async function MatrixContent({ searchParams }: { searchParams: Promise<Record<st
       <form method="get" action="/uyum" className="mb-4 flex flex-wrap items-end gap-2 text-sm">
         {filters.durum && <input type="hidden" name="durum" value={filters.durum} />}
         <label className="flex flex-col">Mevzuat
-          <select name="belge" defaultValue={filters.belge ?? ""} className="rounded border px-2 py-1">
+          <AutoSelect name="belge" defaultValue={filters.belge ?? ""}>
             <option value="">Tümü</option>
             {docs.map((d) => <option key={d} value={d}>{d}</option>)}
-          </select>
+          </AutoSelect>
         </label>
         <label className="flex flex-col">El kitabı
-          <select name="kolon" defaultValue={filters.kolon ?? ""} className="rounded border px-2 py-1">
+          <AutoSelect name="kolon" defaultValue={filters.kolon ?? ""}>
             <option value="">Tümü</option>
             {columns.map((c) => <option key={c} value={c}>{c}</option>)}
-          </select>
+          </AutoSelect>
         </label>
         <label className="flex flex-col">Ref / başlık
           <input name="q" defaultValue={filters.q} className="rounded border px-2 py-1" placeholder="ör. ORO.GEN.200" />
@@ -161,8 +163,8 @@ async function MatrixContent({ searchParams }: { searchParams: Promise<Record<st
         <table className="w-full border-collapse text-left text-sm">
           <thead>
             <tr className="border-b bg-slate-50">
-              <th className="px-1 py-2">Mevzuat</th><th className="px-1">Madde</th><th className="px-1">Durum</th>
-              {columns.map((c) => <th key={c} className="min-w-20 px-1 text-xs">{c}</th>)}
+              <th className="px-1 py-2">Mevzuat</th><th className="px-1">Madde</th><th className="px-1">Durum{filters.kolon ? ` (${filters.kolon})` : ""}</th>
+              {shown.map((c) => <th key={c} className={`px-1 text-xs ${filters.kolon ? "min-w-64" : "min-w-20"}`}>{c}</th>)}
             </tr>
           </thead>
           <tbody>
@@ -177,9 +179,9 @@ async function MatrixContent({ searchParams }: { searchParams: Promise<Record<st
                     <div className="font-medium">{it.ref}</div>
                     <div className="text-xs text-slate-600">{it.baslik}</div>
                   </td>
-                  <td className="px-1 py-1 align-top text-xs" title={it.not}>{ITEM_STATE_LABEL[it.durum]}</td>
-                  {columns.map((c) =>
-                    it.kapsama[c] ? <CoverageCell key={c} baseline={baseline} column={c} cov={it.kapsama[c]} /> : <td key={c} className="border" />,
+                  <td className="px-1 py-1 align-top text-xs" title={it.not}>{ITEM_STATE_LABEL[stateOf(it, filters.kolon)]}</td>
+                  {shown.map((c) =>
+                    it.kapsama[c] ? <CoverageCell key={c} baseline={baseline} column={c} cov={it.kapsama[c]} wide={shown.length === 1} /> : <td key={c} className="border" />,
                   )}
                 </tr>
               );
