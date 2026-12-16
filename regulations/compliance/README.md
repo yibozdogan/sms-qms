@@ -22,7 +22,8 @@ karşılanmıyorsa kesik çizgili "atıf yok" gösterir. Bir el kitabı seçildi
 ## Kararlar
 
 `aeroglobe/kararlar.json`, baseline'a göre her maddenin uygulanabilirlik kararıdır (`tools/decisions.py` üretir):
-çelişkili 69 madde `karar: null` (karar bekler); 4a'da "operasyon gereği uygulanmaz" çıkan 372 madde `not_applicable`;
+çelişkili 69 madde `CONFLICTS` tablosuna göre karara bağlandı (EFB 20 ve FDM 2 uygulanır; LVO, kabin ekibi, PBN, DG,
+otorite/üçüncü taraf ve tip gereği 47 madde uygulanmaz; notunda gerekçesi var); 4a'da "operasyon gereği uygulanmaz" çıkan 372 madde `not_applicable`;
 diğerleri AI önerisi (uygulanır maddelerin notuna el kitabı yeri eklenir). Uyum matrisi ekranındaki **Baseline kararlarını onayla**
 düğmesi bunları kütüphane düzenleyicisinin kendi oturumuyla, yalnız "karar bekliyor" maddelere yazar.
 
