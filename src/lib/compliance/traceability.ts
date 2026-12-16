@@ -1,9 +1,11 @@
 // El kitabı ↔ mevzuat izlenebilirlik baseline'ının biçimi ve süzme yardımcıları. Dosya okumaz, veritabanına dokunmaz.
 
-export const CELL_STATES = ["yesil", "acik_yesil", "sari", "kirmizi"] as const;
+export const CELL_STATES = ["yesil", "acik_yesil", "sari", "kirmizi", "omb"] as const;
 export type CellState = (typeof CELL_STATES)[number];
 
-export const ITEM_STATES = ["karsilaniyor", "kismen", "konu_var", "eksik", "atif_yok"] as const;
+export const ITEM_STATES = ["karsilaniyor", "kismen", "konu_var", "eksik", "omb", "baska", "atif_yok", "kapsam_disi"] as const;
+/** Yalnız tek el kitabı görünümünde anlamlı durumlar. */
+export const COLUMN_ONLY_STATES: readonly ItemState[] = ["baska", "kapsam_disi"];
 export type ItemState = (typeof ITEM_STATES)[number];
 
 export const ITEM_STATE_LABEL: Record<ItemState, string> = {
@@ -11,7 +13,10 @@ export const ITEM_STATE_LABEL: Record<ItemState, string> = {
   kismen: "Kısmen / dolaylı",
   konu_var: "Konu var, atıf yok",
   eksik: "Eksik",
+  omb: "OM-B bekleniyor",
+  baska: "Başka el kitabında",
   atif_yok: "El kitabı atfı yok",
+  kapsam_disi: "Bu el kitabının konusu değil",
 };
 
 export const CELL_STATE_LABEL: Record<CellState, string> = {
@@ -19,7 +24,15 @@ export const CELL_STATE_LABEL: Record<CellState, string> = {
   acik_yesil: "Kısmi / dolaylı atıf",
   sari: "Konu var, atıf yok",
   kirmizi: "Eksik — eklenmeli",
+  omb: "OM-B konusu — OM-B henüz yok",
 };
+
+/** Hücrede kapsama yoksa gösterilecek ek durumlar. */
+export const EXTRA_CELL_LABEL = {
+  baska: "Bu el kitabının konusu, başka el kitabında karşılanıyor",
+  hedef_bos: "Bu el kitabının konusu, atıf yok",
+} as const;
+export type CellView = { kind: CellState; cov: Coverage } | { kind: "baska"; others: string[] } | { kind: "hedef_bos" } | null;
 
 export const COVERAGE_KIND_LABEL: Record<string, string> = {
   tam: "tam",
@@ -38,6 +51,8 @@ export type TraceItem = {
   oneri: string | null;
   durum: ItemState;
   not: string;
+  /** Maddenin yer alması gereken el kitabı kolonu (analizdeki hedef); idari maddelerde null. */
+  hedef: string | null;
   kapsama: Record<string, Coverage>;
 };
 export type Baseline = {
@@ -82,13 +97,33 @@ export function parseFilters(params: Record<string, string | string[] | undefine
   };
 }
 
-const CELL_TO_ITEM: Record<CellState, ItemState> = { yesil: "karsilaniyor", acik_yesil: "kismen", sari: "konu_var", kirmizi: "eksik" };
+const CELL_TO_ITEM: Record<CellState, ItemState> = { yesil: "karsilaniyor", acik_yesil: "kismen", sari: "konu_var", kirmizi: "eksik", omb: "omb" };
+const COVERED: readonly CellState[] = ["yesil", "acik_yesil", "sari"];
+
+/** Maddeyi karşılayan (yeşil/sarı) diğer el kitabı kolonları. */
+export function coveredElsewhere(it: TraceItem, kolon: string): string[] {
+  return Object.entries(it.kapsama).filter(([c, v]) => c !== kolon && COVERED.includes(v.durum)).map(([c]) => c);
+}
+
+/** Bir hücrenin görünümü: kapsama varsa o; yoksa madde bu kolonun konusuysa başka yerde karşılanıyor mu, OM-B mi, boş mu. */
+export function cellView(it: TraceItem, kolon: string): CellView {
+  const cov = it.kapsama[kolon];
+  if (cov) return { kind: cov.durum, cov };
+  if (it.hedef !== kolon) return null;
+  const others = coveredElsewhere(it, kolon);
+  if (others.length > 0) return { kind: "baska", others };
+  if (kolon === "OM-B") return { kind: "omb", cov: { durum: "omb", yerler: [] } };
+  return { kind: "hedef_bos" };
+}
 
 /** Maddenin durumu; el kitabı seçiliyse yalnız o el kitabının kolonuna göre. */
 export function stateOf(it: TraceItem, kolon: string | null): ItemState {
   if (!kolon) return it.durum;
-  const cov = it.kapsama[kolon];
-  return cov ? CELL_TO_ITEM[cov.durum] : "atif_yok";
+  const v = cellView(it, kolon);
+  if (!v) return "kapsam_disi";
+  if (v.kind === "baska") return "baska";
+  if (v.kind === "hedef_bos") return "atif_yok";
+  return CELL_TO_ITEM[v.kind];
 }
 
 /** El kitabı süzgeci satırları elemez: tüm maddeler kalır, durum o el kitabına göre hesaplanır, tablo yalnız o kolonu gösterir. */

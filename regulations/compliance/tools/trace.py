@@ -107,10 +107,12 @@ for slug in lib:
                                            kind='konu', cited='', text=k4['reason']))
         if k4 and k4['sinif'].startswith('3'):
             col = 'OM-B' if k4['omb'] else (col_of(MAN_RE.findall(k4['tgt'])[0]) if MAN_RE.findall(k4['tgt']) else None)
-            if col and col not in status: status[col] = 'kirmizi'
+            if col and col not in status: status[col] = 'omb' if col == 'OM-B' else 'kirmizi'
         if not status and a.get('sugg') != 'applicable': continue
+        tg = (k4 or {}).get('tgt') or a.get('tgt') or ''
+        hedef = 'OM-B' if (k4 or {}).get('omb') else (col_of(MAN_RE.findall(tg)[0]) if MAN_RE.findall(tg) and not tg.startswith('İdari') else None)
         rows.append(dict(slug=slug, code=code, ref=ref, heading=rec['heading'], sugg=a.get('sugg'), mark=a.get('mark'),
-                         sinif=(k4 or {}).get('sinif', ''), status=status, cells=cells))
+                         sinif=(k4 or {}).get('sinif', ''), status=status, cells=cells, hedef=hedef))
 
 # ---- Excel
 for t in ('0 İzlenebilirlik', '0b Paragraf detayı'):
@@ -118,7 +120,7 @@ for t in ('0 İzlenebilirlik', '0b Paragraf detayı'):
 ws = wb.create_sheet('0 İzlenebilirlik', 1)
 wd = wb.create_sheet('0b Paragraf detayı', 2)
 H = Font(bold=True, color='FFFFFF'); HF = PatternFill('solid', fgColor='1F4E78')
-FILL = {'yesil': '63BE7B', 'acik_yesil': 'C6EFCE', 'sari': 'FFEB9C', 'kirmizi': 'F8696B'}
+FILL = {'yesil': '63BE7B', 'acik_yesil': 'C6EFCE', 'sari': 'FFEB9C', 'kirmizi': 'F8696B', 'omb': 'D9D2E9'}
 hdr = ['Belge', 'Ref', 'Başlık', 'Öneri', 'Durum'] + COLS
 ws.append(hdr)
 wd.append(['Belge', 'Ref', 'El kitabı kolonu', 'Doküman', 'Bölüm no', 'Bölüm başlığı', 'Satır (kaynak md)', 'Yer', 'Kapsam', 'Metindeki atıf', 'Metin'])
@@ -129,7 +131,7 @@ drow = 2
 for i, r in enumerate(rows, 2):
     any_green = any(v in ('yesil', 'acik_yesil') for v in r['status'].values())
     full = any(v == 'yesil' for v in r['status'].values())
-    durum = ('Karşılanıyor' if full else 'Kısmen / dolaylı') if any_green else ('Konu var, atıfsız' if 'sari' in r['status'].values() else ('Eksik' if 'kirmizi' in r['status'].values() else (re.sub(r'^\d ', '', r['sinif']) if r['sinif'] else (r['mark'] or 'Atıf yok'))))
+    durum = ('Karşılanıyor' if full else 'Kısmen / dolaylı') if any_green else ('Konu var, atıfsız' if 'sari' in r['status'].values() else ('Eksik' if 'kirmizi' in r['status'].values() else ('OM-B bekleniyor' if 'omb' in r['status'].values() or r['hedef'] == 'OM-B' else (re.sub(r'^\d ', '', r['sinif']) if r['sinif'] else (r['mark'] or 'Atıf yok')))))
     ws.append([r['code'], r['ref'], r['heading'], r['sugg'], durum])
     for j, col in enumerate(COLS, 6):
         st = r['status'].get(col)
@@ -137,8 +139,8 @@ for i, r in enumerate(rows, 2):
         cell = ws.cell(i, j)
         cell.fill = PatternFill('solid', fgColor=FILL[st])
         lst = r['cells'].get(col, [])
-        if st == 'kirmizi':
-            cell.value = 'EKSİK'; continue
+        if st in ('kirmizi', 'omb'):
+            cell.value = 'EKSİK' if st == 'kirmizi' else 'OM-B bekleniyor'; continue
         # hücre metni: bölüm numaraları (kısa)
         secs = list(dict.fromkeys((x['manual'] + ' ' if col == 'Prosedürler' else '') + (x['section'] or '') for x in lst))
         secs = [x for x in secs if x.strip()]
@@ -166,26 +168,27 @@ o = wb['Özet']
 o.append([]); o.append(['İzlenebilirlik (sayfa 0)', 'Renk', 'Adet hücre'])
 cnt = collections.Counter(v for r in rows for v in r['status'].values())
 for k, l in [('yesil', 'Koyu yeşil: madde (veya üst maddesi) bu el kitabında atıfla karşılanıyor'), ('acik_yesil', 'Açık yeşil: yalnız alt fıkrasına ya da (AMC/GM için) temel kurala atıf var'),
-             ('sari', 'Sarı: konu anlatılıyor, madde atfı yok'), ('kirmizi', 'Kırmızı: eksik, bu el kitabına eklenmeli')]:
+             ('sari', 'Sarı: konu anlatılıyor, madde atfı yok'), ('kirmizi', 'Kırmızı: eksik, bu el kitabına eklenmeli'), ('omb', 'Mor: OM-B konusu, OM-B henüz yok')]:
     o.append([l, '', cnt[k]]); o.cell(o.max_row, 2).fill = PatternFill('solid', fgColor=FILL[k])
 o.append(['Hücreye gelince not açılır; tıklayınca 0b sayfasındaki paragraf listesine gider.'])
 wb.save(XL)
 meta = dict(baseline='2026-12-16', isletme='MMA Havacılık (Aeroglobe)', kutuphane='sms-qms regulations/data @44ffddc',
             kolonlar=COLS, kaynak='A000_Aeroglobe _kaynak/*.md el kitapları ve P-/T- prosedürleri (OM-B yok)',
-            renkler=dict(yesil='atıfla karşılanıyor', acik_yesil='yalnız alt fıkraya / temel kurala (IR) atıf', sari='konu var, atıf yok', kirmizi='eksik'))
+            renkler=dict(yesil='atıfla karşılanıyor', acik_yesil='yalnız alt fıkraya / temel kurala (IR) atıf', sari='konu var, atıf yok', kirmizi='eksik', omb='OM-B konusu, OM-B yok'))
 def durum_of(r):
     st = set(r['status'].values())
     if 'yesil' in st: return 'karsilaniyor'
     if 'acik_yesil' in st: return 'kismen'
     if 'sari' in st: return 'konu_var'
     if 'kirmizi' in st: return 'eksik'
+    if 'omb' in st or r['hedef'] == 'OM-B': return 'omb'
     return 'atif_yok'
 places = []; pidx = {}
 def pid(x):
     p = (x['manual'], x['section'], x['heading'], {'matrix': 'matris', 'body': 'govde'}.get(x['part'], 'icerik'), x['cited'], re.sub(r'\s+', ' ', x['text'] or '')[:240])
     if p not in pidx: pidx[p] = len(places); places.append(dict(zip(['dokuman', 'bolum', 'baslik', 'yer', 'atif', 'metin'], p)))
     return pidx[p]
-items = [dict(belge=r['code'], slug=r['slug'], ref=r['ref'], baslik=r['heading'], oneri=r['sugg'], durum=durum_of(r),
+items = [dict(belge=r['code'], slug=r['slug'], ref=r['ref'], baslik=r['heading'], oneri=r['sugg'], durum=durum_of(r), hedef=r['hedef'],
               not_=(re.sub(r'^\d ', '', r['sinif']) if r['sinif'] else (r['mark'] or '')),
               kapsama={c: dict(durum=r['status'][c], yerler=[[pid(x), x['kind']] for x in r['cells'].get(c, [])]) for c in r['status']})
          for r in rows]
