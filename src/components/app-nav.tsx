@@ -6,6 +6,7 @@ export function AppNav() {
     <nav className="mb-6 flex items-center gap-4 border-b pb-3 text-sm">
       <Link href="/tasks" className="hover:underline">Görevlerim</Link>
       <Link href="/mevzuat" className="hover:underline">Mevzuat</Link>
+      <Link href="/uyum" className="hover:underline">Uyum matrisi</Link>
       <form action={signOut} className="ml-auto">
         <button type="submit" className="text-slate-600 hover:underline">Çıkış</button>
       </form>

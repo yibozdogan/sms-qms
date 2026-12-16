@@ -1,0 +1,17 @@
+# El kitabı ↔ mevzuat uyum baseline'ı
+
+`aeroglobe/izlenebilirlik.json`, MMA Havacılık (Aeroglobe) el kitaplarının mevzuat kütüphanesine göre
+16.12.2026 tarihli, onaylanmış uyum analizidir (varsayılan veri seti). Uygulamada **Uyum matrisi** ekranı (`/uyum`) bunu okur.
+
+Biçim:
+- `meta`: baseline tarihi, kaynak, kolonlar (el kitapları) ve renk anlamları.
+- `yerler`: el kitabı yerleri (doküman, bölüm no, bölüm başlığı, `matris`/`govde`/`icerik`, metindeki atıf, kısa metin).
+- `items`: her mevzuat maddesi (`belge`, `slug`, `ref`, `baslik`, `oneri`, `durum`, `not`) ve `kapsama`:
+  el kitabı kolonu → `{ durum: yesil|acik_yesil|sari|kirmizi, yerler: [[yer indeksi, tur]] }`.
+  `tur`: `tam` (madde veya üst maddesi anılmış), `kısmi` (yalnız alt fıkra), `dolaylı` (AMC/GM için temel kural), `konu` (atıf yok, konu var).
+
+Renkler: koyu yeşil = atıfla karşılanıyor; açık yeşil = kısmi/dolaylı; sarı = konu var, atıf yok; kırmızı = eksik (o el kitabına eklenmeli).
+
+Üretim (`tools/`): `analyze.py <A000_Aeroglobe kökü>` el kitaplarındaki atıfları çıkarıp kütüphaneye eşler; `report.py` ve
+`add_class.py` Excel raporunu ve atıfsız madde sınıflandırmasını yazar; `trace.py <xlsx> <json>` izlenebilirlik matrisini
+(Excel sayfaları 0 / 0b) ve bu JSON'u üretir. Eşleme otomatiktir; kesin hüküm değil, gözden geçirme listesidir.

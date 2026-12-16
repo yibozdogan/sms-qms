@@ -1,0 +1,197 @@
+import { Suspense } from "react";
+import Link from "next/link";
+import { redirect } from "next/navigation";
+import { io } from "next/cache";
+import { createClient } from "@/lib/supabase/server";
+import { AppNav } from "@/components/app-nav";
+import { loadBaseline } from "@/lib/compliance/load";
+import {
+  CELL_STATES, CELL_STATE_LABEL, COVERAGE_KIND_LABEL, ITEM_STATES, ITEM_STATE_LABEL,
+  cellLabel, countByState, documents, filterItems, paginate, parseFilters, placesOf,
+  type Baseline, type CellState, type Coverage, type Filters,
+} from "@/lib/compliance/traceability";
+
+const PAGE_SIZE = 100;
+
+const CELL_CLASS: Record<CellState, string> = {
+  yesil: "bg-green-500/80 text-green-950",
+  acik_yesil: "bg-green-100 text-green-900",
+  sari: "bg-yellow-100 text-yellow-900",
+  kirmizi: "bg-red-400/80 text-red-950",
+};
+
+const PLACE_LABEL = { matris: "uyum matrisi", govde: "metin", icerik: "içerik" } as const;
+
+function query(f: Filters, page: number): string {
+  const p = new URLSearchParams();
+  if (f.durum) p.set("durum", f.durum);
+  if (f.kolon) p.set("kolon", f.kolon);
+  if (f.belge) p.set("belge", f.belge);
+  if (f.q) p.set("q", f.q);
+  if (page > 1) p.set("sayfa", String(page));
+  const s = p.toString();
+  return s ? `/uyum?${s}` : "/uyum";
+}
+
+function CoverageCell({ baseline, column, cov }: { baseline: Baseline; column: string; cov: Coverage }) {
+  const places = placesOf(baseline, cov);
+  const cls = `border px-1 py-1 align-top text-xs ${CELL_CLASS[cov.durum]}`;
+  if (cov.durum === "kirmizi") return <td className={cls} title={CELL_STATE_LABEL.kirmizi}>EKSİK</td>;
+  return (
+    <td className={cls}>
+      <details className="relative">
+        <summary className="cursor-pointer list-none" title={`${CELL_STATE_LABEL[cov.durum]} — ayrıntı için tıkla`}>
+          {cellLabel(column, places)}
+        </summary>
+        <div className="absolute right-0 z-10 mt-1 w-[28rem] rounded border bg-white p-3 text-left text-xs text-slate-800 shadow-lg">
+          <p className="mb-2 font-semibold">{column} · {CELL_STATE_LABEL[cov.durum]}</p>
+          <ul className="space-y-2">
+            {places.map((p, i) => (
+              <li key={i} className="border-t pt-2 first:border-t-0 first:pt-0">
+                <div className="font-medium">
+                  {p.dokuman} {p.bolum} {p.baslik && p.baslik !== p.bolum ? `— ${p.baslik.replace(/^[0-9.]+ /, "")}` : ""}
+                </div>
+                <div className="text-slate-500">
+                  {PLACE_LABEL[p.yer]} · {COVERAGE_KIND_LABEL[p.tur] ?? p.tur}{p.atif ? ` · atıf: ${p.atif}` : ""}
+                </div>
+                {p.metin && <div className="mt-1 text-slate-600">{p.metin}</div>}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </details>
+    </td>
+  );
+}
+
+async function MatrixContent({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
+  // Supabase oturum kontrolü Date.now() kullanır; içerik istek anında üretilir.
+  await io();
+  const params = await searchParams;
+  const supabase = await createClient();
+  const { data: { user } } = await supabase.auth.getUser();
+  if (!user) redirect("/login");
+
+  let baseline: Baseline;
+  try {
+    baseline = await loadBaseline();
+  } catch (e) {
+    console.error("uyum baseline'ı okunamadı:", e);
+    return <p className="text-red-700">Uyum matrisi yüklenemedi.</p>;
+  }
+
+  const columns = baseline.meta.kolonlar;
+  const docs = documents(baseline.items);
+  const filters = parseFilters(params, columns, docs);
+  const counts = countByState(filterItems(baseline.items, { ...filters, durum: null }));
+  const filtered = filterItems(baseline.items, filters);
+  const sayfa = Number(Array.isArray(params.sayfa) ? params.sayfa[0] : params.sayfa);
+  const { rows, page, pages } = paginate(filtered, sayfa, PAGE_SIZE);
+
+  const { data: revs } = await supabase
+    .from("regulation_revision_stats")
+    .select("revision_id, code, status")
+    .neq("status", "superseded")
+    .returns<{ revision_id: string; code: string; status: string }[]>();
+  const revisionOf = new Map((revs ?? []).map((r) => [r.code, r.revision_id]));
+
+  return (
+    <>
+      <p className="mb-4 text-sm text-slate-600">
+        Baseline {baseline.meta.baseline} · {baseline.items.length} madde · Kaynak: {baseline.meta.kaynak}. Renkli hücreye tıklayınca el
+        kitabındaki bölüm ve paragraflar açılır. Eşleme otomatiktir; kesin hüküm değil, gözden geçirme listesidir.
+      </p>
+
+      <div className="mb-4 flex flex-wrap gap-3 text-xs">
+        {CELL_STATES.map((s) => (
+          <span key={s} className="flex items-center gap-1">
+            <span className={`inline-block h-3 w-5 rounded-sm ${CELL_CLASS[s]}`} /> {CELL_STATE_LABEL[s]}
+          </span>
+        ))}
+      </div>
+
+      <div className="mb-3 flex flex-wrap gap-2 text-sm">
+        <Link href={query({ ...filters, durum: null }, 1)} className={`rounded border px-2 py-1 ${!filters.durum ? "bg-slate-800 text-white" : ""}`}>
+          Tümü ({Object.values(counts).reduce((a, b) => a + b, 0)})
+        </Link>
+        {ITEM_STATES.map((s) => (
+          <Link key={s} href={query({ ...filters, durum: s }, 1)} className={`rounded border px-2 py-1 ${filters.durum === s ? "bg-slate-800 text-white" : ""}`}>
+            {ITEM_STATE_LABEL[s]} ({counts[s]})
+          </Link>
+        ))}
+      </div>
+
+      <form method="get" action="/uyum" className="mb-4 flex flex-wrap items-end gap-2 text-sm">
+        {filters.durum && <input type="hidden" name="durum" value={filters.durum} />}
+        <label className="flex flex-col">Mevzuat
+          <select name="belge" defaultValue={filters.belge ?? ""} className="rounded border px-2 py-1">
+            <option value="">Tümü</option>
+            {docs.map((d) => <option key={d} value={d}>{d}</option>)}
+          </select>
+        </label>
+        <label className="flex flex-col">El kitabı
+          <select name="kolon" defaultValue={filters.kolon ?? ""} className="rounded border px-2 py-1">
+            <option value="">Tümü</option>
+            {columns.map((c) => <option key={c} value={c}>{c}</option>)}
+          </select>
+        </label>
+        <label className="flex flex-col">Ref / başlık
+          <input name="q" defaultValue={filters.q} className="rounded border px-2 py-1" placeholder="ör. ORO.GEN.200" />
+        </label>
+        <button type="submit" className="rounded bg-slate-800 px-3 py-1 text-white">Süz</button>
+      </form>
+
+      <div className="overflow-x-auto pb-96">
+        <table className="w-full border-collapse text-left text-sm">
+          <thead>
+            <tr className="border-b bg-slate-50">
+              <th className="px-1 py-2">Mevzuat</th><th className="px-1">Madde</th><th className="px-1">Durum</th>
+              {columns.map((c) => <th key={c} className="min-w-20 px-1 text-xs">{c}</th>)}
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((it) => {
+              const rev = revisionOf.get(it.belge);
+              return (
+                <tr key={`${it.slug}|${it.ref}`} className="border-b">
+                  <td className="px-1 py-1 align-top text-xs">
+                    {rev ? <Link href={`/mevzuat/${rev}`} className="hover:underline">{it.belge}</Link> : it.belge}
+                  </td>
+                  <td className="px-1 py-1 align-top">
+                    <div className="font-medium">{it.ref}</div>
+                    <div className="text-xs text-slate-600">{it.baslik}</div>
+                  </td>
+                  <td className="px-1 py-1 align-top text-xs" title={it.not}>{ITEM_STATE_LABEL[it.durum]}</td>
+                  {columns.map((c) =>
+                    it.kapsama[c] ? <CoverageCell key={c} baseline={baseline} column={c} cov={it.kapsama[c]} /> : <td key={c} className="border" />,
+                  )}
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+        {rows.length === 0 && <p className="mt-4 text-slate-500">Bu süzgeçle madde yok.</p>}
+      </div>
+
+      {pages > 1 && (
+        <nav className="mt-4 flex items-center gap-3 text-sm">
+          {page > 1 && <Link href={query(filters, page - 1)} className="hover:underline">← Önceki</Link>}
+          <span>Sayfa {page} / {pages} ({filtered.length} madde)</span>
+          {page < pages && <Link href={query(filters, page + 1)} className="hover:underline">Sonraki →</Link>}
+        </nav>
+      )}
+    </>
+  );
+}
+
+export default function UyumPage({ searchParams }: PageProps<"/uyum">) {
+  return (
+    <main className="mx-auto max-w-[96rem] p-6">
+      <AppNav />
+      <h1 className="mb-2 text-2xl font-semibold">Uyum matrisi</h1>
+      <Suspense fallback={<p className="text-slate-500">Yükleniyor…</p>}>
+        <MatrixContent searchParams={searchParams} />
+      </Suspense>
+    </main>
+  );
+}
