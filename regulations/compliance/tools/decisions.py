@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Baseline uygulanabilirlik kararlarını üretir: Excel (1 Uygulanabilirlik + 4a sınıflandırma) + izlenebilirlik.json -> kararlar.json.
-Kural: çelişkili madde karar bekler (null); 4a'da 'operasyon gereği uygulanmaz' -> not_applicable; diğerleri AI önerisi.
+Kural: çelişkili maddeler CONFLICTS tablosuna göre karara bağlanır (Yusuf, 2026-12-16: EFB ve FDM uygulanır, kalanı uygulanmaz); 4a'da 'operasyon gereği uygulanmaz' -> not_applicable; diğerleri AI önerisi.
 Kullanım: decisions.py <xlsx> <izlenebilirlik.json> <kararlar.json>"""
 import json, sys
 from openpyxl import load_workbook
@@ -22,13 +22,30 @@ for it in trace['items']:
                 if s not in places: places.append(s)
     if places: evidence[(it['belge'], it['ref'])] = places
 
+import re
+# Çelişki çözümü (Yusuf, 2026-12-16). Sıra önemli: ilk eşleşen kural uygulanır.
+CONFLICTS = [
+    (r'SPA\.EFB\.', 'applicable', 'EFB kullanılıyor; el kitapları SPA.EFB kapsamında'),
+    (r'ORO\.AOC\.130', 'applicable', 'FDM: kapsama giren (MCTOM > 27.000 kg) uçak işletildiğinde uygulanır'),
+    (r'SPA\.LVO\.', 'not_applicable', 'LVO onayı yok; el kitapları onay alınırsa diye atıf veriyor'),
+    (r'ORO\.CC\.|CAT\.IDE\.A\.230', 'not_applicable', 'Kabin görevlisi taşınmıyor; el kitapları atanırsa diye atıf veriyor'),
+    (r'SPA\.PBN\.', 'not_applicable', 'PBN özel onayı (AR) yok'),
+    (r'SPA\.DG\.', 'not_applicable', 'Tehlikeli madde taşıma onayı yok'),
+    (r'^Madde', 'not_applicable', 'Otorite / üçüncü taraf yükümlülüğü; işletme el kitabında karşılık gerekmez'),
+    (r'.', 'not_applicable', 'Uçak tipi / operasyon gereği uygulanmaz'),
+]
+def resolve_conflict(ref):
+    for pat, karar, why in CONFLICTS:
+        if re.search(pat, ref): return karar, f'Baseline 2026-12-16 (çelişki kararı): {why}'
+
 items = []
 for r in wb['1 Uygulanabilirlik'].iter_rows(min_row=2, values_only=True):
     belge, ref, _, sugg, sugg_note, _, _, _, _, _, mark = r[:11]
     if not belge or not ref: continue
     sinif, reason = cls.get((belge, ref), ('', ''))
     if (mark or '').startswith('ÇELİŞKİ'):
-        items.append(dict(belge=belge, ref=ref, karar=None, not_='Çelişki: öneri uygulanmaz, el kitabı atıf veriyor — karar gerekli'))
+        karar, note = resolve_conflict(ref)
+        items.append(dict(belge=belge, ref=ref, karar=karar, not_=note))
         continue
     if sinif.startswith('1'):
         items.append(dict(belge=belge, ref=ref, karar='not_applicable', not_=f'Baseline 2026-12-16: operasyon gereği uygulanmaz. {reason}'.strip()))

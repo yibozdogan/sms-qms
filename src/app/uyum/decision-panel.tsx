@@ -18,7 +18,7 @@ export function DecisionPanel({
       <h2 className="font-semibold">Baseline uygulanabilirlik kararları</h2>
       <p className="mt-1 text-slate-600">
         Onaylanan analize göre: {counts.applicable} uygulanır, {counts.notApplicable} uygulanmaz (operasyon gereği uygulanmaz düzeltmeleri dahil),
-        {" "}{counts.conflicts} çelişki karar bekliyor. Düğme yalnız &quot;karar bekliyor&quot; maddelere yazar; verdiğin kararlar değişmez.
+        {counts.conflicts > 0 ? ` ${counts.conflicts} çelişki karar bekliyor.` : " Çelişkiler de karara bağlandı."} Düğme yalnız &quot;karar bekliyor&quot; maddelere yazar; verdiğin kararlar değişmez.
         Kararlar senin adınla ve bugünün tarihiyle kaydedilir.
       </p>
       <form action={action} className="mt-3 flex flex-wrap items-center gap-3">
@@ -32,7 +32,7 @@ export function DecisionPanel({
       {state.result && (
         <p role="status" className="mt-2 text-green-800">
           {state.result.accepted + state.result.overridden} madde karara bağlandı ({state.result.accepted} öneriyle aynı, {state.result.overridden} düzeltilmiş).
-          {" "}{state.result.conflicts} çelişki karar bekliyor.
+          {state.result.conflicts > 0 && ` ${state.result.conflicts} çelişki karar bekliyor.`}
         </p>
       )}
       {state.error && <p role="alert" className="mt-2 text-red-700">{state.error}</p>}

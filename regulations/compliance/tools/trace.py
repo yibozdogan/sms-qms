@@ -193,7 +193,9 @@ def pid(x):
     p = (x['manual'], x['section'], x['heading'], {'matrix': 'matris', 'body': 'govde'}.get(x['part'], 'icerik'), x['cited'], re.sub(r'\s+', ' ', x['text'] or '')[:240])
     if p not in pidx: pidx[p] = len(places); places.append(dict(zip(['dokuman', 'bolum', 'baslik', 'yer', 'atif', 'metin'], p)))
     return pidx[p]
-items = [dict(belge=r['code'], slug=r['slug'], ref=r['ref'], baslik=r['heading'], oneri=r['sugg'], durum=durum_of(r), hedef=r['hedef'],
+import glob as _glob
+AUTH = {p.rstrip('/').split('/')[-1]: p.rstrip('/').split('/')[-2] for p in _glob.glob('/home/user/sms-qms/regulations/data/*/*/')}
+items = [dict(belge=r['code'], slug=r['slug'], otorite=AUTH.get(r['slug'], ''), ref=r['ref'], baslik=r['heading'], oneri=r['sugg'], durum=durum_of(r), hedef=r['hedef'],
               not_=(re.sub(r'^\d ', '', r['sinif']) if r['sinif'] else (r['mark'] or '')),
               kapsama={c: dict(durum=r['status'][c], yerler=[[pid(x), x['kind']] for x in r['cells'].get(c, [])]) for c in r['status']})
          for r in rows]

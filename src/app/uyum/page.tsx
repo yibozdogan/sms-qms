@@ -10,7 +10,7 @@ import { DecisionPanel } from "./decision-panel";
 import { AutoSelect } from "./auto-select";
 import {
   CELL_STATES, CELL_STATE_LABEL, COVERAGE_KIND_LABEL, ITEM_STATES, ITEM_STATE_LABEL,
-  cellLabel, cellView, countByState, stateOf, COLUMN_ONLY_STATES, NO_MANUAL_STATES, EXTRA_CELL_LABEL, type TraceItem, documents, filterItems, paginate, parseFilters, placesOf,
+  cellLabel, cellView, roleOf, sortByRole, JURISDICTIONS, DEFAULT_JURISDICTION, ROLE_LABEL, SCOPES, SCOPE_LABEL, type Role, countByState, stateOf, COLUMN_ONLY_STATES, NO_MANUAL_STATES, EXTRA_CELL_LABEL, type TraceItem, documents, filterItems, paginate, parseFilters, placesOf,
   type Baseline, type CellState, type Filters,
 } from "@/lib/compliance/traceability";
 
@@ -23,6 +23,12 @@ const CELL_CLASS: Record<CellState, string> = {
   kirmizi: "bg-red-400/80 text-red-950",
   omb: "bg-violet-200 text-violet-950",
 };
+// İkincil / yabancı otorite mevzuatında karşılanan hücreler mavi tonda: birincil uyumla karışmasın.
+const SECONDARY_CLASS: Partial<Record<CellState, string>> = {
+  yesil: "bg-sky-500/70 text-sky-950",
+  acik_yesil: "bg-sky-100 text-sky-900",
+};
+const ROLE_BADGE: Record<Role, string> = { birincil: "", ikincil: "bg-sky-100 text-sky-800", yabanci: "bg-amber-100 text-amber-800" };
 const BASKA_CLASS = "bg-slate-200 text-slate-700";
 const HEDEF_BOS_CLASS = "border-2 border-dashed border-red-300 text-red-800";
 
@@ -34,6 +40,8 @@ function query(f: Filters, page: number): string {
   if (f.kolon) p.set("kolon", f.kolon);
   if (f.belge) p.set("belge", f.belge);
   if (f.q) p.set("q", f.q);
+  if (f.yetki !== DEFAULT_JURISDICTION) p.set("yetki", f.yetki);
+  if (f.kapsam !== "atifli") p.set("kapsam", f.kapsam);
   if (page > 1) p.set("sayfa", String(page));
   const s = p.toString();
   return s ? `/uyum?${s}` : "/uyum";
@@ -71,7 +79,7 @@ function Popover({ cls, label, title, heading, children }: { cls: string; label:
   );
 }
 
-function MatrixCell({ baseline, column, item, wide }: { baseline: Baseline; column: string; item: TraceItem; wide: boolean }) {
+function MatrixCell({ baseline, column, item, wide, role }: { baseline: Baseline; column: string; item: TraceItem; wide: boolean; role: Role }) {
   const v = cellView(item, column);
   if (!v) return <td className="border" />;
   const plain = (cls: string, text: string, title: string) => (
@@ -95,8 +103,9 @@ function MatrixCell({ baseline, column, item, wide }: { baseline: Baseline; colu
   }
   const places = placesOf(baseline, v.cov);
   return (
-    <Popover cls={CELL_CLASS[v.kind]} label={cellLabel(column, places, wide ? 120 : 40)} title={CELL_STATE_LABEL[v.kind]}
-      heading={`${column} · ${CELL_STATE_LABEL[v.kind]}`}>
+    <Popover cls={(role !== "birincil" && SECONDARY_CLASS[v.kind]) || CELL_CLASS[v.kind]} label={cellLabel(column, places, wide ? 120 : 40)}
+      title={`${CELL_STATE_LABEL[v.kind]}${role !== "birincil" ? ` (${ROLE_LABEL[role].toLocaleLowerCase("tr")} mevzuat)` : ""}`}
+      heading={`${column} · ${CELL_STATE_LABEL[v.kind]}${role !== "birincil" ? ` · ${ROLE_LABEL[role]} mevzuat` : ""}`}>
       <PlaceList places={places} />
     </Popover>
   );
@@ -121,9 +130,10 @@ async function MatrixContent({ searchParams }: { searchParams: Promise<Record<st
   const columns = baseline.meta.kolonlar;
   const docs = documents(baseline.items);
   const filters = parseFilters(params, columns, docs);
+  const jurisdiction = JURISDICTIONS[filters.yetki];
   const counts = countByState(filterItems(baseline.items, { ...filters, durum: null }), filters.kolon);
   const shown = filters.kolon ? [filters.kolon] : columns;
-  const filtered = filterItems(baseline.items, filters);
+  const filtered = sortByRole(filterItems(baseline.items, filters), jurisdiction);
   const sayfa = Number(Array.isArray(params.sayfa) ? params.sayfa[0] : params.sayfa);
   const { rows, page, pages } = paginate(filtered, sayfa, PAGE_SIZE);
 
@@ -162,6 +172,7 @@ async function MatrixContent({ searchParams }: { searchParams: Promise<Record<st
             <span className={`inline-block h-3 w-5 rounded-sm ${CELL_CLASS[s]}`} /> {CELL_STATE_LABEL[s]}
           </span>
         ))}
+        <span className="flex items-center gap-1"><span className={`inline-block h-3 w-5 rounded-sm ${SECONDARY_CLASS.yesil}`} /> İkincil / yabancı mevzuat atfıyla karşılanıyor</span>
         <span className="flex items-center gap-1"><span className={`inline-block h-3 w-5 rounded-sm ${BASKA_CLASS}`} /> Bu el kitabının konusu, başka el kitabında karşılanıyor</span>
         <span className="flex items-center gap-1"><span className={`inline-block h-3 w-5 rounded-sm ${HEDEF_BOS_CLASS}`} /> Bu el kitabının konusu, atıf yok</span>
       </div>
@@ -185,6 +196,16 @@ async function MatrixContent({ searchParams }: { searchParams: Promise<Record<st
 
       <form method="get" action="/uyum" className="mb-4 flex flex-wrap items-end gap-2 text-sm">
         {filters.durum && <input type="hidden" name="durum" value={filters.durum} />}
+        <label className="flex flex-col">Yetki alanı
+          <AutoSelect name="yetki" defaultValue={filters.yetki}>
+            {Object.entries(JURISDICTIONS).map(([k, j]) => <option key={k} value={k}>{j.label}</option>)}
+          </AutoSelect>
+        </label>
+        <label className="flex flex-col">Mevzuat kapsamı
+          <AutoSelect name="kapsam" defaultValue={filters.kapsam}>
+            {SCOPES.map((k) => <option key={k} value={k}>{SCOPE_LABEL[k]}</option>)}
+          </AutoSelect>
+        </label>
         <label className="flex flex-col">Mevzuat
           <AutoSelect name="belge" defaultValue={filters.belge ?? ""}>
             <option value="">Tümü</option>
@@ -218,6 +239,9 @@ async function MatrixContent({ searchParams }: { searchParams: Promise<Record<st
                 <tr key={`${it.slug}|${it.ref}`} className="border-b">
                   <td className="px-1 py-1 align-top text-xs">
                     {rev ? <Link href={`/mevzuat/${rev}`} className="hover:underline">{it.belge}</Link> : it.belge}
+                    {roleOf(it, jurisdiction) !== "birincil" && (
+                      <span className={`ml-1 mt-0.5 inline-block rounded px-1 text-[10px] ${ROLE_BADGE[roleOf(it, jurisdiction)]}`}>{ROLE_LABEL[roleOf(it, jurisdiction)]}</span>
+                    )}
                   </td>
                   <td className="px-1 py-1 align-top">
                     <div className="font-medium">{it.ref}</div>
@@ -225,7 +249,7 @@ async function MatrixContent({ searchParams }: { searchParams: Promise<Record<st
                   </td>
                   <td className="px-1 py-1 align-top text-xs" title={it.not}>{ITEM_STATE_LABEL[stateOf(it, filters.kolon)]}</td>
                   {shown.map((c) =>
-                    <MatrixCell key={c} baseline={baseline} column={c} item={it} wide={shown.length === 1} />,
+                    <MatrixCell key={c} baseline={baseline} column={c} item={it} wide={shown.length === 1} role={roleOf(it, jurisdiction)} />,
                   )}
                 </tr>
               );
