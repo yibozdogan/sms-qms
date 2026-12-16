@@ -15,3 +15,10 @@ Renkler: koyu yeşil = atıfla karşılanıyor; açık yeşil = kısmi/dolaylı;
 Üretim (`tools/`): `analyze.py <A000_Aeroglobe kökü>` el kitaplarındaki atıfları çıkarıp kütüphaneye eşler; `report.py` ve
 `add_class.py` Excel raporunu ve atıfsız madde sınıflandırmasını yazar; `trace.py <xlsx> <json>` izlenebilirlik matrisini
 (Excel sayfaları 0 / 0b) ve bu JSON'u üretir. Eşleme otomatiktir; kesin hüküm değil, gözden geçirme listesidir.
+
+## Kararlar
+
+`aeroglobe/kararlar.json`, baseline'a göre her maddenin uygulanabilirlik kararıdır (`tools/decisions.py` üretir):
+çelişkili 69 madde `karar: null` (karar bekler); 4a'da "operasyon gereği uygulanmaz" çıkan 372 madde `not_applicable`;
+diğerleri AI önerisi (uygulanır maddelerin notuna el kitabı yeri eklenir). Uyum matrisi ekranındaki **Baseline kararlarını onayla**
+düğmesi bunları kütüphane düzenleyicisinin kendi oturumuyla, yalnız "karar bekliyor" maddelere yazar.
