@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { Suspense } from "react";
 import Link from "next/link";
 import { redirect } from "next/navigation";
@@ -9,8 +10,8 @@ import { DecisionPanel } from "./decision-panel";
 import { AutoSelect } from "./auto-select";
 import {
   CELL_STATES, CELL_STATE_LABEL, COVERAGE_KIND_LABEL, ITEM_STATES, ITEM_STATE_LABEL,
-  cellLabel, countByState, stateOf, documents, filterItems, paginate, parseFilters, placesOf,
-  type Baseline, type CellState, type Coverage, type Filters,
+  cellLabel, cellView, countByState, stateOf, COLUMN_ONLY_STATES, NO_MANUAL_STATES, EXTRA_CELL_LABEL, type TraceItem, documents, filterItems, paginate, parseFilters, placesOf,
+  type Baseline, type CellState, type Filters,
 } from "@/lib/compliance/traceability";
 
 const PAGE_SIZE = 100;
@@ -20,7 +21,10 @@ const CELL_CLASS: Record<CellState, string> = {
   acik_yesil: "bg-green-100 text-green-900",
   sari: "bg-yellow-100 text-yellow-900",
   kirmizi: "bg-red-400/80 text-red-950",
+  omb: "bg-violet-200 text-violet-950",
 };
+const BASKA_CLASS = "bg-slate-200 text-slate-700";
+const HEDEF_BOS_CLASS = "border-2 border-dashed border-red-300 text-red-800";
 
 const PLACE_LABEL = { matris: "uyum matrisi", govde: "metin", icerik: "içerik" } as const;
 
@@ -35,34 +39,66 @@ function query(f: Filters, page: number): string {
   return s ? `/uyum?${s}` : "/uyum";
 }
 
-function CoverageCell({ baseline, column, cov, wide }: { baseline: Baseline; column: string; cov: Coverage; wide: boolean }) {
-  const places = placesOf(baseline, cov);
-  const cls = `border px-1 py-1 align-top text-xs ${CELL_CLASS[cov.durum]}`;
-  if (cov.durum === "kirmizi") return <td className={cls} title={CELL_STATE_LABEL.kirmizi}>EKSİK</td>;
+function PlaceList({ places }: { places: ReturnType<typeof placesOf> }) {
   return (
-    <td className={cls}>
+    <ul className="space-y-2">
+      {places.map((p, i) => (
+        <li key={i} className="border-t pt-2 first:border-t-0 first:pt-0">
+          <div className="font-medium">
+            {p.dokuman} {p.bolum} {p.baslik && p.baslik !== p.bolum ? `— ${p.baslik.replace(/^[0-9.]+ /, "")}` : ""}
+          </div>
+          <div className="text-slate-500">
+            {PLACE_LABEL[p.yer]} · {COVERAGE_KIND_LABEL[p.tur] ?? p.tur}{p.atif ? ` · atıf: ${p.atif}` : ""}
+          </div>
+          {p.metin && <div className="mt-1 text-slate-600">{p.metin}</div>}
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+function Popover({ cls, label, title, heading, children }: { cls: string; label: string; title: string; heading: string; children: ReactNode }) {
+  return (
+    <td className={`border px-1 py-1 align-top text-xs ${cls}`}>
       <details className="relative">
-        <summary className="cursor-pointer list-none" title={`${CELL_STATE_LABEL[cov.durum]} — ayrıntı için tıkla`}>
-          {cellLabel(column, places, wide ? 120 : 40)}
-        </summary>
+        <summary className="cursor-pointer list-none" title={`${title} — ayrıntı için tıkla`}>{label}</summary>
         <div className="absolute right-0 z-10 mt-1 w-[28rem] rounded border bg-white p-3 text-left text-xs text-slate-800 shadow-lg">
-          <p className="mb-2 font-semibold">{column} · {CELL_STATE_LABEL[cov.durum]}</p>
-          <ul className="space-y-2">
-            {places.map((p, i) => (
-              <li key={i} className="border-t pt-2 first:border-t-0 first:pt-0">
-                <div className="font-medium">
-                  {p.dokuman} {p.bolum} {p.baslik && p.baslik !== p.bolum ? `— ${p.baslik.replace(/^[0-9.]+ /, "")}` : ""}
-                </div>
-                <div className="text-slate-500">
-                  {PLACE_LABEL[p.yer]} · {COVERAGE_KIND_LABEL[p.tur] ?? p.tur}{p.atif ? ` · atıf: ${p.atif}` : ""}
-                </div>
-                {p.metin && <div className="mt-1 text-slate-600">{p.metin}</div>}
-              </li>
-            ))}
-          </ul>
+          <p className="mb-2 font-semibold">{heading}</p>
+          {children}
         </div>
       </details>
     </td>
+  );
+}
+
+function MatrixCell({ baseline, column, item, wide }: { baseline: Baseline; column: string; item: TraceItem; wide: boolean }) {
+  const v = cellView(item, column);
+  if (!v) return <td className="border" />;
+  const plain = (cls: string, text: string, title: string) => (
+    <td className={`border px-1 py-1 align-top text-xs ${cls}`} title={title}>{text}</td>
+  );
+  if (v.kind === "hedef_bos") return plain(HEDEF_BOS_CLASS, "atıf yok", EXTRA_CELL_LABEL.hedef_bos);
+  if (v.kind === "kirmizi") return plain(CELL_CLASS.kirmizi, "EKSİK", CELL_STATE_LABEL.kirmizi);
+  if (v.kind === "omb") return plain(CELL_CLASS.omb, "OM-B'de olmalı", CELL_STATE_LABEL.omb);
+  if (v.kind === "baska") {
+    return (
+      <Popover cls={BASKA_CLASS} label={`→ ${v.others.join(", ")}`} title={EXTRA_CELL_LABEL.baska}
+        heading={`${column} konusu · ${v.others.join(", ")} içinde karşılanıyor`}>
+        {v.others.map((c) => (
+          <div key={c} className="mb-2">
+            <p className="font-medium text-slate-600">{c} · {CELL_STATE_LABEL[item.kapsama[c].durum]}</p>
+            <PlaceList places={placesOf(baseline, item.kapsama[c])} />
+          </div>
+        ))}
+      </Popover>
+    );
+  }
+  const places = placesOf(baseline, v.cov);
+  return (
+    <Popover cls={CELL_CLASS[v.kind]} label={cellLabel(column, places, wide ? 120 : 40)} title={CELL_STATE_LABEL[v.kind]}
+      heading={`${column} · ${CELL_STATE_LABEL[v.kind]}`}>
+      <PlaceList places={places} />
+    </Popover>
   );
 }
 
@@ -126,14 +162,22 @@ async function MatrixContent({ searchParams }: { searchParams: Promise<Record<st
             <span className={`inline-block h-3 w-5 rounded-sm ${CELL_CLASS[s]}`} /> {CELL_STATE_LABEL[s]}
           </span>
         ))}
+        <span className="flex items-center gap-1"><span className={`inline-block h-3 w-5 rounded-sm ${BASKA_CLASS}`} /> Bu el kitabının konusu, başka el kitabında karşılanıyor</span>
+        <span className="flex items-center gap-1"><span className={`inline-block h-3 w-5 rounded-sm ${HEDEF_BOS_CLASS}`} /> Bu el kitabının konusu, atıf yok</span>
       </div>
 
       <div className="mb-3 flex flex-wrap gap-2 text-sm">
         <Link href={query({ ...filters, durum: null }, 1)} className={`rounded border px-2 py-1 ${!filters.durum ? "bg-slate-800 text-white" : ""}`}>
           Tümü ({Object.values(counts).reduce((a, b) => a + b, 0)})
         </Link>
-        {ITEM_STATES.map((s) => (
+        {ITEM_STATES.filter((s) => (filters.kolon || !COLUMN_ONLY_STATES.includes(s)) && !NO_MANUAL_STATES.includes(s)).map((s) => (
           <Link key={s} href={query({ ...filters, durum: s }, 1)} className={`rounded border px-2 py-1 ${filters.durum === s ? "bg-slate-800 text-white" : ""}`}>
+            {ITEM_STATE_LABEL[s]} ({counts[s]})
+          </Link>
+        ))}
+        <span className="ml-2 self-center text-xs text-slate-500">El kitabı gerekmez:</span>
+        {ITEM_STATES.filter((s) => NO_MANUAL_STATES.includes(s)).map((s) => (
+          <Link key={s} href={query({ ...filters, durum: s }, 1)} className={`rounded border border-dashed px-2 py-1 text-slate-600 ${filters.durum === s ? "bg-slate-800 text-white" : ""}`}>
             {ITEM_STATE_LABEL[s]} ({counts[s]})
           </Link>
         ))}
@@ -181,7 +225,7 @@ async function MatrixContent({ searchParams }: { searchParams: Promise<Record<st
                   </td>
                   <td className="px-1 py-1 align-top text-xs" title={it.not}>{ITEM_STATE_LABEL[stateOf(it, filters.kolon)]}</td>
                   {shown.map((c) =>
-                    it.kapsama[c] ? <CoverageCell key={c} baseline={baseline} column={c} cov={it.kapsama[c]} wide={shown.length === 1} /> : <td key={c} className="border" />,
+                    <MatrixCell key={c} baseline={baseline} column={c} item={it} wide={shown.length === 1} />,
                   )}
                 </tr>
               );

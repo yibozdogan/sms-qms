@@ -2,13 +2,13 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import {
-  CELL_STATES, ITEM_STATES, cellLabel, countByState, documents, filterItems, paginate, parseFilters, placesOf,
+  CELL_STATES, ITEM_STATES, cellLabel, cellView, stateOf, countByState, documents, filterItems, paginate, parseFilters, placesOf,
   type Baseline, type TraceItem,
 } from "./traceability";
 
 const item = (over: Partial<TraceItem>): TraceItem => ({
   belge: "SHT-OPS", slug: "sht-ops", ref: "ORO.GEN.110", baslik: "İşletici sorumlulukları", oneri: "applicable",
-  durum: "karsilaniyor", not: "", kapsama: {}, ...over,
+  durum: "karsilaniyor", not: "", hedef: null, kapsama: {}, ...over,
 });
 
 describe("izlenebilirlik süzme", () => {
@@ -23,7 +23,7 @@ describe("izlenebilirlik süzme", () => {
     expect(f({ durum: "eksik" }).map((i) => i.ref)).toEqual(["M.A.201"]);
     expect(f({ kolon: "OM-A" })).toHaveLength(3);
     expect(f({ kolon: "OM-A", durum: "karsilaniyor" }).map((i) => i.ref)).toEqual(["ORO.GEN.110"]);
-    expect(f({ kolon: "OM-A", durum: "atif_yok" }).map((i) => i.ref)).toEqual(["M.A.201", "CAT.OP.MPA.311"]);
+    expect(f({ kolon: "OM-A", durum: "kapsam_disi" }).map((i) => i.ref)).toEqual(["M.A.201", "CAT.OP.MPA.311"]);
     expect(f({ kolon: "CAME", durum: "eksik" }).map((i) => i.ref)).toEqual(["M.A.201"]);
     expect(f({ belge: "SHT-OPS" })).toHaveLength(2);
     expect(f({ q: "İNİŞ" }).map((i) => i.ref)).toEqual(["CAT.OP.MPA.311"]);
@@ -37,7 +37,7 @@ describe("izlenebilirlik süzme", () => {
 
   it("durum sayılarını ve belge listesini verir", () => {
     expect(countByState(items)).toMatchObject({ karsilaniyor: 1, eksik: 1, konu_var: 1, kismen: 0 });
-    expect(countByState(items, "OM-A")).toMatchObject({ karsilaniyor: 1, atif_yok: 2 });
+    expect(countByState(items, "OM-A")).toMatchObject({ karsilaniyor: 1, kapsam_disi: 2 });
     expect(documents(items)).toEqual(["SHT-CAM", "SHT-OPS"]);
   });
 
@@ -56,6 +56,32 @@ describe("izlenebilirlik süzme", () => {
   });
 });
 
+describe("hedef el kitabına göre hücre görünümü", () => {
+  const cov = (durum: "yesil" | "sari") => ({ durum, yerler: [] as [number, string][] });
+  it("hedef kolonda başka el kitabında karşılanan maddeyi gri, OM-B'yi mor, boşu atıfsız gösterir", () => {
+    const elsewhere = item({ hedef: "OM-A", kapsama: { CMM: cov("yesil") } });
+    expect(cellView(elsewhere, "OM-A")).toEqual({ kind: "baska", others: ["CMM"] });
+    expect(stateOf(elsewhere, "OM-A")).toBe("baska");
+    expect(cellView(elsewhere, "OM-C")).toBeNull();
+    expect(stateOf(elsewhere, "OM-C")).toBe("kapsam_disi");
+
+    const omb = item({ hedef: "OM-B", durum: "omb" });
+    expect(cellView(omb, "OM-B")?.kind).toBe("omb");
+    expect(stateOf(omb, "OM-B")).toBe("omb");
+
+    const ombPartly = item({ hedef: "OM-B", kapsama: { "OM-D": cov("sari") } });
+    expect(cellView(ombPartly, "OM-B")).toEqual({ kind: "baska", others: ["OM-D"] });
+
+    const idari = item({ hedef: null, durum: "idari" });
+    expect(cellView(idari, "OM-A")).toBeNull();
+    expect(stateOf(idari, "OM-A")).toBe("idari");
+
+    const empty = item({ hedef: "SMM", durum: "atif_yok" });
+    expect(cellView(empty, "SMM")).toEqual({ kind: "hedef_bos" });
+    expect(stateOf(empty, "SMM")).toBe("atif_yok");
+  });
+});
+
 describe("repodaki baseline dosyası", () => {
   const b = JSON.parse(readFileSync(path.join(__dirname, "../../../regulations/compliance/aeroglobe/izlenebilirlik.json"), "utf8")) as Baseline;
 
@@ -71,8 +97,23 @@ describe("repodaki baseline dosyası", () => {
     }
   });
 
-  it("kırmızı hücre sayısı gerçekten eksik 71 maddeyle tutar", () => {
-    const red = b.items.flatMap((i) => Object.values(i.kapsama)).filter((c) => c.durum === "kirmizi");
-    expect(red).toHaveLength(71);
+  it("gerçekten eksik 71 madde: 18 kırmızı + 53 OM-B bekleniyor", () => {
+    const cells = b.items.flatMap((i) => Object.values(i.kapsama));
+    expect(cells.filter((c) => c.durum === "kirmizi")).toHaveLength(18);
+    expect(cells.filter((c) => c.durum === "omb")).toHaveLength(53);
+  });
+
+  it("el kitabı gerektirmeyen maddeler hedefsizdir ve ayrı durumdadır", () => {
+    const disi = b.items.filter((i) => ["idari", "genel", "uygulanmaz"].includes(i.durum));
+    expect(disi.length).toBeGreaterThan(900);
+    for (const i of disi) expect(i.hedef).toBeNull();
+    expect(b.items.find((i) => i.belge === "SHUO4208")?.durum).toBe("idari");
+  });
+
+  it("örnek: SHT-OPS CAT.IDE.A.250 OM-B konusu; OM-B kolonunda OM-D/AMP'ye işaret eder", () => {
+    const it250 = b.items.find((i) => i.belge === "SHT-OPS" && i.ref === "CAT.IDE.A.250")!;
+    expect(it250.hedef).toBe("OM-B");
+    expect(cellView(it250, "OM-B")).toEqual({ kind: "baska", others: ["OM-D", "AMP"] });
+    expect(cellView(it250, "OM-A")).toBeNull();
   });
 });
