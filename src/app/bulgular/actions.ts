@@ -56,7 +56,10 @@ export async function createFinding(_prev: ActionState, formData: FormData): Pro
   const dueDate = field(formData, "due_date");
   const revisionId = field(formData, "revision_id");
   const ref = field(formData, "ref");
+  const auditId = field(formData, "audit_id");
+  const itemId = field(formData, "item_id");
 
+  if ((auditId && !UUID.test(auditId)) || (itemId && !UUID.test(itemId))) return { error: FAILED };
   if (!(SOURCES as readonly string[]).includes(source) || !(LEVELS as readonly string[]).includes(level)) return { error: FAILED };
   if (!UUID.test(areaId)) return { error: "Denetim sahasını seçin." };
   if (!UUID.test(ownerId)) return { error: "Sorumluyu seçin." };
@@ -66,7 +69,11 @@ export async function createFinding(_prev: ActionState, formData: FormData): Pro
 
   const supabase = await createClient();
   let requirementId: string | null = null;
-  if (revisionId) {
+  const requirementIdField = field(formData, "requirement_id");
+  if (requirementIdField) {
+    if (!UUID.test(requirementIdField)) return { error: FAILED };
+    requirementId = requirementIdField;
+  } else if (revisionId) {
     if (!ref) return { error: "Mevzuat seçildiyse madde numarasını yazın (ör. Madde 9(4))." };
     const { data, error } = await supabase.from("requirements").select("id").eq("revision_id", revisionId).eq("ref", ref).maybeSingle();
     if (error || !data) return { error: `Seçilen mevzuatta "${ref}" maddesi bulunamadı.` };
@@ -78,12 +85,20 @@ export async function createFinding(_prev: ActionState, formData: FormData): Pro
     .insert({
       source, level, area_id: areaId, owner_id: ownerId, title, description,
       evidence: evidence || null, due_date: dueDate || null, requirement_id: requirementId,
+      ...(auditId ? { audit_id: auditId } : {}),
     })
     .select("id")
     .single();
   if (error || !data) {
     if (error) console.error("bulgu ekleme başarısız:", error.message);
     return { error: userMessage(error, FAILED) };
+  }
+  if (auditId && itemId) {
+    // Kontrol formu satırını bulguya bağla; başarısızsa bulgu yine açıktır, satır denetim ekranından bağlanır.
+    const { error: linkError } = await supabase
+      .from("audit_checklist_items").update({ finding_id: data.id }).eq("id", itemId).eq("audit_id", auditId);
+    if (linkError) console.error("form satırı bağlanamadı:", linkError.message);
+    revalidatePath(`/denetim/${auditId}`);
   }
   refresh();
   redirect(`/bulgular/${data.id}`);

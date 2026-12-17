@@ -22,7 +22,7 @@ type Finding = {
   owner_id: string; owner_name: string; raised_by: string | null; notified_at: string; due_date: string | null; original_due_date: string | null;
   due_status: DueStatus; extended: boolean; area_code: string; area_name: string; requirement_id: string | null;
   regulation_code: string | null; requirement_ref: string | null; repeat_of_id: string | null; repeat_of_number: string | null;
-  closed_at: string | null; closure_note: string | null;
+  closed_at: string | null; closure_note: string | null; audit_id: string | null; audit_number: string | null;
 };
 type Cap = {
   root_cause: string | null; correction: string | null; corrective_action: string | null; preventive_action: string | null;
@@ -102,7 +102,11 @@ async function FindingContent({ params }: { params: Promise<{ id: string }> }) {
 
       <Section title="Bulgu">
         <dl className="grid grid-cols-[12rem_1fr] gap-x-4 gap-y-2">
-          <dt className="text-slate-500">Kaynak</dt><dd>{SOURCE_LABEL[f.source]}</dd>
+          <dt className="text-slate-500">Kaynak</dt>
+          <dd>
+            {SOURCE_LABEL[f.source]}
+            {f.audit_id && <> · <Link href={`/denetim/${f.audit_id}`} className="underline">{f.audit_number}</Link></>}
+          </dd>
           <dt className="text-slate-500">Saha</dt><dd>{f.area_code} — {f.area_name}</dd>
           <dt className="text-slate-500">Sorumlu</dt><dd>{f.owner_name}</dd>
           <dt className="text-slate-500">Açan / tebliğ</dt><dd>{name(f.raised_by)} · {dateTime(f.notified_at)}</dd>
