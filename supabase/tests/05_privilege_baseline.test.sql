@@ -50,7 +50,7 @@ select is(
 select is(
   (select array_agg(distinct proname::text order by proname::text) from app_functions
     where has_function_privilege('authenticated', oid, 'EXECUTE')),
-  array['accept_applicability_suggestions', 'accept_applicability_suggestions_by_ids', 'correct_requirement_texts', 'has_role', 'is_aal2', 'is_active_user', 'is_library_editor', 'is_manager', 'my_due_counts'],
+  array['accept_applicability_suggestions', 'accept_applicability_suggestions_by_ids', 'can_see_finding', 'correct_requirement_texts', 'decide_extension', 'has_role', 'is_aal2', 'is_active_user', 'is_cm_editor', 'is_finding_owner', 'is_library_editor', 'is_manager', 'istanbul_today', 'mark_cap_implemented', 'my_due_counts', 'review_cap', 'submit_cap', 'verify_finding'],
   'authenticated yalnızca izinli yardımcı fonksiyonları çalıştırabilir'
 );
 select is(
@@ -59,7 +59,9 @@ select is(
       and proname in ('enable_audit', 'enable_server_timestamps', 'set_server_timestamps', 'audit_trigger',
                       'audit_log_immutable', 'audit_log_insert_guard', 'due_items_completion',
                       'due_items_insert_guard', 'due_items_owner_guard', 'handle_new_user',
-                      'requirements_guard', 'requirements_delete_guard', 'regulation_revisions_guard', 'regulation_revision_activated')),
+                      'requirements_guard', 'requirements_delete_guard', 'regulation_revisions_guard', 'regulation_revision_activated',
+                      'findings_before_insert', 'findings_before_update', 'findings_sync_due_item', 'due_items_finding_guard',
+                      'corrective_actions_guard', 'finding_extensions_before_insert', 'finding_max_due')),
   null, 'service_role şema/tetikleyici fonksiyonlarını çalıştıramaz'
 );
 
