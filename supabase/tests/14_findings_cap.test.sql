@@ -107,7 +107,7 @@ update public.findings set title = 'değiştirildi' where id = 'a5000000-0000-00
 select is((select title from public.findings where id = 'a5000000-0000-0000-0000-000000000001'), 'Uçuş planı imzasız',
   'sorumlu bulgu içeriğini değiştiremez');
 select throws_ok($$ update public.due_items set state = 'done' where source_id = 'a5000000-0000-0000-0000-000000000001' $$,
-  '42501', 'Bulgu işi bulgu ekranından yönetilir', 'bulgu işi Görevlerim''den elle kapatılamaz');
+  '42501', 'Bulgu ve denetim işleri kendi ekranlarından yönetilir', 'bulgu işi Görevlerim''den elle kapatılamaz');
 
 insert into public.corrective_actions (finding_id, root_cause) values ('a5000000-0000-0000-0000-000000000001', 'İmza adımı kontrol listesinde yok');
 select throws_ok($$ select public.submit_cap('a5000000-0000-0000-0000-000000000001') $$,
