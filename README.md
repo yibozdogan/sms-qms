@@ -91,6 +91,10 @@ Uygulanabilirlik önerisi: bir ajan, işletme profiline (`regulations/profile/ae
 
 Elle uygulama senaryoları: `docs/uat/plan2-gereklilik-kutuphanesi-uat.md`.
 
+## Compliance Monitoring (bulgular)
+
+`/bulgular`: denetim sahaları, bulgular (Seviye 1 / Seviye 2 / Gözlem), CAP, ek süre ve etkinlik doğrulaması. Seviye bazlı azami süreler `finding_level_rules` tablosundadır (varsayılan SHT-DENETİM 11(1): 10 / 90 gün, gözlem süresiz). Vade sunucuda tebliğ gününden hesaplanır, ek süre gerekçeli ve talep edenden farklı bir uyum yöneticisi veya sorumlu müdür onaylı verilir. Aynı sahada aynı mevzuat maddesine (revizyondan bağımsız) 24 ay içinde açılan bulgu tekrar eden olarak bağlanır. Durum geçişleri yalnız `submit_cap`, `review_cap`, `mark_cap_implemented`, `verify_finding`, `decide_extension` fonksiyonlarıyla yapılır. Tasarım: `docs/superpowers/specs/2026-12-17-compliance-monitoring-design.md`, kabul testi: `docs/uat/cm1-bulgu-cap-uat.md`.
+
 ## Veritabanı kuralları (özet)
 
 - Her yeni iş tablosu `select public.enable_audit('public.<tablo>');` ile audit'e bağlanır;

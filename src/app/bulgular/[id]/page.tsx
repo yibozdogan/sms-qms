@@ -1,0 +1,244 @@
+import { Suspense, type ReactNode } from "react";
+import Link from "next/link";
+import { notFound, redirect } from "next/navigation";
+import { io } from "next/cache";
+import { createClient } from "@/lib/supabase/server";
+import { AppNav } from "@/components/app-nav";
+import { formatDate } from "@/lib/format";
+import {
+  CAP_STATUS_LABEL, DUE_STATUS_LABEL, LEVEL_LABEL, SOURCE_LABEL, STATUS_LABEL, type DueStatus, type Level, type Source, type Status,
+} from "@/lib/findings/labels";
+import { ActionForm } from "../action-form";
+import { decideExtension, markImplemented, requestExtension, reviewCap, saveCap, verifyFinding } from "../actions";
+import { DUE_CLASS, LEVEL_CLASS } from "../styles";
+
+const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+const INPUT = "w-full rounded border px-2 py-1";
+const BTN = "rounded bg-slate-900 px-3 py-1 text-white";
+const BTN2 = "rounded border px-3 py-1";
+
+type Finding = {
+  id: string; number: string; source: Source; level: Level; status: Status; title: string; description: string; evidence: string | null;
+  owner_id: string; owner_name: string; raised_by: string | null; notified_at: string; due_date: string | null; original_due_date: string | null;
+  due_status: DueStatus; extended: boolean; area_code: string; area_name: string; requirement_id: string | null;
+  regulation_code: string | null; requirement_ref: string | null; repeat_of_id: string | null; repeat_of_number: string | null;
+  closed_at: string | null; closure_note: string | null;
+};
+type Cap = {
+  root_cause: string | null; correction: string | null; corrective_action: string | null; preventive_action: string | null;
+  target_date: string | null; status: string; submitted_at: string | null; reviewed_at: string | null; review_note: string | null;
+  implementation_note: string | null; implemented_at: string | null;
+};
+type Extension = {
+  id: string; requested_by: string; requested_due_date: string; previous_due_date: string; reason: string;
+  decision: string; decided_by: string | null; decided_at: string | null; decision_note: string | null; created_at: string;
+};
+
+function dateTime(ts: string | null): string {
+  if (!ts) return "-";
+  return new Intl.DateTimeFormat("tr-TR", { dateStyle: "short", timeStyle: "short", timeZone: "Europe/Istanbul" }).format(new Date(ts));
+}
+
+function Section({ title, children }: { title: string; children: ReactNode }) {
+  return (
+    <section className="mb-6 rounded border p-4 text-sm">
+      <h2 className="mb-3 font-semibold">{title}</h2>
+      {children}
+    </section>
+  );
+}
+
+const CAP_LABELS = [
+  ["root_cause", "Kök neden"],
+  ["correction", "Düzeltme (anlık giderme)"],
+  ["corrective_action", "Düzeltici faaliyet"],
+  ["preventive_action", "Önleyici faaliyet"],
+] as const;
+
+async function FindingContent({ params }: { params: Promise<{ id: string }> }) {
+  await io();
+  const { id } = await params;
+  if (!UUID.test(id)) notFound();
+  const supabase = await createClient();
+  const { data: { user } } = await supabase.auth.getUser();
+  if (!user) redirect("/login");
+
+  const [{ data: f, error }, { data: cap }, { data: extensions }, { data: isCm }, { data: isAm }, { data: people }] = await Promise.all([
+    supabase.from("findings_status").select("*").eq("id", id).maybeSingle<Finding>(),
+    supabase.from("corrective_actions").select("*").eq("finding_id", id).maybeSingle<Cap>(),
+    supabase.from("finding_extensions").select("*").eq("finding_id", id).order("created_at").returns<Extension[]>(),
+    supabase.rpc("is_cm_editor"),
+    supabase.rpc("has_role", { r: "accountable_manager" }),
+    supabase.from("profiles").select("id, full_name"),
+  ]);
+  if (error) {
+    console.error("bulgu sorgusu başarısız:", error.message);
+    return <p className="text-red-700">Bulgu yüklenemedi.</p>;
+  }
+  if (!f) notFound();
+
+  const name = (pid: string | null) => (people ?? []).find((p) => p.id === pid)?.full_name ?? "-";
+  const isOwner = f.owner_id === user.id;
+  const canWriteCap = (isOwner || !!isCm) && f.status === "acik" && (!cap || cap.status === "taslak" || cap.status === "reddedildi");
+  const pending = (extensions ?? []).find((e) => e.decision === "bekliyor");
+  let requirementBody: string | null = null;
+  if (f.requirement_id) {
+    const { data } = await supabase.from("requirements").select("body").eq("id", f.requirement_id).maybeSingle();
+    requirementBody = data?.body ?? null;
+  }
+
+  return (
+    <>
+      <div className="mb-4 flex flex-wrap items-center gap-3">
+        <h1 className="text-2xl font-semibold">{f.number}</h1>
+        <span className={`rounded px-2 py-0.5 text-sm ${LEVEL_CLASS[f.level]}`}>{LEVEL_LABEL[f.level]}</span>
+        <span className="rounded bg-slate-100 px-2 py-0.5 text-sm">{STATUS_LABEL[f.status]}</span>
+        <span className={`rounded px-2 py-0.5 text-sm ${DUE_CLASS[f.due_status]}`}>
+          {f.due_date ? `Vade ${formatDate(f.due_date)}` : DUE_STATUS_LABEL[f.due_status]}
+          {f.extended && ` (ilk vade ${formatDate(f.original_due_date)})`}
+        </span>
+      </div>
+      <h2 className="mb-4 text-lg">{f.title}</h2>
+
+      <Section title="Bulgu">
+        <dl className="grid grid-cols-[12rem_1fr] gap-x-4 gap-y-2">
+          <dt className="text-slate-500">Kaynak</dt><dd>{SOURCE_LABEL[f.source]}</dd>
+          <dt className="text-slate-500">Saha</dt><dd>{f.area_code} — {f.area_name}</dd>
+          <dt className="text-slate-500">Sorumlu</dt><dd>{f.owner_name}</dd>
+          <dt className="text-slate-500">Açan / tebliğ</dt><dd>{name(f.raised_by)} · {dateTime(f.notified_at)}</dd>
+          <dt className="text-slate-500">Mevzuat maddesi</dt>
+          <dd>
+            {f.regulation_code ? `${f.regulation_code} ${f.requirement_ref}` : "-"}
+            {requirementBody && <p className="mt-1 whitespace-pre-line text-xs text-slate-600">{requirementBody}</p>}
+          </dd>
+          {f.repeat_of_id && (
+            <>
+              <dt className="text-slate-500">Tekrar eden bulgu</dt>
+              <dd><Link href={`/bulgular/${f.repeat_of_id}`} className="text-red-700 underline">{f.repeat_of_number}</Link> (aynı saha ve madde, son 24 ay)</dd>
+            </>
+          )}
+          <dt className="text-slate-500">Açıklama</dt><dd className="whitespace-pre-line">{f.description}</dd>
+          {f.evidence && (<><dt className="text-slate-500">Kanıt</dt><dd className="whitespace-pre-line">{f.evidence}</dd></>)}
+          {f.closed_at && (<><dt className="text-slate-500">Kapanış</dt><dd>{dateTime(f.closed_at)} · {f.closure_note}</dd></>)}
+        </dl>
+      </Section>
+
+      <Section title={`Düzeltici faaliyet planı (CAP)${cap ? ` — ${CAP_STATUS_LABEL[cap.status] ?? cap.status}` : ""}`}>
+        {cap?.status === "reddedildi" && cap.review_note && (
+          <p className="mb-3 rounded bg-red-50 p-2 text-red-800">Ret gerekçesi: {cap.review_note}</p>
+        )}
+        {canWriteCap ? (
+          <ActionForm action={saveCap} okText="Kaydedildi.">
+            <input type="hidden" name="finding_id" value={f.id} />
+            {CAP_LABELS.map(([k, label]) => (
+              <label key={k} className="flex flex-col gap-1">{label}
+                <textarea name={k} rows={2} className={INPUT} defaultValue={cap?.[k] ?? ""} />
+              </label>
+            ))}
+            <label className="flex flex-col gap-1">Hedef tarih {f.due_date && <span className="text-xs text-slate-500">(en geç {formatDate(f.due_date)})</span>}
+              <input type="date" name="target_date" className={`${INPUT} max-w-xs`} defaultValue={cap?.target_date ?? ""} max={f.due_date ?? undefined} />
+            </label>
+            <div className="flex gap-2">
+              <button type="submit" name="intent" value="save" className={BTN2}>Taslağı kaydet</button>
+              <button type="submit" name="intent" value="submit" className={BTN}>Kaydet ve onaya sun</button>
+            </div>
+          </ActionForm>
+        ) : cap ? (
+          <dl className="grid grid-cols-[12rem_1fr] gap-x-4 gap-y-2">
+            {CAP_LABELS.map(([k, label]) => (
+              <div key={k} className="contents"><dt className="text-slate-500">{label}</dt><dd className="whitespace-pre-line">{cap[k] ?? "-"}</dd></div>
+            ))}
+            <dt className="text-slate-500">Hedef tarih</dt><dd>{formatDate(cap.target_date)}</dd>
+            <dt className="text-slate-500">Sunuldu / değerlendirildi</dt><dd>{dateTime(cap.submitted_at)} / {dateTime(cap.reviewed_at)}</dd>
+            {cap.implementation_note && (<><dt className="text-slate-500">Uygulama</dt><dd className="whitespace-pre-line">{dateTime(cap.implemented_at)} · {cap.implementation_note}</dd></>)}
+          </dl>
+        ) : (
+          <p className="text-slate-500">CAP henüz yazılmadı. Sorumlu: {f.owner_name}.</p>
+        )}
+
+        {f.status === "cap_onay_bekliyor" && isCm && (
+          <ActionForm action={reviewCap} className="mt-4 space-y-2 border-t pt-3">
+            <input type="hidden" name="finding_id" value={f.id} />
+            <label className="flex flex-col gap-1">Değerlendirme notu (ret için zorunlu)<textarea name="note" rows={2} className={INPUT} /></label>
+            <div className="flex gap-2">
+              <button type="submit" name="decision" value="approve" className={BTN}>CAP&apos;i onayla</button>
+              <button type="submit" name="decision" value="reject" className={BTN2}>Reddet</button>
+            </div>
+          </ActionForm>
+        )}
+        {f.status === "cap_uygulaniyor" && (isOwner || isCm) && (
+          <ActionForm action={markImplemented} className="mt-4 space-y-2 border-t pt-3">
+            <input type="hidden" name="finding_id" value={f.id} />
+            <label className="flex flex-col gap-1">Yapılanlar ve kanıt<textarea name="note" rows={3} className={INPUT} required /></label>
+            <button type="submit" className={BTN}>Uygulandı olarak bildir</button>
+          </ActionForm>
+        )}
+        {isCm && (f.status === "dogrulama_bekliyor" || (f.level === "gozlem" && f.status === "acik" && (!cap || cap.status === "taslak"))) && (
+          <ActionForm action={verifyFinding} className="mt-4 space-y-2 border-t pt-3">
+            <input type="hidden" name="finding_id" value={f.id} />
+            <label className="flex flex-col gap-1">
+              {f.status === "dogrulama_bekliyor" ? "Etkinlik doğrulaması (örneklem, kayıt, gözlem)" : "Gözlemi kapatma gerekçesi"}
+              <textarea name="note" rows={3} className={INPUT} required />
+            </label>
+            <div className="flex gap-2">
+              <button type="submit" name="decision" value="effective" className={BTN}>Etkin, bulguyu kapat</button>
+              {f.status === "dogrulama_bekliyor" && <button type="submit" name="decision" value="ineffective" className={BTN2}>Etkisiz, CAP yenilensin</button>}
+            </div>
+          </ActionForm>
+        )}
+      </Section>
+
+      <Section title="Ek süre">
+        {(extensions ?? []).length > 0 ? (
+          <ul className="mb-3 space-y-2">
+            {(extensions ?? []).map((e) => (
+              <li key={e.id} className="border-t pt-2 first:border-t-0 first:pt-0">
+                {formatDate(e.previous_due_date)} → {formatDate(e.requested_due_date)} · {name(e.requested_by)} · {e.reason}
+                <span className="ml-2 rounded bg-slate-100 px-1 text-xs">
+                  {e.decision === "bekliyor" ? "Karar bekliyor" : e.decision === "onaylandi" ? "Onaylandı" : "Reddedildi"}
+                </span>
+                {e.decided_by && <span className="text-xs text-slate-500"> · {name(e.decided_by)}, {dateTime(e.decided_at)}{e.decision_note ? `: ${e.decision_note}` : ""}</span>}
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p className="mb-3 text-slate-500">Ek süre talebi yok.</p>
+        )}
+        {pending && (isCm || isAm) && pending.requested_by !== user.id && (
+          <ActionForm action={decideExtension} className="space-y-2 border-t pt-3">
+            <input type="hidden" name="finding_id" value={f.id} />
+            <input type="hidden" name="extension_id" value={pending.id} />
+            <label className="flex flex-col gap-1">Karar notu (ret için zorunlu)<textarea name="note" rows={2} className={INPUT} /></label>
+            <div className="flex gap-2">
+              <button type="submit" name="decision" value="approve" className={BTN}>Ek süreyi onayla</button>
+              <button type="submit" name="decision" value="reject" className={BTN2}>Reddet</button>
+            </div>
+          </ActionForm>
+        )}
+        {!pending && f.status !== "kapandi" && f.due_date && (isOwner || isCm) && (
+          <ActionForm action={requestExtension} className="flex flex-wrap items-end gap-3 border-t pt-3">
+            <input type="hidden" name="finding_id" value={f.id} />
+            <label className="flex flex-col gap-1">İstenen vade<input type="date" name="requested_due_date" className="rounded border px-2 py-1" required /></label>
+            <label className="flex min-w-64 flex-1 flex-col gap-1">Gerekçe<input name="reason" className={INPUT} required /></label>
+            <button type="submit" className={BTN2}>Ek süre iste</button>
+          </ActionForm>
+        )}
+        <p className="mt-2 text-xs text-slate-500">
+          Ek süre gerekçeli istenir ve talep edenden farklı bir uyum yöneticisi veya sorumlu müdür onaylar. Yeni vade, karar gününden itibaren seviyenin azami süresini aşamaz (SHT-DENETİM 12(3)).
+        </p>
+      </Section>
+    </>
+  );
+}
+
+export default function FindingPage({ params }: { params: Promise<{ id: string }> }) {
+  return (
+    <main className="mx-auto max-w-4xl p-6">
+      <AppNav />
+      <p className="mb-4 text-sm"><Link href="/bulgular" className="hover:underline">← Bulgular</Link></p>
+      <Suspense fallback={<p className="text-slate-500">Yükleniyor…</p>}>
+        <FindingContent params={params} />
+      </Suspense>
+    </main>
+  );
+}
