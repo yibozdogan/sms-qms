@@ -24,3 +24,13 @@
 | 18 | A: Formdan bir soruyu pasifleştir | Raporlanmış denetimin formu değişmez |
 
 Sonuç: ______  Uygulayan: ______  Tarih: ______  İmza: ______
+
+## PR 3 eki: uyum matrisi bağlantısı ve çıktılar
+
+| # | Adım | Beklenen |
+|---|---|---|
+| 19 | Uyum matrisi > "Denetim / bulgu: Denetimde kontrol edilmiş" | Yalnız raporlanmış denetimde kontrol edilen maddeler; madde altında "Denetim gg.aa.yyyy" |
+| 20 | Açık bulgusu olan maddede "1 açık bulgu" rozetine tıkla | Bulgular listesi o madde süzgeciyle açılır |
+| 21 | Bulgular > "Excel'e aktar (CSV)" | Ekrandaki süzgeçlerle CSV iner; Excel'de Türkçe karakterler ve sütunlar doğru |
+| 22 | Raporlanmış denetimde "Rapor çıktısı (PDF)" > Yazdır | Kontrol formu, bulgular ve imza alanlarıyla A4 çıktı |
+| 23 | Bir bulgunun vadesi geçince (pazartesi taraması) | Sorumlu müdüre eskalasyon e-postası; Bulgular sayfasında 9(16) uyarısı |

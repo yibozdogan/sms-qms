@@ -66,6 +66,9 @@ async function AuditContent({ params }: { params: Promise<{ id: string }> }) {
         <h1 className="text-2xl font-semibold">{a.number}</h1>
         <span className="rounded bg-slate-100 px-2 py-0.5 text-sm">{AUDIT_STATUS_LABEL[a.status]}</span>
         <span className="text-sm text-slate-600">{AUDIT_TYPE_LABEL[a.type]}{a.program_title ? ` · ${a.program_title}` : ""}</span>
+        {a.status !== "planlandi" && a.status !== "iptal" && (
+          <Link href={`/denetim/${a.id}/rapor`} className="ml-auto rounded border px-3 py-1 text-sm">Rapor çıktısı (PDF)</Link>
+        )}
       </div>
       <h2 className="mb-4 text-lg">{a.title}</h2>
 

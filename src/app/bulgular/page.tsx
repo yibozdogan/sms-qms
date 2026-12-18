@@ -7,23 +7,19 @@ import { AppNav } from "@/components/app-nav";
 import { formatDate } from "@/lib/format";
 import {
   DUE_STATUS_LABEL, LEVELS, LEVEL_LABEL, STATUSES, STATUS_LABEL, countOpenByDue, parseFindingFilters,
-  type DueStatus, type FindingFilters, type Level, type Status,
+  type FindingFilters,
 } from "@/lib/findings/labels";
 import { DUE_CLASS, LEVEL_CLASS } from "./styles";
+import { findingsQuery } from "@/lib/findings/query";
 
 const CARD_ORDER = ["overdue", "due_today", "due_soon", "on_track", "no_due"] as const;
 
-type Row = {
-  id: string; number: string; title: string; level: Level; status: Status; due_status: DueStatus; due_date: string | null;
-  area_code: string; owner_name: string; regulation_code: string | null; requirement_ref: string | null;
-  repeat_of_number: string | null; extended: boolean;
-};
 
 function href(f: FindingFilters, patch: Partial<Record<keyof FindingFilters, string | null>>): string {
   const p = new URLSearchParams();
   const merged = { ...f, ...patch } as Record<string, string | null>;
   if (merged.durum !== "acik_tumu") p.set("durum", merged.durum ?? "tumu");
-  for (const k of ["seviye", "vade", "saha"]) if (merged[k]) p.set(k, merged[k]!);
+  for (const k of ["seviye", "vade", "saha", "mevzuat", "madde"]) if (merged[k]) p.set(k, merged[k]!);
   const s = p.toString();
   return s ? `/bulgular?${s}` : "/bulgular";
 }
@@ -35,16 +31,9 @@ async function FindingsContent({ searchParams }: { searchParams: Promise<Record<
   if (!user) redirect("/login");
   const f = parseFindingFilters(await searchParams);
 
-  // Pano sayıları ve liste aynı görünümden, aynı süzgeçlerle (vade süzgeci hariç) gelir.
-  let q = supabase.from("findings_status").select(
-    "id, number, title, level, status, due_status, due_date, area_code, owner_name, regulation_code, requirement_ref, repeat_of_number, extended",
-  );
-  if (f.durum === "acik_tumu") q = q.neq("status", "kapandi");
-  else if (f.durum) q = q.eq("status", f.durum);
-  if (f.seviye) q = q.eq("level", f.seviye);
-  if (f.saha) q = q.eq("area_code", f.saha);
+  // Pano sayıları, liste ve dışa aktarım aynı sorgudan (vade süzgeci hariç) gelir.
   const [{ data, error }, { data: areas }, { data: canCreate }] = await Promise.all([
-    q.order("due_date", { nullsFirst: false }).order("number").returns<Row[]>(),
+    findingsQuery(supabase, f),
     supabase.from("audit_areas").select("code, name").order("code"),
     supabase.rpc("is_manager"),
   ]);
@@ -58,6 +47,12 @@ async function FindingsContent({ searchParams }: { searchParams: Promise<Record<
 
   return (
     <>
+      {f.mevzuat && (
+        <p className="mb-3 text-sm">
+          Madde süzgeci: <span className="font-medium">{f.mevzuat}{f.madde ? ` ${f.madde}` : ""}</span>{" "}
+          <Link href={href(f, { mevzuat: null, madde: null })} className="text-slate-500 underline">kaldır</Link>
+        </p>
+      )}
       <div className="mb-6 grid grid-cols-2 gap-3 md:grid-cols-5">
         {CARD_ORDER.map((s) => (
           <Link key={s} href={href(f, { vade: f.vade === s ? null : s })}
@@ -89,13 +84,21 @@ async function FindingsContent({ searchParams }: { searchParams: Promise<Record<
           </select>
         </label>
         {f.vade && <input type="hidden" name="vade" value={f.vade} />}
+        {f.mevzuat && <input type="hidden" name="mevzuat" value={f.mevzuat} />}
+        {f.madde && <input type="hidden" name="madde" value={f.madde} />}
         <button type="submit" className="rounded border px-3 py-1">Süz</button>
         <div className="ml-auto flex gap-3">
+          <a href={href(f, {}).replace("/bulgular", "/bulgular/disa-aktar")} className="rounded border px-3 py-1">Excel&apos;e aktar (CSV)</a>
           <Link href="/bulgular/sahalar" className="rounded border px-3 py-1">Denetim sahaları</Link>
           {canCreate && <Link href="/bulgular/yeni" className="rounded bg-slate-900 px-3 py-1 text-white">Yeni bulgu</Link>}
         </div>
       </form>
 
+      {counts.overdue > 0 && (
+        <p className="mb-3 text-xs text-red-800">
+          Ek süreler dahil süresinde kapanmayan {counts.overdue} bulgu her pazartesi sorumlu müdüre bildirilir ve yönetim değerlendirmesinde görüşülür (SHT-UYUMLULUK İZLEME 9(16)).
+        </p>
+      )}
       {rows.length === 0 ? (
         <p className="text-slate-500">Bu süzgeçle bulgu yok.</p>
       ) : (

@@ -1,7 +1,7 @@
 # Compliance Monitoring Modülü: Tasarım Önerisi
 
 **Tarih:** 2026-12-17
-**Durum:** Öneri; PR 1 (bulgu ve CAP) uygulanıyor
+**Durum:** Onaylandı (17.12.2026); PR 1 (#31) ve PR 2 (#32) birleşti, PR 3 uyum matrisi bağlantısı ve çıktılar
 **Dayanak:** Kapsam dokümanı §3.5 ve §4.1; SHT-UYUMLULUK İZLEME Rev.00 (Madde 7, 9, 10); SHT-DENETİM Değ.06 (Madde 10, 11)
 
 ## 1. Amaç
