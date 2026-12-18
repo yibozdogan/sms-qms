@@ -19,7 +19,7 @@ export function ActionForm({
 }) {
   const [state, formAction, pending] = useActionState(action, initial);
   return (
-    <form action={formAction} className="space-y-2">
+    <form action={formAction} className={className?.split(" ").includes("inline") ? "inline" : "space-y-2"}>
       <fieldset disabled={pending} className={className ?? "space-y-3"}>
         {children}
       </fieldset>

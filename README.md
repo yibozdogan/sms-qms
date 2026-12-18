@@ -93,7 +93,9 @@ Elle uygulama senaryoları: `docs/uat/plan2-gereklilik-kutuphanesi-uat.md`.
 
 ## Compliance Monitoring (bulgular)
 
-`/bulgular`: denetim sahaları, bulgular (Seviye 1 / Seviye 2 / Gözlem), CAP, ek süre ve etkinlik doğrulaması. Seviye bazlı azami süreler `finding_level_rules` tablosundadır (varsayılan SHT-DENETİM 11(1): 10 / 90 gün, gözlem süresiz). Vade sunucuda tebliğ gününden hesaplanır, ek süre gerekçeli ve talep edenden farklı bir uyum yöneticisi veya sorumlu müdür onaylı verilir. Aynı sahada aynı mevzuat maddesine (revizyondan bağımsız) 24 ay içinde açılan bulgu tekrar eden olarak bağlanır. Durum geçişleri yalnız `submit_cap`, `review_cap`, `mark_cap_implemented`, `verify_finding`, `decide_extension` fonksiyonlarıyla yapılır. Tasarım: `docs/superpowers/specs/2026-12-17-compliance-monitoring-design.md`, kabul testi: `docs/uat/cm1-bulgu-cap-uat.md`.
+`/bulgular`: denetim sahaları, bulgular (Seviye 1 / Seviye 2 / Gözlem), CAP, ek süre ve etkinlik doğrulaması. Seviye bazlı azami süreler `finding_level_rules` tablosundadır (varsayılan SHT-DENETİM 11(1): 10 / 90 gün, gözlem süresiz). Vade sunucuda tebliğ gününden hesaplanır, ek süre gerekçeli ve talep edenden farklı bir uyum yöneticisi veya sorumlu müdür onaylı verilir. Aynı sahada aynı mevzuat maddesine (revizyondan bağımsız) 24 ay içinde açılan bulgu tekrar eden olarak bağlanır. Durum geçişleri yalnız `submit_cap`, `review_cap`, `mark_cap_implemented`, `verify_finding`, `decide_extension` fonksiyonlarıyla yapılır. `/denetim`: uyumluluk izleme programı (en az 12 aylık dönem, sorumlu müdür onayı; onayla her çeyrek için SHGM'ye plan revizyonu bildirimi işi), denetimler (denetçi yetkisi ve bağımsızlığı, ilk plandan en çok 3 ay gerekçeli erteleme, gerekçeli iptal), saha bazında 24 ay sınırı ve `/denetim/formlar` altında madde bağlı kontrol formları. Denetim başlarken form kopyalanır; her uygunsuzluk/gözlem bir bulguya bağlanmadan rapor kapanmaz.
+
+Tasarım: `docs/superpowers/specs/2026-12-17-compliance-monitoring-design.md`, kabul testleri: `docs/uat/cm1-bulgu-cap-uat.md`, `docs/uat/cm2-denetim-programi-uat.md`.
 
 ## Veritabanı kuralları (özet)
 

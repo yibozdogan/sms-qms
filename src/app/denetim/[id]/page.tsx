@@ -1,0 +1,218 @@
+import { Suspense } from "react";
+import Link from "next/link";
+import { notFound, redirect } from "next/navigation";
+import { io } from "next/cache";
+import { createClient } from "@/lib/supabase/server";
+import { AppNav } from "@/components/app-nav";
+import { formatDate } from "@/lib/format";
+import { ActionForm } from "@/app/bulgular/action-form";
+import {
+  AUDIT_STATUS_LABEL, AUDIT_TYPE_LABEL, CHECKLIST_RESULTS, CHECKLIST_RESULT_LABEL, NEEDS_FINDING, latestReschedule, reportBlockers,
+  type AuditStatus, type AuditType, type ChecklistResult,
+} from "@/lib/audits/labels";
+import { answerItem, cancelAudit, changeLead, reportAudit, rescheduleAudit, startAudit } from "../actions";
+
+const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+const INPUT = "rounded border px-2 py-1";
+const BTN = "rounded bg-slate-900 px-3 py-1 text-white";
+const BTN2 = "rounded border px-3 py-1";
+
+type Audit = {
+  id: string; number: string; title: string; type: AuditType; status: AuditStatus; planned_date: string; original_planned_date: string;
+  reschedule_reason: string | null; lead_auditor_id: string; lead_auditor_name: string; area_id: string; area_code: string; area_name: string;
+  program_title: string | null; started_at: string | null; reported_at: string | null; report_summary: string | null; cancel_reason: string | null;
+};
+type Item = {
+  id: string; sort_order: number; question: string; result: ChecklistResult | null; evidence_note: string | null; finding_id: string | null;
+  requirement: { ref: string; revision: { regulation: { code: string } } } | null;
+};
+
+function dateTime(ts: string | null): string {
+  if (!ts) return "-";
+  return new Intl.DateTimeFormat("tr-TR", { dateStyle: "short", timeStyle: "short", timeZone: "Europe/Istanbul" }).format(new Date(ts));
+}
+
+async function AuditContent({ params }: { params: Promise<{ id: string }> }) {
+  await io();
+  const { id } = await params;
+  if (!UUID.test(id)) notFound();
+  const supabase = await createClient();
+  const { data: { user } } = await supabase.auth.getUser();
+  if (!user) redirect("/login");
+
+  const [{ data: a, error }, { data: items }, { data: findings }, { data: isCm }, { data: auths }] = await Promise.all([
+    supabase.from("audits_status").select("*").eq("id", id).maybeSingle<Audit>(),
+    supabase.from("audit_checklist_items")
+      .select("id, sort_order, question, result, evidence_note, finding_id, requirement:requirements(ref, revision:regulation_revisions(regulation:regulations(code)))")
+      .eq("audit_id", id).order("sort_order").returns<Item[]>(),
+    supabase.from("findings").select("id, number, level, title").eq("audit_id", id).order("number"),
+    supabase.rpc("is_cm_editor"),
+    supabase.from("auditor_authorizations").select("auditor_id, auditor:profiles!auditor_authorizations_auditor_id_fkey(full_name)").eq("active", true),
+  ]);
+  if (error) {
+    console.error("denetim sorgusu başarısız:", error.message);
+    return <p className="text-red-700">Denetim yüklenemedi.</p>;
+  }
+  if (!a) notFound();
+
+  const isLead = a.lead_auditor_id === user.id;
+  const canRun = isLead || !!isCm;
+  const findingNumber = new Map((findings ?? []).map((f) => [f.id, f.number]));
+  const blockers = reportBlockers(items ?? []);
+
+  return (
+    <>
+      <div className="mb-2 flex flex-wrap items-center gap-3">
+        <h1 className="text-2xl font-semibold">{a.number}</h1>
+        <span className="rounded bg-slate-100 px-2 py-0.5 text-sm">{AUDIT_STATUS_LABEL[a.status]}</span>
+        <span className="text-sm text-slate-600">{AUDIT_TYPE_LABEL[a.type]}{a.program_title ? ` · ${a.program_title}` : ""}</span>
+      </div>
+      <h2 className="mb-4 text-lg">{a.title}</h2>
+
+      <section className="mb-6 rounded border p-4 text-sm">
+        <dl className="grid grid-cols-[12rem_1fr] gap-x-4 gap-y-2">
+          <dt className="text-slate-500">Saha</dt><dd>{a.area_code} — {a.area_name}</dd>
+          <dt className="text-slate-500">Baş denetçi</dt><dd>{a.lead_auditor_name}</dd>
+          <dt className="text-slate-500">Planlanan tarih</dt>
+          <dd>
+            {formatDate(a.planned_date)}
+            {a.planned_date !== a.original_planned_date && ` (ilk plan ${formatDate(a.original_planned_date)}; gerekçe: ${a.reschedule_reason})`}
+          </dd>
+          {a.started_at && (<><dt className="text-slate-500">Başladı</dt><dd>{dateTime(a.started_at)}</dd></>)}
+          {a.reported_at && (<><dt className="text-slate-500">Rapor</dt><dd className="whitespace-pre-line">{dateTime(a.reported_at)} · {a.report_summary}</dd></>)}
+          {a.cancel_reason && (<><dt className="text-slate-500">İptal gerekçesi</dt><dd>{a.cancel_reason}</dd></>)}
+        </dl>
+
+        {a.status === "planlandi" && (
+          <div className="mt-4 space-y-3 border-t pt-3">
+            {canRun && (
+              <ActionForm action={startAudit}>
+                <input type="hidden" name="audit_id" value={a.id} />
+                <button type="submit" className={BTN}>Denetimi başlat</button>
+                <span className="ml-3 text-xs text-slate-500">Sahanın etkin kontrol formu bu denetime kopyalanır.</span>
+              </ActionForm>
+            )}
+            {isCm && (
+              <>
+                <ActionForm action={rescheduleAudit} okText="Yeniden planlandı." className="flex flex-wrap items-end gap-3">
+                  <input type="hidden" name="audit_id" value={a.id} />
+                  <label className="flex flex-col gap-1">Yeni tarih
+                    <input type="date" name="planned_date" className={INPUT} max={latestReschedule(a.original_planned_date)} required />
+                  </label>
+                  <label className="flex min-w-64 flex-1 flex-col gap-1">Gerekçe<input name="reason" className={INPUT} required /></label>
+                  <button type="submit" className={BTN2}>Yeniden planla</button>
+                  <span className="w-full text-xs text-slate-500">En geç {formatDate(latestReschedule(a.original_planned_date))} (ilk plandan 3 ay, 9(4)).</span>
+                </ActionForm>
+                <ActionForm action={changeLead} okText="Denetçi değişti." className="flex flex-wrap items-end gap-3">
+                  <input type="hidden" name="audit_id" value={a.id} />
+                  <label className="flex flex-col gap-1">Baş denetçi
+                    <select name="lead_auditor_id" className={INPUT} defaultValue={a.lead_auditor_id}>
+                      {[...new Map((auths ?? []).map((z) => [z.auditor_id, (z.auditor as unknown as { full_name: string } | null)?.full_name ?? "-"])).entries()]
+                        .map(([pid, n]) => <option key={pid} value={pid}>{n}</option>)}
+                    </select>
+                  </label>
+                  <button type="submit" className={BTN2}>Değiştir</button>
+                </ActionForm>
+                <ActionForm action={cancelAudit} className="flex flex-wrap items-end gap-3">
+                  <input type="hidden" name="audit_id" value={a.id} />
+                  <label className="flex min-w-64 flex-1 flex-col gap-1">İptal gerekçesi (sözleşme bitti, süreç kaldırıldı, mücbir sebep)
+                    <input name="reason" className={INPUT} required />
+                  </label>
+                  <button type="submit" className={BTN2}>Denetimi iptal et</button>
+                </ActionForm>
+              </>
+            )}
+          </div>
+        )}
+      </section>
+
+      {(items ?? []).length > 0 && (
+        <section className="mb-6 text-sm">
+          <h2 className="mb-2 text-lg font-semibold">Kontrol formu</h2>
+          <ol className="space-y-3">
+            {(items ?? []).map((i) => {
+              const req = i.requirement ? `${i.requirement.revision.regulation.code} ${i.requirement.ref}` : null;
+              const needsFinding = i.result && (NEEDS_FINDING as readonly string[]).includes(i.result) && !i.finding_id;
+              return (
+                <li key={i.id} className="rounded border p-3">
+                  <div className="mb-2 flex flex-wrap gap-2">
+                    <span className="font-medium">{i.sort_order}. {i.question}</span>
+                    {req && <span className="rounded bg-slate-100 px-1 text-xs">{req}</span>}
+                  </div>
+                  {a.status === "yurutuluyor" && canRun ? (
+                    <ActionForm action={answerItem} okText="Kaydedildi." className="flex flex-wrap items-end gap-3">
+                      <input type="hidden" name="audit_id" value={a.id} />
+                      <input type="hidden" name="item_id" value={i.id} />
+                      <label className="flex flex-col gap-1">Sonuç
+                        <select name="result" className={INPUT} defaultValue={i.result ?? ""}>
+                          <option value="">—</option>
+                          {CHECKLIST_RESULTS.map((r) => <option key={r} value={r}>{CHECKLIST_RESULT_LABEL[r]}</option>)}
+                        </select>
+                      </label>
+                      <label className="flex min-w-64 flex-1 flex-col gap-1">Kanıt / örneklem
+                        <input name="evidence_note" className={INPUT} defaultValue={i.evidence_note ?? ""} />
+                      </label>
+                      <button type="submit" className={BTN2}>Kaydet</button>
+                    </ActionForm>
+                  ) : (
+                    <p>{i.result ? CHECKLIST_RESULT_LABEL[i.result] : "Yanıtsız"}{i.evidence_note ? ` · ${i.evidence_note}` : ""}</p>
+                  )}
+                  {i.finding_id && (
+                    <p className="mt-1">Bulgu: <Link href={`/bulgular/${i.finding_id}`} className="underline">{findingNumber.get(i.finding_id) ?? "aç"}</Link></p>
+                  )}
+                  {needsFinding && a.status === "yurutuluyor" && canRun && (
+                    <p className="mt-1">
+                      <Link href={`/bulgular/yeni?denetim=${a.id}&soru=${i.id}`} className="text-red-700 underline">Bu satır için bulgu aç</Link>
+                    </p>
+                  )}
+                </li>
+              );
+            })}
+          </ol>
+        </section>
+      )}
+
+      {a.status === "yurutuluyor" && canRun && (
+        <section className="mb-6 rounded border p-4 text-sm">
+          <h2 className="mb-2 font-semibold">Denetimi raporla</h2>
+          {(blockers.unanswered > 0 || blockers.unlinked > 0) && (
+            <p className="mb-2 text-amber-800">
+              {blockers.unanswered > 0 && `${blockers.unanswered} soru yanıtsız. `}
+              {blockers.unlinked > 0 && `${blockers.unlinked} uygunsuzluk/gözlem bulguya bağlanmadı.`}
+            </p>
+          )}
+          <ActionForm action={reportAudit}>
+            <input type="hidden" name="audit_id" value={a.id} />
+            <label className="flex flex-col gap-1">Rapor özeti (kapsam, örneklem, genel değerlendirme)
+              <textarea name="summary" rows={3} className={`${INPUT} w-full`} required />
+            </label>
+            <button type="submit" className={BTN}>Raporla ve kapat</button>
+          </ActionForm>
+        </section>
+      )}
+
+      {(findings ?? []).length > 0 && (
+        <section className="mb-6 text-sm">
+          <h2 className="mb-2 text-lg font-semibold">Bu denetimin bulguları</h2>
+          <ul className="list-disc pl-5">
+            {(findings ?? []).map((f) => (
+              <li key={f.id}><Link href={`/bulgular/${f.id}`} className="underline">{f.number}</Link> {f.title}</li>
+            ))}
+          </ul>
+        </section>
+      )}
+    </>
+  );
+}
+
+export default function AuditPage({ params }: { params: Promise<{ id: string }> }) {
+  return (
+    <main className="mx-auto w-full max-w-4xl p-6">
+      <AppNav />
+      <p className="mb-4 text-sm"><Link href="/denetim" className="hover:underline">← Denetim programı</Link></p>
+      <Suspense fallback={<p className="text-slate-500">Yükleniyor…</p>}>
+        <AuditContent params={params} />
+      </Suspense>
+    </main>
+  );
+}
