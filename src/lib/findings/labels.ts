@@ -41,7 +41,11 @@ export const DUE_STATUS_LABEL: Record<DueStatus, string> = {
   closed: "Kapandı",
 };
 
-export type FindingFilters = { durum: Status | "acik_tumu" | null; seviye: Level | null; vade: DueStatus | null; saha: string | null };
+export type FindingFilters = {
+  durum: Status | "acik_tumu" | null; seviye: Level | null; vade: DueStatus | null; saha: string | null;
+  /** Uyum matrisinden gelen madde süzgeci: mevzuat kodu ve madde numarası. */
+  mevzuat: string | null; madde: string | null;
+};
 
 function pick<T extends string>(v: string | string[] | undefined, allowed: readonly T[]): T | null {
   const s = Array.isArray(v) ? v[0] : v;
@@ -52,11 +56,19 @@ function pick<T extends string>(v: string | string[] | undefined, allowed: reado
 export function parseFindingFilters(sp: Record<string, string | string[] | undefined>): FindingFilters {
   const durum = pick(sp.durum, [...STATUSES, "acik_tumu", "tumu"] as const);
   const saha = Array.isArray(sp.saha) ? sp.saha[0] : sp.saha;
+  const text = (v: string | string[] | undefined) => {
+    const t = (Array.isArray(v) ? v[0] : v)?.trim();
+    return t ? t.slice(0, 100) : null;
+  };
+  const mevzuat = text(sp.mevzuat);
+  const madde = mevzuat ? text(sp.madde) : null;
   return {
     durum: durum === "tumu" ? null : (durum ?? "acik_tumu"),
     seviye: pick(sp.seviye, LEVELS),
     vade: pick(sp.vade, DUE_STATUSES),
     saha: saha && /^[A-Z0-9-]+$/.test(saha) ? saha : null,
+    mevzuat,
+    madde,
   };
 }
 

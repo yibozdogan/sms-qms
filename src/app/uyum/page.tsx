@@ -7,6 +7,9 @@ import { createClient } from "@/lib/supabase/server";
 import { AppNav } from "@/components/app-nav";
 import { loadBaseline, loadDecisions } from "@/lib/compliance/load";
 import { DecisionPanel } from "./decision-panel";
+import { fetchAll } from "@/lib/supabase/fetch-all";
+import { formatDate } from "@/lib/format";
+import { CM_FILTERS, CM_FILTER_LABEL, applyCmFilter, cmKey, indexCmStatus, parseCmFilter, type CmFilter, type CmStatus } from "@/lib/compliance/cm-status";
 import { AutoSelect } from "./auto-select";
 import {
   CELL_STATES, CELL_STATE_LABEL, COVERAGE_KIND_LABEL, ITEM_STATES, ITEM_STATE_LABEL,
@@ -34,8 +37,9 @@ const HEDEF_BOS_CLASS = "border-2 border-dashed border-red-300 text-red-800";
 
 const PLACE_LABEL = { matris: "uyum matrisi", govde: "metin", icerik: "içerik" } as const;
 
-function query(f: Filters, page: number): string {
+function query(f: Filters, page: number, cm: CmFilter | null = null): string {
   const p = new URLSearchParams();
+  if (cm) p.set("cm", cm);
   if (f.durum) p.set("durum", f.durum);
   if (f.kolon) p.set("kolon", f.kolon);
   if (f.belge) p.set("belge", f.belge);
@@ -111,6 +115,27 @@ function MatrixCell({ baseline, column, item, wide, role }: { baseline: Baseline
   );
 }
 
+function CmBadges({ status, code, ref_ }: { status: CmStatus | undefined; code: string; ref_: string }) {
+  if (!status || (status.checked_count === 0 && status.finding_count === 0)) return null;
+  const findingsHref = `/bulgular?durum=tumu&mevzuat=${encodeURIComponent(code)}&madde=${encodeURIComponent(ref_)}`;
+  return (
+    <div className="mt-1 flex flex-wrap gap-1 text-[10px]">
+      {status.last_checked_on && (
+        <span className="rounded bg-indigo-50 px-1 text-indigo-800" title={`${status.checked_count} kontrol formu satırında denetlendi`}>
+          Denetim {formatDate(status.last_checked_on)}
+        </span>
+      )}
+      {status.open_finding_count > 0 ? (
+        <Link href={findingsHref} className={`rounded px-1 ${status.overdue_finding_count > 0 ? "bg-red-600 text-white" : "bg-red-100 text-red-800"}`}>
+          {status.open_finding_count} açık bulgu{status.overdue_finding_count > 0 ? ` (${status.overdue_finding_count} gecikmiş)` : ""}
+        </Link>
+      ) : status.finding_count > 0 ? (
+        <Link href={findingsHref} className="rounded bg-slate-100 px-1 text-slate-600">{status.finding_count} kapanmış bulgu</Link>
+      ) : null}
+    </div>
+  );
+}
+
 async function MatrixContent({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   // Supabase oturum kontrolü Date.now() kullanır; içerik istek anında üretilir.
   await io();
@@ -133,7 +158,16 @@ async function MatrixContent({ searchParams }: { searchParams: Promise<Record<st
   const jurisdiction = JURISDICTIONS[filters.yetki];
   const counts = countByState(filterItems(baseline.items, { ...filters, durum: null }), filters.kolon);
   const shown = filters.kolon ? [filters.kolon] : columns;
-  const filtered = sortByRole(filterItems(baseline.items, filters), jurisdiction);
+  // Compliance Monitoring özeti: madde bazında son denetim ve açık bulgular (veritabanından, çağıranın yetkisiyle).
+  const cm = parseCmFilter(params.cm);
+  let cmIndex = new Map<string, CmStatus>();
+  try {
+    cmIndex = indexCmStatus(await fetchAll<CmStatus>((from, to) =>
+      supabase.from("requirement_cm_status").select("*").order("regulation_code").order("ref").range(from, to)));
+  } catch (e) {
+    console.error("requirement_cm_status sorgusu başarısız:", e);
+  }
+  const filtered = applyCmFilter(sortByRole(filterItems(baseline.items, filters), jurisdiction), cmIndex, cm);
   const sayfa = Number(Array.isArray(params.sayfa) ? params.sayfa[0] : params.sayfa);
   const { rows, page, pages } = paginate(filtered, sayfa, PAGE_SIZE);
 
@@ -178,17 +212,17 @@ async function MatrixContent({ searchParams }: { searchParams: Promise<Record<st
       </div>
 
       <div className="mb-3 flex flex-wrap gap-2 text-sm">
-        <Link href={query({ ...filters, durum: null }, 1)} className={`rounded border px-2 py-1 ${!filters.durum ? "bg-slate-800 text-white" : ""}`}>
+        <Link href={query({ ...filters, durum: null }, 1, cm)} className={`rounded border px-2 py-1 ${!filters.durum ? "bg-slate-800 text-white" : ""}`}>
           Tümü ({Object.values(counts).reduce((a, b) => a + b, 0)})
         </Link>
         {ITEM_STATES.filter((s) => (filters.kolon || !COLUMN_ONLY_STATES.includes(s)) && !NO_MANUAL_STATES.includes(s)).map((s) => (
-          <Link key={s} href={query({ ...filters, durum: s }, 1)} className={`rounded border px-2 py-1 ${filters.durum === s ? "bg-slate-800 text-white" : ""}`}>
+          <Link key={s} href={query({ ...filters, durum: s }, 1, cm)} className={`rounded border px-2 py-1 ${filters.durum === s ? "bg-slate-800 text-white" : ""}`}>
             {ITEM_STATE_LABEL[s]} ({counts[s]})
           </Link>
         ))}
         <span className="ml-2 self-center text-xs text-slate-500">El kitabı gerekmez:</span>
         {ITEM_STATES.filter((s) => NO_MANUAL_STATES.includes(s)).map((s) => (
-          <Link key={s} href={query({ ...filters, durum: s }, 1)} className={`rounded border border-dashed px-2 py-1 text-slate-600 ${filters.durum === s ? "bg-slate-800 text-white" : ""}`}>
+          <Link key={s} href={query({ ...filters, durum: s }, 1, cm)} className={`rounded border border-dashed px-2 py-1 text-slate-600 ${filters.durum === s ? "bg-slate-800 text-white" : ""}`}>
             {ITEM_STATE_LABEL[s]} ({counts[s]})
           </Link>
         ))}
@@ -196,6 +230,12 @@ async function MatrixContent({ searchParams }: { searchParams: Promise<Record<st
 
       <form method="get" action="/uyum" className="mb-4 flex flex-wrap items-end gap-2 text-sm">
         {filters.durum && <input type="hidden" name="durum" value={filters.durum} />}
+        <label className="flex flex-col">Denetim / bulgu
+          <AutoSelect name="cm" defaultValue={cm ?? ""}>
+            <option value="">Tümü</option>
+            {CM_FILTERS.map((k) => <option key={k} value={k}>{CM_FILTER_LABEL[k]}</option>)}
+          </AutoSelect>
+        </label>
         <label className="flex flex-col">Yetki alanı
           <AutoSelect name="yetki" defaultValue={filters.yetki}>
             {Object.entries(JURISDICTIONS).map(([k, j]) => <option key={k} value={k}>{j.label}</option>)}
@@ -246,6 +286,7 @@ async function MatrixContent({ searchParams }: { searchParams: Promise<Record<st
                   <td className="px-1 py-1 align-top">
                     <div className="font-medium">{it.ref}</div>
                     <div className="text-xs text-slate-600">{it.baslik}</div>
+                    <CmBadges status={cmIndex.get(cmKey(it.belge, it.ref))} code={it.belge} ref_={it.ref} />
                   </td>
                   <td className="px-1 py-1 align-top text-xs" title={it.not}>{ITEM_STATE_LABEL[stateOf(it, filters.kolon)]}</td>
                   {shown.map((c) =>
@@ -261,9 +302,9 @@ async function MatrixContent({ searchParams }: { searchParams: Promise<Record<st
 
       {pages > 1 && (
         <nav className="mt-4 flex items-center gap-3 text-sm">
-          {page > 1 && <Link href={query(filters, page - 1)} className="hover:underline">← Önceki</Link>}
+          {page > 1 && <Link href={query(filters, page - 1, cm)} className="hover:underline">← Önceki</Link>}
           <span>Sayfa {page} / {pages} ({filtered.length} madde)</span>
-          {page < pages && <Link href={query(filters, page + 1)} className="hover:underline">Sonraki →</Link>}
+          {page < pages && <Link href={query(filters, page + 1, cm)} className="hover:underline">Sonraki →</Link>}
         </nav>
       )}
     </>

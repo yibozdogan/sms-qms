@@ -3,20 +3,24 @@ import { countOpenByDue, parseFindingFilters } from "./labels";
 
 describe("parseFindingFilters", () => {
   it("varsayılan olarak kapanmamış bulguları gösterir", () => {
-    expect(parseFindingFilters({})).toEqual({ durum: "acik_tumu", seviye: null, vade: null, saha: null });
+    expect(parseFindingFilters({})).toEqual({ durum: "acik_tumu", seviye: null, vade: null, saha: null, mevzuat: null, madde: null });
   });
   it("'tumu' ile kapananlar dahil hepsini gösterir", () => {
     expect(parseFindingFilters({ durum: "tumu" }).durum).toBeNull();
   });
   it("geçersiz değerleri yok sayar", () => {
     expect(parseFindingFilters({ durum: "x", seviye: "seviye_9", vade: "dun", saha: "ops'; drop" })).toEqual({
-      durum: "acik_tumu", seviye: null, vade: null, saha: null,
+      durum: "acik_tumu", seviye: null, vade: null, saha: null, mevzuat: null, madde: null,
     });
   });
   it("geçerli değerleri alır", () => {
     expect(parseFindingFilters({ durum: "kapandi", seviye: "seviye_1", vade: "overdue", saha: "OPS" })).toEqual({
-      durum: "kapandi", seviye: "seviye_1", vade: "overdue", saha: "OPS",
+      durum: "kapandi", seviye: "seviye_1", vade: "overdue", saha: "OPS", mevzuat: null, madde: null,
     });
+  });
+  it("madde süzgecini yalnız mevzuatla birlikte alır", () => {
+    expect(parseFindingFilters({ mevzuat: "SHT-OPS", madde: "Madde 9(4)" })).toMatchObject({ mevzuat: "SHT-OPS", madde: "Madde 9(4)" });
+    expect(parseFindingFilters({ madde: "Madde 1" }).madde).toBeNull();
   });
 });
 
