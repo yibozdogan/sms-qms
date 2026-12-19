@@ -45,6 +45,23 @@ export async function createArea(_prev: ActionState, formData: FormData): Promis
   return { error: null, ok: true };
 }
 
+// İdari sorumlu değişikliği: açık denetimin baş denetçisi sorumlu yapılamaz (veritabanı kuralı, 9(7)).
+export async function setAreaManager(_prev: ActionState, formData: FormData): Promise<ActionState> {
+  const areaId = field(formData, "area_id");
+  const managerId = field(formData, "manager_id");
+  if (!UUID.test(areaId) || !UUID.test(managerId)) return { error: "Saha sorumlusunu seçin." };
+  const supabase = await createClient();
+  const { error } = await supabase.from("audit_areas").update({ manager_id: managerId }).eq("id", areaId);
+  if (error) {
+    console.error("saha sorumlusu değiştirme başarısız:", error.message);
+    return { error: userMessage(error, FAILED) };
+  }
+  revalidatePath("/bulgular/sahalar");
+  revalidatePath("/denetim/formlar");
+  revalidatePath("/denetim");
+  return { error: null, ok: true };
+}
+
 export async function createFinding(_prev: ActionState, formData: FormData): Promise<ActionState> {
   const source = field(formData, "source");
   const level = field(formData, "level");

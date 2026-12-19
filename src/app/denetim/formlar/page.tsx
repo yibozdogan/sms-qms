@@ -68,7 +68,7 @@ async function FormsContent() {
           <tbody>
             {(areas.data ?? []).map((a) => (
               <tr key={a.id} className="border-b align-top">
-                <td className="py-2">{a.code} — {a.name}<div className="text-xs text-slate-500">İdari sorumlu: {personName(a.manager_id)}</div></td>
+                <td className="py-2">{a.code} — {a.name}<div className="text-xs text-slate-500">İdari sorumlu: {personName(a.manager_id)} · <Link href="/bulgular/sahalar" className="underline">değiştir</Link></div></td>
                 <td className="py-2">
                   <ul className="space-y-1">
                     {(auths.data ?? []).filter((z) => z.area_id === a.id).map((z) => (
