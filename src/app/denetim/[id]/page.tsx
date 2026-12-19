@@ -6,6 +6,7 @@ import { createClient } from "@/lib/supabase/server";
 import { AppNav } from "@/components/app-nav";
 import { formatDate } from "@/lib/format";
 import { ActionForm } from "@/app/bulgular/action-form";
+import { RefBadges, auditRefs } from "@/components/ref-badges";
 import {
   AUDIT_STATUS_LABEL, AUDIT_TYPE_LABEL, CHECKLIST_RESULTS, CHECKLIST_RESULT_LABEL, NEEDS_FINDING, latestReschedule, reportBlockers,
   type AuditStatus, type AuditType, type ChecklistResult,
@@ -25,6 +26,8 @@ type Audit = {
 type Item = {
   id: string; sort_order: number; question: string; result: ChecklistResult | null; evidence_note: string | null; finding_id: string | null;
   requirement: { ref: string; revision: { regulation: { code: string } } } | null;
+  section: string | null; checkpoints: string | null; evidence_hint: string | null;
+  refs: { sort_order: number; note: string | null; requirement: { ref: string; revision: { regulation: { code: string } } } | null }[];
 };
 
 function dateTime(ts: string | null): string {
@@ -43,7 +46,7 @@ async function AuditContent({ params }: { params: Promise<{ id: string }> }) {
   const [{ data: a, error }, { data: items }, { data: findings }, { data: isCm }, { data: auths }] = await Promise.all([
     supabase.from("audits_status").select("*").eq("id", id).maybeSingle<Audit>(),
     supabase.from("audit_checklist_items")
-      .select("id, sort_order, question, result, evidence_note, finding_id, requirement:requirements(ref, revision:regulation_revisions(regulation:regulations(code)))")
+      .select("id, sort_order, question, result, evidence_note, finding_id, section, checkpoints, evidence_hint, requirement:requirements(ref, revision:regulation_revisions(regulation:regulations(code))), refs:audit_checklist_item_refs(sort_order, note, requirement:requirements(ref, revision:regulation_revisions(regulation:regulations(code))))")
       .eq("audit_id", id).order("sort_order").returns<Item[]>(),
     supabase.from("findings").select("id, number, level, title").eq("audit_id", id).order("number"),
     supabase.rpc("is_cm_editor"),
@@ -134,13 +137,21 @@ async function AuditContent({ params }: { params: Promise<{ id: string }> }) {
           <h2 className="mb-2 text-lg font-semibold">Kontrol formu</h2>
           <ol className="space-y-3">
             {(items ?? []).map((i) => {
-              const req = i.requirement ? `${i.requirement.revision.regulation.code} ${i.requirement.ref}` : null;
+              const refs = auditRefs(i.refs);
               const needsFinding = i.result && (NEEDS_FINDING as readonly string[]).includes(i.result) && !i.finding_id;
               return (
                 <li key={i.id} className="rounded border p-3">
-                  <div className="mb-2 flex flex-wrap gap-2">
-                    <span className="font-medium">{i.sort_order}. {i.question}</span>
-                    {req && <span className="rounded bg-slate-100 px-1 text-xs">{req}</span>}
+                  <div className="mb-2">
+                    {i.section && <p className="text-xs text-slate-500">{i.section}</p>}
+                    <p className="font-medium">{i.sort_order}. {i.question}</p>
+                    <RefBadges refs={refs} />
+                    {(i.checkpoints || i.evidence_hint) && (
+                      <details className="mt-1 text-xs text-slate-700">
+                        <summary className="cursor-pointer text-slate-500">Kontrol noktaları ve beklenen kanıt</summary>
+                        {i.checkpoints && <p className="mt-1">{i.checkpoints}</p>}
+                        {i.evidence_hint && <p className="mt-1"><span className="font-medium">Kanıt:</span> {i.evidence_hint}</p>}
+                      </details>
+                    )}
                   </div>
                   {a.status === "yurutuluyor" && canRun ? (
                     <ActionForm action={answerItem} okText="Kaydedildi." className="flex flex-wrap items-end gap-3">

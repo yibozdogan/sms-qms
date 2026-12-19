@@ -1,6 +1,7 @@
 "use server";
 
 import { revalidatePath } from "next/cache";
+import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { userMessage } from "@/lib/db-error";
 import type { ActionState } from "@/app/bulgular/actions";
@@ -197,4 +198,86 @@ export async function revokeAuditor(_prev: ActionState, formData: FormData): Pro
   const supabase = await createClient();
   const { error } = await supabase.from("auditor_authorizations").update({ active: false }).eq("id", id);
   return done(error, "denetçi yetkisi kaldırma");
+}
+
+// ---- Soru bankası ----
+
+const CODE = /^[A-Z0-9-]+$/;
+
+// Bankadan form: seçilen sorular ve otoriteler; sahanın önceki etkin formu pasifleşir (veritabanı kuralı).
+export async function createTemplateFromBank(_prev: ActionState, formData: FormData): Promise<ActionState> {
+  const areaId = field(formData, "area_id");
+  const title = field(formData, "title");
+  const questions = formData.getAll("question_id").filter((v): v is string => typeof v === "string" && UUID.test(v));
+  const authorities = formData.getAll("authority").filter((v): v is string => typeof v === "string" && CODE.test(v));
+  if (!UUID.test(areaId) || !title) return { error: "Saha ve form adı zorunludur." };
+  if (questions.length === 0) return { error: "En az bir soru seçin." };
+  if (authorities.length === 0) return { error: "En az bir otorite seçin." };
+  const supabase = await createClient();
+  const { error } = await supabase.rpc("create_checklist_template", {
+    p_area: areaId, p_title: title, p_questions: questions, p_authorities: authorities,
+  });
+  if (error) return done(error, "bankadan form");
+  refresh();
+  redirect("/denetim/formlar");
+}
+
+export async function addBankQuestion(_prev: ActionState, formData: FormData): Promise<ActionState> {
+  const topic = field(formData, "topic").toUpperCase();
+  const question = field(formData, "question");
+  if (!CODE.test(topic) || !question) return { error: "Konu (ör. SMS) ve soru metni zorunludur." };
+  const supabase = await createClient();
+  const { data: last } = await supabase.from("checklist_questions").select("sort_order").eq("topic", topic)
+    .order("sort_order", { ascending: false }).limit(1).maybeSingle();
+  const next = (last?.sort_order ?? 0) + 1;
+  const { error } = await supabase.from("checklist_questions").insert({
+    key: `${topic}-${String(next).padStart(2, "0")}`, topic, sort_order: next, question,
+    section: field(formData, "section") || null, checkpoints: field(formData, "checkpoints") || null, evidence: field(formData, "evidence") || null,
+  });
+  if (error?.code === "23505") return { error: "Bu anahtarla bir soru zaten var; sayfayı yenileyip tekrar deneyin." };
+  revalidatePath("/denetim/formlar/banka");
+  return done(error, "banka sorusu");
+}
+
+export async function toggleBankQuestion(_prev: ActionState, formData: FormData): Promise<ActionState> {
+  const id = field(formData, "question_id");
+  if (!UUID.test(id)) return { error: FAILED };
+  const supabase = await createClient();
+  const { error } = await supabase.from("checklist_questions").update({ active: field(formData, "active") === "true" }).eq("id", id);
+  revalidatePath("/denetim/formlar/banka");
+  return done(error, "banka sorusu güncelleme");
+}
+
+export async function addBankRef(_prev: ActionState, formData: FormData): Promise<ActionState> {
+  const questionId = field(formData, "question_id");
+  const revisionId = field(formData, "revision_id");
+  const ref = field(formData, "ref");
+  const note = field(formData, "note");
+  if (!UUID.test(questionId) || !UUID.test(revisionId) || !ref) return { error: "Mevzuat ve madde numarası zorunludur." };
+  const supabase = await createClient();
+  const { data: req } = await supabase.from("requirements").select("id").eq("revision_id", revisionId).eq("ref", ref).maybeSingle();
+  if (!req) return { error: `Seçilen mevzuatta "${ref}" maddesi bulunamadı.` };
+  const { data: existing } = await supabase.from("checklist_question_refs").select("id")
+    .eq("question_id", questionId).eq("requirement_id", req.id).maybeSingle();
+  if (existing) {
+    const { error } = await supabase.from("checklist_question_refs").update({ active: true, note: note || null }).eq("id", existing.id);
+    revalidatePath("/denetim/formlar/banka");
+    return done(error, "banka referansı");
+  }
+  const { data: last } = await supabase.from("checklist_question_refs").select("sort_order").eq("question_id", questionId)
+    .order("sort_order", { ascending: false }).limit(1).maybeSingle();
+  const { error } = await supabase.from("checklist_question_refs").insert({
+    question_id: questionId, requirement_id: req.id, sort_order: (last?.sort_order ?? 0) + 1, note: note || null,
+  });
+  revalidatePath("/denetim/formlar/banka");
+  return done(error, "banka referansı");
+}
+
+export async function deactivateBankRef(_prev: ActionState, formData: FormData): Promise<ActionState> {
+  const id = field(formData, "ref_id");
+  if (!UUID.test(id)) return { error: FAILED };
+  const supabase = await createClient();
+  const { error } = await supabase.from("checklist_question_refs").update({ active: false }).eq("id", id);
+  revalidatePath("/denetim/formlar/banka");
+  return done(error, "banka referansı kaldırma");
 }

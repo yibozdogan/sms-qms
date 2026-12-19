@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { io } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
+import { auditRefs } from "@/components/ref-badges";
 import { formatDate } from "@/lib/format";
 import { AUDIT_STATUS_LABEL, AUDIT_TYPE_LABEL, CHECKLIST_RESULT_LABEL, type AuditStatus, type AuditType, type ChecklistResult } from "@/lib/audits/labels";
 import { LEVEL_LABEL, STATUS_LABEL, type Level, type Status } from "@/lib/findings/labels";
@@ -18,6 +19,7 @@ type Audit = {
 type Item = {
   sort_order: number; question: string; result: ChecklistResult | null; evidence_note: string | null; finding_id: string | null;
   requirement: { ref: string; revision: { regulation: { code: string } } } | null;
+  refs: { sort_order: number; note: string | null; requirement: { ref: string; revision: { regulation: { code: string } } } | null }[];
 };
 type Finding = { id: string; number: string; level: Level; status: Status; title: string; due_date: string | null; owner_name: string; repeat_of_number: string | null };
 
@@ -38,7 +40,7 @@ async function ReportContent({ params }: { params: Promise<{ id: string }> }) {
   const [{ data: a }, { data: items }, { data: findings }] = await Promise.all([
     supabase.from("audits_status").select("*").eq("id", id).maybeSingle<Audit>(),
     supabase.from("audit_checklist_items")
-      .select("sort_order, question, result, evidence_note, finding_id, requirement:requirements(ref, revision:regulation_revisions(regulation:regulations(code)))")
+      .select("sort_order, question, result, evidence_note, finding_id, requirement:requirements(ref, revision:regulation_revisions(regulation:regulations(code))), refs:audit_checklist_item_refs(sort_order, note, requirement:requirements(ref, revision:regulation_revisions(regulation:regulations(code))))")
       .eq("audit_id", id).order("sort_order").returns<Item[]>(),
     supabase.from("findings_status").select("id, number, level, status, title, due_date, owner_name, repeat_of_number").eq("audit_id", id).order("number").returns<Finding[]>(),
   ]);
@@ -77,7 +79,7 @@ async function ReportContent({ params }: { params: Promise<{ id: string }> }) {
             <tr key={i.sort_order} className="border-b align-top">
               <td className="py-1">{i.sort_order}</td>
               <td>{i.question}</td>
-              <td>{i.requirement ? `${i.requirement.revision.regulation.code} ${i.requirement.ref}` : "-"}</td>
+              <td>{auditRefs(i.refs).map((r) => r.label).join(", ") || "-"}</td>
               <td>{i.result ? CHECKLIST_RESULT_LABEL[i.result] : "-"}</td>
               <td>{i.evidence_note ?? ""}</td>
               <td>{i.finding_id ? findingNo.get(i.finding_id) ?? "" : ""}</td>
