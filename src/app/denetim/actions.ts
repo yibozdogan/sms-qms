@@ -5,7 +5,7 @@ import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { userMessage } from "@/lib/db-error";
 import type { ActionState } from "@/app/bulgular/actions";
-import { AUDIT_TYPES, CHECKLIST_RESULTS } from "@/lib/audits/labels";
+import { AUDIT_TYPES, CHECKLIST_RESULTS, findingFormUrl, needsFinding } from "@/lib/audits/labels";
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
@@ -133,9 +133,12 @@ export async function answerItem(_prev: ActionState, formData: FormData): Promis
     .update({ result: result || null, evidence_note: evidence || null })
     .eq("id", itemId)
     .eq("audit_id", auditId)
-    .select("id");
+    .select("id, finding_id");
   if (!error && (!data || data.length !== 1)) return { error: FAILED };
-  return done(error, "form yanıtı", auditId);
+  const state = await done(error, "form yanıtı", auditId);
+  // Uygunsuz veya Gözlem işaretlenen ve henüz bulguya bağlanmamış satırda bulgu formu kendiliğinden açılır.
+  if (state.ok && needsFinding(result, data?.[0]?.finding_id ?? null)) redirect(findingFormUrl(auditId, itemId));
+  return state;
 }
 
 export async function createTemplate(_prev: ActionState, formData: FormData): Promise<ActionState> {
