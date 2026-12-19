@@ -281,3 +281,19 @@ export async function deactivateBankRef(_prev: ActionState, formData: FormData):
   revalidatePath("/denetim/formlar/banka");
   return done(error, "banka referansı kaldırma");
 }
+
+// ---- Kanıt dosyaları ----
+
+// Dosya tarayıcıdan doğrudan Storage'a yüklenir (sunucu işlemi boyut sınırına takılmasın diye); burada yalnız kaydı yazılır.
+// Yolun satıra ait olduğu ve dosyanın gerçekten yüklendiği veritabanında denetlenir.
+export async function recordEvidence(input: { auditId: string; itemId: string; path: string; fileName: string; size: number; contentType: string }): Promise<ActionState> {
+  if (!UUID.test(input.auditId) || !UUID.test(input.itemId) || !input.path.startsWith(`${input.auditId}/${input.itemId}/`)) {
+    return { error: FAILED };
+  }
+  const supabase = await createClient();
+  const { error } = await supabase.from("audit_evidence_files").insert({
+    item_id: input.itemId, storage_path: input.path, file_name: input.fileName.slice(0, 200),
+    size_bytes: Number.isFinite(input.size) ? input.size : null, content_type: input.contentType || null,
+  });
+  return done(error, "kanıt dosyası", input.auditId);
+}

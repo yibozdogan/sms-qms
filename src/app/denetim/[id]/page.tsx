@@ -7,6 +7,8 @@ import { AppNav } from "@/components/app-nav";
 import { formatDate } from "@/lib/format";
 import { ActionForm } from "@/app/bulgular/action-form";
 import { RefBadges, auditRefs } from "@/components/ref-badges";
+import { EVIDENCE_BUCKET, formatBytes } from "@/lib/audits/evidence";
+import { EvidenceUpload } from "./evidence-upload";
 import {
   AUDIT_STATUS_LABEL, AUDIT_TYPE_LABEL, CHECKLIST_RESULTS, CHECKLIST_RESULT_LABEL, NEEDS_FINDING, latestReschedule, reportBlockers,
   type AuditStatus, type AuditType, type ChecklistResult,
@@ -62,6 +64,15 @@ async function AuditContent({ params }: { params: Promise<{ id: string }> }) {
   const canRun = isLead || !!isCm;
   const findingNumber = new Map((findings ?? []).map((f) => [f.id, f.number]));
   const blockers = reportBlockers(items ?? []);
+  // Kanıt dosyaları: kısa ömürlü imzalı bağlantılarla (kova özel).
+  const itemIds = (items ?? []).map((i) => i.id);
+  const { data: files } = itemIds.length
+    ? await supabase.from("audit_evidence_files").select("id, item_id, storage_path, file_name, size_bytes").in("item_id", itemIds).order("created_at")
+    : { data: [] as { id: string; item_id: string; storage_path: string; file_name: string; size_bytes: number | null }[] };
+  const signed = (files ?? []).length
+    ? (await supabase.storage.from(EVIDENCE_BUCKET).createSignedUrls((files ?? []).map((f) => f.storage_path), 3600)).data ?? []
+    : [];
+  const urlOf = new Map(signed.map((x) => [x.path, x.signedUrl]));
 
   return (
     <>
@@ -171,6 +182,20 @@ async function AuditContent({ params }: { params: Promise<{ id: string }> }) {
                   ) : (
                     <p>{i.result ? CHECKLIST_RESULT_LABEL[i.result] : "Yanıtsız"}{i.evidence_note ? ` · ${i.evidence_note}` : ""}</p>
                   )}
+                  {(files ?? []).some((f) => f.item_id === i.id) && (
+                    <ul className="mt-2 space-y-0.5 text-xs">
+                      {(files ?? []).filter((f) => f.item_id === i.id).map((f) => (
+                        <li key={f.id}>
+                          Kanıt dosyası:{" "}
+                          {urlOf.get(f.storage_path)
+                            ? <a href={urlOf.get(f.storage_path)!} target="_blank" rel="noopener noreferrer" className="underline">{f.file_name}</a>
+                            : f.file_name}
+                          {f.size_bytes != null && <span className="text-slate-500"> ({formatBytes(f.size_bytes)})</span>}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                  {a.status === "yurutuluyor" && canRun && <EvidenceUpload auditId={a.id} itemId={i.id} />}
                   {i.finding_id && (
                     <p className="mt-1">Bulgu: <Link href={`/bulgular/${i.finding_id}`} className="underline">{findingNumber.get(i.finding_id) ?? "aç"}</Link></p>
                   )}

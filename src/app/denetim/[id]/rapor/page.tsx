@@ -19,6 +19,7 @@ type Audit = {
 type Item = {
   sort_order: number; question: string; result: ChecklistResult | null; evidence_note: string | null; finding_id: string | null;
   requirement: { ref: string; revision: { regulation: { code: string } } } | null;
+  files: { file_name: string }[];
   refs: { sort_order: number; note: string | null; requirement: { ref: string; revision: { regulation: { code: string } } } | null }[];
 };
 type Finding = { id: string; number: string; level: Level; status: Status; title: string; due_date: string | null; owner_name: string; repeat_of_number: string | null };
@@ -40,7 +41,7 @@ async function ReportContent({ params }: { params: Promise<{ id: string }> }) {
   const [{ data: a }, { data: items }, { data: findings }] = await Promise.all([
     supabase.from("audits_status").select("*").eq("id", id).maybeSingle<Audit>(),
     supabase.from("audit_checklist_items")
-      .select("sort_order, question, result, evidence_note, finding_id, requirement:requirements(ref, revision:regulation_revisions(regulation:regulations(code))), refs:audit_checklist_item_refs(sort_order, note, requirement:requirements(ref, revision:regulation_revisions(regulation:regulations(code))))")
+      .select("sort_order, question, result, evidence_note, finding_id, files:audit_evidence_files(file_name), requirement:requirements(ref, revision:regulation_revisions(regulation:regulations(code))), refs:audit_checklist_item_refs(sort_order, note, requirement:requirements(ref, revision:regulation_revisions(regulation:regulations(code))))")
       .eq("audit_id", id).order("sort_order").returns<Item[]>(),
     supabase.from("findings_status").select("id, number, level, status, title, due_date, owner_name, repeat_of_number").eq("audit_id", id).order("number").returns<Finding[]>(),
   ]);
@@ -81,7 +82,7 @@ async function ReportContent({ params }: { params: Promise<{ id: string }> }) {
               <td>{i.question}</td>
               <td>{auditRefs(i.refs).map((r) => r.label).join(", ") || "-"}</td>
               <td>{i.result ? CHECKLIST_RESULT_LABEL[i.result] : "-"}</td>
-              <td>{i.evidence_note ?? ""}</td>
+              <td>{i.evidence_note ?? ""}{i.files.length > 0 && <div className="text-slate-500">Ek: {i.files.map((f) => f.file_name).join(", ")}</div>}</td>
               <td>{i.finding_id ? findingNo.get(i.finding_id) ?? "" : ""}</td>
             </tr>
           ))}
