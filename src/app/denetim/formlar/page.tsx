@@ -5,6 +5,7 @@ import { io } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
 import { AppNav } from "@/components/app-nav";
 import { ActionForm } from "@/app/bulgular/action-form";
+import { RefBadges, type RefBadge } from "@/components/ref-badges";
 import { addQuestion, authorizeAuditor, createTemplate, revokeAuditor, toggleQuestion } from "../actions";
 
 const INPUT = "rounded border px-2 py-1";
@@ -12,10 +13,12 @@ const BTN = "rounded bg-slate-900 px-3 py-1 text-white";
 const BTN2 = "rounded border px-2 py-0.5 text-xs";
 
 type TemplateItem = {
-  id: string; sort_order: number; question: string; active: boolean;
+  id: string; sort_order: number; question: string; active: boolean; question_id: string | null;
   requirement: { ref: string; revision: { regulation: { code: string } } } | null;
+  bank: { question: string; active: boolean } | null;
 };
-type Template = { id: string; area_id: string; title: string; active: boolean; items: TemplateItem[] };
+type Template = { id: string; area_id: string; title: string; active: boolean; authority_codes: string[]; items: TemplateItem[] };
+type BankRef = { id: string; question_id: string; note: string | null; authority_code: string; regulation_code: string; ref: string; needs_review: boolean };
 
 async function FormsContent() {
   await io();
@@ -26,7 +29,7 @@ async function FormsContent() {
   const [areas, templates, auths, people, revisions, isCm] = await Promise.all([
     supabase.from("audit_areas").select("id, code, name, manager_id").eq("active", true).order("code"),
     supabase.from("checklist_templates")
-      .select("id, area_id, title, active, items:checklist_template_items(id, sort_order, question, active, requirement:requirements(ref, revision:regulation_revisions(regulation:regulations(code))))")
+      .select("id, area_id, title, active, authority_codes, items:checklist_template_items(id, sort_order, question, active, question_id, requirement:requirements(ref, revision:regulation_revisions(regulation:regulations(code))), bank:checklist_questions(question, active))")
       .eq("active", true).returns<Template[]>(),
     supabase.from("auditor_authorizations").select("id, auditor_id, area_id, note").eq("active", true),
     supabase.from("profiles").select("id, full_name").eq("active", true).order("full_name"),
@@ -37,6 +40,21 @@ async function FormsContent() {
     console.error("form sorguları başarısız:", areas.error?.message, templates.error?.message);
     return <p className="text-red-700">Formlar yüklenemedi.</p>;
   }
+  // Bankadan gelen sorularda referanslar bankadan (formun otoriteleriyle süzülerek) gösterilir.
+  const bankIds = (templates.data ?? []).flatMap((t) => t.items.map((i) => i.question_id)).filter((x): x is string => !!x);
+  const { data: bankRefs } = bankIds.length
+    ? await supabase.from("checklist_question_refs_status")
+      .select("id, question_id, note, authority_code, regulation_code, ref, needs_review")
+      .eq("active", true).in("question_id", bankIds).order("sort_order").returns<BankRef[]>()
+    : { data: [] as BankRef[] };
+  const itemRefs = (t: Template, i: TemplateItem): RefBadge[] => {
+    if (!i.question_id) {
+      return i.requirement ? [{ key: i.id, label: `${i.requirement.revision.regulation.code} ${i.requirement.ref}` }] : [];
+    }
+    return (bankRefs ?? [])
+      .filter((r) => r.question_id === i.question_id && (t.authority_codes.length === 0 || t.authority_codes.includes(r.authority_code)))
+      .map((r) => ({ key: r.id, label: `${r.regulation_code} ${r.ref}`, authority: r.authority_code, note: r.note, stale: r.needs_review }));
+  };
   const personName = (id: string) => (people.data ?? []).find((p) => p.id === id)?.full_name ?? "-";
   const cm = !!isCm.data;
 
@@ -89,20 +107,29 @@ async function FormsContent() {
       </section>
 
       <section className="text-sm">
-        <h2 className="mb-2 text-lg font-semibold">Kontrol formları</h2>
-        <p className="mb-3 text-xs text-slate-500">Her sahanın bir etkin formu olur. Sorular mevzuat maddesine bağlanabilir; denetim başlarken form denetime kopyalanır, sonraki değişiklikler yapılmış denetimleri etkilemez.</p>
+        <div className="mb-2 flex items-center justify-between">
+          <h2 className="text-lg font-semibold">Kontrol formları</h2>
+          <Link href="/denetim/formlar/banka" className="underline">Soru bankası</Link>
+        </div>
+        <p className="mb-3 text-xs text-slate-500">Her sahanın bir etkin formu olur. Form soru bankasından seçilerek oluşturulur; bir soru birden fazla mevzuat maddesine bağlanabilir. Denetim başlarken form denetime kopyalanır, sonraki değişiklikler yapılmış denetimleri etkilemez.</p>
         {(areas.data ?? []).map((a) => {
           const t = (templates.data ?? []).find((x) => x.area_id === a.id);
           return (
             <div key={a.id} className="mb-4 rounded border p-3">
-              <h3 className="mb-2 font-medium">{a.code} — {a.name}{t ? `: ${t.title}` : ""}</h3>
+              <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
+                <h3 className="font-medium">{a.code} — {a.name}{t ? `: ${t.title}` : ""}</h3>
+                {cm && <Link href={`/denetim/formlar/yeni?saha=${a.id}`} className="text-xs underline">{t ? "Bankadan yeni form" : "Bankadan form oluştur"}</Link>}
+              </div>
+              {t && t.authority_codes.length > 0 && <p className="mb-2 text-xs text-slate-500">Referans otoriteleri: {t.authority_codes.join(", ")}</p>}
               {t ? (
                 <>
                   <ol className="mb-3 space-y-1">
                     {[...t.items].sort((x, y) => x.sort_order - y.sort_order).map((i) => (
-                      <li key={i.id} className={`flex flex-wrap items-center gap-2 ${i.active ? "" : "text-slate-400 line-through"}`}>
-                        <span>{i.sort_order}. {i.question}</span>
-                        {i.requirement && <span className="rounded bg-slate-100 px-1 text-xs">{i.requirement.revision.regulation.code} {i.requirement.ref}</span>}
+                      <li key={i.id} className={`flex flex-wrap items-start justify-between gap-2 ${i.active && i.bank?.active !== false ? "" : "text-slate-400 line-through"}`}>
+                        <div>
+                          <span>{i.sort_order}. {i.bank?.question ?? i.question}</span>
+                          <RefBadges refs={itemRefs(t, i)} />
+                        </div>
                         {cm && (
                           <ActionForm action={toggleQuestion} className="inline">
                             <input type="hidden" name="item_id" value={i.id} />
@@ -130,6 +157,7 @@ async function FormsContent() {
                 </>
               ) : cm ? (
                 <ActionForm action={createTemplate} className="flex flex-wrap items-end gap-3">
+                  <span className="text-xs text-slate-500">ya da boş form (soruları tek tek ekleyin):</span>
                   <input type="hidden" name="area_id" value={a.id} />
                   <label className="flex flex-col gap-1">Form adı<input name="title" className={INPUT} defaultValue={`${a.code} kontrol formu`} required /></label>
                   <button type="submit" className={BTN}>Form oluştur</button>

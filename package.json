@@ -16,7 +16,8 @@
     "record:ai-check": "tsx --env-file=.env.local scripts/record-ai-check.ts",
     "record:second-check": "tsx --env-file=.env.local scripts/record-second-check.ts",
     "record:applicability": "tsx --env-file=.env.local scripts/record-applicability.ts",
-    "correct:revision": "tsx --env-file=.env.local scripts/correct-revision.ts"
+    "correct:revision": "tsx --env-file=.env.local scripts/correct-revision.ts",
+    "import:question-bank": "tsx --env-file=.env.local scripts/import-question-bank.ts"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

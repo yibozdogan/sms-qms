@@ -1,0 +1,629 @@
+{
+  "title": "SMS ve ERP kontrol formu soru bankası (pilot)",
+  "source": "SHY-SMS Konsolide 15.11.2016, SHT-SMS Değ.1 01.11.2015",
+  "questions": [
+    {
+      "key": "SMS-01",
+      "topic": "SMS",
+      "section": "Emniyet politikası ve hedefleri",
+      "sort_order": 1,
+      "question": "Sorumlu müdürce imzalanmış, yürürlükte bir emniyet politikası var mı? İçeriği mevzuatın öngördüğü taahhütleri karşılıyor mu?",
+      "checkpoints": "İmza ve tarih; iş gücü ve finansman kaynağı taahhüdü; Ek-1(4) a–g: genel hedefler, üst yönetim taahhüdü, kaynak taahhüdü, yönetim prensipleri, sorumluluk politikası, cezai olmayan raporlama, adil kültür; Ek-6(2) a–d taahhütleri; hazırlanırken yöneticilerin görüşü alındı mı.",
+      "evidence": "İmzalı emniyet politikası; hazırlık/gözden geçirme yazışması veya toplantı tutanağı.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Madde 7"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Ek-1"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Ek-1(1)"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Ek-1(2)"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Ek-1(3)"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Ek-1(4)"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Ek-1(5)"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Ek-1(6)"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Ek-6(2)"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHY-SMS",
+          "ref": "Madde 7"
+        }
+      ]
+    },
+    {
+      "key": "SMS-02",
+      "topic": "SMS",
+      "section": "Emniyet politikası ve hedefleri",
+      "sort_order": 2,
+      "question": "Emniyet politikası tüm personele görünür şekilde duyuruluyor ve gerektiğinde yönetimce gözden geçiriliyor mu?",
+      "checkpoints": "Duyuru yöntemi (pano, intranet, eğitim); personel örnekleminde politikanın bilinip bilinmediği; son gözden geçirme tarihi ve kararı.",
+      "evidence": "Duyuru kanıtı; 2–3 personelle görüşme notu; EGGK tutanağında gözden geçirme kararı.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Madde 7"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Ek-6(2)"
+        }
+      ]
+    },
+    {
+      "key": "SMS-03",
+      "topic": "SMS",
+      "section": "Emniyet politikası ve hedefleri",
+      "sort_order": 3,
+      "question": "Sorumlu müdürün ve tüm yöneticilerin SMS sorumlulukları yazılı olarak tanımlanmış ve duyurulmuş mu? Risk kabul yetkisinin hangi yönetim seviyesinde olduğu belirlenmiş mi?",
+      "checkpoints": "Sorumlu müdürün SMS'ten sorumluluğu; yönetici ve çalışanların SMS sorumlulukları görev tanımlarında; risk seviyesine göre kabul yetkisi tablosu (8(1)(b) ile tutarlı).",
+      "evidence": "Organizasyon şeması, görev tanımları, risk kabul yetki matrisi.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Madde 7"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHY-SMS",
+          "ref": "Madde 12"
+        }
+      ]
+    },
+    {
+      "key": "SMS-04",
+      "topic": "SMS",
+      "section": "Emniyet politikası ve hedefleri",
+      "sort_order": 4,
+      "question": "Emniyet yöneticisi sorumlu müdür tarafından atanmış mı ve mevzuattaki asgari sorumluluklarını fiilen yürütüyor mu?",
+      "checkpoints": "Atama yazısı; görev tanımında 7(1)(c) a–ğ maddeleri; son dönem periyodik emniyet performans raporu; eğitim planlaması; otorite ile emniyet yazışmaları; sektör emniyet konularının takibi.",
+      "evidence": "Atama yazısı, görev tanımı, son 2 periyodik rapor, otorite yazışma örneği.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Madde 7"
+        }
+      ]
+    },
+    {
+      "key": "SMS-05",
+      "topic": "SMS",
+      "section": "Emniyet politikası ve hedefleri",
+      "sort_order": 5,
+      "question": "Üst yönetimce tasdik edilmiş, güncel bir SMS uygulama planı var mı ve plan izleniyor mu?",
+      "checkpoints": "Tasdik; Ek-3(2) a–ı içerik (politika ve hedefler, sistem tanımı, GAP analizi, SMS elemanları, roller, tehlike raporlama politikası, çalışan katılımı, performans ölçümü, iletişim, eğitim, yönetim değerlendirmesi); işler, sorumlular ve tarihler; hizmet alınan/verilen kuruluşların SMS'iyle koordinasyon.",
+      "evidence": "SMS uygulama planı, GAP analizi, plan ilerleme kaydı.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Ek-3"
+        }
+      ]
+    },
+    {
+      "key": "SMS-06",
+      "topic": "SMS",
+      "section": "Emniyet politikası ve hedefleri",
+      "sort_order": 6,
+      "question": "SMS dört ana bileşeni ve alt elemanlarıyla kurulmuş mu ve kapsamı işletmenin büyüklüğüne, karmaşıklığına ve tehlikelerine uygun mu?",
+      "checkpoints": "Dört bileşen (politika ve hedefler, risk yönetimi, güvence, teşvik) ve 6(1) alt elemanları; ölçeklendirme gerekçesi (küçük işletme ise 11. madde uygulaması); SMS'in tüm birimleri kapsaması (5(2), 5(3)).",
+      "evidence": "SMM kapsam bölümü, organizasyon yapısı.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Madde 6"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Madde 5"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Madde 5(2)"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Madde 5(3)"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Madde 11"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHY-SMS",
+          "ref": "Madde 5"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHY-SMS",
+          "ref": "Madde 6"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHY-SMS",
+          "ref": "Madde 11"
+        }
+      ]
+    },
+    {
+      "key": "SMS-07",
+      "topic": "SMS",
+      "section": "Emniyet politikası ve hedefleri",
+      "sort_order": 7,
+      "question": "Emniyeti Gözden Geçirme Kurulu (EGGK) sorumlu müdür başkanlığında kurulmuş ve yılda en az iki kez toplanıyor mu?",
+      "checkpoints": "Üyeler ve başkan; emniyet yöneticisinin danışman olarak katılımı; son 12 aydaki toplantı sayısı; gündemde Ek-2(1) a–f görevleri (uygulama planı, düzeltici faaliyetler, performans, alt yüklenici gözetimi, kaynak, EEG'ye talimat).",
+      "evidence": "Son 12 ayın EGGK tutanakları, katılım listeleri.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Ek-2(1)"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Ek-2"
+        }
+      ]
+    },
+    {
+      "key": "SMS-08",
+      "topic": "SMS",
+      "section": "Emniyet politikası ve hedefleri",
+      "sort_order": 8,
+      "question": "Emniyet Eylem Grubu (EEG) bölüm yöneticileri ve çalışan temsilcileriyle kurulmuş ve EGGK talimatlarını uyguluyor mu?",
+      "checkpoints": "Üyelik ve dönüşümlü başkanlık; Ek-2(2) a–f görevleri; EGGK talimatlarının takibi; düzeltici faaliyetlerin zamanında tamamlanması.",
+      "evidence": "EEG tutanakları, aksiyon takip listesi.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Ek-2(2)"
+        }
+      ]
+    },
+    {
+      "key": "SMS-09",
+      "topic": "SMS",
+      "section": "Emniyet politikası ve hedefleri",
+      "sort_order": 9,
+      "question": "SMS el kitabı ve SMS dokümantasyonu güncel, kontrollü ve ilgili personele dağıtılmış mı?",
+      "checkpoints": "SMM'nin Ek-6(3) a–ı başlıklarını kapsaması (uyum matrisinde ayrıca izlenir); revizyon durumu ve doküman kontrolü; Ek-6(1) bileşenleri: yürürlükteki mevzuat listesi, SMS veri kayıtları, kayıt yönetimi.",
+      "evidence": "SMM revizyon kaydı, dağıtım listesi, doküman kontrol prosedürü.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Ek-6(3)"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Ek-6"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Ek-6(1)"
+        }
+      ]
+    },
+    {
+      "key": "SMS-10",
+      "topic": "SMS",
+      "section": "Emniyet risk yönetimi",
+      "sort_order": 10,
+      "question": "Tehlike belirleme süreci dokümante edilmiş ve uygulanıyor mu; tehlikeler kayıt altına alınıyor mu?",
+      "checkpoints": "Süreçte tehlikeyi anlama, tanımlama, analiz ve kayıt adımları; tehlike kaydının (hazard log) güncelliği; tüm personelin raporlama sorumluluğu (8(1)(a)(2)).",
+      "evidence": "Tehlike kaydı, son 12 ayın yeni tehlike girişleri.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Madde 8"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Madde 5(4)"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHY-SMS",
+          "ref": "Madde 8"
+        }
+      ]
+    },
+    {
+      "key": "SMS-11",
+      "topic": "SMS",
+      "section": "Emniyet risk yönetimi",
+      "sort_order": 11,
+      "question": "Reaktif, proaktif ve prediktif yöntemlerle emniyet verisi toplanıyor ve kullanılıyor mu?",
+      "checkpoints": "Reaktif (olay/kaza raporları), proaktif (denetim, anket, tehlike raporları), prediktif (uçuş verisi izleme, eğilim analizi) kaynakları; işletmenin kendi prosedürünü belirlemesi (8(1)(a)(ğ)).",
+      "evidence": "Veri kaynakları listesi, son dönem analiz/eğilim raporu.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Madde 8"
+        }
+      ]
+    },
+    {
+      "key": "SMS-12",
+      "topic": "SMS",
+      "section": "Emniyet risk yönetimi",
+      "sort_order": 12,
+      "question": "Gönüllü ve cezai olmayan emniyet raporlama sistemi işliyor mu ve raporlayana geri bildirim veriliyor mu?",
+      "checkpoints": "Raporlama kanalları; gizlilik; son 12 aydaki rapor sayısı ve dağılımı; geri bildirim süresi; raporlayana karşı yaptırım olmadığına dair uygulama.",
+      "evidence": "Raporlama sistemi kaydı, rapor örneklemi (en az 5), geri bildirim kanıtı.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Ek-1(4)"
+        }
+      ]
+    },
+    {
+      "key": "SMS-13",
+      "topic": "SMS",
+      "section": "Emniyet risk yönetimi",
+      "sort_order": 13,
+      "question": "Risk değerlendirmeleri ihtimal ve şiddet boyutlarıyla, tanımlı bir risk matrisine göre yapılıyor ve her aşaması kayıt altına alınıyor mu?",
+      "checkpoints": "Risk matrisi (Ek-7 örneği veya işletmenin kendi modeli); en kötü makul sonucun esas alınması; kabul edilebilirlik kriterleri; değerlendirme kayıtlarının her aşamada tutulması (Ek-7(2)).",
+      "evidence": "Son 5 risk değerlendirmesinin örneklemi, risk matrisi.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Madde 8"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Ek-7"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Ek-7(1)"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Ek-7(2)"
+        }
+      ]
+    },
+    {
+      "key": "SMS-14",
+      "topic": "SMS",
+      "section": "Emniyet risk yönetimi",
+      "sort_order": 14,
+      "question": "Riskler tanımlı yetki seviyesinde kabul ediliyor mu; azaltma tedbirleri uygulanıp etkinliği izleniyor mu?",
+      "checkpoints": "Örneklemdeki risklerin kabulünü yapanın yetkisi; 'gözden geçirme' bölgesindeki risklerin onayı; azaltma tedbirlerinin uygulanma kanıtı; analiz sonuçlarının yöneticilerle paylaşılması (8(1)(b)(4)).",
+      "evidence": "Risk kaydı, tedbir takip listesi, yönetici bilgilendirme kanıtı.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Madde 8"
+        }
+      ]
+    },
+    {
+      "key": "SMS-15",
+      "topic": "SMS",
+      "section": "Emniyet güvencesi",
+      "sort_order": 15,
+      "question": "Emniyet performans göstergeleri (SPI), hedefleri ve kabul edilebilir emniyet seviyesi ICAO Doc 9859'a uygun olarak belirlenmiş mi?",
+      "checkpoints": "İşletme içi emniyet standartları ve asgari kriterler (9(1)(a)); SPI listesi, hedef ve uyarı değerleri; politikadaki hedeflerle bağlantı.",
+      "evidence": "SPI tanım dokümanı, hedef tablosu.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Madde 9(2)"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Madde 9"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHY-SMS",
+          "ref": "Madde 9"
+        }
+      ]
+    },
+    {
+      "key": "SMS-16",
+      "topic": "SMS",
+      "section": "Emniyet güvencesi",
+      "sort_order": 16,
+      "question": "Emniyet performansı periyodik olarak ölçülüp hedeflerle karşılaştırılıyor ve risk kontrollerinin etkinliği doğrulanıyor mu?",
+      "checkpoints": "SPI ölçüm periyodu ve son değerler; hedef sapmalarında alınan aksiyon; risk kontrollerinin etkinlik doğrulaması.",
+      "evidence": "Son 2 dönemin SPI raporu, EGGK sunumu.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Madde 9(1)"
+        }
+      ]
+    },
+    {
+      "key": "SMS-17",
+      "topic": "SMS",
+      "section": "Emniyet güvencesi",
+      "sort_order": 17,
+      "question": "Kabul edilebilir ve kabul edilemez davranışın sınırları ile disiplin muafiyeti koşulları (adil kültür) belirlenmiş ve uygulanıyor mu?",
+      "checkpoints": "Yazılı adil kültür politikası; muafiyet koşulları; varsa bir vakada uygulanış örneği; çalışanların politikayı bilmesi.",
+      "evidence": "Adil kültür politikası, vaka kaydı (anonim).",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Madde 9(1)"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Madde 5(7)"
+        }
+      ]
+    },
+    {
+      "key": "SMS-18",
+      "topic": "SMS",
+      "section": "Emniyet güvencesi",
+      "sort_order": 18,
+      "question": "Değişiklik yönetimi süreci tanımlı mı ve son değişikliklerde değişiklik öncesi emniyet değerlendirmesi yapılmış mı?",
+      "checkpoints": "Süreç tanımı; son 12 aydaki organizasyonel/operasyonel değişikliklerden (yönetici, uçak, rota, tedarikçi, prosedür) örneklem; değişiklik öncesi risk değerlendirmesi; etkisizleşen risk kontrollerinin kapatılması.",
+      "evidence": "Değişiklik kaydı, ilgili risk değerlendirmeleri.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Madde 9(1)"
+        }
+      ]
+    },
+    {
+      "key": "SMS-19",
+      "topic": "SMS",
+      "section": "Emniyet güvencesi",
+      "sort_order": 19,
+      "question": "Hedeflenen seviyenin altında kalan emniyet performansının nedenleri analiz edilip giderilerek SMS sürekli iyileştiriliyor mu?",
+      "checkpoints": "Sapma analizleri; kök neden; düzeltici/önleyici faaliyetler ve kapanış; SMS iç değerlendirmesi.",
+      "evidence": "Düzeltici faaliyet kayıtları, iyileştirme planı.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Madde 9(1)"
+        }
+      ]
+    },
+    {
+      "key": "SMS-20",
+      "topic": "SMS",
+      "section": "Emniyet güvencesi",
+      "sort_order": 20,
+      "question": "Uyumluluk izleme (kalite) sistemi SMS'in etkinliğini bağımsız olarak izliyor ve gerektiğinde düzeltici faaliyet başlatıyor mu?",
+      "checkpoints": "Denetim programında SMS sahası ve son denetim tarihi; denetçinin SMS'ten bağımsızlığı; SMS'e yönelik bulgular ve kapanış durumu.",
+      "evidence": "Denetim programı, son SMS denetim raporu, bulgu listesi.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Madde 5(5)"
+        }
+      ]
+    },
+    {
+      "key": "SMS-21",
+      "topic": "SMS",
+      "section": "Emniyet güvencesi",
+      "sort_order": 21,
+      "question": "Dışarıdan alınan hizmetlerin emniyet performansı izleniyor ve hizmet sağlayıcıların SMS'iyle koordinasyon kurulmuş mu?",
+      "checkpoints": "Emniyet açısından kritik hizmet sağlayıcı listesi; sözleşmelerde emniyet şartları; gözetim/denetim kayıtları; EGGK'nın alt yüklenici gözetimini izlemesi (Ek-2(1)(d)).",
+      "evidence": "Tedarikçi listesi, sözleşme örneği, tedarikçi denetim kaydı.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Ek-6(3)"
+        }
+      ]
+    },
+    {
+      "key": "SMS-22",
+      "topic": "SMS",
+      "section": "Emniyet teşviki",
+      "sort_order": 22,
+      "question": "Tüm personel için rolüne uygun bir emniyet eğitim programı uygulanıyor ve eğitimler kayıt altında mı?",
+      "checkpoints": "Eğitim programı (ilk ve tekrar); rol bazlı içerik; personel örnekleminde eğitim kayıtları ve süreleri.",
+      "evidence": "Eğitim programı, 5 personelin eğitim kaydı.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Madde 10"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHY-SMS",
+          "ref": "Madde 10"
+        }
+      ]
+    },
+    {
+      "key": "SMS-23",
+      "topic": "SMS",
+      "section": "Emniyet teşviki",
+      "sort_order": 23,
+      "question": "Emniyet iletişimi (bülten, duyuru, ders çıkarılan konular) düzenli yapılıyor ve alınan önlemlerin gerekçesi açıklanıyor mu?",
+      "checkpoints": "İletişim kanalları ve sıklığı; son dönem yayınları; kritik emniyet bilgisinin ilgili personele ulaşması.",
+      "evidence": "Son 3 emniyet bülteni/duyurusu.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Madde 10"
+        }
+      ]
+    },
+    {
+      "key": "SMS-24",
+      "topic": "SMS",
+      "section": "Emniyet teşviki",
+      "sort_order": 24,
+      "question": "Kritik emniyet verilerinin ilgili birimler arasında paylaşıldığı güvenli bir paylaşım ağı var mı?",
+      "checkpoints": "Paylaşım yöntemi; erişim yetkileri ve gizlilik; birimler arası paylaşım örneği.",
+      "evidence": "Paylaşım sistemi/klasör yetki listesi, paylaşım örneği.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Madde 10"
+        }
+      ]
+    },
+    {
+      "key": "SMS-25",
+      "topic": "SMS",
+      "section": "Emniyet teşviki",
+      "sort_order": 25,
+      "question": "Üst yönetimin taahhüdü ve uygulamalarıyla olumlu bir emniyet kültürü oluşturuluyor ve emniyetli davranış teşvik ediliyor mu?",
+      "checkpoints": "Emniyet kültürü ölçümü (anket vb.); üst yönetimin emniyet toplantılarına katılımı; motivasyon artırıcı tedbirler (5(7)); kabul edilebilir emniyet seviyesinde faaliyet (5(1)).",
+      "evidence": "Kültür anketi sonucu, ödül/teşvik kaydı, yönetim katılım kanıtı.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Madde 5(6)"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Madde 5(1)"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHY-SMS",
+          "ref": "Madde 5"
+        }
+      ]
+    },
+    {
+      "key": "ERP-01",
+      "topic": "ERP",
+      "section": "Acil durum eylem planı",
+      "sort_order": 1,
+      "question": "SMS ile bütünleşik, güncel bir acil durum eylem planı (ADEP/ERP) var mı ve diğer kuruluşların planlarıyla koordine edilmiş mi?",
+      "checkpoints": "Normalden acil duruma ve geri dönüşe geçiş; acil durum yetkilileri ve sorumlulukları; kilit personelin yetkilendirilmesi; Ek-5(5) a–j başlıkları (uyum matrisinde ayrıca izlenir); işletmenin ölçeğini yansıtması (Ek-5(1)); güncel iletişim listesi.",
+      "evidence": "ERP el kitabı, iletişim listesi ve son güncelleme tarihi, koordinasyon yazışmaları.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Ek-5(2)"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Ek-5"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Ek-5(1)"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Ek-5(5)"
+        }
+      ]
+    },
+    {
+      "key": "ERP-02",
+      "topic": "ERP",
+      "section": "Acil durum eylem planı",
+      "sort_order": 2,
+      "question": "Acil durum görev akış şemaları hazırlanmış ve ilgili personel ADEP eğitimini almış mı?",
+      "checkpoints": "Görev akış şemaları (checklist); eğitim programı ve kayıtları; personel örnekleminde görevini bilme.",
+      "evidence": "Akış şemaları, ADEP eğitim kayıtları.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Ek-5(3)"
+        }
+      ]
+    },
+    {
+      "key": "ERP-03",
+      "topic": "ERP",
+      "section": "Acil durum eylem planı",
+      "sort_order": 3,
+      "question": "ADEP düzenli aralıklarla tatbik ediliyor ve tatbikat sonuçlarına göre plan iyileştiriliyor mu?",
+      "checkpoints": "Son tatbikat tarihi ve türü; planlama/değerlendirme sorumluları; tatbikat raporu; tespit edilen eksiklikler ve kapanışları; ekipman ve tesislerin işlerliği.",
+      "evidence": "Tatbikat planı ve raporu, düzeltici faaliyet kaydı.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-SMS",
+          "ref": "Ek-5(4)"
+        }
+      ]
+    }
+  ]
+}

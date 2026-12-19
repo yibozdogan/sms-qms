@@ -99,6 +99,22 @@ Uyum matrisinde her maddenin altında son denetim tarihi ve açık bulgu sayıs�
 
 Tasarım: `docs/superpowers/specs/2026-12-17-compliance-monitoring-design.md`, kabul testleri: `docs/uat/cm1-bulgu-cap-uat.md`, `docs/uat/cm2-denetim-programi-uat.md`.
 
+### Kontrol formu soru bankası
+
+Sorular `regulations/checklists/*.json` dosyalarında konu (saha kodu) altında tutulur; her soru birden fazla mevzuat maddesine,
+farklı yetki alanlarından da (SHGM, EASA, FAA...) bağlanabilir ("tek soru, çok referans"). Dosya servis rolüyle yüklenir;
+referanslar mevzuatın **yürürlükteki** revizyonundaki maddeye bağlanır, yürürlüğe alınmamış mevzuata referans verilemez:
+
+```bash
+npm run import:question-bank -- regulations/checklists/sms-erp.json   # anahtara (SMS-01...) göre ekler/günceller
+```
+
+`/denetim/formlar/banka` bankayı gösterir (uyum yöneticisi soru ve referans ekler, pasifleştirir; eski revizyona bağlı referans sarı görünür).
+`/denetim/formlar/yeni?saha=…` bankadan soruları (tümü ya da seçilenler) ve referansları gösterilecek otoriteleri seçip formu oluşturur
+(`create_checklist_template`); sahanın önceki etkin formu pasifleşir. Denetim başlarken bankadaki güncel soru, kontrol noktaları, beklenen kanıt ve
+formun otoritelerine ait referanslar denetime kopyalanır (`audit_checklist_item_refs`); uyum matrisi madde özeti tüm referanslardan sayılır.
+Kabul testleri: `docs/uat/cm4-soru-bankasi-uat.md`.
+
 ## Veritabanı kuralları (özet)
 
 - Her yeni iş tablosu `select public.enable_audit('public.<tablo>');` ile audit'e bağlanır;
