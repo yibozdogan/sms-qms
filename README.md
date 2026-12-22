@@ -107,6 +107,7 @@ referanslar mevzuatın **yürürlükteki** revizyonundaki maddeye bağlanır, y�
 
 ```bash
 npm run import:question-bank -- regulations/checklists/sms-erp.json   # anahtara (SMS-01...) göre ekler/günceller
+npm run import:question-bank -- regulations/checklists/ops1.json      # Uçuş operasyonu (OPS-01...)
 ```
 
 `/denetim/formlar/banka` bankayı gösterir (uyum yöneticisi soru ve referans ekler, pasifleştirir; eski revizyona bağlı referans sarı görünür).

@@ -1,0 +1,896 @@
+{
+  "title": "Uçuş operasyonu (OPS1) kontrol formu soru bankası",
+  "source": "SHT-OPS Değ. 22.09.2026, SHT-GRF Değ.01, SHT-OPS UOD/EB, SHY-6A, HUD genelgeleri",
+  "questions": [
+    {
+      "key": "OPS-01",
+      "topic": "OPS",
+      "section": "Genel ve operasyon el kitabı",
+      "sort_order": 1,
+      "question": "Uçuş operasyonları onaylı Operasyon El Kitabındaki (OM-A/B/C) usullere göre mi yürütülüyor? El kitabının operasyon bölümleri güncel ve onaylı mı?",
+      "checkpoints": "OM-A, OM-B (CL650) ve OM-C'nin onaylı son revizyonu; dağıtım listesi ve ekiplerdeki nüshaların güncelliği; SHGM onay yazıları; örneklenen 3 uçuşta uygulamanın el kitabıyla uyumu.",
+      "evidence": "Onaylı OM revizyon kaydı ve onay yazısı; dağıtım listesi; örneklenen uçuşların dosyaları.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "Madde 7"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.GEN.100"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHY-6A",
+          "ref": "Madde 38"
+        }
+      ]
+    },
+    {
+      "key": "OPS-02",
+      "topic": "OPS",
+      "section": "Genel ve operasyon el kitabı",
+      "sort_order": 2,
+      "question": "Ekip üyelerinin ve sorumlu kaptan pilotun görev, sorumluluk ve yetkileri el kitabında tanımlı mı ve uygulamada biliniyor mu?",
+      "checkpoints": "CAT.GEN.MPA.100 ekip sorumlulukları (görev için uygunluk, yorgunluk ve rahatsızlık bildirimi, olay raporlama); kaptan pilotun sorumlulukları (yolcu ve ekip emniyeti, uçuşa başlama/sürdürme kararı, kayıtlar) ve yetkisi; emniyetin tehlikeye atılmaması; ekiple görüşmede bilgi düzeyi.",
+      "evidence": "OM-A ilgili bölümleri; ekip görüşme notları; örnek uçuşta kaptan pilot kayıtları.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.GEN.MPA.100"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.GEN.MPA.105"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.GEN.MPA.110"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.GEN.MPA.175"
+        }
+      ]
+    },
+    {
+      "key": "OPS-03",
+      "topic": "OPS",
+      "section": "Genel ve operasyon el kitabı",
+      "sort_order": 3,
+      "question": "Kokpite giriş, yolcu kabininde ekip dışı personel ve kişilerin taşınmasına ilişkin kurallar tanımlı ve uygulanıyor mu?",
+      "checkpoints": "Kokpite giriş yetkisi olan kişiler ve kaptan pilot onayı; kabinde bulunan ekip dışı personelin görev ve yerleşimi; yolcu olarak kayıt dışı kimsenin taşınmaması, kişilerin taşınabileceği yerler.",
+      "evidence": "OM-A ilgili bölümler; örnek yolcu manifestoları ve kokpit giriş kayıtları.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.GEN.MPA.115"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.GEN.MPA.135"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.GEN.MPA.165"
+        }
+      ]
+    },
+    {
+      "key": "OPS-04",
+      "topic": "OPS",
+      "section": "Genel ve operasyon el kitabı",
+      "sort_order": 4,
+      "question": "Ekip içi iletişim için ortak dil belirlenmiş mi ve tüm ekip bu dili konuşabiliyor mu?",
+      "checkpoints": "OM-A'da ortak dil (ör. İngilizce) tanımı; ekip dil yeterlilikleri; yabancı uyruklu ekip varsa kontrol.",
+      "evidence": "OM-A; ekip dil yeterlilik kayıtları.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.GEN.MPA.120"
+        }
+      ]
+    },
+    {
+      "key": "OPS-05",
+      "topic": "OPS",
+      "section": "Genel ve operasyon el kitabı",
+      "sort_order": 5,
+      "question": "Uçağa taksi yaptırma yalnız yetkilendirilmiş kişilerce mi yapılıyor?",
+      "checkpoints": "Taksi yetkisi verilen pilotlar ve teknik personel listesi; yetkilendirme kriterleri ve eğitimi; telsiz kullanımı ve havaalanı bilgisi.",
+      "evidence": "Taksi yetki listesi; eğitim kayıtları.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.GEN.MPA.124"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.GEN.MPA.125"
+        }
+      ]
+    },
+    {
+      "key": "OPS-06",
+      "topic": "OPS",
+      "section": "Genel ve operasyon el kitabı",
+      "sort_order": 6,
+      "question": "Taşınabilir elektronik cihazlar (PED) ve elektronik uçuş çantası (EFB) kullanımı kurallara bağlanmış mı?",
+      "checkpoints": "Yolcu ve ekip PED politikası (uçuş safhalarına göre kısıt, lityum pil olayları); EFB yazılım ve donanım değerlendirmesi, EFB yöneticisi, veri güncelleme, yedek düzeni; EFB arızasında usul.",
+      "evidence": "OM-A PED ve EFB bölümleri; EFB risk değerlendirmesi; EFB veritabanı güncelleme kayıtları.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.GEN.MPA.140"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.GEN.MPA.141"
+        }
+      ]
+    },
+    {
+      "key": "OPS-07",
+      "topic": "OPS",
+      "section": "Genel ve operasyon el kitabı",
+      "sort_order": 7,
+      "question": "Psikoaktif madde yasağı uygulanıyor ve uçuş ekibinin erişebildiği cezaya dayanmayan bir destek programı var mı?",
+      "checkpoints": "Görev öncesi alkol/psikoaktif madde yasağı ve süreleri; destek programının tüm uçuş ekibine erişilebilir olması; gizlilik güvencesi ve kişisel verilerin korunması; programın tanıtımı.",
+      "evidence": "OM-A ilgili bölüm; destek programı sözleşmesi veya prosedürü; tanıtım kayıtları.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.GEN.MPA.170"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.GEN.MPA.215"
+        }
+      ]
+    },
+    {
+      "key": "OPS-08",
+      "topic": "OPS",
+      "section": "Belgeler ve kayıtlar",
+      "sort_order": 8,
+      "question": "Her uçuşta taşınması gereken belgeler, el kitapları ve bilgiler uçakta eksiksiz ve güncel mi? Yerde tutulması gereken bilgiler muhafaza ediliyor mu?",
+      "checkpoints": "CAT.GEN.MPA.180(a) listesi: AFM, tescil ve CofA asılları, gürültü sertifikası, AOC ve işletme şartları, radyo lisansı, 3. şahıs sigorta sertifikası, uçuş kayıt defteri, teknik kayıt defteri, ATS uçuş planı, haritalar, yolcu ve yük bilgileri vb.; acil durum ve hayatta kalma teçhizatı listesi; yerde saklanan OFP, yükleme ve yolcu bilgileri; otorite talebinde belgelerin süresinde sunulması.",
+      "evidence": "Uçakta yerinde kontrol (doküman çantası); yer muhafaza dosyaları; örnek talep yazışması.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.GEN.MPA.145"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.GEN.MPA.180"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.GEN.MPA.185"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.GEN.MPA.190"
+        }
+      ]
+    },
+    {
+      "key": "OPS-09",
+      "topic": "OPS",
+      "section": "Belgeler ve kayıtlar",
+      "sort_order": 9,
+      "question": "Uçuş kayıt defteri (journey log) her uçuş için eksiksiz dolduruluyor mu?",
+      "checkpoints": "Tescil, tarih, ekip isimleri ve görevleri, kalkış/varış yerleri ve saatleri, uçuş süresi, uçuşun niteliği, olaylar ve gözlemler, kaptan pilot imzası; saklama süresi.",
+      "evidence": "Son 3 aydan örneklenmiş uçuş kayıt defteri sayfaları.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "ORO.MLR.110"
+        }
+      ]
+    },
+    {
+      "key": "OPS-10",
+      "topic": "OPS",
+      "section": "Belgeler ve kayıtlar",
+      "sort_order": 10,
+      "question": "Yer hizmetleri (handling) sözleşmeli mi? Self-handling yapılıyorsa ek sorumluluklar karşılanıyor mu?",
+      "checkpoints": "Kullanılan havalimanlarında handling sözleşmeleri; self-handling yapılan yerlerde yer hizmetleri usulleri, personel eğitimi ve gözetimi; sözleşmeli hizmetin QMS gözetim planında yer alması.",
+      "evidence": "Handling sözleşmeleri; yer hizmetleri prosedürleri; eğitim kayıtları.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.GEN.MPA.220"
+        }
+      ]
+    },
+    {
+      "key": "OPS-11",
+      "topic": "OPS",
+      "section": "Havaalanları, rotalar ve minimumlar",
+      "sort_order": 11,
+      "question": "Kullanılan havaalanları uçak tipine ve operasyona uygun mu? Uygun havaalanı ve uçak kategorisi değerlendirmesi yapılıyor mu?",
+      "checkpoints": "Havaalanı değerlendirme ve kategori (A/B/C) sistemi; pist uzunluğu, itfaiye (RFFS) kategorisi, servisler; CL650 yaklaşma kategorisi; kategori C havaalanları için ekip brifingi.",
+      "evidence": "Havaalanı veritabanı/değerlendirme formları; OM-C; ekip havaalanı brifing kayıtları.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.105"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.107"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.320"
+        }
+      ]
+    },
+    {
+      "key": "OPS-12",
+      "topic": "OPS",
+      "section": "Havaalanları, rotalar ve minimumlar",
+      "sort_order": 12,
+      "question": "Havaalanı asgari operasyon limitleri belirlenmiş ve yaklaşma ile iniş kurallarına uyuluyor mu?",
+      "checkpoints": "Asgari limitlerin belirlenme yöntemi (DH/MDA, RVR/VIS, devlet minimumlarından düşük olmaması); CDFA tekniği; yaklaşmanın başlatılması ve sürdürülmesi (approach ban); eşik geçiş yüksekliği; EFVS kullanımı yoksa OM'de bunun belirtilmesi.",
+      "evidence": "OM-A ve OM-C minimum bölümleri; örnek uçuşlarda hava raporu ve yaklaşma kararı; Jeppesen/minimum tabloları.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.110"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.115"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.300"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.305"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.310"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.312"
+        }
+      ]
+    },
+    {
+      "key": "OPS-13",
+      "topic": "OPS",
+      "section": "Havaalanları, rotalar ve minimumlar",
+      "sort_order": 13,
+      "question": "Aletli kalkış/yaklaşma usulleri, PBN ve gürültü azaltma prosedürleri tanımlı ve uygulanıyor mu?",
+      "checkpoints": "Devlet tarafından yayımlanan usullerin kullanımı; RNAV/RNP operasyonları için ekip eğitimi ve navigasyon veritabanı; NADP prosedürleri.",
+      "evidence": "OM-A/B ilgili bölümler; navigasyon veritabanı güncelleme kayıtları; PBN eğitim kayıtları.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.125"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.126"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.130"
+        }
+      ]
+    },
+    {
+      "key": "OPS-14",
+      "topic": "OPS",
+      "section": "Havaalanları, rotalar ve minimumlar",
+      "sort_order": 14,
+      "question": "Rotalar ve operasyon alanları seçilirken asgari uçuş irtifaları belirleniyor ve uygulanıyor mu?",
+      "checkpoints": "Rota ve alanların uçağın ve teçhizatın yeteneklerine uygunluğu; asgari irtifaların hesap yöntemi (MORA, MSA, OEI drift-down ile uyum); uçuşta asgari irtifaların altına inilmemesi.",
+      "evidence": "OM-A rota ve irtifa bölümü; OFP örnekleri.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.135"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.145"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.270"
+        }
+      ]
+    },
+    {
+      "key": "OPS-15",
+      "topic": "OPS",
+      "section": "Havaalanları, rotalar ve minimumlar",
+      "sort_order": 15,
+      "question": "Hava trafik hizmetleri kullanımı, altimetre ayarı ve ATS uçuş planı sunumu kurallara uygun mu?",
+      "checkpoints": "Tüm uçuşlarda ATS kullanımı; altimetre kontrolü ve ayar usulleri (QNH/QNE, geçiş irtifası); uçuş planının sunulması ve gerektiğinde değiştirilmesi.",
+      "evidence": "OM-A ilgili bölümler; örnek ATS uçuş planları.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.100"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.101"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.177"
+        }
+      ]
+    },
+    {
+      "key": "OPS-16",
+      "topic": "OPS",
+      "section": "Uçuş hazırlığı ve yakıt",
+      "sort_order": 16,
+      "question": "Her uçuş için performans, kısıtlamalar ve beklenen koşullar dikkate alınarak operasyonel uçuş planı (OFP) hazırlanıyor mu?",
+      "checkpoints": "OFP içeriği (rota, yakıt, ağırlıklar, hava durumu, NOTAM, yedekler); OFP'nin kaptan pilotça onayı ve uçuş sonrası saklanması; dışarıdan alınan uçuş harekât hizmetinin gözetimi.",
+      "evidence": "Son 3 aydan örneklenmiş 5 OFP; NOTAM ve meteoroloji paketleri; uçuş harekât sözleşmesi.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.175"
+        }
+      ]
+    },
+    {
+      "key": "OPS-17",
+      "topic": "OPS",
+      "section": "Uçuş hazırlığı ve yakıt",
+      "sort_order": 17,
+      "question": "Yakıt/enerji planı ve yakıt planlama politikası tanımlı mı, OFP'lerde doğru uygulanıyor mu?",
+      "checkpoints": "Yakıt bileşenleri: taksi, yolculuk, ihtiyat (contingency), yedek, nihai rezerv, ilave ve takdiri yakıt; temel/değiştirilmiş yakıt planı (onay gerekiyorsa); uçuşta yeniden planlama; tüketim izleme ve düzeltme faktörleri.",
+      "evidence": "OM-A yakıt politikası; örnek OFP'lerde yakıt hesabı kontrolü; yakıt tüketim izleme kayıtları.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.180"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.181"
+        }
+      ]
+    },
+    {
+      "key": "OPS-18",
+      "topic": "OPS",
+      "section": "Uçuş hazırlığı ve yakıt",
+      "sort_order": 18,
+      "question": "Varış, kalkış ve yol üzeri yedek havaalanı seçimi politikaya göre yapılıyor mu?",
+      "checkpoints": "Kalkış yedeği gerektiren koşullar; varış yedeği sayısı ve hava durumu planlama minimumları; izole havaalanı uygulaması; yedeklerin iniş performansı açısından uygunluğu.",
+      "evidence": "Örnek OFP'lerde yedek seçimi ve hava durumu kontrolü; OM-A ilgili bölüm.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.182"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.POL.A.225"
+        }
+      ]
+    },
+    {
+      "key": "OPS-19",
+      "topic": "OPS",
+      "section": "Uçuş hazırlığı ve yakıt",
+      "sort_order": 19,
+      "question": "Uçuş sırasında yakıt yönetimi yapılıyor ve asgari yakıt/acil yakıt bildirimleri doğru kullanılıyor mu?",
+      "checkpoints": "Uçuşta yakıt kontrolleri ve kayıtları; 'MINIMUM FUEL' ve 'MAYDAY FUEL' bildirim kriterleri; nihai rezervin korunması; yakıt olaylarının raporlanması.",
+      "evidence": "Uçuş kayıtları/OFP üzerindeki yakıt kontrolleri; olay raporları.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.185"
+        }
+      ]
+    },
+    {
+      "key": "OPS-20",
+      "topic": "OPS",
+      "section": "Uçuş hazırlığı ve yakıt",
+      "sort_order": 20,
+      "question": "Yakıt ve yağ ikmali usulleri, yolcu varken ya da özel yakıt ikmal/boşaltma durumları tanımlı mı?",
+      "checkpoints": "Yakıt kalitesi ve miktar doğrulaması; yağ ikmali; yolcu uçakta iken ikmal usulleri (varsa); özel yakıt ikmali/boşaltma koşulları.",
+      "evidence": "Yakıt fişleri ve kalite kayıtları; OM-A ilgili bölüm.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.200"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.260"
+        }
+      ]
+    },
+    {
+      "key": "OPS-21",
+      "topic": "OPS",
+      "section": "Performans ve ağırlık-denge",
+      "sort_order": 21,
+      "question": "Performans sınıfı A hesapları (kalkış, kalkışta mânia kleransı) onaylı verilerle yapılıyor mu?",
+      "checkpoints": "AFM performans verilerinin kullanımı; kalkış performans hesabı yöntemi/yazılımı ve doğrulaması; pist durumu, sıcaklık, rüzgar, eğim düzeltmeleri; mânia verisinin kaynağı ve güncelliği; motor arızası prosedürleri (EOSID).",
+      "evidence": "Örnek kalkış performans hesapları; performans yazılımı doğrulama kaydı; EOSID dokümanları.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.POL.A.100"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.POL.A.105"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.POL.A.200"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.POL.A.205"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.POL.A.210"
+        }
+      ]
+    },
+    {
+      "key": "OPS-22",
+      "topic": "OPS",
+      "section": "Performans ve ağırlık-denge",
+      "sort_order": 22,
+      "question": "Yol üzerinde bir motor çalışmaz (OEI) durumu için arazi kleransı ve drift-down planlaması yapılıyor mu?",
+      "checkpoints": "Kritik rota segmentleri için OEI net uçuş yolu; drift-down ve kaçış rotaları; yüksek arazi üzerindeki rotalar için usuller.",
+      "evidence": "Drift-down analizleri; OM-C rota bilgileri.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.POL.A.215"
+        }
+      ]
+    },
+    {
+      "key": "OPS-23",
+      "topic": "OPS",
+      "section": "Performans ve ağırlık-denge",
+      "sort_order": 23,
+      "question": "İniş performansı kuru, ıslak ve kirli pistler için hesaplanıyor ve varışta iniş mesafesi kontrolü yapılıyor mu?",
+      "checkpoints": "Planlamada gerekli iniş mesafesi (kuru/ıslak/kirli); varış zamanında uçuş sırasında iniş mesafesi değerlendirmesi (TALPA/GRF, RWYCC kullanımı); RCR'nin doğru yorumlanması; frenleme beklenenden kötüyse AIREP bildirimi.",
+      "evidence": "Örnek iniş performans hesapları; GRF/RCR eğitim kayıtları; OM-A/B ilgili bölüm.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.POL.A.230"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.POL.A.235"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.303"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.311"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-GRF",
+          "ref": "Madde 6"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-GRF",
+          "ref": "Madde 7"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-GRF",
+          "ref": "Madde 8"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-GRF",
+          "ref": "Madde 9"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-GRF",
+          "ref": "Madde 10"
+        }
+      ]
+    },
+    {
+      "key": "OPS-24",
+      "topic": "OPS",
+      "section": "Performans ve ağırlık-denge",
+      "sort_order": 24,
+      "question": "Özel performans onayı gerektiren operasyonlar (artırılmış yatış açısı, dik yaklaşma, kısa iniş, azaltılmış iniş mesafesi) onaysız yapılmıyor mu?",
+      "checkpoints": "Bu operasyonların yapılıp yapılmadığı; yapılıyorsa SHGM onayı, ekip eğitimi ve usuller; yapılmıyorsa OM'de yasak/kapsam dışı ifadesi.",
+      "evidence": "İşletme şartları (Ops Specs); OM-A ilgili bölüm; örnek uçuşlarda havaalanı listesi.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.POL.A.240"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.POL.A.245"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.POL.A.250"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.POL.A.255"
+        }
+      ]
+    },
+    {
+      "key": "OPS-25",
+      "topic": "OPS",
+      "section": "Performans ve ağırlık-denge",
+      "sort_order": 25,
+      "question": "Ağırlık-denge ve yükleme her uçuş için onaylı verilerle hazırlanıp kaptan pilotça kabul ediliyor mu?",
+      "checkpoints": "Kuru operasyon ağırlığı ve ağırlık merkezi (son tartım); standart/gerçek yolcu ve bagaj ağırlıkları; yükleme belgesi ve son dakika değişiklikleri; yük kontrol süreci ve sorumluları; belgelerin saklanması.",
+      "evidence": "Tartım raporu; örnek yükleme ve ağırlık-denge belgeleri; OM-A ilgili bölüm.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.POL.MAB.100"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.POL.MAB.105"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.POL.MAB.110"
+        }
+      ]
+    },
+    {
+      "key": "OPS-26",
+      "topic": "OPS",
+      "section": "Yolcu ve kabin",
+      "sort_order": 26,
+      "question": "Özel durumlu yolcular, bagaj yükleme ve yolcu oturma düzeni kurallara uygun mu?",
+      "checkpoints": "SCP (engelli, hasta, refakatsiz çocuk, sınır dışı edilen vb.) kabul koşulları ve bildirimi; kabin bagajının emniyete alınması ve sınırları; acil çıkış sıralarına oturtma kuralları.",
+      "evidence": "OM-A ilgili bölümler; örnek SCP bildirimleri.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.155"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.160"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.165"
+        }
+      ]
+    },
+    {
+      "key": "OPS-27",
+      "topic": "OPS",
+      "section": "Yolcu ve kabin",
+      "sort_order": 27,
+      "question": "Yolcu brifingi veriliyor, kabin emniyete alınıyor ve koltuk/kemer, sigara ve tahliye yardımcılarına ilişkin kurallar uygulanıyor mu?",
+      "checkpoints": "Kalkıştan önce ve gerektiğinde yolcu brifingi ve emniyet kartları; kalkış/iniş öncesi kabin ve mutfağın emniyete alınması; emniyet kemeri kullanımı; sigara yasağı; tahliye yardımcılarının hazırda olması; kabin hizmet elemanının rolü.",
+      "evidence": "Brifing metni ve emniyet kartları; kabin kontrol listeleri; yerinde gözlem.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.170"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.220"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.225"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.230"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.240"
+        }
+      ]
+    },
+    {
+      "key": "OPS-28",
+      "topic": "OPS",
+      "section": "Yer ve uçuş prosedürleri",
+      "sort_order": 28,
+      "question": "Geri itme ve çekme, ekiplerin istasyonlarında bulunması ve kulaklık kullanımı kurallara uygun mu?",
+      "checkpoints": "Geri itme/çekme usulleri ve kullanılan ekipman; kalkış ve inişte ve gerekli safhalarda ekibin istasyonunda olması; kulaklık ve boom mikrofon kullanımı.",
+      "evidence": "OM-A/B ilgili bölümler; handling sözleşmesindeki geri itme maddeleri.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.205"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.210"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.215"
+        }
+      ]
+    },
+    {
+      "key": "OPS-29",
+      "topic": "OPS",
+      "section": "Yer ve uçuş prosedürleri",
+      "sort_order": 29,
+      "question": "Meteorolojik koşullar ve kalkış koşulları uçuşa başlamadan ve uçuş sırasında değerlendiriliyor mu?",
+      "checkpoints": "VFR/IFR uçuşa başlama ve sürdürme koşulları; varış ve yedeklerde hava durumu; kalkışta hava ve pist durumu ile minimumların karşılanması.",
+      "evidence": "Örnek uçuş meteoroloji paketleri; OM-A ilgili bölüm.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.245"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.246"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.265"
+        }
+      ]
+    },
+    {
+      "key": "OPS-30",
+      "topic": "OPS",
+      "section": "Yer ve uçuş prosedürleri",
+      "sort_order": 30,
+      "question": "Buzlanma ve diğer kirleticiler için yer (de/anti-icing) ve uçuş prosedürleri tanımlı ve uygulanıyor mu?",
+      "checkpoints": "Temiz uçak konsepti; de/anti-icing hizmet sağlayıcıları ve holdover tabloları; kontrol ve sorumluluk; bilinen veya beklenen buzlanmada uçuş usulleri ve uçak sertifikasyonu.",
+      "evidence": "De/anti-icing prosedürü ve sözleşmeleri; holdover tablosu sürümü; örnek kayıtlar.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.250"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.255"
+        }
+      ]
+    },
+    {
+      "key": "OPS-31",
+      "topic": "OPS",
+      "section": "Yer ve uçuş prosedürleri",
+      "sort_order": 31,
+      "question": "İlave oksijen, yere yakınlık uyarı sistemi (TAWS) ve ACAS kullanım usulleri tanımlı ve uygulanıyor mu?",
+      "checkpoints": "Oksijen kullanım irtifaları ve miktar planlaması; TAWS ve ACAS (TCAS II) uyarılarına müdahale usulleri ve eğitim; sistemlerin çalışır durumda olması.",
+      "evidence": "OM-A/B ilgili bölümler; eğitim kayıtları; TCAS RA olay raporları.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.285"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.290"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.295"
+        }
+      ]
+    },
+    {
+      "key": "OPS-32",
+      "topic": "OPS",
+      "section": "Yer ve uçuş prosedürleri",
+      "sort_order": 32,
+      "question": "Ticari uçuşlarda normal olmayan veya acil durumların simülasyonu yapılmaması kuralına uyuluyor mu?",
+      "checkpoints": "Yolcu veya yük taşınan uçuşlarda simüle edilmiş arıza/acil durum yasağı; eğitim uçuşlarının ayrımı.",
+      "evidence": "OM-A ilgili bölüm; eğitim ve hat uçuş kayıtları.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "CAT.OP.MPA.275"
+        }
+      ]
+    },
+    {
+      "key": "OPS-33",
+      "topic": "OPS",
+      "section": "Direktifler, ramp ve uçuş izinleri",
+      "sort_order": 33,
+      "question": "SHGM uçuş operasyon direktifleri (UOD) ve emniyet bültenleri takip edilip uygulanıyor mu?",
+      "checkpoints": "UOD/EB takip sistemi ve sorumlusu; uygulanabilirlik değerlendirmesi; ekiplere dağıtım ve okundu kaydı; uyum süreleri.",
+      "evidence": "UOD/EB takip listesi; dağıtım ve okundu kayıtları.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS UOD/EB",
+          "ref": "Madde 5"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS UOD/EB",
+          "ref": "Madde 6"
+        }
+      ]
+    },
+    {
+      "key": "OPS-34",
+      "topic": "OPS",
+      "section": "Direktifler, ramp ve uçuş izinleri",
+      "sort_order": 34,
+      "question": "Ramp denetimlerinde (SAFA/SACA) çıkan bulgular kayıt altına alınıp kapatılıyor mu?",
+      "checkpoints": "Ramp denetim raporlarının takibi; bulgulara düzeltici faaliyet ve süreleri; tekrar eden bulguların analizi.",
+      "evidence": "Ramp denetim raporları ve kapanış kayıtları.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "SHT-OPS",
+          "ref": "Madde 6"
+        }
+      ]
+    },
+    {
+      "key": "OPS-35",
+      "topic": "OPS",
+      "section": "Direktifler, ramp ve uçuş izinleri",
+      "sort_order": 35,
+      "question": "Türk hava sahası ve yurt dışı uçuş izinleri, izin başvurularındaki sigorta belgeleri ve kabotaj kuralları uygulanıyor mu?",
+      "checkpoints": "Uçuş izni başvuru süreci ve sorumlusu; başvuruda gönderilen sigorta belgelerinin geçerliliği; iş uçuşları ve kabotaj kısıtları; yabancı tescilli uçak kullanımı (kiralama) varsa koşullar.",
+      "evidence": "Uçuş izni başvuruları ve onayları; sigorta belgeleri.",
+      "refs": [
+        {
+          "authority": "SHGM",
+          "regulation": "HUD-2017/1",
+          "ref": "Giriş"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "HUD-2017/1",
+          "ref": "Madde 1"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "HUD-2017/1",
+          "ref": "Madde 2"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "HUD-2017/1",
+          "ref": "Madde 3"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "HUD-2017/1",
+          "ref": "Madde 4"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "HUD-2020/1",
+          "ref": "Madde 5"
+        },
+        {
+          "authority": "SHGM",
+          "regulation": "HUD-2022/1",
+          "ref": "Madde 4"
+        }
+      ]
+    }
+  ]
+}
