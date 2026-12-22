@@ -23,15 +23,23 @@ async function main() {
 
   // Dosyadaki mevzuatların yürürlükteki revizyon maddeleri.
   const codes = [...new Set(bank.questions.flatMap((q) => q.refs.map((r) => r.regulation)))];
-  const { data: reqs, error: rErr } = await db
-    .from("requirements")
-    .select("id, ref, revision:regulation_revisions!inner(status, regulation:regulations!inner(code, authority:authorities!inner(code)))")
-    .eq("revision.status", "current")
-    .in("revision.regulation.code", codes)
-    .limit(10000)
-    .returns<Req[]>();
-  if (rErr) fail(rErr.message);
-  const idOf = new Map((reqs ?? []).map((r) => [refKey({ authority: r.revision.regulation.authority.code, regulation: r.revision.regulation.code, ref: r.ref }), r.id]));
+  // PostgREST yanıtı sunucu ayarıyla (max-rows, varsayılan 1000) kesilir; maddeler sayfa sayfa okunur.
+  const PAGE = 1000;
+  const reqs: Req[] = [];
+  for (let from = 0; ; from += PAGE) {
+    const { data, error } = await db
+      .from("requirements")
+      .select("id, ref, revision:regulation_revisions!inner(status, regulation:regulations!inner(code, authority:authorities!inner(code)))")
+      .eq("revision.status", "current")
+      .in("revision.regulation.code", codes)
+      .order("id")
+      .range(from, from + PAGE - 1)
+      .returns<Req[]>();
+    if (error) fail(error.message);
+    reqs.push(...(data ?? []));
+    if (!data || data.length < PAGE) break;
+  }
+  const idOf = new Map(reqs.map((r) => [refKey({ authority: r.revision.regulation.authority.code, regulation: r.revision.regulation.code, ref: r.ref }), r.id]));
   const missing = bank.questions.flatMap((q) => q.refs.filter((r) => !idOf.has(refKey(r))).map((r) => `${q.key}: ${r.authority} ${r.regulation} ${r.ref}`));
   if (missing.length) {
     fail(`Yürürlükteki revizyonda bulunamayan referanslar (mevzuat yürürlüğe alınmamış olabilir):\n  - ${missing.join("\n  - ")}`);
