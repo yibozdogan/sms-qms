@@ -10,7 +10,7 @@ import { RefBadges, auditRefs } from "@/components/ref-badges";
 import { EVIDENCE_BUCKET, formatBytes } from "@/lib/audits/evidence";
 import { EvidenceUpload } from "./evidence-upload";
 import {
-  AUDIT_STATUS_LABEL, AUDIT_TYPE_LABEL, CHECKLIST_RESULTS, CHECKLIST_RESULT_LABEL, NEEDS_FINDING, latestReschedule, reportBlockers,
+  AUDIT_STATUS_LABEL, AUDIT_TYPE_LABEL, CHECKLIST_RESULTS, CHECKLIST_RESULT_LABEL, findingFormUrl, latestReschedule, needsFinding, reportBlockers,
   type AuditStatus, type AuditType, type ChecklistResult,
 } from "@/lib/audits/labels";
 import { answerItem, cancelAudit, changeLead, reportAudit, rescheduleAudit, startAudit } from "../actions";
@@ -146,12 +146,15 @@ async function AuditContent({ params }: { params: Promise<{ id: string }> }) {
       {(items ?? []).length > 0 && (
         <section className="mb-6 text-sm">
           <h2 className="mb-2 text-lg font-semibold">Kontrol formu</h2>
+          {a.status === "yurutuluyor" && canRun && (
+            <p className="mb-2 text-xs text-slate-500">Uygunsuz veya Gözlem kaydettiğinizde bulgu formu kendiliğinden açılır.</p>
+          )}
           <ol className="space-y-3">
             {(items ?? []).map((i) => {
               const refs = auditRefs(i.refs);
-              const needsFinding = i.result && (NEEDS_FINDING as readonly string[]).includes(i.result) && !i.finding_id;
+              const rowNeedsFinding = needsFinding(i.result, i.finding_id);
               return (
-                <li key={i.id} className="rounded border p-3">
+                <li key={i.id} id={`satir-${i.id}`} className="scroll-mt-4 rounded border p-3">
                   <div className="mb-2">
                     {i.section && <p className="text-xs text-slate-500">{i.section}</p>}
                     <p className="font-medium">{i.sort_order}. {i.question}</p>
@@ -199,9 +202,9 @@ async function AuditContent({ params }: { params: Promise<{ id: string }> }) {
                   {i.finding_id && (
                     <p className="mt-1">Bulgu: <Link href={`/bulgular/${i.finding_id}`} className="underline">{findingNumber.get(i.finding_id) ?? "aç"}</Link></p>
                   )}
-                  {needsFinding && a.status === "yurutuluyor" && canRun && (
+                  {rowNeedsFinding && a.status === "yurutuluyor" && canRun && (
                     <p className="mt-1">
-                      <Link href={`/bulgular/yeni?denetim=${a.id}&soru=${i.id}`} className="text-red-700 underline">Bu satır için bulgu aç</Link>
+                      <Link href={findingFormUrl(a.id, i.id)} className="text-red-700 underline">Bu satır için bulgu aç</Link>
                     </p>
                   )}
                 </li>

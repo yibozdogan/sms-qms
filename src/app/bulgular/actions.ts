@@ -5,6 +5,7 @@ import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { userMessage } from "@/lib/db-error";
 import { LEVELS, SOURCES } from "@/lib/findings/labels";
+import { auditRowUrl } from "@/lib/audits/labels";
 
 export type ActionState = { error: string | null; ok?: boolean };
 
@@ -101,7 +102,8 @@ export async function createFinding(_prev: ActionState, formData: FormData): Pro
     revalidatePath(`/denetim/${auditId}`);
   }
   refresh();
-  redirect(`/bulgular/${data.id}`);
+  // Denetim satırından açılan bulgudan sonra denetçi formun kaldığı yerine döner.
+  redirect(auditId && itemId ? auditRowUrl(auditId, itemId) : `/bulgular/${data.id}`);
 }
 
 const CAP_FIELDS = ["root_cause", "correction", "corrective_action", "preventive_action"] as const;

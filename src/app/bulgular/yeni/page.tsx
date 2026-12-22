@@ -5,6 +5,7 @@ import { io } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
 import { AppNav } from "@/components/app-nav";
 import { LEVELS, LEVEL_LABEL, SOURCES, SOURCE_LABEL } from "@/lib/findings/labels";
+import { auditRowUrl } from "@/lib/audits/labels";
 import { ActionForm } from "../action-form";
 import { createFinding } from "../actions";
 
@@ -69,6 +70,12 @@ async function NewFindingContent({ searchParams }: { searchParams: Search }) {
           {ctx.item?.requirement_id && <input type="hidden" name="requirement_id" value={ctx.item.requirement_id} />}
           <p>Denetim <span className="font-medium">{ctx.audit.number}</span>{ctx.item && <> · soru: {ctx.item.question}</>}</p>
           {req && <p className="text-xs text-slate-600">Madde: {req.revision.regulation.code} {req.ref}</p>}
+          {ctx.item && (
+            <p className="mt-1 text-xs">
+              <Link href={auditRowUrl(ctx.audit.id, ctx.item.id)} className="underline">Bulgu açmadan denetime dön</Link>
+              <span className="text-slate-500"> (satır, bulguya bağlanana kadar raporu engeller)</span>
+            </p>
+          )}
         </div>
       )}
       <div className="grid grid-cols-2 gap-4">
@@ -105,7 +112,7 @@ async function NewFindingContent({ searchParams }: { searchParams: Search }) {
         </label>
       </div>
       <label className="flex flex-col gap-1">Başlık
-        <input name="title" className={INPUT} required maxLength={200} />
+        <input name="title" className={INPUT} required maxLength={200} defaultValue={ctx?.item?.question.slice(0, 200) ?? ""} />
       </label>
       <label className="flex flex-col gap-1">Açıklama (uygunsuzluk)
         <textarea name="description" className={INPUT} rows={4} required />

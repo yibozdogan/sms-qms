@@ -29,6 +29,21 @@ export const CHECKLIST_RESULT_LABEL: Record<ChecklistResult, string> = {
 /** Bu yanıtlar raporlanmadan önce bir bulguya bağlanmalı (report_audit ile aynı kural). */
 export const NEEDS_FINDING: readonly ChecklistResult[] = ["uygunsuz", "gozlem"];
 
+/** Satır Uygunsuz/Gözlem ise ve henüz bulguya bağlı değilse bulgu açılmalıdır. */
+export function needsFinding(result: string | null | undefined, findingId: string | null | undefined): boolean {
+  return !!result && (NEEDS_FINDING as readonly string[]).includes(result) && !findingId;
+}
+
+/** Denetimdeki bir form satırı için bulgu açma formunun adresi. */
+export function findingFormUrl(auditId: string, itemId: string): string {
+  return `/bulgular/yeni?denetim=${encodeURIComponent(auditId)}&soru=${encodeURIComponent(itemId)}`;
+}
+
+/** Bulgu açıldıktan sonra dönülecek denetim satırı. */
+export function auditRowUrl(auditId: string, itemId: string): string {
+  return `/denetim/${encodeURIComponent(auditId)}#satir-${encodeURIComponent(itemId)}`;
+}
+
 export const INTERVAL_STATUS_LABEL: Record<string, string> = {
   never: "Hiç denetlenmedi",
   overdue: "24 ay sınırı aşıldı",
