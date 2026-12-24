@@ -50,7 +50,7 @@ select is(
 select is(
   (select array_agg(distinct proname::text order by proname::text) from app_functions
     where has_function_privilege('authenticated', oid, 'EXECUTE')),
-  array['accept_applicability_suggestions', 'accept_applicability_suggestions_by_ids', 'add_provider_approval', 'add_provider_document', 'add_provider_feedback', 'add_provider_report', 'add_provider_service', 'approve_audit_program', 'business_day_after', 'can_add_evidence', 'can_open_providers', 'can_see_audit', 'can_see_finding', 'can_see_provider', 'can_see_provider_service', 'can_upload_provider_document', 'cancel_audit', 'check_provider_approval', 'correct_requirement_texts', 'create_checklist_template', 'decide_extension', 'enable_level_escalation', 'evidence_path_item', 'finding_extension_limit', 'has_role', 'is_aal2', 'is_active_user', 'is_cm_editor', 'is_finding_owner', 'is_lead_auditor', 'is_library_editor', 'is_manager', 'istanbul_today', 'mark_cap_implemented', 'my_due_counts', 'object_provider_report', 'provider_path_owner', 'record_effectiveness', 'record_seq', 'report_audit', 'review_cap', 'save_provider_contract', 'setup_provider_areas', 'start_audit', 'submit_cap', 'verify_finding', 'void_provider_document'],
+  array['accept_applicability_suggestions', 'accept_applicability_suggestions_by_ids', 'add_provider_approval', 'add_provider_document', 'add_provider_feedback', 'add_provider_report', 'add_provider_service', 'approve_audit_program', 'approved_provider_list', 'business_day_after', 'can_add_evidence', 'can_open_providers', 'can_see_audit', 'can_see_finding', 'can_see_provider', 'can_see_provider_service', 'can_upload_provider_document', 'cancel_audit', 'check_provider_approval', 'correct_requirement_texts', 'create_checklist_template', 'decide_extension', 'decide_provider_operation', 'decide_provider_status', 'enable_level_escalation', 'evidence_path_item', 'finding_extension_limit', 'has_role', 'is_aal2', 'is_active_user', 'is_cm_editor', 'is_finding_owner', 'is_lead_auditor', 'is_library_editor', 'is_manager', 'istanbul_today', 'mark_cap_implemented', 'my_due_counts', 'object_provider_report', 'provider_path_owner', 'provider_service_blocks', 'provider_service_listed', 'record_effectiveness', 'record_seq', 'report_audit', 'review_cap', 'save_provider_contract', 'setup_provider_areas', 'start_audit', 'submit_cap', 'verify_finding', 'void_provider_document'],
   'authenticated yalnızca izinli yardımcı fonksiyonları çalıştırabilir'
 );
 select is(
@@ -65,7 +65,7 @@ select is(
                       'audits_guard', 'audits_sync_due_item', 'audit_programs_guard', 'audit_checklist_items_guard', 'findings_audit_guard', 'audit_evidence_files_guard',
                       'assert_extension_allowed', 'escalate_level2_findings', 'effectiveness_due', 'audits_sync_effectiveness', 'effectiveness_sync_due_item', 'findings_follow_up_link',
                       'requirement_authority_code',
-                      'provider_area_code', 'provider_service_for_edit', 'insert_provider_document')),
+                      'provider_area_code', 'provider_service_for_edit', 'insert_provider_document', 'first_active_with_role', 'apply_provider_status')),
   null, 'service_role şema/tetikleyici fonksiyonlarını çalıştıramaz'
 );
 
