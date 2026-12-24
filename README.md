@@ -99,6 +99,10 @@ Uyum matrisinde her maddenin altında son denetim tarihi ve açık bulgu sayıs�
 
 Tasarım: `docs/superpowers/specs/2026-12-17-compliance-monitoring-design.md`, kabul testleri: `docs/uat/cm1-bulgu-cap-uat.md`, `docs/uat/cm2-denetim-programi-uat.md`.
 
+### Hizmet sağlayıcılar
+
+`/saglayicilar`: P-QM-013 kapsamındaki bakım, simülatör, eğitim, yer hizmeti, FBO ve dispatch sağlayıcıları. Onaylı liste elle düzenlenmez: statüsü Onaylı veya Koşullu olan ve "Yeni hizmet alınmaz" nedeni bulunmayan hizmetler kendiliğinden görünür (`provider_service_blocks`, `provider_service_listed`). Statü kararını Emniyet ve Uyumluluk İzleme Direktörü verir (`decide_provider_status`); operasyona etkisi olan karar aynı gün sorumlu müdüre gider (`decide_provider_operation`). Onay süreleri `run_provider_rules` ile her gün 04:55 UTC'de izlenir; süre dolunca güncel belge için 10 iş günü tanınır. İlk kullanımda Direktör `/saglayicilar/ayarlar` ekranında dört sahanın sorumlusunu ve yılın dini bayramlarını girer. Belgeler özel `provider-documents` deposundadır. F-QM-010 yazdırılabilir sayfa ve CSV olarak alınır.
+
 ### Kontrol formu soru bankası
 
 Sorular `regulations/checklists/*.json` dosyalarında konu (saha kodu) altında tutulur; her soru birden fazla mevzuat maddesine,
@@ -139,6 +143,7 @@ Kabul testleri: `docs/uat/cm4-soru-bankasi-uat.md`.
 - [ ] Migration'lar uygulandı: `npx supabase link --project-ref <ref>` ve `npx supabase db push`.
 - [ ] SQL Editor'da `show timezone;` sonucu **Europe/Istanbul** (migration `alter database ... set timezone` uygular; yeni bağlantıda doğrulayın).
 - [ ] `select jobname, schedule from cron.job;` içinde `scan-due-items` (`0 5 * * *`, UTC 05:00 = İstanbul 08:00).
+- [ ] Aynı listede `run-provider-rules` (`55 4 * * *`, UTC 04:55 = İstanbul 07:55); Storage'da özel `provider-documents` deposu var.
 - [ ] **PITR veya günlük yedekler** açık; geri yükleme prosedürü: `docs/operasyon/geri-yukleme-ve-tehdit-modeli.md`.
 - [ ] **KVKK kararı** (veri yerleşimi, açık rıza/aydınlatma, veri işleyen sözleşmesi) verildi ve kayda alındı.
 - [ ] Auth > URL Configuration: Site URL ve izinli yönlendirme adresleri `APP_URL` ile uyumlu.
