@@ -191,6 +191,34 @@ export async function verifyFinding(_prev: ActionState, formData: FormData): Pro
   return callRpc("verify_finding", { p_finding: findingId, p_effective: decision === "effective", p_note: note }, findingId);
 }
 
+export async function recordEffectiveness(_prev: ActionState, formData: FormData): Promise<ActionState> {
+  const findingId = field(formData, "finding_id");
+  const decision = field(formData, "decision");
+  const note = field(formData, "note");
+  const level = field(formData, "level");
+  if (!UUID.test(findingId) || !["effective", "ineffective"].includes(decision)) return { error: FAILED };
+  if (!note) return { error: "Değerlendirme açıklamasını yazın." };
+  const effective = decision === "effective";
+  if (!effective && !["seviye_1", "seviye_2"].includes(level)) return { error: "Yeni bulgunun seviyesini seçin." };
+  return callRpc("record_effectiveness",
+    { p_finding: findingId, p_effective: effective, p_note: note, p_level: effective ? null : level }, findingId);
+}
+
+export async function enableEscalation(_prev: ActionState, formData: FormData): Promise<ActionState> {
+  const ids = formData.getAll("reviewed").map(String);
+  if (ids.some((x) => !UUID.test(x))) return { error: FAILED };
+  if (field(formData, "confirm") !== "on") return { error: "Listeyi incelediğinizi işaretleyin." };
+  const supabase = await createClient();
+  const { error } = await supabase.rpc("enable_level_escalation", { p_reviewed: ids });
+  if (error) {
+    console.error("enable_level_escalation başarısız:", error.message);
+    return { error: userMessage(error, FAILED) };
+  }
+  refresh();
+  revalidatePath("/bulgular/yukseltme");
+  return { error: null, ok: true };
+}
+
 export async function requestExtension(_prev: ActionState, formData: FormData): Promise<ActionState> {
   const findingId = field(formData, "finding_id");
   const date = field(formData, "requested_due_date");

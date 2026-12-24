@@ -60,6 +60,12 @@ async function AuditContent({ params }: { params: Promise<{ id: string }> }) {
   }
   if (!a) notFound();
 
+  // Seviye 2 bulguların etkinliği sahanın sonraki planlı denetiminde değerlendirilir (P-QM-003 5.10).
+  const { data: toEvaluate } = a.type === "planli" && a.status !== "iptal"
+    ? await supabase.from("findings_status").select("id, number, title, effectiveness_due_on")
+        .eq("area_code", a.area_code).eq("level", "seviye_2").not("effectiveness_due_on", "is", null).is("effectiveness_result", null).order("number")
+    : { data: [] };
+
   const isLead = a.lead_auditor_id === user.id;
   const canRun = isLead || !!isCm;
   const findingNumber = new Map((findings ?? []).map((f) => [f.id, f.number]));
@@ -142,6 +148,19 @@ async function AuditContent({ params }: { params: Promise<{ id: string }> }) {
           </div>
         )}
       </section>
+
+      {(toEvaluate ?? []).length > 0 && (
+        <section className="mb-6 rounded border p-4 text-sm">
+          <h2 className="mb-2 font-semibold">Bu denetimde etkinliği değerlendirilecek bulgular</h2>
+          <ul className="space-y-1">
+            {(toEvaluate ?? []).map((t) => (
+              <li key={t.id}>
+                <Link href={`/bulgular/${t.id}`} className="font-medium underline">{t.number}</Link> {t.title} (en geç {formatDate(t.effectiveness_due_on)})
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {(items ?? []).length > 0 && (
         <section className="mb-6 text-sm">

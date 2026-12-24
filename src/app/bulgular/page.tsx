@@ -32,10 +32,12 @@ async function FindingsContent({ searchParams }: { searchParams: Promise<Record<
   const f = parseFindingFilters(await searchParams);
 
   // Pano sayıları, liste ve dışa aktarım aynı sorgudan (vade süzgeci hariç) gelir.
-  const [{ data, error }, { data: areas }, { data: canCreate }] = await Promise.all([
+  const [{ data, error }, { data: areas }, { data: canCreate }, { data: isDirector }, { data: rules }] = await Promise.all([
     findingsQuery(supabase, f),
     supabase.from("audit_areas").select("code, name").order("code"),
     supabase.rpc("is_manager"),
+    supabase.rpc("has_role", { r: "compliance_manager" }),
+    supabase.from("finding_rule_settings").select("escalation_enabled_at").maybeSingle(),
   ]);
   if (error) {
     console.error("findings_status sorgusu başarısız:", error.message);
@@ -47,6 +49,12 @@ async function FindingsContent({ searchParams }: { searchParams: Promise<Record<
 
   return (
     <>
+      {isDirector && rules && !rules.escalation_enabled_at && (
+        <p className="mb-4 rounded bg-amber-50 p-3 text-sm text-amber-950">
+          Süresi geçen Seviye 2 bulguların Seviye 1&apos;e yükseltilmesi henüz kapalı.{" "}
+          <Link href="/bulgular/yukseltme" className="font-medium underline">Etkilenecek bulguları incele ve aç</Link>
+        </p>
+      )}
       {f.mevzuat && (
         <p className="mb-3 text-sm">
           Madde süzgeci: <span className="font-medium">{f.mevzuat}{f.madde ? ` ${f.madde}` : ""}</span>{" "}
@@ -110,7 +118,8 @@ async function FindingsContent({ searchParams }: { searchParams: Promise<Record<
             {rows.map((r) => (
               <tr key={r.id} className="border-b align-top">
                 <td className="whitespace-nowrap py-2"><Link href={`/bulgular/${r.id}`} className="font-medium hover:underline">{r.number}</Link></td>
-                <td><span className={`whitespace-nowrap rounded px-2 py-0.5 text-xs ${LEVEL_CLASS[r.level]}`}>{LEVEL_LABEL[r.level]}</span></td>
+                <td><span className={`whitespace-nowrap rounded px-2 py-0.5 text-xs ${LEVEL_CLASS[r.level]}`}>{LEVEL_LABEL[r.level]}</span>
+                  {r.escalated_at && <span className="block text-xs text-slate-500">Seviye 2&apos;den yükseldi</span>}</td>
                 <td className="py-2">
                   {r.title}
                   {r.repeat_of_number && <span className="ml-2 rounded bg-red-100 px-1 text-xs text-red-800">Tekrar: {r.repeat_of_number}</span>}
