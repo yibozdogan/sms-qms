@@ -65,7 +65,8 @@ select is(
                       'audits_guard', 'audits_sync_due_item', 'audit_programs_guard', 'audit_checklist_items_guard', 'findings_audit_guard', 'audit_evidence_files_guard',
                       'assert_extension_allowed', 'escalate_level2_findings', 'effectiveness_due', 'audits_sync_effectiveness', 'effectiveness_sync_due_item', 'findings_follow_up_link',
                       'requirement_authority_code',
-                      'provider_area_code', 'provider_service_for_edit', 'insert_provider_document', 'first_active_with_role', 'apply_provider_status')),
+                      'provider_area_code', 'provider_service_for_edit', 'insert_provider_document', 'first_active_with_role', 'apply_provider_status',
+                      'sync_provider_approval_items', 'provider_approvals_changed')),
   null, 'service_role şema/tetikleyici fonksiyonlarını çalıştıramaz'
 );
 
