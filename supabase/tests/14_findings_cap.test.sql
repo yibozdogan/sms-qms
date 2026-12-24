@@ -148,7 +148,7 @@ select lives_ok($$ select public.mark_cap_implemented('a5000000-0000-0000-0000-0
 
 select set_config('request.jwt.claims', '{"sub":"a4000000-0000-0000-0000-000000000001","role":"authenticated","aal":"aal2"}', true);
 select lives_ok($$ select public.verify_finding('a5000000-0000-0000-0000-000000000001', true, '10 OFP örneklendi, tümü imzalı') $$,
-  'uyum yöneticisi etkinliği doğrular');
+  'uyum yöneticisi uygulamayı doğrular ve bulguyu kapatır');
 select results_eq($$ select f.status::text, f.closed_by, d.state::text from public.findings f
   join public.due_items d on d.source_id = f.id where f.id = 'a5000000-0000-0000-0000-000000000001' $$,
   $$ values ('kapandi', 'a4000000-0000-0000-0000-000000000001'::uuid, 'done') $$, 'bulgu kapanır, CAP işi tamamlanır');

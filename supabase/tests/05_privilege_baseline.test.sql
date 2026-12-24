@@ -50,7 +50,7 @@ select is(
 select is(
   (select array_agg(distinct proname::text order by proname::text) from app_functions
     where has_function_privilege('authenticated', oid, 'EXECUTE')),
-  array['accept_applicability_suggestions', 'accept_applicability_suggestions_by_ids', 'approve_audit_program', 'can_add_evidence', 'can_see_audit', 'can_see_finding', 'cancel_audit', 'correct_requirement_texts', 'create_checklist_template', 'decide_extension', 'enable_level_escalation', 'evidence_path_item', 'finding_extension_limit', 'has_role', 'is_aal2', 'is_active_user', 'is_cm_editor', 'is_finding_owner', 'is_lead_auditor', 'is_library_editor', 'is_manager', 'istanbul_today', 'mark_cap_implemented', 'my_due_counts', 'record_seq', 'report_audit', 'review_cap', 'start_audit', 'submit_cap', 'verify_finding'],
+  array['accept_applicability_suggestions', 'accept_applicability_suggestions_by_ids', 'approve_audit_program', 'can_add_evidence', 'can_see_audit', 'can_see_finding', 'cancel_audit', 'correct_requirement_texts', 'create_checklist_template', 'decide_extension', 'enable_level_escalation', 'evidence_path_item', 'finding_extension_limit', 'has_role', 'is_aal2', 'is_active_user', 'is_cm_editor', 'is_finding_owner', 'is_lead_auditor', 'is_library_editor', 'is_manager', 'istanbul_today', 'mark_cap_implemented', 'my_due_counts', 'record_effectiveness', 'record_seq', 'report_audit', 'review_cap', 'start_audit', 'submit_cap', 'verify_finding'],
   'authenticated yalnızca izinli yardımcı fonksiyonları çalıştırabilir'
 );
 select is(
@@ -63,7 +63,7 @@ select is(
                       'findings_before_insert', 'findings_before_update', 'findings_sync_due_item', 'due_items_finding_guard',
                       'corrective_actions_guard', 'finding_extensions_before_insert', 'finding_max_due',
                       'audits_guard', 'audits_sync_due_item', 'audit_programs_guard', 'audit_checklist_items_guard', 'findings_audit_guard', 'audit_evidence_files_guard',
-                      'assert_extension_allowed', 'escalate_level2_findings',
+                      'assert_extension_allowed', 'escalate_level2_findings', 'effectiveness_due', 'audits_sync_effectiveness', 'effectiveness_sync_due_item', 'findings_follow_up_link',
                       'requirement_authority_code')),
   null, 'service_role şema/tetikleyici fonksiyonlarını çalıştıramaz'
 );
