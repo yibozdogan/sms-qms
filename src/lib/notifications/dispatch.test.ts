@@ -25,6 +25,7 @@ describe("renderEmail", () => {
     expect(renderEmail({ ...base, reason: "overdue" }, APP).subject).toBe("Vadesi geçti: CAP-001 kök neden analizi");
     expect(renderEmail({ ...base, reason: "escalation" }, APP).subject).toBe("Eskalasyon, ekibinizde vadesi geçen iş: CAP-001 kök neden analizi");
     expect(renderEmail({ ...base, reason: "level_raised" }, APP).subject).toBe("Bulgu Seviye 1'e yükseldi: CAP-001 kök neden analizi");
+    expect(renderEmail({ ...base, reason: "approval_30" }, APP).subject).toBe("Onayın bitmesine 30 günden az kaldı: CAP-001 kök neden analizi");
     expect(renderEmail({ ...base, reason: "extension_pending" }, APP).subject).toBe("Ek süre talebi karar bekliyor: CAP-001 kök neden analizi");
   });
 

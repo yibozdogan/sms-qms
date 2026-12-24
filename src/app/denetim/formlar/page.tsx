@@ -27,7 +27,7 @@ async function FormsContent() {
   if (!user) redirect("/login");
 
   const [areas, templates, auths, people, revisions, isCm] = await Promise.all([
-    supabase.from("audit_areas").select("id, code, name, manager_id").eq("active", true).order("code"),
+    supabase.from("audit_areas").select("id, code, name, manager_id").eq("active", true).eq("kind", "ic").order("code"),
     supabase.from("checklist_templates")
       .select("id, area_id, title, active, authority_codes, items:checklist_template_items(id, sort_order, question, active, question_id, requirement:requirements(ref, revision:regulation_revisions(regulation:regulations(code))), bank:checklist_questions(question, active))")
       .eq("active", true).returns<Template[]>(),

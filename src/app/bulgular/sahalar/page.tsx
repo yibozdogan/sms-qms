@@ -15,7 +15,7 @@ async function AreasContent() {
   if (!user) redirect("/login");
 
   const [{ data: areas, error }, { data: people }, { data: canEdit }] = await Promise.all([
-    supabase.from("audit_areas").select("id, code, name, max_interval_months, active, manager_id, manager:profiles!audit_areas_manager_id_fkey(full_name)").order("code"),
+    supabase.from("audit_areas").select("id, code, name, max_interval_months, active, manager_id, manager:profiles!audit_areas_manager_id_fkey(full_name)").eq("kind", "ic").order("code"),
     supabase.from("profiles").select("id, full_name").eq("active", true).order("full_name"),
     supabase.rpc("is_cm_editor"),
   ]);
