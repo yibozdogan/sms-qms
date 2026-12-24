@@ -1,5 +1,5 @@
 begin;
-select plan(21);
+select plan(22);
 set local timezone = 'Europe/Istanbul';
 
 insert into auth.users (id, email) values
@@ -10,6 +10,11 @@ insert into public.user_roles (user_id, role) values
   ('c3000000-0000-0000-0000-000000000003', 'post_holder'), ('c3000000-0000-0000-0000-000000000004', 'staff');
 insert into public.audit_areas (id, code, name, manager_id) values ('c3000000-0000-0000-0000-000000000009', 'T-YUK', 'Test sahası', 'c3000000-0000-0000-0000-000000000003');
 insert into public.finding_level_rules (level, max_days) values ('seviye_1', 10), ('seviye_2', 90), ('gozlem', null) on conflict do nothing;
+insert into public.auditor_authorizations (auditor_id, area_id) values
+  ('c3000000-0000-0000-0000-000000000004', 'c3000000-0000-0000-0000-000000000009');
+insert into public.audits (id, area_id, type, title, planned_date, lead_auditor_id) values
+  ('c3000000-0000-0000-0000-000000000005', 'c3000000-0000-0000-0000-000000000009', 'tedarikci', 'Tedarikçi', public.istanbul_today(), 'c3000000-0000-0000-0000-000000000004');
+update public.audits set status = 'yurutuluyor', started_at = now() where id = 'c3000000-0000-0000-0000-000000000005';
 -- Yerel veritabanındaki gerçek kayıtlar sonucu etkilemesin (işlem sonunda geri alınır).
 update public.finding_rule_settings set escalation_enabled_at = null, escalation_enabled_by = null;
 update public.findings set due_date = public.istanbul_today() + 30 where level = 'seviye_2' and status <> 'kapandi' and due_date < public.istanbul_today();
@@ -22,12 +27,14 @@ insert into public.findings (id, source, area_id, level, title, description, own
   ('d3000004-0000-0000-0000-000000000000', 'uygunsuzluk_raporu', 'c3000000-0000-0000-0000-000000000009', 'gozlem', 'Süreli gözlem', 'x', 'c3000000-0000-0000-0000-000000000003', public.istanbul_today() + 5),
   ('d3000005-0000-0000-0000-000000000000', 'denetim', 'c3000000-0000-0000-0000-000000000009', 'seviye_2', 'Sonradan geçen', 'x', 'c3000000-0000-0000-0000-000000000003', null),
   ('d3000006-0000-0000-0000-000000000000', 'denetim', 'c3000000-0000-0000-0000-000000000009', 'seviye_2', 'Yedi gün kalan', 'x', 'c3000000-0000-0000-0000-000000000003', public.istanbul_today() + 7);
+insert into public.findings (id, source, audit_id, area_id, level, title, description, owner_id) values
+  ('d3000008-0000-0000-0000-000000000000', 'denetim', 'c3000000-0000-0000-0000-000000000005', 'c3000000-0000-0000-0000-000000000009', 'seviye_2', 'Tedarikçi', 'x', 'c3000000-0000-0000-0000-000000000003');
 select set_config('request.jwt.claims', '{"sub":"c3000000-0000-0000-0000-000000000003","role":"authenticated","aal":"aal2"}', true);
 insert into public.finding_extensions (finding_id, requested_due_date, reason) values
   ('d3000001-0000-0000-0000-000000000000', public.istanbul_today() + 100, 'Bekleyen'), ('d3000006-0000-0000-0000-000000000000', public.istanbul_today() + 9, 'Yedi gün kala');
 reset role;
 select set_config('request.jwt.claims', '', true);
-update public.findings set due_date = public.istanbul_today() - 1 where id in ('d3000001-0000-0000-0000-000000000000', 'd3000003-0000-0000-0000-000000000000', 'd3000004-0000-0000-0000-000000000000');
+update public.findings set due_date = public.istanbul_today() - 1 where id in ('d3000001-0000-0000-0000-000000000000', 'd3000003-0000-0000-0000-000000000000', 'd3000004-0000-0000-0000-000000000000', 'd3000008-0000-0000-0000-000000000000');
 
 -- Kural kapalıyken yalnız hatırlatma çalışır.
 select is(public.run_finding_rules(), 0, 'kural açılmadan bulgu yükselmez');
@@ -68,6 +75,8 @@ select is(public.run_finding_rules(), 1, 'kural açıkken günlük tarama süres
 select is(public.run_finding_rules(), 0, 'aynı gün ikinci çalışma yeni işlem yapmaz');
 select results_eq($$ select level::text from public.findings where id in ('d3000002-0000-0000-0000-000000000000', 'd3000003-0000-0000-0000-000000000000', 'd3000004-0000-0000-0000-000000000000') order by id $$,
   $$ values ('seviye_2'), ('seviye_2'), ('gozlem') $$, 'son günü bugün olan, otorite bulgusu ve gözlem yükselmez');
+select results_eq($$ select level::text, escalated_at is null from public.findings where id = 'd3000008-0000-0000-0000-000000000000' $$,
+  $$ values ('seviye_2', true) $$, 'süresi geçen tedarikçi bulgusu yükselmez');
 select is((select count(*)::int from cron.job where jobname = 'run-finding-rules'), 1, 'günlük iş tanımlı');
 
 -- Süresi geçen Seviye 1, sorumlu müdüre ilk gün bir kez bildirilir (haftalık bildirim ayrıca sürer).
