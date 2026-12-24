@@ -1,15 +1,16 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
-import type { DueStatus, FindingFilters, Level, Status } from "./labels";
+import type { DueStatus, EffectivenessResult, FindingFilters, Level, Status } from "./labels";
 
 export type FindingRow = {
   id: string; number: string; title: string; description: string; level: Level; status: Status; due_status: DueStatus;
   due_date: string | null; original_due_date: string | null; notified_at: string; closed_at: string | null; source: string;
   area_code: string; owner_name: string; regulation_code: string | null; requirement_ref: string | null;
   repeat_of_number: string | null; extended: boolean; audit_number: string | null;
+  escalated_at: string | null; effectiveness_due_on: string | null; effectiveness_result: EffectivenessResult | null; follow_up_number: string | null;
 };
 
 export const FINDING_COLUMNS =
-  "id, number, title, description, level, status, due_status, due_date, original_due_date, notified_at, closed_at, source, area_code, owner_name, regulation_code, requirement_ref, repeat_of_number, extended, audit_number";
+  "id, number, title, description, level, status, due_status, due_date, original_due_date, notified_at, closed_at, source, area_code, owner_name, regulation_code, requirement_ref, repeat_of_number, extended, audit_number, escalated_at, effectiveness_due_on, effectiveness_result, follow_up_number";
 
 /**
  * Liste, pano kartları ve dışa aktarım aynı sorguyu kullanır (spec sabit kural 4).

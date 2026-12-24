@@ -3,7 +3,7 @@ import { signOut } from "@/app/auth-actions";
 
 export function AppNav() {
   return (
-    <nav className="mb-6 flex items-center gap-4 border-b pb-3 text-sm">
+    <nav className="mb-6 flex flex-wrap items-center gap-x-4 gap-y-2 border-b pb-3 text-sm">
       <Link href="/tasks" className="hover:underline">Görevlerim</Link>
       <Link href="/mevzuat" className="hover:underline">Mevzuat</Link>
       <Link href="/uyum" className="hover:underline">Uyum matrisi</Link>

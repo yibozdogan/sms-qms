@@ -18,9 +18,12 @@ export const STATUS_LABEL: Record<Status, string> = {
   acik: "Açık (CAP bekleniyor)",
   cap_onay_bekliyor: "CAP onay bekliyor",
   cap_uygulaniyor: "CAP uygulanıyor",
-  dogrulama_bekliyor: "Etkinlik doğrulaması bekliyor",
+  dogrulama_bekliyor: "Uygulama doğrulaması bekliyor",
   kapandi: "Kapandı",
 };
+
+export type EffectivenessResult = "etkin" | "etkisiz";
+export const EFFECTIVENESS_LABEL: Record<EffectivenessResult, string> = { etkin: "Etkin", etkisiz: "Etkisiz" };
 
 export const CAP_STATUS_LABEL: Record<string, string> = {
   taslak: "Taslak",
@@ -40,6 +43,22 @@ export const DUE_STATUS_LABEL: Record<DueStatus, string> = {
   no_due: "Vadesiz",
   closed: "Kapandı",
 };
+
+export type ExtensionState = {
+  source: string; level: Level; status: Status; due_date: string | null; due_status: DueStatus; hasPending: boolean; hasApproved: boolean;
+};
+
+/** Ek süre istenemiyorsa ekranda gösterilecek neden, istenebiliyorsa null. Asıl denetim veritabanındadır (P-QM-007 5.10). */
+export function extensionBlocker(s: ExtensionState): string | null {
+  if (s.status === "kapandi") return "Bulgu kapandı.";
+  if (!s.due_date) return "Vadesiz bulguda ek süre gerekmez.";
+  if (s.hasPending) return "Karar bekleyen bir talep var.";
+  if (s.source === "otorite_denetimi") return null; // süreyi denetleyen kuruluş belirler (5.9(4))
+  if (s.level === "seviye_1") return "Seviye 1 bulguya ek süre verilmez.";
+  if (s.hasApproved) return "Ek süre bir kez verilir; bu bulguda kullanıldı.";
+  if (s.due_status === "overdue") return "Süre dolduğu için ek süre istenemez.";
+  return null;
+}
 
 export type FindingFilters = {
   durum: Status | "acik_tumu" | null; seviye: Level | null; vade: DueStatus | null; saha: string | null;

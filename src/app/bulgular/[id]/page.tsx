@@ -6,10 +6,11 @@ import { createClient } from "@/lib/supabase/server";
 import { AppNav } from "@/components/app-nav";
 import { formatDate } from "@/lib/format";
 import {
-  CAP_STATUS_LABEL, DUE_STATUS_LABEL, LEVEL_LABEL, SOURCE_LABEL, STATUS_LABEL, type DueStatus, type Level, type Source, type Status,
+  CAP_STATUS_LABEL, DUE_STATUS_LABEL, EFFECTIVENESS_LABEL, LEVEL_LABEL, SOURCE_LABEL, STATUS_LABEL, extensionBlocker,
+  type DueStatus, type EffectivenessResult, type Level, type Source, type Status,
 } from "@/lib/findings/labels";
 import { ActionForm } from "../action-form";
-import { decideExtension, markImplemented, requestExtension, reviewCap, saveCap, verifyFinding } from "../actions";
+import { decideExtension, markImplemented, recordEffectiveness, requestExtension, reviewCap, saveCap, verifyFinding } from "../actions";
 import { DUE_CLASS, LEVEL_CLASS } from "../styles";
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -23,6 +24,9 @@ type Finding = {
   due_status: DueStatus; extended: boolean; area_code: string; area_name: string; requirement_id: string | null;
   regulation_code: string | null; requirement_ref: string | null; repeat_of_id: string | null; repeat_of_number: string | null;
   closed_at: string | null; closure_note: string | null; audit_id: string | null; audit_number: string | null;
+  escalated_at: string | null; extension_limit: string | null;
+  effectiveness_due_on: string | null; effectiveness_result: EffectivenessResult | null; effectiveness_note: string | null;
+  effectiveness_at: string | null; follow_up_id: string | null; follow_up_number: string | null;
 };
 type Cap = {
   root_cause: string | null; correction: string | null; corrective_action: string | null; preventive_action: string | null;
@@ -81,6 +85,12 @@ async function FindingContent({ params }: { params: Promise<{ id: string }> }) {
   const isOwner = f.owner_id === user.id;
   const canWriteCap = (isOwner || !!isCm) && f.status === "acik" && (!cap || cap.status === "taslak" || cap.status === "reddedildi");
   const pending = (extensions ?? []).find((e) => e.decision === "bekliyor");
+  const blocker = extensionBlocker({
+    source: f.source, level: f.level, status: f.status, due_date: f.due_date, due_status: f.due_status,
+    hasPending: !!pending, hasApproved: (extensions ?? []).some((e) => e.decision === "onaylandi"),
+  });
+  // Süresi geçmiş bulguda hedef tarih vadeden sonra olabilir; bulgu gecikmiş kalır.
+  const capLimit = f.due_status === "overdue" ? null : f.due_date;
   let requirementBody: string | null = null;
   if (f.requirement_id) {
     const { data } = await supabase.from("requirements").select("body").eq("id", f.requirement_id).maybeSingle();
@@ -99,6 +109,11 @@ async function FindingContent({ params }: { params: Promise<{ id: string }> }) {
         </span>
       </div>
       <h2 className="mb-4 text-lg">{f.title}</h2>
+      {f.escalated_at && (
+        <p className="mb-4 rounded bg-red-50 p-3 text-sm text-red-800">
+          Süresinde kapanmadığı için {dateTime(f.escalated_at)} tarihinde Seviye 2&apos;den Seviye 1&apos;e yükseldi. Yeni süre verilmez.
+        </p>
+      )}
 
       <Section title="Bulgu">
         <dl className="grid grid-cols-[12rem_1fr] gap-x-4 gap-y-2">
@@ -117,8 +132,8 @@ async function FindingContent({ params }: { params: Promise<{ id: string }> }) {
           </dd>
           {f.repeat_of_id && (
             <>
-              <dt className="text-slate-500">Tekrar eden bulgu</dt>
-              <dd><Link href={`/bulgular/${f.repeat_of_id}`} className="text-red-700 underline">{f.repeat_of_number}</Link> (aynı saha ve madde, son 24 ay)</dd>
+              <dt className="text-slate-500">Önceki bulgu</dt>
+              <dd><Link href={`/bulgular/${f.repeat_of_id}`} className="text-red-700 underline">{f.repeat_of_number}</Link></dd>
             </>
           )}
           <dt className="text-slate-500">Açıklama</dt><dd className="whitespace-pre-line">{f.description}</dd>
@@ -139,8 +154,8 @@ async function FindingContent({ params }: { params: Promise<{ id: string }> }) {
                 <textarea name={k} rows={2} className={INPUT} defaultValue={cap?.[k] ?? ""} />
               </label>
             ))}
-            <label className="flex flex-col gap-1">Hedef tarih {f.due_date && <span className="text-xs text-slate-500">(en geç {formatDate(f.due_date)})</span>}
-              <input type="date" name="target_date" className={`${INPUT} max-w-xs`} defaultValue={cap?.target_date ?? ""} max={f.due_date ?? undefined} />
+            <label className="flex flex-col gap-1">Hedef tarih {capLimit && <span className="text-xs text-slate-500">(en geç {formatDate(capLimit)})</span>}
+              <input type="date" name="target_date" className={`${INPUT} max-w-xs`} defaultValue={cap?.target_date ?? ""} max={capLimit ?? undefined} />
             </label>
             <div className="flex gap-2">
               <button type="submit" name="intent" value="save" className={BTN2}>Taslağı kaydet</button>
@@ -181,16 +196,46 @@ async function FindingContent({ params }: { params: Promise<{ id: string }> }) {
           <ActionForm action={verifyFinding} className="mt-4 space-y-2 border-t pt-3">
             <input type="hidden" name="finding_id" value={f.id} />
             <label className="flex flex-col gap-1">
-              {f.status === "dogrulama_bekliyor" ? "Etkinlik doğrulaması (örneklem, kayıt, gözlem)" : "Gözlemi kapatma gerekçesi"}
+              {f.status === "dogrulama_bekliyor" ? "Uygulama doğrulaması (görülen kanıt)" : "Gözlemi kapatma gerekçesi"}
               <textarea name="note" rows={3} className={INPUT} required />
             </label>
             <div className="flex gap-2">
-              <button type="submit" name="decision" value="effective" className={BTN}>Etkin, bulguyu kapat</button>
-              {f.status === "dogrulama_bekliyor" && <button type="submit" name="decision" value="ineffective" className={BTN2}>Etkisiz, CAP yenilensin</button>}
+              <button type="submit" name="decision" value="effective" className={BTN}>{f.status === "dogrulama_bekliyor" ? "Uygulandı, bulguyu kapat" : "Gözlemi kapat"}</button>
+              {f.status === "dogrulama_bekliyor" && <button type="submit" name="decision" value="ineffective" className={BTN2}>Yetersiz, CAP yenilensin</button>}
             </div>
           </ActionForm>
         )}
       </Section>
+
+      {f.effectiveness_due_on && (
+        <Section title="Etkinlik değerlendirmesi">
+          {f.effectiveness_result ? (
+            <p className="whitespace-pre-line">
+              <span className="font-medium">{EFFECTIVENESS_LABEL[f.effectiveness_result]}</span> · {dateTime(f.effectiveness_at)} · {f.effectiveness_note}
+              {f.follow_up_id && <> · Yeni bulgu: <Link href={`/bulgular/${f.follow_up_id}`} className="underline">{f.follow_up_number}</Link></>}
+            </p>
+          ) : (
+            <p>En geç {formatDate(f.effectiveness_due_on)} tarihinde değerlendirilir.</p>
+          )}
+          {!f.effectiveness_result && isCm && (
+            <ActionForm action={recordEffectiveness} className="mt-4 space-y-2 border-t pt-3">
+              <input type="hidden" name="finding_id" value={f.id} />
+              <label className="flex flex-col gap-1">Değerlendirme (örneklem, kayıt, gözlem)<textarea name="note" rows={3} className={INPUT} required /></label>
+              <label className="flex flex-col gap-1">Etkisizse açılacak bulgunun seviyesi
+                <select name="level" className={`${INPUT} max-w-xs`} defaultValue="">
+                  <option value="">Seçin</option>
+                  <option value="seviye_1">{LEVEL_LABEL.seviye_1}</option>
+                  <option value="seviye_2">{LEVEL_LABEL.seviye_2}</option>
+                </select>
+              </label>
+              <div className="flex gap-2">
+                <button type="submit" name="decision" value="effective" className={BTN}>Etkin</button>
+                <button type="submit" name="decision" value="ineffective" className={BTN2}>Etkisiz, yeni bulgu aç</button>
+              </div>
+            </ActionForm>
+          )}
+        </Section>
+      )}
 
       <Section title="Ek süre">
         {(extensions ?? []).length > 0 ? (
@@ -201,7 +246,7 @@ async function FindingContent({ params }: { params: Promise<{ id: string }> }) {
                 <span className="ml-2 rounded bg-slate-100 px-1 text-xs">
                   {e.decision === "bekliyor" ? "Karar bekliyor" : e.decision === "onaylandi" ? "Onaylandı" : "Reddedildi"}
                 </span>
-                {e.decided_by && <span className="text-xs text-slate-500"> · {name(e.decided_by)}, {dateTime(e.decided_at)}{e.decision_note ? `: ${e.decision_note}` : ""}</span>}
+                {e.decided_at && <span className="text-xs text-slate-500"> · {e.decided_by ? name(e.decided_by) : "Sistem"}, {dateTime(e.decided_at)}{e.decision_note ? `: ${e.decision_note}` : ""}</span>}
               </li>
             ))}
           </ul>
@@ -219,16 +264,20 @@ async function FindingContent({ params }: { params: Promise<{ id: string }> }) {
             </div>
           </ActionForm>
         )}
-        {!pending && f.status !== "kapandi" && f.due_date && (isOwner || isCm) && (
+        {!blocker && (isOwner || isCm) && (
           <ActionForm action={requestExtension} className="flex flex-wrap items-end gap-3 border-t pt-3">
             <input type="hidden" name="finding_id" value={f.id} />
-            <label className="flex flex-col gap-1">İstenen vade<input type="date" name="requested_due_date" className="rounded border px-2 py-1" required /></label>
+            <label className="flex flex-col gap-1">İstenen vade
+              <input type="date" name="requested_due_date" className="rounded border px-2 py-1" max={f.extension_limit ?? undefined} required />
+            </label>
             <label className="flex min-w-64 flex-1 flex-col gap-1">Gerekçe<input name="reason" className={INPUT} required /></label>
             <button type="submit" className={BTN2}>Ek süre iste</button>
           </ActionForm>
         )}
         <p className="mt-2 text-xs text-slate-500">
-          Ek süre gerekçeli istenir ve talep edenden farklı bir uyum yöneticisi veya sorumlu müdür onaylar. Yeni vade, karar gününden itibaren seviyenin azami süresini aşamaz (SHT-DENETİM 12(3)).
+          {blocker ?? (f.extension_limit
+            ? `Ek süre bir kez ve en geç ${formatDate(f.extension_limit)} tarihine kadar verilir; onay için CAP'in kabul edilmiş olması gerekir (P-QM-007 5.10).`
+            : "Süreyi denetleyen kuruluş belirler; verilen süreyi gerekçesiyle kaydedin (P-QM-007 5.9(4)).")}
         </p>
       </Section>
     </>
