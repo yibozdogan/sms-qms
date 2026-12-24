@@ -39,7 +39,7 @@ describe("SupabaseNotificationRepo.fetchPending", () => {
     vi.setSystemTime(new Date("2026-12-10T22:00:00Z")); // İstanbul'da 11.12.2026 01:00
     const { db, calls } = fakeDb();
     await new SupabaseNotificationRepo(db).fetchPending(10);
-    expect(calls).toContainEqual(["or", "reason.in.(overdue,escalation),for_date.gte.2026-12-11"]);
+    expect(calls).toContainEqual(["or", "reason.in.(overdue,escalation,level_raised),for_date.gte.2026-12-11"]);
   });
 
   it("satırları PendingNotification biçimine çevirir", async () => {
