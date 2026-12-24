@@ -31,7 +31,7 @@ async function EscalationContent() {
 
   if (settings.escalation_enabled_at) {
     const day = new Intl.DateTimeFormat("tr-TR", { dateStyle: "short", timeZone: "Europe/Istanbul" }).format(new Date(settings.escalation_enabled_at));
-    return <p>Yükseltme {day} tarihinde {name(settings.escalation_enabled_by)} tarafından açıldı. Süresi geçen Seviye 2 bulgular ertesi gün Seviye 1&apos;e yükselir.</p>;
+    return <p>Yükseltme {day} tarihinde {name(settings.escalation_enabled_by)} tarafından açıldı. Süresi geçen Seviye 2 bulgular ertesi gün Seviye 1&apos;e yükselir; otorite ve tedarikçi denetimi bulguları yükselmez.</p>;
   }
 
   const list = rows ?? [];
@@ -39,7 +39,8 @@ async function EscalationContent() {
     <>
       <p className="mb-4">
         Kural açıldığında aşağıdaki {list.length} bulgu hemen Seviye 1&apos;e yükselir ve sorumlu müdüre bildirilir. Yeni süre verilmez ve
-        işlem geri alınamaz. Sonrasında süresi geçen her Seviye 2 bulgu ertesi gün yükselir. Otorite denetimi bulguları yükselmez.
+        işlem geri alınamaz. Sonrasında süresi geçen her Seviye 2 bulgu ertesi gün yükselir. Otorite ve
+        tedarikçi denetimi bulguları yükselmez.
       </p>
       {list.length === 0 ? (
         <p className="mb-4 text-slate-500">Şu anda süresi geçmiş Seviye 2 bulgu yok.</p>
