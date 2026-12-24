@@ -42,7 +42,7 @@ select lives_ok($$ insert into public.findings (id, source, area_id, requirement
   ('a5000000-0000-0000-0000-000000000001', 'denetim', 'f4000000-0000-0000-0000-000000000001', 'e4000000-0000-0000-0000-000000000001',
    'seviye_1', 'Uçuş planı imzasız', 'Üç uçuşta OFP kaptan imzası yok', 'a4000000-0000-0000-0000-000000000003') $$,
   'uyum yöneticisi seviye 1 bulgu açar');
-select results_eq($$ select status::text, due_date, original_due_date, raised_by, number ~ '^BLG-[0-9]{4}-001$'
+select results_eq($$ select status::text, due_date, original_due_date, raised_by, number ~ '^NCR-[0-9]{4}-01$'
   from public.findings where id = 'a5000000-0000-0000-0000-000000000001' $$,
   $$ values ('acik', public.istanbul_today() + 10, public.istanbul_today() + 10, 'a4000000-0000-0000-0000-000000000001'::uuid, true) $$,
   'vade seviye 1 azami süresiyle (10 gün) sunucuda hesaplanır, numara ve açan kişi atanır');

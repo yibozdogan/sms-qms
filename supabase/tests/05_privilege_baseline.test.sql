@@ -50,7 +50,7 @@ select is(
 select is(
   (select array_agg(distinct proname::text order by proname::text) from app_functions
     where has_function_privilege('authenticated', oid, 'EXECUTE')),
-  array['accept_applicability_suggestions', 'accept_applicability_suggestions_by_ids', 'approve_audit_program', 'can_add_evidence', 'can_see_audit', 'can_see_finding', 'cancel_audit', 'correct_requirement_texts', 'create_checklist_template', 'decide_extension', 'evidence_path_item', 'has_role', 'is_aal2', 'is_active_user', 'is_cm_editor', 'is_finding_owner', 'is_lead_auditor', 'is_library_editor', 'is_manager', 'istanbul_today', 'mark_cap_implemented', 'my_due_counts', 'report_audit', 'review_cap', 'start_audit', 'submit_cap', 'verify_finding'],
+  array['accept_applicability_suggestions', 'accept_applicability_suggestions_by_ids', 'approve_audit_program', 'can_add_evidence', 'can_see_audit', 'can_see_finding', 'cancel_audit', 'correct_requirement_texts', 'create_checklist_template', 'decide_extension', 'evidence_path_item', 'has_role', 'is_aal2', 'is_active_user', 'is_cm_editor', 'is_finding_owner', 'is_lead_auditor', 'is_library_editor', 'is_manager', 'istanbul_today', 'mark_cap_implemented', 'my_due_counts', 'record_seq', 'report_audit', 'review_cap', 'start_audit', 'submit_cap', 'verify_finding'],
   'authenticated yalnızca izinli yardımcı fonksiyonları çalıştırabilir'
 );
 select is(
