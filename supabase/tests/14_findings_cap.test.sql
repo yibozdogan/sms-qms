@@ -158,23 +158,27 @@ select throws_ok($$ update public.findings set title = 'x' where id = 'a5000000-
 select lives_ok($$ select public.verify_finding('a5000000-0000-0000-0000-000000000002', true, 'Düzenleme yapıldı') $$,
   'gözlem CAP olmadan gerekçeyle kapatılır');
 
--- Ek süre
+-- Ek süre (sınırların tamamı 21_extension_rules testinde)
 select set_config('request.jwt.claims', '{"sub":"a4000000-0000-0000-0000-000000000003","role":"authenticated","aal":"aal2"}', true);
 select throws_ok($$ insert into public.finding_extensions (finding_id, requested_due_date, reason) values
   ('a5000000-0000-0000-0000-000000000003', public.istanbul_today() + 20, 'x') $$,
   '23514', 'İstenen vade mevcut vadeden sonra olmalı', 'ek süre mevcut vadeden sonra olmalı');
+insert into public.corrective_actions (finding_id, root_cause, correction, corrective_action, preventive_action, target_date) values
+  ('a5000000-0000-0000-0000-000000000003', 'k', 'd', 'f', 'ö', public.istanbul_today() + 30);
+select public.submit_cap('a5000000-0000-0000-0000-000000000003');
 insert into public.finding_extensions (id, finding_id, requested_due_date, reason) values
-  ('a6000000-0000-0000-0000-000000000001', 'a5000000-0000-0000-0000-000000000003', public.istanbul_today() + 120, 'Eğitim takvimi');
+  ('a6000000-0000-0000-0000-000000000001', 'a5000000-0000-0000-0000-000000000003', public.istanbul_today() + 40, 'Eğitim takvimi');
 select throws_ok($$ select public.decide_extension('a6000000-0000-0000-0000-000000000001', true, null) $$,
   '42501', null, 'sorumlu kendi ek süresine karar veremez');
 
 select set_config('request.jwt.claims', '{"sub":"a4000000-0000-0000-0000-000000000001","role":"authenticated","aal":"aal2"}', true);
 select throws_ok($$ select public.decide_extension('a6000000-0000-0000-0000-000000000001', true, null) $$,
-  '23514', null, 'yeni vade seviyenin azami süresini (90 gün) aşamaz');
-select lives_ok($$ select public.decide_extension('a6000000-0000-0000-0000-000000000001', false, 'Seviye 2 için 90 günü aşar') $$,
+  '23514', 'Ek süre için önce CAP kabul edilmelidir (P-QM-007 5.10(2))', 'CAP kabul edilmeden ek süre verilmez');
+select lives_ok($$ select public.decide_extension('a6000000-0000-0000-0000-000000000001', false, 'Önce CAP değerlendirilecek') $$,
   'uyum yöneticisi talebi gerekçeyle reddeder');
+select public.review_cap('a5000000-0000-0000-0000-000000000003', true, null);
 insert into public.finding_extensions (id, finding_id, requested_due_date, reason) values
-  ('a6000000-0000-0000-0000-000000000002', 'a5000000-0000-0000-0000-000000000003', public.istanbul_today() + 60, 'Tedarikçi bekleniyor');
+  ('a6000000-0000-0000-0000-000000000002', 'a5000000-0000-0000-0000-000000000003', public.istanbul_today() + 45, 'Tedarikçi bekleniyor');
 select throws_ok($$ select public.decide_extension('a6000000-0000-0000-0000-000000000002', true, null) $$,
   '42501', 'Ek süre talebini talep eden kişi onaylayamaz', 'talep eden kişi onaylayamaz');
 
@@ -183,7 +187,7 @@ select lives_ok($$ select public.decide_extension('a6000000-0000-0000-0000-00000
 select results_eq($$ select f.due_date, f.original_due_date, s.extended, d.due_date from public.findings f
   join public.findings_status s on s.id = f.id join public.due_items d on d.source_id = f.id and d.state = 'open'
   where f.id = 'a5000000-0000-0000-0000-000000000003' $$,
-  $$ values (public.istanbul_today() + 60, public.istanbul_today() + 30, true, public.istanbul_today() + 60) $$,
+  $$ values (public.istanbul_today() + 45, public.istanbul_today() + 30, true, public.istanbul_today() + 45) $$,
   'vade ve vade işi uzar, ilk vade korunur');
 
 -- aal1 oturum hiçbir şey görmez
