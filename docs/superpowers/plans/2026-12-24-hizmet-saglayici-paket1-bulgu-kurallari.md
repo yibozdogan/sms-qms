@@ -67,7 +67,7 @@ npm test
 npm run test:db
 ```
 
-Beklenen: Vitest'te 187 test geçer. Veritabanında yalnız `14_findings_cap` 3. testi başarısız olabilir: yerelde `BLG-2026-001` kaydı bulunduğu için "ilk numara 001" beklentisi tutmaz. Task 1 bunu giderir. Başka hata varsa durun ve bildirin.
+Beklenen: Vitest'te 188 test geçer. Veritabanı testleri boş veritabanı varsayar; mevzuat ve soru bankası yüklü yerel veritabanında 02, 09, 10, 13, 14, 15 ve 17 numaralı dosyalar baştan başarısızdır. Asıl kontrol aynı şemanın boş kopyasında yapılır (19 dosyanın tamamı geçer); yerelde yalnız listeye yeni hata eklenmediğine bakılır.
 
 - [ ] **Step 3: Tasarımı ve planı depoya koyun**
 
@@ -695,7 +695,7 @@ update public.findings set due_date = public.istanbul_today() - 1 where id in ('
 select is(public.run_finding_rules(), 0, 'kural açılmadan bulgu yükselmez');
 select is((select level::text from public.findings where id = 'd3000001-0000-0000-0000-000000000000'), 'seviye_2', 'süresi geçmiş bulgu habersiz yükselmez');
 select results_eq($$ select n.recipient_id from public.notifications n join public.due_items d on d.id = n.due_item_id
-  where n.reason = 'extension_pending' and d.source_id = 'd3000006-0000-0000-0000-000000000000' $$, $$ values ('c3000000-0000-0000-0000-000000000001'::uuid) $$, 'karar bekleyen ek süre 7 gün kala Direktör''e hatırlatılır');
+  where n.recipient_id::text like 'c3000000-%' and n.reason = 'extension_pending' and d.source_id = 'd3000006-0000-0000-0000-000000000000' $$, $$ values ('c3000000-0000-0000-0000-000000000001'::uuid) $$, 'karar bekleyen ek süre 7 gün kala Direktör''e hatırlatılır');
 
 set local role authenticated;
 select set_config('request.jwt.claims', '{"sub":"c3000000-0000-0000-0000-000000000003","role":"authenticated","aal":"aal2"}', true);
@@ -724,7 +724,7 @@ select lives_ok($$ select public.submit_cap('d3000001-0000-0000-0000-00000000000
 reset role;
 select set_config('request.jwt.claims', '', true);
 select results_eq($$ select n.recipient_id from public.notifications n join public.due_items d on d.id = n.due_item_id
-  where n.reason = 'level_raised' and d.source_id = 'd3000001-0000-0000-0000-000000000000' order by 1 $$, $$ values ('c3000000-0000-0000-0000-000000000001'::uuid), ('c3000000-0000-0000-0000-000000000002'::uuid) $$, 'sorumlu müdüre ve Direktör''e hemen bildirilir');
+  where n.recipient_id::text like 'c3000000-%' and n.reason = 'level_raised' and d.source_id = 'd3000001-0000-0000-0000-000000000000' order by 1 $$, $$ values ('c3000000-0000-0000-0000-000000000001'::uuid), ('c3000000-0000-0000-0000-000000000002'::uuid) $$, 'sorumlu müdüre ve Direktör''e hemen bildirilir');
 update public.findings set due_date = public.istanbul_today() - 1 where id = 'd3000005-0000-0000-0000-000000000000';
 select is(public.run_finding_rules(), 1, 'kural açıkken günlük tarama süresi geçen bulguyu yükseltir');
 select is(public.run_finding_rules(), 0, 'aynı gün ikinci çalışma yeni işlem yapmaz');
@@ -739,7 +739,7 @@ update public.findings set due_date = public.istanbul_today() - 1 where id = 'd3
 select public.run_finding_rules();
 select public.run_finding_rules();
 select results_eq($$ select n.recipient_id, count(*)::int from public.notifications n join public.due_items d on d.id = n.due_item_id
-  where n.reason = 'escalation' and d.source_id = 'd3000007-0000-0000-0000-000000000000' group by 1 $$,
+  where n.recipient_id::text like 'c3000000-%' and n.reason = 'escalation' and d.source_id = 'd3000007-0000-0000-0000-000000000000' group by 1 $$,
   $$ values ('c3000000-0000-0000-0000-000000000002'::uuid, 1) $$, 'süresi geçen Seviye 1 sorumlu müdüre ilk gün bildirilir');
 
 select * from finish();
@@ -1658,7 +1658,7 @@ diff --git a/src/lib/notifications/supabase-repo.ts b/src/lib/notifications/supa
 npm test
 ```
 
-Beklenen: 21 dosya, 192 test geçer.
+Beklenen: 21 dosya, 193 test geçer.
 
 - [ ] **Step 5: Commit**
 
@@ -2159,7 +2159,7 @@ npm run lint
 npm run build
 ```
 
-Beklenen: Vitest 192 test, veritabanında 23 dosya geçer; lint'te hata yok; build biter.
+Beklenen: Vitest 193 test, veritabanında 23 dosya geçer; lint'te hata yok; build biter.
 
 - [ ] **Step 3: Commit**
 
