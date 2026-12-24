@@ -14,7 +14,7 @@ async function Menu() {
 /** Modülün ortak çerçevesi: SMS-QMS menüsü, modül menüsü ve içerik. */
 export function ProviderShell({ title, children }: { title: string; children: ReactNode }) {
   return (
-    <main className="mx-auto max-w-6xl p-6">
+    <main className="mx-auto w-full max-w-6xl p-6">
       <AppNav />
       <div className="flex flex-col gap-6 md:flex-row">
         <Suspense fallback={<div className="md:w-44" />}><Menu /></Suspense>

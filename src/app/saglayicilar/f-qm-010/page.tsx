@@ -23,7 +23,7 @@ async function FormContent() {
       </div>
       <h1 className="text-lg font-semibold">F-QM-010 Onaylı Hizmet Sağlayıcı Listesi</h1>
       <p className="mb-3 text-xs">Düzenleme tarihi: {formatDate(istanbulToday())}</p>
-      <div className="overflow-x-auto">
+      <div className="overflow-x-auto print:overflow-visible print:pr-px">
         <table className="w-full border-collapse text-left text-[8px] leading-tight">
           <thead><tr>{F_QM_010_COLUMNS.map((c) => <th key={c} scope="col" className="border border-slate-500 bg-slate-100 p-1 align-top">{c}</th>)}</tr></thead>
           <tbody>

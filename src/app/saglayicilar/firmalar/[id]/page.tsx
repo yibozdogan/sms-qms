@@ -70,13 +70,14 @@ async function CompanyContent({ params, searchParams }: Props) {
             <li key={r.id}><Link href={url(r.id, tab)} aria-current={r.id === row.id ? "true" : undefined} className={`inline-block rounded border px-3 py-2 ${r.id === row.id ? "border-slate-900 font-medium" : ""}`}>{SERVICE_TYPE_LABEL[r.service_type]}{r.station && `, ${r.station}`}{r.status === "cikarildi" && " (eski)"}</Link></li>
           ))}
         </ul>
-        <p><b>{state.label}</b>{state.reason && `: ${state.reason}`}. F-QM-010 statüsü: {statusLabel(row.status)}{row.status_on && ` (${formatDate(row.status_on)})`}{row.follow_up_on && `, takip tarihi ${formatDate(row.follow_up_on)}`}</p>
+        <p><b>{state.label}</b>{state.reason && `: ${state.reason.replace(/[.\s]+$/, "")}`}. F-QM-010 statüsü: {statusLabel(row.status)}{row.status_on && ` (${formatDate(row.status_on)})`}{row.follow_up_on && `, takip tarihi ${formatDate(row.follow_up_on)}`}</p>
       </header>
 
       {isAccountable && row.awaits_operation_decision && (
         <section className="rounded border-2 border-amber-700 p-4">
           <h3 className="mb-1 font-semibold">Operasyon nasıl sürsün?</h3>
-          <p className="mb-3 text-sm">Direktör&apos;ün kararı yürürlüktedir: {events.data?.[0]?.note} Operasyona etkisi: {events.data?.[0]?.impact_note}</p>
+          <p className="text-sm">Direktör&apos;ün kararı yürürlüktedir: {events.data?.[0]?.note}</p>
+          <p className="mb-3 text-sm">Operasyona etkisi: {events.data?.[0]?.impact_note}</p>
           <OperationForm key={row.last_event_id} {...base} suspended={row.status === "askida"} />
           <p className="mt-2 text-xs text-slate-600">P-QM-013 5.10(2)</p>
         </section>

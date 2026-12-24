@@ -102,6 +102,7 @@ export function GeneralTab({ row, checks, reports, feedback, isDirector, canEdit
 
       <section className="space-y-3">
         <h3 className="font-semibold">Esas alınan raporlar</h3>
+        {reports.length === 0 && <p className="text-slate-600">Kayıtlı rapor yok.</p>}
         {reports.map((r) => (
           <div key={r.id} className="space-y-2 rounded border p-3">
             <p>{r.title}, {r.organisation}, {formatDate(r.report_date)} <Doc id={r.document_id} /></p>
@@ -132,6 +133,7 @@ export function GeneralTab({ row, checks, reports, feedback, isDirector, canEdit
 
       <section className="space-y-3">
         <h3 className="font-semibold">Olumsuz F-FO-024 bildirimleri</h3>
+        {feedback.length === 0 && <p className="text-slate-600">Kayıtlı bildirim yok.</p>}
         {feedback.map((f) => (
           <p key={f.id} className="rounded border p-3">{formatDate(f.occurred_on)}{f.station && `, ${f.station}`}: {f.description}<span className="block text-slate-600">Değerlendirme: {f.assessment} <Doc id={f.document_id} /></span></p>
         ))}
