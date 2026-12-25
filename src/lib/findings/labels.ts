@@ -5,11 +5,14 @@ export type Level = (typeof LEVELS)[number];
 export const LEVEL_LABEL: Record<Level, string> = { seviye_1: "Seviye 1", seviye_2: "Seviye 2", gozlem: "Gözlem" };
 
 export const SOURCES = ["denetim", "uygunsuzluk_raporu", "otorite_denetimi"] as const;
-export type Source = (typeof SOURCES)[number];
+/** Sağlayıcı bulgusu elle bu listeden seçilmez; denetimden veya firma sayfasından açılır. */
+export const ALL_SOURCES = [...SOURCES, "hizmet_saglayici"] as const;
+export type Source = (typeof ALL_SOURCES)[number];
 export const SOURCE_LABEL: Record<Source, string> = {
   denetim: "İç denetim",
   uygunsuzluk_raporu: "Uygunsuzluk raporu",
   otorite_denetimi: "Otorite denetimi",
+  hizmet_saglayici: "Hizmet sağlayıcı",
 };
 
 export const STATUSES = ["acik", "cap_onay_bekliyor", "cap_uygulaniyor", "dogrulama_bekliyor", "kapandi"] as const;
@@ -61,7 +64,7 @@ export function extensionBlocker(s: ExtensionState): string | null {
 }
 
 export type FindingFilters = {
-  durum: Status | "acik_tumu" | null; seviye: Level | null; vade: DueStatus | null; saha: string | null;
+  durum: Status | "acik_tumu" | null; seviye: Level | null; vade: DueStatus | null; saha: string | null; kaynak: Source | null;
   /** Uyum matrisinden gelen madde süzgeci: mevzuat kodu ve madde numarası. */
   mevzuat: string | null; madde: string | null;
 };
@@ -86,6 +89,7 @@ export function parseFindingFilters(sp: Record<string, string | string[] | undef
     seviye: pick(sp.seviye, LEVELS),
     vade: pick(sp.vade, DUE_STATUSES),
     saha: saha && /^[A-Z0-9-]+$/.test(saha) ? saha : null,
+    kaynak: pick(sp.kaynak, ALL_SOURCES),
     mevzuat,
     madde,
   };

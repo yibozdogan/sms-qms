@@ -10,6 +10,7 @@ const row: RegisterRow = {
   blocks: ["sozlesme_onayi"], listed: false, status_note: "=Seviye 1", status_article: null, follow_up_on: null, decided_as: "direktor",
   awaits_operation_decision: false, last_evaluated_on: "2027-01-05", last_evaluation_method: "uzaktan", last_report_no: "REP-QM-2027-01",
   next_evaluation_on: "2028-01-05", report_relied_on: null,
+  open_findings: ["NCR-2027-03", "NCR-2027-05"], next_audit_id: null, next_audit_number: null, next_audit_on: null, interval_extended: false,
   approvals: [{ id: "a1", name: "Part-145", authority: "EASA", number: "145.1", scope: null, valid_until: null, required: true }],
 };
 const col = (r: string[], name: (typeof F_QM_010_COLUMNS)[number]) => r[F_QM_010_COLUMNS.indexOf(name)];
@@ -22,6 +23,7 @@ describe("F-QM-010", () => {
     expect(col(r, "Statü")).toBe("Askıda");
     expect(col(r, "Sözleşme / İç Onay")).toBe("S-1 / İO-2");
     expect(col(r, "Son Değerlendirme Yöntemi")).toBe("Uzaktan");
+    expect(col(r, "Açık Bulgular (NCR No)")).toBe("NCR-2027-03, NCR-2027-05");
   });
   it("süresiz onayda tarihi boş bırakır ve Açıklama'ya yazar", () => {
     const [r] = fqm010Rows([row]);

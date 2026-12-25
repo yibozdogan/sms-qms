@@ -51,6 +51,8 @@ export const DOCUMENT_TYPE_LABEL: Record<string, string> = {
   rapor: "Esas alınan rapor",
   f_fo_024: "F-FO-024",
   risk: "Risk değerlendirmesi",
+  f_qm_012: "F-QM-012 (doldurulmuş)",
+  duzeltici_faaliyet: "Düzeltici faaliyet",
   diger: "Diğer",
 };
 /** Tek başına eklenebilen türler; ötekiler kendi kaydıyla birlikte yüklenir. */
@@ -69,12 +71,14 @@ export type RegisterRow = {
   blocks: string[]; listed: boolean; status_note: string | null; status_article: string | null; follow_up_on: string | null; decided_as: string | null;
   awaits_operation_decision: boolean; last_evaluated_on: string | null; last_evaluation_method: Method | null; last_report_no: string | null;
   next_evaluation_on: string | null; approvals: Approval[]; report_relied_on: string | null;
+  open_findings: string[]; next_audit_id: string | null; next_audit_number: string | null; next_audit_on: string | null; interval_extended: boolean;
 };
 
 /** Veritabanının "Yeni hizmet alınmaz" neden kodunu okunur metne çevirir. */
 export function blockText(block: string, approvals: Approval[]): string {
   const [code, id] = block.split(":");
   if (code === "sozlesme_onayi") return "Sözleşme SHGM onayında";
+  if (code === "seviye_1") return "Seviye 1 bulgu açık";
   if (code === "onay_yok") return "Onay belgesi kayıtlı değil";
   const a = approvals.find((x) => x.id === id);
   const name = a ? `${a.name} (${a.authority})` : "Onay";

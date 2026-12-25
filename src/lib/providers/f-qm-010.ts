@@ -16,11 +16,8 @@ const DIRECTORATE: Record<string, string> = {
 };
 const date = (d: string | null) => (d ? formatDate(d) : "");
 
-/**
- * Formun satırları: listeye en az bir kez girmiş veya Kullanılmaz kaydedilmiş hizmetler; adaylar formda yer almaz.
- * openFindings: açık NCR numaraları; Paket 3 bulguları sağlayıcıya bağlayana kadar boştur.
- */
-export function fqm010Rows(rows: RegisterRow[], openFindings: Record<string, string[]> = {}): string[][] {
+/** Formun satırları: listeye en az bir kez girmiş veya Kullanılmaz kaydedilmiş hizmetler; adaylar formda yer almaz. */
+export function fqm010Rows(rows: RegisterRow[]): string[][] {
   return rows.filter((r) => r.status !== null).map((r, i) => {
     const many = r.approvals.length > 1;
     const notes = [
@@ -37,7 +34,7 @@ export function fqm010Rows(rows: RegisterRow[], openFindings: Record<string, str
       TIER_LABEL[r.tier], statusLabel(r.status), date(r.status_on), r.status === "onayli" ? "" : (r.status_note ?? ""),
       [r.contract_no, r.internal_approval_no].filter(Boolean).join(" / "), date(r.contract_ends_on), date(r.service_started_on),
       r.report_relied_on ? "Evet" : "Hayır", r.report_relied_on ?? "", date(r.last_evaluated_on),
-      r.last_evaluation_method ? METHOD_LABEL[r.last_evaluation_method] : "", r.last_report_no ?? "", (openFindings[r.id] ?? []).join(", "),
+      r.last_evaluation_method ? METHOD_LABEL[r.last_evaluation_method] : "", r.last_report_no ?? "", r.open_findings.join(", "),
       date(r.next_evaluation_on), notes.join("; "),
     ];
   });

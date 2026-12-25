@@ -9,7 +9,7 @@ const day = (ts: string | null) =>
 
 const HEADER = ["No", "Seviye", "Durum", "Vade durumu", "Vade", "İlk vade", "Başlık", "Açıklama", "Saha", "Mevzuat", "Madde",
   "Kaynak", "Denetim", "Sorumlu", "Tebliğ", "Kapanış", "Tekrar eden (önceki)",
-  "Seviye 1'e yükselme", "Etkinlik değerlendirme tarihi", "Etkinlik sonucu", "Yeni bulgu (etkisiz)"];
+  "Seviye 1'e yükselme", "Etkinlik değerlendirme tarihi", "Etkinlik sonucu", "Yeni bulgu (etkisiz)", "Hizmet sağlayıcı"];
 
 export function findingsCsv(rows: FindingRow[]): string {
   const lines: CsvValue[][] = [HEADER];
@@ -19,6 +19,7 @@ export function findingsCsv(rows: FindingRow[]): string {
       r.title, r.description, r.area_code, r.regulation_code, r.requirement_ref, SOURCE_LABEL[r.source as Source] ?? r.source,
       r.audit_number, r.owner_name, day(r.notified_at), day(r.closed_at), r.repeat_of_number,
       day(r.escalated_at), date(r.effectiveness_due_on), r.effectiveness_result ? EFFECTIVENESS_LABEL[r.effectiveness_result] : "", r.follow_up_number,
+      r.provider_name,
     ]);
   }
   return toCsv(lines);

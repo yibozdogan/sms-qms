@@ -4,10 +4,11 @@ import { redirect } from "next/navigation";
 import { io } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
 import { AppNav } from "@/components/app-nav";
+import { AuditTabs } from "@/components/audit-tabs";
 import { formatDate } from "@/lib/format";
 import { ActionForm } from "@/app/bulgular/action-form";
 import {
-  AUDIT_STATUS_LABEL, AUDIT_TYPES, AUDIT_TYPE_LABEL, INTERVAL_STATUS_LABEL, type AuditStatus, type AuditType,
+  AUDIT_STATUS_LABEL, AUDIT_TYPE_LABEL, INTERNAL_AUDIT_TYPES, INTERVAL_STATUS_LABEL, type AuditStatus, type AuditType,
 } from "@/lib/audits/labels";
 import { approveProgram, createProgram, planAudit } from "./actions";
 
@@ -22,6 +23,8 @@ const INTERVAL_CLASS: Record<string, string> = {
 const STATUS_CLASS: Record<AuditStatus, string> = {
   planlandi: "bg-slate-100 text-slate-800",
   yurutuluyor: "bg-blue-100 text-blue-800",
+  tamamlandi: "bg-blue-100 text-blue-800",
+  onay_bekliyor: "bg-amber-100 text-amber-900",
   raporlandi: "bg-green-100 text-green-800",
   iptal: "bg-slate-100 text-slate-500 line-through",
 };
@@ -46,7 +49,7 @@ async function AuditsContent() {
     supabase.from("audit_area_status").select("*").eq("active", true).order("code").returns<AreaRow[]>(),
     supabase.from("audit_programs").select("id, title, period_start, period_end, status, approved_at").order("period_start", { ascending: false }).returns<Program[]>(),
     supabase.from("audits_status").select("id, number, title, type, status, planned_date, original_planned_date, area_code, lead_auditor_name, program_title, overdue, finding_count")
-      .order("planned_date").returns<AuditRow[]>(),
+      .is("provider_service_id", null).order("planned_date").returns<AuditRow[]>(),
     supabase.from("auditor_authorizations").select("auditor_id").eq("active", true),
     supabase.from("profiles").select("id, full_name").eq("active", true).order("full_name"),
     supabase.rpc("is_cm_editor"),
@@ -62,10 +65,6 @@ async function AuditsContent() {
 
   return (
     <>
-      <div className="mb-4 flex justify-end">
-        <Link href="/denetim/formlar" className="rounded border px-3 py-1 text-sm">Kontrol formları ve denetçiler</Link>
-      </div>
-
       <section className="mb-8">
         <h2 className="mb-2 text-lg font-semibold">Saha durumu</h2>
         <p className="mb-2 text-xs text-slate-500">Her saha en geç azami aralıkta (en çok 24 ay) bir denetlenir (SHT-UYUMLULUK İZLEME 9(5)).</p>
@@ -164,7 +163,7 @@ async function AuditsContent() {
                 </label>
                 <label className="flex flex-col gap-1">Tür
                   <select name="type" className={INPUT} defaultValue="planli">
-                    {AUDIT_TYPES.map((t) => <option key={t} value={t}>{AUDIT_TYPE_LABEL[t]}</option>)}
+                    {INTERNAL_AUDIT_TYPES.map((t) => <option key={t} value={t}>{AUDIT_TYPE_LABEL[t]}</option>)}
                   </select>
                 </label>
                 <label className="flex flex-col gap-1">Saha
@@ -196,7 +195,8 @@ export default function AuditsPage() {
   return (
     <main className="mx-auto w-full max-w-6xl p-6">
       <AppNav />
-      <h1 className="mb-6 text-2xl font-semibold">Denetim programı</h1>
+      <AuditTabs />
+      <h1 className="mb-6 text-2xl font-semibold">İç denetim programı</h1>
       <Suspense fallback={<p className="text-slate-500">Yükleniyor…</p>}>
         <AuditsContent />
       </Suspense>
