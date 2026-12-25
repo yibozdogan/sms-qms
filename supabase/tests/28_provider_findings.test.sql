@@ -103,7 +103,9 @@ update public.due_items set due_date = public.istanbul_today() - 1 where kind = 
 set local session_replication_role = origin;
 select is((select count(*)::int from public.findings_to_escalate where owner_id = 'c7000000-0000-0000-0000-000000000003'), 0, 'yükseltme listesine girmez');
 select public.run_provider_rules(); select public.run_provider_rules(); select public.scan_due_items(); select public.run_finding_rules(); select public.escalate_overdue_findings();
-select is((select count(*)::int from public.notifications where recipient_id = 'c7000000-0000-0000-0000-000000000002'), 0, 'gecikme sorumlu müdüre bildirilmez');
+-- Yalnız bu testin işleri sayılır; veritabanındaki başka gecikmiş işler sorumlu müdüre gidebilir.
+select is((select count(*)::int from public.notifications n join public.due_items d on d.id = n.due_item_id
+  where n.recipient_id = 'c7000000-0000-0000-0000-000000000002' and d.owner_id::text like 'c7000000-%'), 0, 'gecikme sorumlu müdüre bildirilmez');
 select is((select count(*)::int from public.due_items where source_table = 'provider_overdue' and state = 'open' and owner_id = 'c7000000-0000-0000-0000-000000000001'), 1, 'Direktör''e tek karar işi açılır');
 
 -- Kapanış ve etkinlik
