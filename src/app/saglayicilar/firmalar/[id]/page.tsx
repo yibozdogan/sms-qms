@@ -5,7 +5,7 @@ import { istanbulToday } from "@/lib/notifications/dispatch";
 import { AUDIT_ROW_COLUMNS, planPurposes, type AuditRow } from "@/lib/providers/audits";
 import {
   DOCUMENT_STATE_LABEL, DOCUMENT_TYPE_LABEL, FREE_DOCUMENT_TYPES, METHOD_LABEL, OPERATION_DECISION_LABEL, SERVICE_TYPES, SERVICE_TYPE_LABEL,
-  decisionOptions, listState, statusLabel, type Method, type ProviderStatus, type RegisterRow,
+  decisionOptions, hasLevel1, listState, statusLabel, type Method, type ProviderStatus, type RegisterRow,
 } from "@/lib/providers/labels";
 import { addDocument, addService, voidDocument } from "../../actions";
 import { addFinding, extendInterval, reportTraffic } from "../../audit-actions";
@@ -95,7 +95,7 @@ async function CompanyContent({ params, searchParams }: Props) {
       {isDirector && options.length > 0 && (
         <details className="rounded border-2 border-slate-900 p-4" open={!row.status}>
           <summary className="cursor-pointer font-semibold">{row.status ? "Statü kararı ver" : "Onaylı listeye alınsın mı?"}</summary>
-          <div className="mt-3"><DecisionForm key={row.last_event_id ?? row.id} {...base} options={options} audits={reported.map((a) => ({ id: a.id, number: a.number, method: a.method, performed_on: a.performed_on! }))} /></div>
+          <div className="mt-3">{hasLevel1(row.blocks) && <p className="mb-3 text-slate-700">Açık Seviye 1 bulgu kapanmadan hizmeti sürdüren veya açan karar verilemez.</p>}<DecisionForm key={row.last_event_id ?? row.id} {...base} options={options} audits={reported.map((a) => ({ id: a.id, number: a.number, method: a.method, performed_on: a.performed_on! }))} /></div>
           <p className="mt-2 text-xs text-slate-600">P-QM-013 5.3 ve 5.10</p>
         </details>
       )}

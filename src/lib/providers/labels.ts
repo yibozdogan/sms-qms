@@ -105,7 +105,15 @@ const option = (value: DecisionOption["value"], label: string, needs: Partial<De
   ({ value, label, evaluation: false, impact: false, followUp: false, ...needs });
 
 /** Kaydın bugünkü statüsünden verilebilecek kararlar; aynı kural decide_provider_status içinde zorlanır. */
-export function decisionOptions(r: Pick<RegisterRow, "status" | "approval_state" | "tier">): DecisionOption[] {
+export function decisionOptions(r: Pick<RegisterRow, "status" | "approval_state" | "tier" | "blocks">): DecisionOption[] {
+  const options = statusOptions(r);
+  // Seviye 1 açıkken hizmeti sürdüren veya açan karar verilemez (P-QM-013 5.9(5)).
+  return hasLevel1(r.blocks) ? options.filter((o) => o.value !== "onayli" && o.value !== "kosullu") : options;
+}
+
+export const hasLevel1 = (blocks: string[]) => blocks.some((b) => b.startsWith("seviye_1"));
+
+function statusOptions(r: Pick<RegisterRow, "status" | "approval_state" | "tier">): DecisionOption[] {
   const suspend = option("askida", "Askıya alınsın", { impact: true });
   const remove = option("cikarildi", "Listeden çıkarılsın", { impact: true });
   switch (r.status) {

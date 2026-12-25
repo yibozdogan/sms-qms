@@ -2,22 +2,27 @@
 
 import { createClient } from "@/lib/supabase/server";
 import { userMessage } from "@/lib/db-error";
-import { PROVIDER_RESULTS } from "@/lib/audits/labels";
-import { REPORT_CHECKS } from "@/lib/providers/audits";
+import { PROVIDER_RESULTS, type ChecklistResult } from "@/lib/audits/labels";
+import type { Level } from "@/lib/findings/labels";
+import { AUDIT_METHODS, REPORT_CHECKS } from "@/lib/providers/audits";
 import { documentFrom } from "@/lib/providers/documents";
 import { DATE, FAILED, UUID, call, onAudit, onRecord, onService, pick, text, type ActionState } from "./action-helpers";
+
+const ANSWER_COLUMNS = "result, evidence_note, proposed_level, updated_at";
 
 // ---- Planlama ----
 
 export async function planAudit(form: FormData): Promise<ActionState> {
   const p = pick(form, "purpose", "method", "planned_date", "lead_auditor_id", "unscheduled_reason");
   if (!DATE.test(p.planned_date) || !UUID.test(p.lead_auditor_id)) return { error: "Tarihi ve baş denetçiyi seçin." };
+  if (!(AUDIT_METHODS as readonly string[]).includes(p.method)) return { error: "Yöntemi seçin." };
   return onService(form, "plan_provider_audit", { p });
 }
 
 export async function changeAudit(form: FormData): Promise<ActionState> {
   const p = pick(form, "method", "planned_date", "lead_auditor_id", "reason");
   if (!DATE.test(p.planned_date) || !UUID.test(p.lead_auditor_id)) return { error: "Tarihi ve baş denetçiyi seçin." };
+  if (!(AUDIT_METHODS as readonly string[]).includes(p.method)) return { error: "Yöntemi seçin." };
   return onAudit(form, "change_provider_audit", { p });
 }
 
@@ -39,22 +44,29 @@ export async function startAudit(form: FormData): Promise<ActionState> {
   return onAudit(form, "start_audit", {});
 }
 
-export type Answer = { auditId: string; itemId: string; result: string | null; note: string; level: string | null };
+export type Answer = { auditId: string; itemId: string; result: string | null; note: string; level: string | null; version: string };
+export type StoredAnswer = { result: ChecklistResult | null; evidence_note: string | null; proposed_level: Level | null; updated_at: string };
+export type AnswerState = { error: string | null; row?: StoredAnswer; conflict?: boolean };
 
-/** Kendiliğinden kayıt: sayfayı yenilemez, yalnız satırı yazar. */
-export async function saveAnswer(a: Answer): Promise<ActionState> {
-  if (!UUID.test(a.auditId) || !UUID.test(a.itemId)) return { error: FAILED };
+/** Kendiliğinden kayıt: sayfayı yenilemez, yalnız satırı yazar. Satır okunduğundan beri değiştiyse yazmaz, güncel halini döndürür. */
+export async function saveAnswer(a: Answer): Promise<AnswerState> {
+  if (!UUID.test(a.auditId) || !UUID.test(a.itemId) || Number.isNaN(Date.parse(a.version))) return { error: FAILED };
   if (a.result !== null && !(PROVIDER_RESULTS as readonly string[]).includes(a.result)) return { error: FAILED };
   if (a.level !== null && a.level !== "seviye_1" && a.level !== "seviye_2") return { error: FAILED };
+  const values = { result: a.result, evidence_note: a.note.trim() || null, proposed_level: a.result === "uygunsuz" ? a.level : null };
   const supabase = await createClient();
-  const { data, error } = await supabase.from("audit_checklist_items")
-    .update({ result: a.result, evidence_note: a.note.trim() || null, proposed_level: a.result === "uygunsuz" ? a.level : null })
-    .eq("id", a.itemId).eq("audit_id", a.auditId).select("id");
+  const { data, error } = await supabase.from("audit_checklist_items").update(values)
+    .eq("id", a.itemId).eq("audit_id", a.auditId).eq("updated_at", a.version).select(ANSWER_COLUMNS).returns<StoredAnswer[]>();
   if (error) {
     console.error("denetim yanıtı kaydedilemedi:", error.message);
     return { error: userMessage(error, FAILED) };
   }
-  return data.length === 1 ? { error: null, ok: true } : { error: FAILED };
+  if (data.length === 1) return { error: null, row: data[0] };
+  const { data: row } = await supabase.from("audit_checklist_items").select(ANSWER_COLUMNS).eq("id", a.itemId).eq("audit_id", a.auditId).maybeSingle<StoredAnswer>();
+  if (!row) return { error: FAILED };
+  // Yanıtı yolda kaybolmuş önceki kayıt: aynı değerler zaten yazılmıştır.
+  if (row.result === values.result && row.evidence_note === values.evidence_note && row.proposed_level === values.proposed_level) return { error: null, row };
+  return { error: "Bu madde başka bir ekranda değişti.", row, conflict: true };
 }
 
 export async function reportLevel1(itemId: string, description: string): Promise<ActionState> {

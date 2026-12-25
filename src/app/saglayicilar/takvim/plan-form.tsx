@@ -62,7 +62,7 @@ export function PlanForm({ serviceId, purposes, writtenErrors, auditors, due, to
 
 /** Planlanmış denetimin değiştirilmesi ve iptali. */
 export function ChangeForm({ audit, writtenError, auditors, today }: { audit: AuditRow; writtenError: string | null; auditors: Auditor[]; today: string }) {
-  const [method, setMethod] = useState<string>(audit.method);
+  const [method, setMethod] = useState<string>(audit.method === "yazili" && writtenError ? "" : audit.method);
   const [day, setDay] = useState(audit.planned_date);
   const last = latestReschedule(audit.original_planned_date);
   return (

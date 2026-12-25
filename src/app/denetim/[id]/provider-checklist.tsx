@@ -4,11 +4,15 @@ import { useRef, useState, type ReactNode } from "react";
 import { CHECKLIST_RESULT_LABEL, PROVIDER_RESULTS, type ProviderResult } from "@/lib/audits/labels";
 import { LEVEL_LABEL } from "@/lib/findings/labels";
 import { itemGap, type AuditItem } from "@/lib/providers/audits";
-import { finishAudit, reportLevel1, saveAnswer } from "@/app/saglayicilar/audit-actions";
+import { finishAudit, reportLevel1, saveAnswer, type AnswerState, type StoredAnswer } from "@/app/saglayicilar/audit-actions";
 
-export type ChecklistItem = AuditItem & { id: string; section: string | null; question: string; extra: ReactNode };
+export type ChecklistItem = AuditItem & { id: string; updated_at: string; section: string | null; question: string; extra: ReactNode };
 type Value = Pick<AuditItem, "result" | "evidence_note" | "proposed_level">;
-type SaveState = "bekliyor" | "kaydedildi" | { error: string };
+type SaveState = "bekliyor" | "kaydedildi" | { error: string; theirs?: StoredAnswer };
+
+const valueOf = (i: Value): Value => ({ result: i.result, evidence_note: i.evidence_note, proposed_level: i.proposed_level });
+const newer = (a: string | undefined, b: string) => (a && a > b ? a : b);
+const same = (a: Value, b: Value) => a.result === b.result && (a.evidence_note?.trim() || null) === (b.evidence_note?.trim() || null) && a.proposed_level === b.proposed_level;
 
 const SHORT: Record<ProviderResult, string> = { uygun: "U", uygunsuz: "UD", uygulanmaz: "UY", sorulmadi: "S" };
 const NOTE_LABEL: Record<ProviderResult, string> = {
@@ -17,7 +21,11 @@ const NOTE_LABEL: Record<ProviderResult, string> = {
 
 /** Kontrol listesi: yanıt seçilince, açıklama alandan çıkınca kendiliğinden kaydedilir. */
 export function ProviderChecklist({ auditId, items, startedOn, today }: { auditId: string; items: ChecklistItem[]; startedOn: string; today: string }) {
-  const [values, setValues] = useState<Record<string, Value>>(() => Object.fromEntries(items.map((i) => [i.id, { result: i.result, evidence_note: i.evidence_note, proposed_level: i.proposed_level }])));
+  const [values, setValues] = useState<Record<string, Value>>(() => Object.fromEntries(items.map((i) => [i.id, valueOf(i)])));
+  // Sunucudaki son bilinen hal; başka ekranda değişen satırın üzerine yazılmasını önler.
+  const [stored, setStored] = useState<Record<string, StoredAnswer>>(() => Object.fromEntries(items.map((i) => [i.id, i])));
+  const versions = useRef<Record<string, string>>({});
+  const [seen, setSeen] = useState(items);
   const [saves, setSaves] = useState<Record<string, SaveState>>({});
   const [missing, setMissing] = useState<number[]>([]);
   const [message, setMessage] = useState<string | null>(null);
@@ -26,17 +34,38 @@ export function ProviderChecklist({ auditId, items, startedOn, today }: { auditI
   // Aynı satırın kayıtları sırayla gider; sonra yazılan önce varıp eskisiyle ezilmez.
   const queue = useRef<Record<string, Promise<boolean>>>({});
 
+  if (seen !== items) {
+    // Sayfa yenilendi: yerelde değiştirilmemiş maddeler güncel yanıtı alır.
+    setSeen(items);
+    const fresh = items.filter((i) => i.updated_at > stored[i.id].updated_at && same(values[i.id], stored[i.id]));
+    if (fresh.length > 0) {
+      setStored((all) => ({ ...all, ...Object.fromEntries(fresh.map((i) => [i.id, i])) }));
+      setValues((all) => ({ ...all, ...Object.fromEntries(fresh.map((i) => [i.id, valueOf(i)])) }));
+    }
+  }
+
   const current = (i: ChecklistItem): Value => (i.finding_id ? i : values[i.id]);
   const answered = items.filter((i) => itemGap(current(i)) === null).length;
 
-  function save(id: string, v: Value) {
+  function save(id: string, v: Value, version = stored[id].updated_at) {
     setSaves((s) => ({ ...s, [id]: "bekliyor" }));
     const run = async () => {
-      const r = await saveAnswer({ auditId, itemId: id, result: v.result, note: v.evidence_note ?? "", level: v.proposed_level }).catch(() => ({ error: "Bağlantı kurulamadı." }));
-      setSaves((s) => ({ ...s, [id]: r.error ? { error: r.error } : "kaydedildi" }));
+      const r = await saveAnswer({ auditId, itemId: id, result: v.result, note: v.evidence_note ?? "", level: v.proposed_level, version: newer(versions.current[id], version) }).catch((): AnswerState => ({ error: "Bağlantı kurulamadı." }));
+      const row = r.row;
+      if (row && !r.conflict) {
+        versions.current[id] = row.updated_at;
+        setStored((all) => ({ ...all, [id]: row }));
+      }
+      setSaves((s) => ({ ...s, [id]: r.error ? { error: r.error, theirs: r.conflict ? row : undefined } : "kaydedildi" }));
       return !r.error;
     };
     queue.current[id] = (queue.current[id] ?? Promise.resolve(true)).then(run);
+  }
+  function acceptTheirs(id: string, row: StoredAnswer) {
+    versions.current[id] = row.updated_at;
+    setStored((all) => ({ ...all, [id]: row }));
+    setValues((all) => ({ ...all, [id]: valueOf(row) }));
+    setSaves((s) => ({ ...s, [id]: "kaydedildi" }));
   }
   function change(id: string, patch: Partial<Value>, store: boolean) {
     const next = { ...values[id], ...patch };
@@ -55,8 +84,8 @@ export function ProviderChecklist({ auditId, items, startedOn, today }: { auditI
     setMissing(gaps);
     if (gaps.length > 0) return jump(gaps[0]);
     setBusy(true);
-    const stored = await Promise.all(Object.values(queue.current));
-    if (stored.includes(false)) setMessage("Bazı yanıtlar kaydedilemedi. Kırmızı uyarılı maddeleri yeniden kaydedin.");
+    const results = await Promise.all(Object.values(queue.current));
+    if (results.includes(false)) setMessage("Bazı yanıtlar kaydedilemedi. Kırmızı uyarılı maddeleri yeniden kaydedin.");
     else {
       const r = await finishAudit(auditId, performedOn).catch(() => ({ error: "Bağlantı kurulamadı." }));
       if (r.error) setMessage(r.error);
@@ -107,7 +136,7 @@ export function ProviderChecklist({ auditId, items, startedOn, today }: { auditI
                   {result && (
                     <label className="mt-2 flex flex-col gap-1">{NOTE_LABEL[result]}
                       <textarea rows={2} value={v.evidence_note ?? ""} disabled={busy} className="w-full rounded border px-2 py-2"
-                        onChange={(e) => change(i.id, { evidence_note: e.target.value }, false)} onBlur={() => save(i.id, values[i.id])} />
+                        onChange={(e) => change(i.id, { evidence_note: e.target.value }, false)} onBlur={() => { if (!same(values[i.id], stored[i.id]) || typeof saves[i.id] === "object") save(i.id, values[i.id]); }} />
                     </label>
                   )}
                   {result === "uygunsuz" && (
@@ -121,7 +150,13 @@ export function ProviderChecklist({ auditId, items, startedOn, today }: { auditI
                     </div>
                   )}
                   {state && (typeof state === "object"
-                    ? <p role="alert" className="mt-1 text-red-800">{state.error} <button type="button" onClick={() => save(i.id, values[i.id])} className="underline">Yeniden kaydet</button></p>
+                    ? state.theirs ? (
+                      <div role="alert" className="mt-1 text-red-800">
+                        <p>{state.error} Kayıtlı yanıt: {state.theirs.result ? CHECKLIST_RESULT_LABEL[state.theirs.result] : "yok"}{state.theirs.evidence_note && `, "${state.theirs.evidence_note}"`}</p>
+                        <button type="button" onClick={() => acceptTheirs(i.id, state.theirs!)} className="mr-3 py-1 underline">Kayıtlı yanıtı al</button>
+                        <button type="button" onClick={() => save(i.id, values[i.id], state.theirs!.updated_at)} className="py-1 underline">Benim yanıtımı kaydet</button>
+                      </div>
+                    ) : <p role="alert" className="mt-1 text-red-800">{state.error} <button type="button" onClick={() => save(i.id, values[i.id])} className="underline">Yeniden kaydet</button></p>
                     : <p className="mt-1 text-xs text-slate-600">{state === "bekliyor" ? "Kaydediliyor…" : "Kaydedildi"}</p>)}
                 </>
               )}

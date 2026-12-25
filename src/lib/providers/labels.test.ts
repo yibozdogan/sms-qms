@@ -25,8 +25,8 @@ describe("blockText", () => {
 });
 
 describe("decisionOptions", () => {
-  const values = (status: Parameters<typeof decisionOptions>[0]["status"], tier = 1, approval_state: "otorite_onayli" | "onaysiz" = "otorite_onayli") =>
-    decisionOptions({ status, tier, approval_state }).map((o) => o.value);
+  const values = (status: Parameters<typeof decisionOptions>[0]["status"], tier = 1, approval_state: "otorite_onayli" | "onaysiz" = "otorite_onayli", blocks: string[] = []) =>
+    decisionOptions({ status, tier, approval_state, blocks }).map((o) => o.value);
   it("statüye göre kararları sınırlar", () => {
     expect(values(null)).toEqual(["kosullu", "aday"]);
     expect(values(null, 1, "onaysiz")).toEqual(["onayli", "aday"]);
@@ -34,8 +34,13 @@ describe("decisionOptions", () => {
     expect(values("askida")).toEqual(["kosullu", "askida", "cikarildi"]);
     expect(values("cikarildi")).toEqual([]);
   });
+  it("Seviye 1 açıkken hizmeti sürdüren kararları göstermez", () => {
+    expect(values("onayli", 1, "otorite_onayli", ["seviye_1:NCR-2027-01"])).toEqual(["askida", "cikarildi"]);
+    expect(values("askida", 1, "otorite_onayli", ["seviye_1:NCR-2027-01"])).toEqual(["askida", "cikarildi"]);
+    expect(values(null, 1, "otorite_onayli", ["seviye_1:NCR-2027-01"])).toEqual(["aday"]);
+  });
   it("hizmeti durduran kararlarda operasyona etkiyi, koşullu devamda takip tarihini sorar", () => {
-    const o = decisionOptions({ status: "onayli", tier: 1, approval_state: "otorite_onayli" });
+    const o = decisionOptions({ status: "onayli", tier: 1, approval_state: "otorite_onayli", blocks: [] });
     expect(o.filter((x) => x.impact).map((x) => x.value)).toEqual(["askida", "cikarildi"]);
     expect(o.filter((x) => x.followUp).map((x) => x.value)).toEqual(["kosullu"]);
   });

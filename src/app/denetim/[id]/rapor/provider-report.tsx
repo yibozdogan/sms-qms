@@ -9,7 +9,7 @@ import { PrintButton } from "./print-button";
 
 type Report = {
   number: string; purpose: Purpose; method: AuditMethod; unscheduled_reason: string | null; performed_on: string | null; planned_date: string; program: string | null;
-  lead_auditor: string; summary: string | null; data: ReportData; checklist: string | null;
+  lead_auditor: string; summary: string | null; data: ReportData; checklist: string | null; decisions: Decision[];
   provider: { name: string; country: string; city: string; station: string | null; service_type: ServiceType; scope: string; approval_state: keyof typeof APPROVAL_STATE_LABEL; tier: number; manager: string };
   approvals: { name: string; authority: string; number: string; valid_until: string | null }[];
   items: { no: number; question: string; result: ProviderResult | null; note: string | null; ref: string | null; files: number }[];
@@ -30,10 +30,7 @@ const Title = ({ children }: { children: React.ReactNode }) => <h2 className="mb
 
 /** F-QM-013. Onaylı raporda saklanan sürüm, öncesinde taslak gösterilir. Metin üretmez; yalnız kayıttakini yazar. */
 export async function ProviderReport({ supabase, auditId, revision }: { supabase: SupabaseClient; auditId: string; revision: number | null }) {
-  const [{ data, error }, decisions] = await Promise.all([
-    supabase.rpc("provider_report", { p_audit: auditId, p_revision: revision }),
-    supabase.from("provider_status_events").select("new_status, note, created_at").eq("audit_id", auditId).order("seq").returns<Decision[]>(),
-  ]);
+  const { data, error } = await supabase.rpc("provider_report", { p_audit: auditId, p_revision: revision });
   const r = data as Report | null;
   if (error || !r) {
     if (error) console.error("denetim raporu okunamadı:", error.message);
@@ -77,7 +74,7 @@ export async function ProviderReport({ supabase, auditId, revision }: { supabase
       )}
       <p>Seviye 1: {count("seviye_1")}, Seviye 2: {count("seviye_2")}, Gözlem: {count("gozlem")}</p>
       <Title>8. Sonuç ve statü kararı</Title>
-      <Rows rows={(decisions.data ?? []).length > 0 ? decisions.data!.map((d) => [`${day(d.created_at)}: ${statusLabel(d.new_status)}`, d.note] as [string, string]) : [["Statü", "Bu rapora dayanan karar henüz kaydedilmedi"]]} />
+      <Rows rows={r.decisions.length > 0 ? r.decisions.map((d) => [`${day(d.created_at)}: ${statusLabel(d.new_status)}`, d.note] as [string, string]) : [["Statü", "Bu rapora dayanan karar henüz kaydedilmedi"]]} />
       <Title>9. Dağıtım</Title>
       <Rows rows={[["Hizmet sağlayıcıya gönderim tarihi", "\u00a0"], ["İlgili direktöre iletim tarihi", "\u00a0"]]} />
       <Title>10. İmzalar</Title>
