@@ -1,18 +1,25 @@
 "use client";
 
 import { useState } from "react";
+import { formatDate } from "@/lib/format";
+import { supportsDecision, type AuditMethod } from "@/lib/providers/audits";
 import { METHOD_LABEL, OPERATION_DECISION_LABEL, type DecisionOption } from "@/lib/providers/labels";
 import { decideOperation, decideStatus } from "../../actions";
-import { Field, FileField, Grid, Select, Text } from "../../fields";
+import { Field, FileField, Grid, INPUT, Select, Text } from "../../fields";
 import { ProviderForm } from "../../provider-form";
 
 type Base = { providerId: string; serviceId: string; lastEventId: string | null };
 
-/** Direktör'ün statü kararı: yalnız seçilen kararın gerektirdiği alanlar görünür. */
-export function DecisionForm({ options, ...base }: Base & { options: DecisionOption[] }) {
+export type ReportedAudit = { id: string; number: string; method: AuditMethod; performed_on: string };
+
+/** Direktör'ün statü kararı: yalnız seçilen kararın gerektirdiği alanlar görünür. audits: hizmetin onaylı raporları, yeni olan önce. */
+export function DecisionForm({ options, audits, ...base }: Base & { options: DecisionOption[]; audits: ReportedAudit[] }) {
   const [value, setValue] = useState<string>("");
   const [impact, setImpact] = useState<string>("");
+  const [auditId, setAuditId] = useState<string>("");
   const chosen = options.find((o) => o.value === value);
+  const usable = audits.filter((a) => supportsDecision(a.method, value));
+  const audit = usable.find((a) => a.id === auditId);
   return (
     <ProviderForm action={decideStatus} providerId={base.providerId} submitLabel="Kararı kaydet">
       <input type="hidden" name="service_id" value={base.serviceId} />
@@ -26,7 +33,15 @@ export function DecisionForm({ options, ...base }: Base & { options: DecisionOpt
       </div>
       {chosen && (
         <>
-          {chosen.evaluation && (
+          {chosen.evaluation && usable.length > 0 && (
+            <label className="flex flex-col gap-1"><span>Dayanak denetim</span>
+              <select name="audit_id" value={audit?.id ?? ""} onChange={(e) => setAuditId(e.target.value)} className={INPUT}>
+                <option value="">Sistem dışında yapılmış değerlendirme</option>
+                {usable.map((a) => <option key={a.id} value={a.id}>{a.number}, {METHOD_LABEL[a.method]}, {formatDate(a.performed_on)}</option>)}
+              </select>
+            </label>
+          )}
+          {chosen.evaluation && !audit && (
             <Grid>
               <Select label="Değerlendirme yöntemi" name="method" options={Object.entries(METHOD_LABEL).filter(([k]) => value !== "onayli" || k === "yerinde" || k === "uzaktan")} empty="Seçin" required />
               <Field label="Değerlendirme tarihi" name="evaluated_on" type="date" required />
