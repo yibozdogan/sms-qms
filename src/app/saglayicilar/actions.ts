@@ -5,40 +5,7 @@ import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { userMessage } from "@/lib/db-error";
 import { documentFrom } from "@/lib/providers/documents";
-
-export type ActionState = { error: string | null; ok?: boolean };
-
-const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
-const DATE = /^\d{4}-\d{2}-\d{2}$/;
-const FAILED = "İşlem kaydedilemedi. Sayfayı yenileyip tekrar deneyin.";
-
-function text(form: FormData, key: string): string {
-  const v = form.get(key);
-  return typeof v === "string" ? v.trim() : "";
-}
-const pick = <K extends string>(form: FormData, ...keys: K[]) => Object.fromEntries(keys.map((k) => [k, text(form, k)])) as Record<K, string>;
-const yesNo = (v: string): boolean | null => (v === "evet" ? true : v === "hayir" ? false : null);
-
-// Bütün işlemler kullanıcının kendi oturumuyla çalışır; yetki ve kurallar veritabanı fonksiyonlarında zorlanır.
-async function call(fn: string, args: Record<string, unknown>): Promise<ActionState & { data?: unknown }> {
-  const supabase = await createClient();
-  const { data, error } = await supabase.rpc(fn, args);
-  if (error) {
-    console.error(`${fn} başarısız:`, error.message);
-    return { error: userMessage(error, FAILED) };
-  }
-  revalidatePath("/saglayicilar", "layout");
-  revalidatePath("/tasks");
-  return { error: null, ok: true, data };
-}
-
-/** Hizmet kaydına bağlı işlem: kayıt numarasını denetler, sonucu ekrana uygun döndürür. */
-async function onService(form: FormData, fn: string, args: Record<string, unknown>): Promise<ActionState> {
-  const service = text(form, "service_id");
-  if (!UUID.test(service)) return { error: FAILED };
-  const { error, ok } = await call(fn, { p_service: service, ...args });
-  return { error, ok };
-}
+import { DATE, FAILED, UUID, call, onService, pick, text, yesNo, type ActionState } from "./action-helpers";
 
 export async function setupAreas(form: FormData): Promise<ActionState> {
   const { error, ok } = await call("setup_provider_areas", { p_managers: pick(form, "HS-MRO", "HS-EGT", "HS-YER", "HS-DSP") });
@@ -147,7 +114,7 @@ export async function addFeedback(form: FormData): Promise<ActionState> {
 export async function decideStatus(form: FormData): Promise<ActionState> {
   const impact = yesNo(text(form, "impact"));
   return onService(form, "decide_provider_status", {
-    p: { ...pick(form, "status", "note", "follow_up_on", "method", "evaluated_on", "report_no", "impact_note", "last_event_id"), impact },
+    p: { ...pick(form, "status", "note", "follow_up_on", "method", "evaluated_on", "report_no", "impact_note", "last_event_id", "audit_id"), impact },
     p_doc: documentFrom(form, "belge"),
   });
 }
