@@ -30,7 +30,7 @@ async function NewFindingContent({ searchParams }: { searchParams: Search }) {
 
   const [{ data: isManager }, { data: areas }, { data: people }, { data: revisions }, { data: rules }] = await Promise.all([
     supabase.rpc("is_manager"),
-    supabase.from("audit_areas").select("id, code, name, manager_id").eq("active", true).order("code"),
+    supabase.from("audit_areas").select("id, code, name, manager_id").eq("active", true).eq("kind", "ic").order("code"),
     supabase.from("profiles").select("id, full_name").eq("active", true).order("full_name"),
     supabase.from("regulation_revision_stats").select("revision_id, code, label").eq("status", "current").order("code"),
     supabase.from("finding_level_rules").select("level, max_days"),

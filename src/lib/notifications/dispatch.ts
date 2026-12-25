@@ -1,4 +1,5 @@
-export type NotificationReason = "due_in_7" | "due_today" | "overdue" | "escalation" | "level_raised" | "extension_pending";
+export type NotificationReason = "due_in_7" | "due_today" | "overdue" | "escalation" | "level_raised" | "extension_pending"
+  | "approval_90" | "approval_60" | "approval_30" | "approval_expired" | "provider_decision";
 
 export type PendingNotification = {
   id: number;
@@ -38,6 +39,11 @@ const SUBJECT_PREFIX: Record<NotificationReason, string> = {
   escalation: "Eskalasyon, ekibinizde vadesi geçen iş",
   level_raised: "Bulgu Seviye 1'e yükseldi",
   extension_pending: "Ek süre talebi karar bekliyor",
+  approval_90: "Onayın bitmesine 90 günden az kaldı",
+  approval_60: "Onayın bitmesine 60 günden az kaldı",
+  approval_30: "Onayın bitmesine 30 günden az kaldı",
+  approval_expired: "Onayın süresi doldu, 10 iş günü içinde güncel belge gerekiyor",
+  provider_decision: "Hizmet sağlayıcı kararı",
 };
 
 function formatDate(iso: string): string {

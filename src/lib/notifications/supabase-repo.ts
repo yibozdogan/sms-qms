@@ -19,7 +19,7 @@ export class SupabaseNotificationRepo implements NotificationRepo {
       .is("sent_at", null)
       .lt("attempts", MAX_ATTEMPTS)
       // Günü geçmiş "7 gün kaldı"/"bugün" hatırlatmaları gönderilmez; gecikme, eskalasyon ve seviye yükselmesi gönderilir.
-      .or(`reason.in.(overdue,escalation,level_raised),for_date.gte.${istanbulToday()}`)
+      .or(`reason.in.(overdue,escalation,level_raised,approval_expired,provider_decision),for_date.gte.${istanbulToday()}`)
       .order("attempts")
       .order("id")
       .limit(limit)
