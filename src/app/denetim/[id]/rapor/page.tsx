@@ -8,11 +8,12 @@ import { formatDate } from "@/lib/format";
 import { AUDIT_STATUS_LABEL, AUDIT_TYPE_LABEL, CHECKLIST_RESULT_LABEL, type AuditStatus, type AuditType, type ChecklistResult } from "@/lib/audits/labels";
 import { LEVEL_LABEL, STATUS_LABEL, type Level, type Status } from "@/lib/findings/labels";
 import { PrintButton } from "./print-button";
+import { ProviderReport } from "./provider-report";
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
 type Audit = {
-  id: string; number: string; title: string; type: AuditType; status: AuditStatus; planned_date: string; original_planned_date: string;
+  id: string; provider_service_id: string | null; number: string; title: string; type: AuditType; status: AuditStatus; planned_date: string; original_planned_date: string;
   reschedule_reason: string | null; lead_auditor_name: string; area_code: string; area_name: string; program_title: string | null;
   started_at: string | null; reported_at: string | null; report_summary: string | null;
 };
@@ -30,7 +31,9 @@ function dateTime(ts: string | null): string {
 }
 
 // Yazdırılabilir denetim raporu: tarayıcının "PDF olarak kaydet" çıktısı denetim kaydı olarak saklanabilir (9(18)).
-async function ReportContent({ params }: { params: Promise<{ id: string }> }) {
+type Props = { params: Promise<{ id: string }>; searchParams: Promise<Record<string, string | string[] | undefined>> };
+
+async function ReportContent({ params, searchParams }: Props) {
   await io();
   const { id } = await params;
   if (!UUID.test(id)) notFound();
@@ -46,6 +49,10 @@ async function ReportContent({ params }: { params: Promise<{ id: string }> }) {
     supabase.from("findings_status").select("id, number, level, status, title, due_date, owner_name, repeat_of_number").eq("audit_id", id).order("number").returns<Finding[]>(),
   ]);
   if (!a) notFound();
+  if (a.provider_service_id) {
+    const { rev } = await searchParams;
+    return <ProviderReport supabase={supabase} auditId={a.id} revision={typeof rev === "string" && /^\d{1,3}$/.test(rev) ? Number(rev) : null} />;
+  }
   const findingNo = new Map((findings ?? []).map((f) => [f.id, f.number]));
   const count = (r: ChecklistResult) => (items ?? []).filter((i) => i.result === r).length;
 
@@ -117,11 +124,11 @@ async function ReportContent({ params }: { params: Promise<{ id: string }> }) {
   );
 }
 
-export default function AuditReportPage({ params }: { params: Promise<{ id: string }> }) {
+export default function AuditReportPage(props: Props) {
   return (
     <main className="mx-auto w-full max-w-4xl p-6 print:p-0">
       <Suspense fallback={<p className="text-slate-500">Yükleniyor…</p>}>
-        <ReportContent params={params} />
+        <ReportContent {...props} />
       </Suspense>
     </main>
   );

@@ -9,6 +9,7 @@ import { ActionForm } from "@/app/bulgular/action-form";
 import { RefBadges, auditRefs } from "@/components/ref-badges";
 import { EVIDENCE_BUCKET, formatBytes } from "@/lib/audits/evidence";
 import { EvidenceUpload } from "./evidence-upload";
+import { ProviderAudit, type ProviderAuditRow } from "./provider-audit";
 import {
   AUDIT_STATUS_LABEL, AUDIT_TYPE_LABEL, CHECKLIST_RESULTS, CHECKLIST_RESULT_LABEL, findingFormUrl, latestReschedule, needsFinding, reportBlockers,
   type AuditStatus, type AuditType, type ChecklistResult,
@@ -21,7 +22,7 @@ const BTN = "rounded bg-slate-900 px-3 py-1 text-white";
 const BTN2 = "rounded border px-3 py-1";
 
 type Audit = {
-  id: string; number: string; title: string; type: AuditType; status: AuditStatus; planned_date: string; original_planned_date: string;
+  id: string; provider_service_id: string | null; number: string; title: string; type: AuditType; status: AuditStatus; planned_date: string; original_planned_date: string;
   reschedule_reason: string | null; lead_auditor_id: string; lead_auditor_name: string; area_id: string; area_code: string; area_name: string;
   program_title: string | null; started_at: string | null; reported_at: string | null; report_summary: string | null; cancel_reason: string | null;
 };
@@ -59,6 +60,7 @@ async function AuditContent({ params }: { params: Promise<{ id: string }> }) {
     return <p className="text-red-700">Denetim yüklenemedi.</p>;
   }
   if (!a) notFound();
+  if (a.provider_service_id) return <ProviderAudit supabase={supabase} audit={a as unknown as ProviderAuditRow} userId={user.id} />;
 
   // Seviye 2 bulguların etkinliği sahanın sonraki planlı denetiminde değerlendirilir (P-QM-003 5.10).
   const { data: toEvaluate } = a.type === "planli" && a.status !== "iptal"
@@ -82,6 +84,7 @@ async function AuditContent({ params }: { params: Promise<{ id: string }> }) {
 
   return (
     <>
+      <p className="mb-4 text-sm"><Link href="/denetim" className="hover:underline">← İç denetim programı</Link></p>
       <div className="mb-2 flex flex-wrap items-center gap-3">
         <h1 className="text-2xl font-semibold">{a.number}</h1>
         <span className="rounded bg-slate-100 px-2 py-0.5 text-sm">{AUDIT_STATUS_LABEL[a.status]}</span>
@@ -270,7 +273,6 @@ export default function AuditPage({ params }: { params: Promise<{ id: string }> 
   return (
     <main className="mx-auto w-full max-w-4xl p-6">
       <AppNav />
-      <p className="mb-4 text-sm"><Link href="/denetim" className="hover:underline">← Denetim programı</Link></p>
       <Suspense fallback={<p className="text-slate-500">Yükleniyor…</p>}>
         <AuditContent params={params} />
       </Suspense>

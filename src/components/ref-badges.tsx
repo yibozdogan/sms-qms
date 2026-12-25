@@ -12,7 +12,7 @@ export function auditRefs(refs: NestedRef[] | null | undefined): RefBadge[] {
 }
 
 export function RefBadges({ refs }: { refs: RefBadge[] }) {
-  if (refs.length === 0) return <p className="text-xs text-slate-400">Referans yok</p>;
+  if (refs.length === 0) return <p className="text-xs text-slate-600">Referans yok</p>;
   return (
     <ul className="mt-1 flex flex-wrap gap-1 text-xs">
       {refs.map((r) => (
