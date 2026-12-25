@@ -6,7 +6,7 @@ import { createClient } from "@/lib/supabase/server";
 import { AppNav } from "@/components/app-nav";
 import { formatDate } from "@/lib/format";
 import {
-  DUE_STATUS_LABEL, LEVELS, LEVEL_LABEL, STATUSES, STATUS_LABEL, countOpenByDue, parseFindingFilters,
+  ALL_SOURCES, DUE_STATUS_LABEL, LEVELS, SOURCE_LABEL, LEVEL_LABEL, STATUSES, STATUS_LABEL, countOpenByDue, parseFindingFilters,
   type FindingFilters,
 } from "@/lib/findings/labels";
 import { DUE_CLASS, LEVEL_CLASS } from "./styles";
@@ -19,7 +19,7 @@ function href(f: FindingFilters, patch: Partial<Record<keyof FindingFilters, str
   const p = new URLSearchParams();
   const merged = { ...f, ...patch } as Record<string, string | null>;
   if (merged.durum !== "acik_tumu") p.set("durum", merged.durum ?? "tumu");
-  for (const k of ["seviye", "vade", "saha", "mevzuat", "madde"]) if (merged[k]) p.set(k, merged[k]!);
+  for (const k of ["seviye", "vade", "saha", "kaynak", "mevzuat", "madde"]) if (merged[k]) p.set(k, merged[k]!);
   const s = p.toString();
   return s ? `/bulgular?${s}` : "/bulgular";
 }
@@ -91,6 +91,12 @@ async function FindingsContent({ searchParams }: { searchParams: Promise<Record<
             {(areas ?? []).map((a) => <option key={a.code} value={a.code}>{a.code} — {a.name}</option>)}
           </select>
         </label>
+        <label className="flex flex-col">Kaynak
+          <select name="kaynak" defaultValue={f.kaynak ?? ""} className="rounded border px-2 py-1">
+            <option value="">Tümü</option>
+            {ALL_SOURCES.map((s) => <option key={s} value={s}>{SOURCE_LABEL[s]}</option>)}
+          </select>
+        </label>
         {f.vade && <input type="hidden" name="vade" value={f.vade} />}
         {f.mevzuat && <input type="hidden" name="mevzuat" value={f.mevzuat} />}
         {f.madde && <input type="hidden" name="madde" value={f.madde} />}
@@ -102,9 +108,9 @@ async function FindingsContent({ searchParams }: { searchParams: Promise<Record<
         </div>
       </form>
 
-      {counts.overdue > 0 && (
+      {all.some((r) => r.due_status === "overdue" && r.source !== "hizmet_saglayici") && (
         <p className="mb-3 text-xs text-red-800">
-          Ek süreler dahil süresinde kapanmayan {counts.overdue} bulgu her pazartesi sorumlu müdüre bildirilir ve yönetim değerlendirmesinde görüşülür (SHT-UYUMLULUK İZLEME 9(16)).
+          Ek süreler dahil süresinde kapanmayan {all.filter((r) => r.due_status === "overdue" && r.source !== "hizmet_saglayici").length} bulgu her pazartesi sorumlu müdüre bildirilir ve yönetim değerlendirmesinde görüşülür (SHT-UYUMLULUK İZLEME 9(16)).
         </p>
       )}
       {rows.length === 0 ? (
@@ -121,6 +127,7 @@ async function FindingsContent({ searchParams }: { searchParams: Promise<Record<
                 <td><span className={`whitespace-nowrap rounded px-2 py-0.5 text-xs ${LEVEL_CLASS[r.level]}`}>{LEVEL_LABEL[r.level]}</span>
                   {r.escalated_at && <span className="block text-xs text-slate-500">Seviye 2&apos;den yükseldi</span>}</td>
                 <td className="py-2">
+                  {r.provider_name && <span className="block text-xs text-slate-600">{r.provider_name}</span>}
                   {r.title}
                   {r.repeat_of_number && <span className="ml-2 rounded bg-red-100 px-1 text-xs text-red-800">Tekrar: {r.repeat_of_number}</span>}
                 </td>
@@ -130,7 +137,7 @@ async function FindingsContent({ searchParams }: { searchParams: Promise<Record<
                 <td className="text-xs">{STATUS_LABEL[r.status]}</td>
                 <td className="whitespace-nowrap">
                   <span className={`rounded px-2 py-0.5 text-xs ${DUE_CLASS[r.due_status]}`}>
-                    {r.due_date ? formatDate(r.due_date) : DUE_STATUS_LABEL[r.due_status]}
+                    {r.awaiting_delivery ? "Teslim teyidi bekleniyor" : r.due_date ? formatDate(r.due_date) : DUE_STATUS_LABEL[r.due_status]}
                   </span>
                   {r.extended && <span className="ml-1 text-xs text-slate-500">(uzatıldı)</span>}
                 </td>

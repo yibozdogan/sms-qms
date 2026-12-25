@@ -24,6 +24,7 @@ async function NewFindingContent({ searchParams }: { searchParams: Search }) {
   const sp = await searchParams;
   const auditParam = typeof sp.denetim === "string" && UUID.test(sp.denetim) ? sp.denetim : null;
   const itemParam = typeof sp.soru === "string" && UUID.test(sp.soru) ? sp.soru : null;
+  const relatedParam = typeof sp.ilgili === "string" && UUID.test(sp.ilgili) ? sp.ilgili : null;
   const supabase = await createClient();
   const { data: { user } } = await supabase.auth.getUser();
   if (!user) redirect("/login");
@@ -52,6 +53,11 @@ async function NewFindingContent({ searchParams }: { searchParams: Search }) {
     return <p className="text-slate-600">Bulgu yalnız yürütülen denetimde açılır.</p>;
   }
   if (!isManager && !(ctx && ctx.audit.lead_auditor_id === user.id)) return <p className="text-slate-600">Bulgu açma yetkiniz yok.</p>;
+  const { data: related } = relatedParam && !auditParam
+    ? await supabase.from("findings_status").select("id, number, title, provider_name").eq("id", relatedParam).not("provider_service_id", "is", null)
+        .maybeSingle<{ id: string; number: string; title: string; provider_name: string | null }>()
+    : { data: null };
+  if (relatedParam && !auditParam && !related) return <p className="text-slate-600">Bağlanacak sağlayıcı bulgusu bulunamadı.</p>;
   if (!areas || areas.length === 0) {
     return <p>Önce bir <Link href="/bulgular/sahalar" className="underline">denetim sahası</Link> tanımlayın.</p>;
   }
@@ -63,6 +69,12 @@ async function NewFindingContent({ searchParams }: { searchParams: Search }) {
   const req = ctx?.item?.requirement;
   return (
     <ActionForm action={createFinding} className="max-w-2xl space-y-4 text-sm">
+      {related && (
+        <p className="rounded bg-slate-50 p-3">
+          <input type="hidden" name="related_finding_id" value={related.id} />
+          Bu iç bulgu, {related.provider_name} firmasının {related.number} numaralı bulgusuna bağlanır: {related.title}. MMA&apos;nın kendi sürecindeki eksikliği yazın.
+        </p>
+      )}
       {ctx && (
         <div className="rounded bg-slate-50 p-3">
           <input type="hidden" name="audit_id" value={ctx.audit.id} />
