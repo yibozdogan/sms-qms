@@ -39,7 +39,8 @@ describe("closableByHand", () => {
   it("veritabanının yasakladığı kaynaklarda ve düğmesiz türlerde false", () => {
     for (const t of ["findings", "audits", "finding_effectiveness_checks", "provider_approvals", "provider_status_events",
       "provider_findings", "provider_audits", "provider_overdue"]) expect(closableByHand(task(t))).toBe(false);
-    expect(closableByHand(task("provider_services"))).toBe(true);
+    for (const [t, k] of [["provider_services", "action"], ["provider_services", "provider_decision"], ["audit_programs", "authority_report"]])
+      expect(closableByHand(task(t, k))).toBe(true);
     expect(closableByHand(task("regulation_revisions", "regulation_review"))).toBe(false);
   });
 });

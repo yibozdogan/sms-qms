@@ -29,8 +29,9 @@ export function taskHref({ source_table, source_id }: Task, target?: Target): st
 export const GUARDED = new Set(["findings", "audits", "finding_effectiveness_checks", "provider_approvals", "provider_status_events",
   "provider_findings", "provider_audits", "provider_overdue"]);
 
+/** Mevzuat gözden geçirmesi kendi sayfasında kapanır. Kalan işleri (ör. SHGM bildirimi, Kademe 2 değerlendirmesi) sistem kapatmaz, sahibi kapatır. */
 export function closableByHand({ source_table, kind }: Task): boolean {
-  return (kind === "action" || kind === "read_ack") && !GUARDED.has(source_table);
+  return kind !== "regulation_review" && !GUARDED.has(source_table);
 }
 
 /** Dolaylı kaynakların kimliklerini tablo başına tek sorguyla çözer. Kullanıcının oturumuyla çağrılır: RLS'in göstermediği kayıt haritada yer almaz. */
