@@ -1,3 +1,5 @@
+import { taskHref } from "../tasks/link";
+
 export type NotificationReason = "due_in_7" | "due_today" | "overdue" | "escalation" | "level_raised" | "extension_pending"
   | "approval_90" | "approval_60" | "approval_30" | "approval_expired" | "provider_decision";
 
@@ -8,6 +10,9 @@ export type PendingNotification = {
   recipientName: string;
   title: string;
   dueDate: string; // YYYY-MM-DD
+  sourceTable?: string;
+  sourceId?: string;
+  kind?: string;
 };
 
 export interface NotificationRepo {
@@ -52,6 +57,7 @@ function formatDate(iso: string): string {
 }
 
 export function renderEmail(n: PendingNotification, appUrl: string) {
+  const href = taskHref({ source_table: n.sourceTable ?? "", source_id: n.sourceId ?? null, kind: n.kind ?? "" });
   return {
     to: n.recipientEmail,
     subject: `${SUBJECT_PREFIX[n.reason]}: ${n.title}`,
@@ -59,7 +65,7 @@ export function renderEmail(n: PendingNotification, appUrl: string) {
       `Sayın ${n.recipientName},`,
       "",
       `"${n.title}" işinin vade tarihi: ${formatDate(n.dueDate)}.`,
-      `Görevlerinizi görmek için: ${appUrl}/tasks`,
+      href ? `Kaydı açmak için: ${appUrl}${href}` : `Görevlerinizi görmek için: ${appUrl}/tasks`,
     ].join("\n"),
   };
 }

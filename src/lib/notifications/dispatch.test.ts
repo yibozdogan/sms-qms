@@ -19,6 +19,13 @@ function fakeRepo(items: PendingNotification[]) {
 }
 
 describe("renderEmail", () => {
+  it("kayıt biliniyorsa doğrudan kayda, bilinmiyorsa /tasks adresine bağlar", () => {
+    const direct = renderEmail({ ...base, sourceTable: "findings", sourceId: "f1", kind: "cap" }, APP);
+    expect(direct.text).toContain("https://app.test/bulgular/f1");
+    expect(direct.text).not.toContain("/tasks");
+    const indirect = renderEmail({ ...base, sourceTable: "provider_approvals", sourceId: "o1", kind: "provider_approval" }, APP);
+    expect(indirect.text).toContain("https://app.test/tasks");
+  });
   it("nedene göre Türkçe konu üretir", () => {
     expect(renderEmail({ ...base, reason: "due_in_7" }, APP).subject).toBe("Vadesine 7 gün kaldı: CAP-001 kök neden analizi");
     expect(renderEmail({ ...base, reason: "due_today" }, APP).subject).toBe("Bugün vadesi doluyor: CAP-001 kök neden analizi");
