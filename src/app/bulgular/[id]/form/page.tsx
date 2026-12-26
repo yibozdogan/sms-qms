@@ -49,13 +49,14 @@ async function FormContent({ params }: Props) {
   const supabase = await createClient();
   const { data: { user } } = await supabase.auth.getUser();
   if (!user) redirect("/login");
-  const [{ data: f, error }, cap, extensions, people] = await Promise.all([
+  const [{ data: f, error }, cap, extensions, people, basis] = await Promise.all([
     supabase.from("findings_status").select("*").eq("id", id).maybeSingle<Finding>(),
     supabase.from("corrective_actions").select("*").eq("finding_id", id).maybeSingle<Cap>(),
     supabase.from("finding_extensions").select("requested_due_date, previous_due_date, reason, decision, created_at").eq("finding_id", id).order("created_at").returns<Extension[]>(),
     supabase.from("profiles").select("id, full_name"),
+    supabase.from("findings").select("basis").eq("id", id).maybeSingle<{ basis: string | null }>(),
   ]);
-  const failed = error ?? cap.error ?? extensions.error ?? people.error;
+  const failed = error ?? cap.error ?? extensions.error ?? people.error ?? basis.error;
   if (failed) {
     console.error("F-QM-008 sorgusu başarısız:", failed.message);
     return <p className="text-red-700">Form yüklenemedi, sayfayı yenileyin.</p>;
@@ -82,7 +83,7 @@ async function FormContent({ params }: Props) {
         ["Hizmet sağlayıcı", f.provider_name], ["Denetim türü", audit ? AUDIT_TYPE_LABEL[audit.type] : null], ["İlgili sağlayıcı bulgusu", f.related_number],
       ]} />
       <Part title="3. Uygunsuzluk" rows={[
-        ["Tanım", `${f.title}\n${f.description}`], ["Dayandığı gereklilik", f.regulation_code ? `${f.regulation_code} ${f.requirement_ref}` : null], ["Kanıt", f.evidence],
+        ["Tanım", `${f.title}\n${f.description}`], ["Dayandığı gereklilik", basis.data?.basis ?? (f.regulation_code ? `${f.regulation_code} ${f.requirement_ref}` : null)], ["Kanıt", f.evidence],
         ["Seviye", LEVEL_LABEL[f.level]], ["Tekrar eden bulgu mu?", f.repeat_of_number ? `Evet, önceki NCR: ${f.repeat_of_number}` : "Hayır"], ["NCR'ı açan", name(f.raised_by)],
       ]} sign={["Denetçi / NCR'ı açan", director, "Bulgu sahibi direktör"]} />
       <Part title="4. Düzeltme ve geçici önlem" rows={[["Yapılan düzeltme", c?.correction]]} />

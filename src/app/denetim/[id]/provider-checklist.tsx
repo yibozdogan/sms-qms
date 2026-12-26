@@ -3,7 +3,7 @@
 import { useRef, useState, type ReactNode } from "react";
 import { CHECKLIST_RESULT_LABEL, PROVIDER_RESULTS, type ProviderResult } from "@/lib/audits/labels";
 import { LEVEL_LABEL } from "@/lib/findings/labels";
-import { itemGap, type AuditItem } from "@/lib/providers/audits";
+import { bySection, itemGap, type AuditItem } from "@/lib/providers/audits";
 import { finishAudit, reportLevel1, saveAnswer, type AnswerState, type StoredAnswer } from "@/app/saglayicilar/audit-actions";
 
 export type ChecklistItem = AuditItem & { id: string; updated_at: string; section: string | null; question: string; extra: ReactNode };
@@ -35,16 +35,16 @@ export function ProviderChecklist({ auditId, items, startedOn, today }: { auditI
   const queue = useRef<Record<string, Promise<boolean>>>({});
 
   if (seen !== items) {
-    // Sayfa yenilendi: yerelde değiştirilmemiş maddeler güncel yanıtı alır.
+    // Sayfa yenilendi: yeni eklenen ek soru listeye girer, yerelde değiştirilmemiş maddeler güncel yanıtı alır.
     setSeen(items);
-    const fresh = items.filter((i) => i.updated_at > stored[i.id].updated_at && same(values[i.id], stored[i.id]));
+    const fresh = items.filter((i) => !stored[i.id] || (i.updated_at > stored[i.id].updated_at && same(values[i.id], stored[i.id])));
     if (fresh.length > 0) {
       setStored((all) => ({ ...all, ...Object.fromEntries(fresh.map((i) => [i.id, i])) }));
       setValues((all) => ({ ...all, ...Object.fromEntries(fresh.map((i) => [i.id, valueOf(i)])) }));
     }
   }
 
-  const current = (i: ChecklistItem): Value => (i.finding_id ? i : values[i.id]);
+  const current = (i: ChecklistItem): Value => (i.finding_id ? i : values[i.id] ?? valueOf(i));
   const answered = items.filter((i) => itemGap(current(i)) === null).length;
 
   function save(id: string, v: Value, version = stored[id].updated_at) {
@@ -111,14 +111,16 @@ export function ProviderChecklist({ auditId, items, startedOn, today }: { auditI
           <p role="alert" className="text-red-800">Eksik maddeler: {missing.map((n) => <button key={n} type="button" onClick={() => jump(n)} className="mr-1 px-1 underline">{n}</button>)}</p>
         )}
       </div>
+      {bySection(items).map((s) => (
+      <section key={s.items[0].id} className="mb-6">
+      {s.title && <h2 className="mb-2 text-lg font-semibold">{s.title}</h2>}
       <ol className="space-y-3">
-        {items.map((i) => {
+        {s.items.map((i) => {
           const v = current(i);
           const state = saves[i.id];
           const result = v.result as ProviderResult | null;
           return (
             <li key={i.id} id={`madde-${i.sort_order}`} className={`rounded border p-3 ${missing.includes(i.sort_order) && itemGap(v) ? "border-red-700" : ""}`}>
-              {i.section && <p className="text-xs text-slate-600">{i.section}</p>}
               <p className="font-medium">{i.sort_order}. {i.question}</p>
               {i.finding_id ? (
                 <p className="mt-2">Uygun değil, {LEVEL_LABEL[v.proposed_level ?? "seviye_2"]}: {v.evidence_note}. Bulgu açıldı, satır değiştirilemez.</p>
@@ -165,6 +167,8 @@ export function ProviderChecklist({ auditId, items, startedOn, today }: { auditI
           );
         })}
       </ol>
+      </section>
+      ))}
       <div className="mt-4 space-y-3 rounded border p-4">
         <label className="flex max-w-xs flex-col gap-1">Denetimin yapıldığı gün
           <input type="date" value={performedOn} min={startedOn} max={today} onChange={(e) => setPerformedOn(e.target.value)} className="rounded border px-2 py-2" />

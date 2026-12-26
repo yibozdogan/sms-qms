@@ -1,9 +1,10 @@
+import { Fragment } from "react";
 import Link from "next/link";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import type { ProviderResult } from "@/lib/audits/labels";
 import { LEVEL_LABEL, type Level } from "@/lib/findings/labels";
 import { formatDate } from "@/lib/format";
-import { CHECK_ANSWERS, PURPOSE_LABEL, REPORT_CHECKS, UNSCHEDULED_LABEL, answerSummary, auditOutcome, type AuditMethod, type Purpose, type ReportData } from "@/lib/providers/audits";
+import { CHECK_ANSWERS, PURPOSE_LABEL, REPORT_CHECKS, UNSCHEDULED_LABEL, answerSummary, auditOutcome, bySection, type AuditMethod, type Purpose, type ReportData } from "@/lib/providers/audits";
 import { APPROVAL_STATE_LABEL, METHOD_LABEL, SERVICE_TYPE_LABEL, TIER_LABEL, statusLabel, type ProviderStatus, type ServiceType } from "@/lib/providers/labels";
 import { PrintButton } from "./print-button";
 
@@ -12,7 +13,7 @@ type Report = {
   lead_auditor: string; summary: string | null; data: ReportData; checklist: string | null; decisions: Decision[];
   provider: { name: string; country: string; city: string; station: string | null; service_type: ServiceType; scope: string; approval_state: keyof typeof APPROVAL_STATE_LABEL; tier: number; manager: string };
   approvals: { name: string; authority: string; number: string; valid_until: string | null }[];
-  items: { no: number; question: string; result: ProviderResult | null; note: string | null; ref: string | null; files: number }[];
+  items: { no: number; section?: string | null; question: string; result: ProviderResult | null; note: string | null; ref: string | null; files: number }[];
   findings: { number: string; title: string; description: string; level: Level; due_date: string | null; item: number | null }[];
   revision?: number; revision_reason?: string | null; approved_at?: string; approved_by?: string;
 };
@@ -82,7 +83,7 @@ export async function ProviderReport({ supabase, auditId, revision }: { supabase
         <tbody>{[["Baş denetçi", r.lead_auditor], ["Emniyet ve Uyumluluk İzleme Direktörü", r.approved_by ?? ""], ["Sorumlu Müdür (gerekirse)", ""]].map(([k, v]) => <tr key={k} className="h-10"><th scope="row" className={TH}>{k}</th><td className={TD}>{v}</td><td className={TD} /><td className={TD} /></tr>)}</tbody></table>
       <Title>Ek: Kontrol listesi</Title>
       <table className="w-full border-collapse"><thead><tr>{["No", "Madde", "Dayanak", "Sonuç", "Kanıt / gerekçe"].map((h) => <th key={h} scope="col" className={TH}>{h}</th>)}</tr></thead>
-        <tbody>{r.items.map((i) => <tr key={i.no} className="break-inside-avoid"><td className={TD}>{i.no}</td><td className={TD}>{i.question}</td><td className={TD}>{i.ref ?? "-"}</td><td className={TD}>{i.result ? RESULT[i.result] : "-"}</td><td className={TD}>{i.note}{i.files > 0 && ` (${i.files} dosya)`}</td></tr>)}</tbody></table>
+        <tbody>{bySection(r.items).map((g) => <Fragment key={g.items[0].no}>{g.title && <tr className="break-after-avoid"><th colSpan={5} scope="colgroup" className={TH}>{g.title}</th></tr>}{g.items.map((i) => <tr key={i.no} className="break-inside-avoid"><td className={TD}>{i.no}</td><td className={TD}>{i.question}</td><td className={TD}>{i.ref ?? "-"}</td><td className={TD}>{i.result ? RESULT[i.result] : "-"}</td><td className={TD}>{i.note}{i.files > 0 && ` (${i.files} dosya)`}</td></tr>)}</Fragment>)}</tbody></table>
       <p className="mt-1">U: Uygun, UD: Uygun değil, UY: Uygulanamaz, S: Sorulmadı.</p>
     </article>
   );

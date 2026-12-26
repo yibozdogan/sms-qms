@@ -80,6 +80,10 @@ export async function addObservation(form: FormData): Promise<ActionState> {
   return onAudit(form, "add_audit_observation", { p_title: text(form, "title"), p_description: text(form, "description") });
 }
 
+export async function addQuestion(form: FormData): Promise<ActionState> {
+  return onAudit(form, "add_audit_question", { p_question: text(form, "question"), p_basis: text(form, "basis") });
+}
+
 export async function addQuestionnaire(form: FormData): Promise<ActionState> {
   return onAudit(form, "add_audit_questionnaire", { p_doc: documentFrom(form, "belge") });
 }
