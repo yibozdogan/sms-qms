@@ -34,8 +34,20 @@ describe("parseChecklistDocument", () => {
     expect(errorsOf(document([row("018-01"), row("018-02", "")]))).toEqual(["018-02: dayanak veya kontrol kalemi boş"]);
     expect(errorsOf(document([row("018-01"), row("018-02", "Sözleşme", "")]))).toHaveLength(1);
   });
+  it("tanınmayan bölüm veya tabloda kalan maddeyi sessizce atlamaz", () => {
+    const three = document([row("018-01"), row("018-02"), row("018-03")]);
+    expect(errorsOf(three)).toEqual([]);
+    for (const broken of [three.replace("### B. Özgü", "### B Özgü"), three.replace(row("018-03"), `\n${row("018-03")}`), three.replace(/Kontrol kalemi(?![\s\S]*Kontrol kalemi)/, "Kontrol Kalemi")])
+      expect(errorsOf(broken).join()).toContain("Tanınmayan bölüm veya tablo");
+  });
+  it("hücredeki kaçışlı boruyu metin sayar, eksik sütunu reddeder", () => {
+    const r = parseChecklistDocument(document([row("018-01", "A \\| B"), row("018-02")]));
+    expect(r.ok && r.doc.items[0]).toMatchObject({ basis: "A | B", question: "Kayıt var mı?" });
+    expect(errorsOf(document([row("018-01", "A | B"), row("018-02")]))).toEqual(["018-01: satırda 6 sütun olmalı"]);
+  });
   it("eksik künyeyi, geçersiz tarihi ve İngilizce belgeyi reddeder", () => {
     expect(errorsOf(document(undefined, { rev: "1", yururluk: "31.02.2026", dil: "EN" }))).toHaveLength(3);
+    expect(errorsOf(document(undefined, { yururluk: "45.13.2026" }))).toHaveLength(1);
     expect(errorsOf("düz metin")).toHaveLength(5);
   });
 });

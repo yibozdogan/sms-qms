@@ -15,7 +15,7 @@ alter table public.checklist_template_items add column section text, add column 
 alter table public.audit_checklist_items add column basis text;
 alter table public.findings add column basis text;
 alter table public.audits add column checklist_template_id uuid references public.checklist_templates(id);
--- findings'te tablo genelinde ekleme yetkisi yoktur; yeni sütun yalnız okunur.
+-- İstemciden gelen dayanak eklerken silinir (findings_before_insert_provider); sonradan değiştirme yetkisi verilmez.
 grant select (basis) on public.findings to authenticated;
 
 -- Listenin kendisi ve maddeleri yalnız işlevlerle değişir. Çağıranın yetkisiyle çalışır; SECURITY DEFINER içinde current_user işlev sahibidir.
@@ -58,7 +58,7 @@ declare
   rev text := p->>'revision';
   area uuid;
   latest text;
-  tpl public.checklist_templates;
+  tpl uuid;
 begin
   if not public.has_role('compliance_manager') then
     raise exception 'Kontrol listesini Emniyet ve Uyumluluk İzleme Direktörü yükler (P-QM-013 5.8(2))' using errcode = '42501';
@@ -81,19 +81,25 @@ begin
     raise exception '% Rev.% yürürlüğe alınmış; değişiklik daha yüksek revizyon numarasıyla yüklenir', doc, latest using errcode = '23514';
   end if;
 
-  select * into tpl from public.checklist_templates t where t.document_code = doc and t.document_revision = rev;
-  if tpl.id is null then
-    insert into public.checklist_templates (area_id, title, active, document_code, document_revision, effective_on)
-    values (area, format('%s Rev.%s %s', doc, rev, btrim(p->>'title')), false, doc, rev, (p->>'effective_on')::date) returning * into tpl;
-  else
-    -- Henüz etkinleştirilmemiş taslak hiçbir denetimde kullanılmamıştır; yeniden yüklenince yenilenir.
-    update public.checklist_templates set title = format('%s Rev.%s %s', doc, rev, btrim(p->>'title')), effective_on = (p->>'effective_on')::date where id = tpl.id;
-    delete from public.checklist_template_items where template_id = tpl.id;
-  end if;
+  -- Etkinleştirilmemiş taslak hiçbir denetimde kullanılmamıştır; yeniden yüklenince yeni kimlik alır, eski ekrandan etkinleştirilemez.
+  delete from public.checklist_template_items i using public.checklist_templates t where t.id = i.template_id and t.document_code = doc and t.document_revision = rev;
+  delete from public.checklist_templates t where t.document_code = doc and t.document_revision = rev;
+  insert into public.checklist_templates (area_id, title, active, document_code, document_revision, effective_on)
+  values (area, format('%s Rev.%s %s', doc, rev, btrim(p->>'title')), false, doc, rev, (p->>'effective_on')::date) returning id into tpl;
   insert into public.checklist_template_items (template_id, sort_order, section, basis, question)
-  select tpl.id, x.n, btrim(x.v->>'section'), btrim(x.v->>'basis'), btrim(x.v->>'question')
+  select tpl, x.n, btrim(x.v->>'section'), btrim(x.v->>'basis'), btrim(x.v->>'question')
     from jsonb_array_elements(p->'items') with ordinality x(v, n);
-  return tpl.id;
+  return tpl;
+end $$;
+
+-- Birlikte seçilen belgeler tek işlemde yüklenir: biri reddedilirse hiçbiri kaydolmaz.
+create or replace function public.load_checklist_documents(p jsonb)
+returns void language plpgsql security definer set search_path = public, pg_temp as $$
+begin
+  if (select count(*) <> count(distinct x->>'code') from jsonb_array_elements(p) x) then
+    raise exception 'Aynı kontrol listesinden iki dosya seçildi' using errcode = '23514';
+  end if;
+  perform public.load_checklist_document(x) from jsonb_array_elements(p) x;
 end $$;
 
 create or replace function public.activate_checklist_document(p_template uuid, p_effective_on date, p_note text)
@@ -107,7 +113,7 @@ begin
   perform 1 from public.audit_areas a where a.id = (select x.area_id from public.checklist_templates x where x.id = p_template) for update;
   select * into t from public.checklist_templates where id = p_template and document_code is not null;
   if t.id is null then
-    raise exception 'Kontrol listesi bulunamadı' using errcode = '23514';
+    raise exception 'Kontrol listesi bulunamadı veya yeniden yüklendi; sayfayı yenileyin' using errcode = '23514';
   end if;
   if exists (select 1 from public.checklist_templates x where x.document_code = t.document_code and x.approved_at is not null and x.document_revision >= t.document_revision) then
     raise exception 'Bu revizyon veya daha yenisi zaten yürürlüğe alınmış' using errcode = '23514';
@@ -138,17 +144,6 @@ begin
   return iid;
 end $$;
 
--- Dayanak bulguya da yazılır: bulgunun sahibi denetimin maddesini göremese de NCR'da dayanağı görür.
-create or replace function public.audit_items_finding_basis()
-returns trigger language plpgsql security definer set search_path = public, pg_temp as $$
-begin
-  update public.findings set basis = new.basis where id = new.finding_id and basis is null;
-  return null;
-end $$;
-create trigger audit_items_finding_basis after update on public.audit_checklist_items
-  for each row when (new.finding_id is distinct from old.finding_id and new.finding_id is not null and new.basis is not null)
-  execute function public.audit_items_finding_basis();
-
 create or replace function pg_temp.patch(p_fn regprocedure, p_old text, p_new text) returns void language plpgsql as $$
 declare
   src text := pg_get_functiondef(p_fn);
@@ -161,6 +156,25 @@ end $$;
 
 do $do$
 begin
+  -- Baş denetçi yolu rol denetiminden geçmez; iki adımlı giriş ve etkin hesap burada aranır.
+  perform pg_temp.patch('public.provider_audit_for_edit(uuid, public.audit_status)', 'if a.id is null or not (', 'if a.id is null or not public.is_aal2() or not public.is_active_user() or not (');
+  perform pg_temp.patch('public.start_audit(uuid)', 'if a.id is null or not (', 'if a.id is null or not public.is_aal2() or not public.is_active_user() or not (');
+  -- Dayanak bulguya yazılır: bulgunun sahibi denetimin maddesini göremese de NCR'da dayanağı görür. Tekrar, aynı hizmette aynı madde ve dayanakla aranır.
+  perform pg_temp.patch('public.findings_before_insert_provider()', 'new.delivered_on := null;', 'new.delivered_on := null; new.basis := null;');
+  perform pg_temp.patch('public.findings_before_insert_provider()', '  return new;
+end', $$  if new.audit_id is not null then
+    select i.basis into new.basis from public.audit_checklist_items i
+     where i.audit_id = new.audit_id and i.finding_id is null and i.basis is not null and left(btrim(i.question), 200) = new.title order by i.sort_order limit 1;
+  end if;
+  if new.requirement_id is null and new.basis is not null then
+    select f.id into new.repeat_of_id from public.findings f
+     where f.provider_service_id = new.provider_service_id and f.audit_id is distinct from new.audit_id and f.basis = new.basis and f.title = new.title
+       and f.created_at >= now() - interval '24 months'
+     order by f.created_at desc limit 1;
+  end if;
+  return new;
+end$$);
+  perform pg_temp.patch('public.findings_follow_up_link()', 'new.repeat_of_id := previous;', 'new.repeat_of_id := previous; new.basis := (select f.basis from public.findings f where f.id = previous);');
   -- Denetim başlarken bölüm ve dayanak da kopyalanır; denetim hangi listeyle yapıldığını tutar.
   perform pg_temp.patch('public.start_audit(uuid)', 'q.section, q.checkpoints, q.evidence', 'coalesce(q.section, i.section) as section, i.basis, q.checkpoints, q.evidence');
   perform pg_temp.patch('public.start_audit(uuid)', 'question_id, section, checkpoints, evidence_hint)', 'question_id, section, basis, checkpoints, evidence_hint)');
@@ -176,6 +190,6 @@ begin
     $$'ref', coalesce(i.basis, (select g.code || ' ' || q.ref from public.requirements q join public.regulation_revisions v on v.id = q.revision_id join public.regulations g on g.id = v.regulation_id where q.id = i.requirement_id))$$);
 end $do$;
 
-revoke execute on function public.checklist_document_guard(), public.checklist_document_items_guard(), public.audit_items_finding_basis() from public, anon, authenticated, service_role;
-revoke execute on function public.load_checklist_document(jsonb), public.activate_checklist_document(uuid, date, text), public.add_audit_question(uuid, text, text) from public, anon;
-grant execute on function public.load_checklist_document(jsonb), public.activate_checklist_document(uuid, date, text), public.add_audit_question(uuid, text, text) to authenticated;
+revoke execute on function public.checklist_document_guard(), public.checklist_document_items_guard() from public, anon, authenticated, service_role;
+revoke execute on function public.load_checklist_document(jsonb), public.load_checklist_documents(jsonb), public.activate_checklist_document(uuid, date, text), public.add_audit_question(uuid, text, text) from public, anon;
+grant execute on function public.load_checklist_document(jsonb), public.load_checklist_documents(jsonb), public.activate_checklist_document(uuid, date, text), public.add_audit_question(uuid, text, text) to authenticated;

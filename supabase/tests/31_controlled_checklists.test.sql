@@ -1,5 +1,5 @@
 begin;
-select plan(33);
+select plan(42);
 set local timezone = 'Europe/Istanbul';
 insert into auth.users (id, email) values
   ('c8000000-0000-0000-0000-000000000001', 'dir@den.test'), ('c8000000-0000-0000-0000-000000000002', 'sm@den.test'),
@@ -14,6 +14,8 @@ insert into public.user_roles (user_id, role) values
 insert into public.finding_level_rules (level, max_days) values ('seviye_1', 10), ('seviye_2', 90), ('gozlem', null) on conflict do nothing;
 create function pg_temp.kim(n integer) returns void language sql as $$
   select set_config('request.jwt.claims', format('{"sub":"c8000000-0000-0000-0000-00000000000%s","role":"authenticated","aal":"aal2"}', n), true) $$;
+create function pg_temp.aal1(n integer) returns void language sql as $$
+  select set_config('request.jwt.claims', format('{"sub":"c8000000-0000-0000-0000-00000000000%s","role":"authenticated","aal":"aal1"}', n), true) $$;
 create function pg_temp.svc(p_name text) returns uuid language sql security definer as $$
   select s.id from public.provider_services s join public.service_providers p on p.id = s.provider_id where p.name = p_name order by s.created_at desc limit 1 $$;
 create function pg_temp.den(p_name text) returns uuid language sql security definer as $$
@@ -52,6 +54,10 @@ select throws_ok($$ select public.load_checklist_document(pg_temp.belge('CL-QM-0
 select throws_ok($$ select public.load_checklist_document(pg_temp.belge('CL-QM-021', '00', '2026-11-02') || '{"items":[{"section":"A","basis":" ","question":"Soru"}]}') $$, '23514', null, 'dayanaksız madde yüklenmez');
 select lives_ok($$ select public.load_checklist_document(pg_temp.belge('CL-QM-021', '00', '2026-11-02', 5)) $$, 'liste yüklenir');
 select lives_ok($$ select public.load_checklist_document(pg_temp.belge('CL-QM-021', '00', '2026-11-02')) $$, 'etkinleşmemiş liste yeniden yüklenir');
+select throws_like($$ select public.load_checklist_documents(jsonb_build_array(pg_temp.belge('CL-QM-018', '00', '2026-11-02'), pg_temp.belge('CL-QM-008', '00', '2026-11-02'))) $$, 'CL-QM-008 için saha yok%', 'birlikte yüklenen belgelerden biri reddedilebilir');
+select is(pg_temp.liste('CL-QM-018', '00'), null, 'biri reddedilince hiçbiri yüklenmez');
+select throws_ok($$ select public.load_checklist_documents(jsonb_build_array(pg_temp.belge('CL-QM-018', '00', '2026-11-02'), pg_temp.belge('CL-QM-018', '01', '2026-11-02'))) $$, '23514', 'Aynı kontrol listesinden iki dosya seçildi', 'aynı listeden iki dosya yüklenmez');
+select lives_ok($$ select public.load_checklist_documents(jsonb_build_array(pg_temp.belge('CL-QM-018', '00', '2026-11-02'), pg_temp.belge('CL-QM-019', '00', '2026-11-02'))) $$, 'birden çok belge birlikte yüklenir');
 select is((select count(*)::int from public.checklist_template_items where template_id = pg_temp.liste('CL-QM-021', '00')), 3, 'yeniden yükleme maddeleri yeniler');
 select results_eq($$ select title, active, approved_at is null from public.checklist_templates where id = pg_temp.liste('CL-QM-021', '00') $$, $$ values ('CL-QM-021 Rev.00 Deneme Listesi', false, true) $$, 'liste pasif gelir');
 select is((select title from public.checklist_templates where active and area_id = (select id from public.audit_areas where code = 'HS-DSP')), 'Eski form', 'yükleme sahanın formunu değiştirmez');
@@ -76,8 +82,13 @@ select throws_like($$ select public.load_checklist_document(pg_temp.belge('CL-QM
 -- Denetim
 select pg_temp.planla('Firma', 'ilk', 'uzaktan', public.istanbul_today());
 select public.load_checklist_document(pg_temp.belge('CL-QM-021', '01', public.istanbul_today(), 4));
+select pg_temp.aal1(4);
+select throws_ok($$ select public.start_audit(pg_temp.den('Firma')) $$, '42501', null, 'iki adımlı giriş yapmamış baş denetçi denetimi başlatamaz');
 select pg_temp.kim(4);
 select public.start_audit(pg_temp.den('Firma'));
+select pg_temp.aal1(4);
+select throws_ok($$ select public.add_audit_question(pg_temp.den('Firma'), 'Ek soru?', 'Sözleşme 4') $$, '42501', null, 'iki adımlı giriş yapmamış baş denetçi soru ekleyemez');
+select pg_temp.kim(4);
 select results_eq($$ select sort_order, section, basis, question from public.audit_checklist_items where audit_id = pg_temp.den('Firma') order by 1 $$,
   $$ values (1, 'A. Ortak', 'Dayanak 1; sözleşme', 'CL-QM-021 soru 1 Rev.00'), (2, 'A. Ortak', 'Dayanak 2; sözleşme', 'CL-QM-021 soru 2 Rev.00'), (3, 'B. Hizmete özgü', 'Dayanak 3; sözleşme', 'CL-QM-021 soru 3 Rev.00') $$,
   'denetim yürürlükteki revizyonu, bölümü ve dayanağıyla alır');
@@ -101,6 +112,21 @@ select throws_ok($$ update public.findings set basis = 'x' where audit_id = pg_t
 select public.submit_provider_report(pg_temp.den('Firma'), pg_temp.rapor('Özet'));
 select results_eq($$ select r->>'checklist', r->'items'->2->>'ref', r->'items'->2->>'section', r->'items'->3->>'ref' from public.provider_report(pg_temp.den('Firma'), null) r $$,
   $$ values ('CL-QM-021 Rev.00 Deneme Listesi', 'Dayanak 3; sözleşme', 'B. Hizmete özgü', 'Sözleşme 4') $$, 'raporda kullanılan revizyon, bölüm ve dayanak yazar');
+
+-- Aynı hizmette aynı madde yeniden UD olursa tekrar eden bulgudur
+select pg_temp.kim(1);
+insert into public.findings (source, area_id, level, title, description, owner_id, basis) select 'ic_denetim', id, 'gozlem', 'Elle', 'Elle', manager_id, 'Uydurma dayanak' from public.audit_areas where kind <> 'saglayici' and manager_id is not null limit 1;
+select is((select count(*)::int from public.findings where basis = 'Uydurma dayanak'), 0, 'istemci bulguya dayanak yazamaz');
+reset role;
+insert into public.audits (id, number, title, area_id, provider_service_id, purpose, method, planned_date, lead_auditor_id, status, started_at)
+  select 'c8000000-0000-0000-0000-0000000031d1', 'REP-DENEME', title, area_id, provider_service_id, purpose, method, planned_date, lead_auditor_id, 'yurutuluyor', now() from public.audits where id = pg_temp.den('Firma');
+insert into public.audit_checklist_items (audit_id, sort_order, section, basis, question) values
+  ('c8000000-0000-0000-0000-0000000031d1', 1, 'B', 'Dayanak 3; sözleşme', 'CL-QM-021 soru 3 Rev.00'), ('c8000000-0000-0000-0000-0000000031d1', 2, 'B', 'Başka dayanak', 'CL-QM-021 soru 2 Rev.00');
+select public.insert_provider_finding(pg_temp.svc('Firma'), 'c8000000-0000-0000-0000-0000000031d1', null, 'seviye_2', question, 'Yine yok') from public.audit_checklist_items where audit_id = 'c8000000-0000-0000-0000-0000000031d1' order by sort_order;
+select is((select r.title from public.findings f join public.findings r on r.id = f.repeat_of_id where f.audit_id = 'c8000000-0000-0000-0000-0000000031d1' and f.basis = 'Dayanak 3; sözleşme' and r.audit_id = pg_temp.den('Firma')), 'CL-QM-021 soru 3 Rev.00', 'aynı maddenin bulgusu tekrar sayılır');
+select is((select repeat_of_id from public.findings where audit_id = 'c8000000-0000-0000-0000-0000000031d1' and basis = 'Başka dayanak'), null, 'başka madde tekrar sayılmaz');
+delete from public.findings where audit_id = 'c8000000-0000-0000-0000-0000000031d1'; delete from public.audits where id = 'c8000000-0000-0000-0000-0000000031d1';
+set local role authenticated;
 select pg_temp.kim(3);
 select is((select count(*)::int from public.findings where audit_id = pg_temp.den('Firma') and basis is not null), 2, 'bulgunun sahibi dayanağı görür');
 

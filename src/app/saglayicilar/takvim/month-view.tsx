@@ -21,7 +21,7 @@ export function MonthView({ month, today, audits, deadlines, holidays }: {
     ...deadlines.map((d) => ({ day: d.day, key: `son-${d.id}`, href: d.href, name: d.name, kind: "Son gün", className: DEADLINE_CLASS })),
   ] satisfies (Entry & { day: string })[], (e) => e.day);
   const holidayOf = new Map(holidays.map((h) => [h.day, h.name]));
-  const days = monthWeeks(month).flat().filter((d): d is string => d !== null && entries.has(d));
+  const monthDays = monthWeeks(month).flat().filter((d): d is string => d !== null);
 
   return (
     <>
@@ -58,9 +58,10 @@ export function MonthView({ month, today, audits, deadlines, holidays }: {
           ))}
         </tbody>
       </table>
-      {days.length === 0 && <p className="mt-2 text-slate-600">Bu ay denetim veya son tarih yok.</p>}
+      {!monthDays.some((d) => entries.has(d)) && <p className="mt-2 text-slate-600">Bu ay denetim veya son tarih yok.</p>}
       <ul className="mt-3 space-y-1 sm:hidden">
-        {days.flatMap((day) => entries.get(day)!.map((e) => (
+        {monthDays.filter((d) => holidayOf.has(d)).map((d) => <li key={d} className="py-1 text-slate-600">{formatDate(d)} Tatil: {holidayOf.get(d)}</li>)}
+        {monthDays.flatMap((day) => (entries.get(day) ?? []).map((e) => (
           <li key={e.key} className="py-1"><Link href={e.href} className="underline">{formatDate(day)} {e.name}</Link> <span className={`rounded px-2 py-0.5 text-xs ${e.className}`}>{e.kind}</span></li>
         )))}
       </ul>

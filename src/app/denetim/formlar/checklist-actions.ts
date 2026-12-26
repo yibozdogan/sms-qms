@@ -5,22 +5,25 @@ import { DATE, FAILED, UUID, call, text, type ActionState } from "@/app/saglayic
 
 const MAX_BYTES = 200_000;
 
-/** Seçilen belgelerin hepsi okunabiliyorsa pasif revizyon olarak yükler; biri bozuksa hiçbirini yüklemez. */
+/** Seçilen belgeleri pasif revizyon olarak yükler; biri bozuksa veya veritabanı birini reddederse hiçbiri yüklenmez. */
 export async function loadChecklists(_prev: ActionState, form: FormData): Promise<ActionState> {
   const files = form.getAll("belgeler").filter((f): f is File => f instanceof File && f.size > 0);
   if (files.length === 0) return { error: "Kontrol listesi dosyasını seçin." };
   const docs: ChecklistDocument[] = [];
   for (const file of files) {
     if (file.size > MAX_BYTES) return { error: `${file.name}: dosya kontrol listesi için çok büyük.` };
-    const parsed = parseChecklistDocument(await file.text());
+    let source: string;
+    try {
+      source = new TextDecoder("utf-8", { fatal: true }).decode(await file.arrayBuffer());
+    } catch {
+      return { error: `${file.name}: dosya UTF-8 olarak kaydedilmeli.` };
+    }
+    const parsed = parseChecklistDocument(source);
     if (!parsed.ok) return { error: `${file.name}: ${parsed.errors.slice(0, 3).join("; ")}.` };
     docs.push(parsed.doc);
   }
-  for (const doc of docs) {
-    const { error } = await call("load_checklist_document", { p: doc });
-    if (error) return { error: `${doc.code}: ${error}` };
-  }
-  return { error: null, ok: true };
+  const { error, ok } = await call("load_checklist_documents", { p: docs });
+  return { error, ok };
 }
 
 export async function activateChecklist(_prev: ActionState, form: FormData): Promise<ActionState> {

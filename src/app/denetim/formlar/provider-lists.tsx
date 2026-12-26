@@ -46,7 +46,7 @@ export async function ProviderLists({ supabase, areas, isDirector }: { supabase:
       <ul className="space-y-3">
         {areas.map((a) => {
           const current = data.find((t) => t.area_id === a.id && t.active);
-          const drafts = data.filter((t) => t.area_id === a.id && !t.active);
+          const drafts = data.filter((t) => t.area_id === a.id && !t.active && t.document_revision! > (current?.document_revision ?? ""));
           return (
             <li key={a.id} className="rounded border p-3">
               <h3 className="font-medium">{a.name}</h3>

@@ -6,7 +6,8 @@ export type ChecklistDocument = {
 export type ParsedChecklist = { ok: true; doc: ChecklistDocument } | { ok: false; errors: string[] };
 
 const HEADER = /^\|\s*No\s*\|\s*Dayanak\s*\|\s*Kontrol kalemi\s*\|/;
-const cells = (line: string) => line.split("|").slice(1, -1).map((c) => c.trim());
+const ITEM = /^\s*\|\s*\d{3}\s*-/;
+const cells = (line: string) => line.trim().split(/(?<!\\)\|/).slice(1, -1).map((c) => c.replaceAll("\\|", "|").trim());
 
 /** Belgenin künyesini ve "### A. …" bölümlerindeki maddeleri çıkarır. Eksik veya atlanmış madde varsa hiçbir şey dönmez. */
 export function parseChecklistDocument(source: string): ParsedChecklist {
@@ -23,7 +24,8 @@ export function parseChecklistDocument(source: string): ParsedChecklist {
   if (!/^CL-QM-\d{3}$/.test(code)) errors.push("Belge numarası (no) CL-QM-000 biçiminde değil");
   if (!/^\d{2}$/.test(meta.rev ?? "")) errors.push("Revizyon (rev) iki haneli değil");
   if (!meta.ad_tr) errors.push("Belge adı (ad_tr) yok");
-  if (!effective || new Date(`${effective}T00:00:00Z`).toISOString().slice(0, 10) !== effective) errors.push("Yürürlük tarihi (yururluk) GG.AA.YYYY değil");
+  const date = new Date(`${effective}T00:00:00Z`);
+  if (Number.isNaN(date.getTime()) || date.toISOString().slice(0, 10) !== effective) errors.push("Yürürlük tarihi (yururluk) GG.AA.YYYY değil");
   if (meta.dil !== "TR") errors.push("Türkçe belge yükleyin (dil: TR)");
   if (errors.length > 0) return { ok: false, errors };
 
@@ -34,12 +36,15 @@ export function parseChecklistDocument(source: string): ParsedChecklist {
     if (line.startsWith("#")) {
       section = /^### ([A-Z]\. .+)$/.exec(line.trim())?.[1] ?? null;
       inTable = false;
-    } else if (!line.startsWith("|")) inTable = false;
-    else if (HEADER.test(line)) inTable = true;
+    } else if (!line.trim().startsWith("|")) inTable = false;
+    else if (HEADER.test(line.trim())) inTable = true;
+    else if (!(inTable && section) && ITEM.test(line)) errors.push(`Tanınmayan bölüm veya tablo: "${line.trim().slice(0, 40)}"`);
     else if (inTable && section && !/^[|\s:-]+$/.test(line)) {
-      const [no, basis, question] = cells(line);
+      const row = cells(line);
+      const [no, basis, question] = row;
       const expected = `${code.slice(-3)}-${String(items.length + 1).padStart(2, "0")}`;
       if (no !== expected) errors.push(`${expected} beklenirken "${no}" geldi`);
+      else if (row.length !== 6) errors.push(`${no}: satırda 6 sütun olmalı`);
       else if (!basis || !question) errors.push(`${no}: dayanak veya kontrol kalemi boş`);
       items.push({ section, basis: basis ?? "", question: question ?? "" });
     }
