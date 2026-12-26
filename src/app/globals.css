@@ -37,9 +37,9 @@ body {
     border-color: var(--color-slate-500);
   }
 
-  /* article yalnız basılı resmî formlarda kullanılır; çizgileri ekranda da kâğıtta da koyu kalır. */
+  /* article yalnız basılı resmî formlarda kullanılır; çizgileri yazı renginde kalır. */
   article,
   article * {
-    border-color: var(--color-slate-500);
+    border-color: currentColor;
   }
 }
