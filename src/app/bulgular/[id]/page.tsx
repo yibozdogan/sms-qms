@@ -86,10 +86,11 @@ async function FindingContent({ params }: { params: Promise<{ id: string }> }) {
     return <p className="text-red-700">Bulgu yüklenemedi.</p>;
   }
   if (!f) notFound();
-  const [{ data: isDirector }, { data: related }, { data: docs }] = await Promise.all([
+  const [{ data: isDirector }, { data: related }, { data: docs }, { data: source }] = await Promise.all([
     supabase.rpc("has_role", { r: "compliance_manager" }),
     supabase.from("findings").select("id, number").eq("related_finding_id", id).order("number"),
     supabase.from("provider_documents").select("id, file_name").eq("finding_id", id).neq("state", "hatali").order("created_at"),
+    supabase.from("findings").select("basis").eq("id", id).maybeSingle<{ basis: string | null }>(),
   ]);
   const today = istanbulToday();
   const openedOn = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Istanbul" }).format(new Date(f.created_at));
@@ -164,9 +165,9 @@ async function FindingContent({ params }: { params: Promise<{ id: string }> }) {
           <dt className="text-slate-500">Saha</dt><dd>{f.area_code} — {f.area_name}</dd>
           <dt className="text-slate-500">Sorumlu</dt><dd>{f.owner_name}</dd>
           <dt className="text-slate-500">Açan / tebliğ</dt><dd>{name(f.raised_by)} · {dateTime(f.notified_at)}</dd>
-          <dt className="text-slate-500">Mevzuat maddesi</dt>
+          <dt className="text-slate-500">Dayandığı gereklilik</dt>
           <dd>
-            {f.regulation_code ? `${f.regulation_code} ${f.requirement_ref}` : "-"}
+            {source?.basis ?? (f.regulation_code ? `${f.regulation_code} ${f.requirement_ref}` : "-")}
             {requirementBody && <p className="mt-1 whitespace-pre-line text-xs text-slate-600">{requirementBody}</p>}
           </dd>
           {f.repeat_of_id && (

@@ -6,6 +6,7 @@ insert into auth.users (id, email) values
   ('c7000000-0000-0000-0000-000000000003', 'saha@den.test'), ('c7000000-0000-0000-0000-000000000004', 'denetci@den.test'), ('c7000000-0000-0000-0000-000000000005', 'personel@den.test');
 -- Yerel veritabanındaki gerçek kayıtlar sonucu etkilemesin (işlem sonunda geri alınır).
 delete from public.user_roles;
+update public.checklist_templates set active = false, approved_at = null, document_code = 'ESKI-' || document_code where active or document_code is not null;
 update public.profiles set active = true where id::text like 'c7000000-%';
 insert into public.user_roles (user_id, role) values
   ('c7000000-0000-0000-0000-000000000001', 'compliance_manager'), ('c7000000-0000-0000-0000-000000000002', 'accountable_manager'),
@@ -55,7 +56,6 @@ create function pg_temp.rapor(p_summary text) returns jsonb language sql as $$
     'authority_right', 'uygun_degil', 'closure_terms', 'uygun_degil', 'approval_notice', 'uygun_degil', 'safety_notice', 'uygun_degil')) $$;
 create function pg_temp.satir(p_name text, n integer) returns uuid language sql security definer as $$ select id from public.audit_checklist_items where audit_id = pg_temp.den(p_name) and sort_order = n $$;
 grant execute on function pg_temp.rapor(text), pg_temp.satir(text, integer) to authenticated;
-update public.checklist_templates set active = false where area_id = (select id from public.audit_areas where code = 'HS-DSP');
 insert into public.checklist_templates (id, area_id, title) select 'c7000000-0000-0000-0000-0000000000a1', id, 'CL deneme' from public.audit_areas where code = 'HS-DSP';
 insert into public.checklist_template_items (template_id, sort_order, question) select 'c7000000-0000-0000-0000-0000000000a1', n, 'Soru ' || n from generate_series(1, 4) n;
 select pg_temp.planla('Firma', 'ilk', 'uzaktan', public.istanbul_today()), pg_temp.planla('Yazili', 'ilk', 'yazili', public.istanbul_today());

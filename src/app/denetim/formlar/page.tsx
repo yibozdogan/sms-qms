@@ -7,6 +7,7 @@ import { AppNav } from "@/components/app-nav";
 import { AuditTabs } from "@/components/audit-tabs";
 import { ActionForm } from "@/app/bulgular/action-form";
 import { RefBadges, type RefBadge } from "@/components/ref-badges";
+import { ProviderLists } from "./provider-lists";
 import { addQuestion, authorizeAuditor, createTemplate, revokeAuditor, toggleQuestion } from "../actions";
 
 const INPUT = "rounded border px-2 py-1";
@@ -27,7 +28,7 @@ async function FormsContent() {
   const { data: { user } } = await supabase.auth.getUser();
   if (!user) redirect("/login");
 
-  const [areas, templates, auths, people, revisions, isCm] = await Promise.all([
+  const [areas, templates, auths, people, revisions, isCm, isDirector] = await Promise.all([
     supabase.from("audit_areas").select("id, code, name, kind, manager_id").eq("active", true).order("code"),
     supabase.from("checklist_templates")
       .select("id, area_id, title, active, authority_codes, items:checklist_template_items(id, sort_order, question, active, question_id, requirement:requirements(ref, revision:regulation_revisions(regulation:regulations(code))), bank:checklist_questions(question, active))")
@@ -36,6 +37,7 @@ async function FormsContent() {
     supabase.from("profiles").select("id, full_name").eq("active", true).order("full_name"),
     supabase.from("regulation_revision_stats").select("revision_id, code, label").eq("status", "current").order("code"),
     supabase.rpc("is_cm_editor"),
+    supabase.rpc("has_role", { r: "compliance_manager" }),
   ]);
   if (areas.error || templates.error) {
     console.error("form sorguları başarısız:", areas.error?.message, templates.error?.message);
@@ -58,6 +60,7 @@ async function FormsContent() {
   };
   const personName = (id: string) => (people.data ?? []).find((p) => p.id === id)?.full_name ?? "-";
   const cm = !!isCm.data;
+  const providerAreas = (areas.data ?? []).filter((a) => a.kind === "saglayici");
 
   return (
     <>
@@ -107,13 +110,15 @@ async function FormsContent() {
         )}
       </section>
 
+      {providerAreas.length > 0 && <ProviderLists supabase={supabase} areas={providerAreas} isDirector={isDirector.data === true} />}
+
       <section className="text-sm">
         <div className="mb-2 flex items-center justify-between">
-          <h2 className="text-lg font-semibold">Kontrol formları</h2>
+          <h2 className="text-lg font-semibold">İç denetim kontrol formları</h2>
           <Link href="/denetim/formlar/banka" className="underline">Soru bankası</Link>
         </div>
         <p className="mb-3 text-xs text-slate-500">Her sahanın bir etkin formu olur. Form soru bankasından seçilerek oluşturulur; bir soru birden fazla mevzuat maddesine bağlanabilir. Denetim başlarken form denetime kopyalanır, sonraki değişiklikler yapılmış denetimleri etkilemez.</p>
-        {(areas.data ?? []).map((a) => {
+        {(areas.data ?? []).filter((a) => a.kind === "ic").map((a) => {
           const t = (templates.data ?? []).find((x) => x.area_id === a.id);
           return (
             <div key={a.id} className="mb-4 rounded border p-3">

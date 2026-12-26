@@ -71,6 +71,17 @@ export function monthIn(year: number, date: string | null): number | null {
 
 export type AuditItem = { sort_order: number; result: ChecklistResult | null; evidence_note: string | null; proposed_level: Level | null; finding_id: string | null };
 
+/** Ardışık maddeleri bölüm başlığına göre toplar; sırayı değiştirmez. */
+export function bySection<T extends { section?: string | null }>(items: T[]): { title: string | null; items: T[] }[] {
+  const groups: { title: string | null; items: T[] }[] = [];
+  for (const i of items) {
+    const title = i.section ?? null;
+    if (groups.length > 0 && groups.at(-1)!.title === title) groups.at(-1)!.items.push(i);
+    else groups.push({ title, items: [i] });
+  }
+  return groups;
+}
+
 /** Maddenin eksiği; tamamsa null. Aynı kural finish_provider_audit içinde zorlanır. */
 export function itemGap(i: Pick<AuditItem, "result" | "evidence_note" | "proposed_level">): string | null {
   if (!i.result) return "Yanıt seçilmedi";

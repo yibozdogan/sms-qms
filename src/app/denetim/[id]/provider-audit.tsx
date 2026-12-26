@@ -6,9 +6,9 @@ import { AUDIT_STATUS_LABEL, CHECKLIST_RESULT_LABEL, type ChecklistResult } from
 import { LEVEL_LABEL, type Level } from "@/lib/findings/labels";
 import { formatDate } from "@/lib/format";
 import { istanbulToday } from "@/lib/notifications/dispatch";
-import { CANCEL_LABEL, PURPOSE_LABEL, UNSCHEDULED_LABEL, answerSummary, auditOutcome, auditPhase, type AuditRow, type ReportData } from "@/lib/providers/audits";
+import { CANCEL_LABEL, PURPOSE_LABEL, UNSCHEDULED_LABEL, answerSummary, auditOutcome, auditPhase, bySection, type AuditRow, type ReportData } from "@/lib/providers/audits";
 import { APPROVAL_STATE_LABEL, METHOD_LABEL, SERVICE_TYPE_LABEL, type ServiceType } from "@/lib/providers/labels";
-import { addObservation, addQuestionnaire, approveReport, returnReport, reviseReport, startAudit, submitReport } from "@/app/saglayicilar/audit-actions";
+import { addObservation, addQuestion, addQuestionnaire, approveReport, returnReport, reviseReport, startAudit, submitReport } from "@/app/saglayicilar/audit-actions";
 import { auditorsFor } from "@/app/saglayicilar/auditors";
 import { Field, FileField, Panel, Text } from "@/app/saglayicilar/fields";
 import { ProviderForm } from "@/app/saglayicilar/provider-form";
@@ -26,7 +26,7 @@ type Provider = {
   approval_state: keyof typeof APPROVAL_STATE_LABEL; tier: number;
 };
 type Item = {
-  id: string; updated_at: string; sort_order: number; question: string; section: string | null; checkpoints: string | null; evidence_hint: string | null;
+  id: string; updated_at: string; sort_order: number; question: string; section: string | null; basis: string | null; checkpoints: string | null; evidence_hint: string | null;
   result: ChecklistResult | null; evidence_note: string | null; proposed_level: Level | null; finding_id: string | null;
   refs: { sort_order: number; note: string | null; requirement: { ref: string; revision: { regulation: { code: string } } } | null }[];
   files: { id: string; file_name: string; storage_path: string; size_bytes: number | null }[];
@@ -42,7 +42,7 @@ export async function ProviderAudit({ supabase, audit: a, userId }: { supabase: 
   const [provider, items, findings, docs, director, area, revisions, toEvaluate] = await Promise.all([
     supabase.rpc("audit_provider", { p_audit: a.id }).maybeSingle<Provider>(),
     supabase.from("audit_checklist_items")
-      .select(`id, sort_order, question, section, checkpoints, evidence_hint, result, evidence_note, proposed_level, finding_id, updated_at, files:audit_evidence_files(id, file_name, storage_path, size_bytes), refs:audit_checklist_item_refs(sort_order, note, ${REQUIREMENT})`)
+      .select(`id, sort_order, question, section, basis, checkpoints, evidence_hint, result, evidence_note, proposed_level, finding_id, updated_at, files:audit_evidence_files(id, file_name, storage_path, size_bytes), refs:audit_checklist_item_refs(sort_order, note, ${REQUIREMENT})`)
       .eq("audit_id", a.id).order("sort_order").returns<Item[]>(),
     supabase.from("findings").select("id, number, level, title").eq("audit_id", a.id).order("number").returns<Finding[]>(),
     supabase.from("provider_documents").select("id, file_name").eq("audit_id", a.id).eq("type", "f_qm_012").eq("state", "guncel").returns<{ id: string; file_name: string }[]>(),
@@ -74,7 +74,7 @@ export async function ProviderAudit({ supabase, audit: a, userId }: { supabase: 
 
   const extra = (i: Item, upload: boolean) => (
     <div className="mt-2 text-xs">
-      <RefBadges refs={auditRefs(i.refs)} />
+      {i.basis ? <p className="text-slate-700">Dayanak: {i.basis}</p> : <RefBadges refs={auditRefs(i.refs)} />}
       {(i.checkpoints || i.evidence_hint) && (
         <details><summary className="cursor-pointer py-1 text-slate-600">Kontrol noktaları ve beklenen kanıt</summary>
           {i.checkpoints && <p>{i.checkpoints}</p>}{i.evidence_hint && <p>Kanıt: {i.evidence_hint}</p>}
@@ -136,6 +136,11 @@ export async function ProviderAudit({ supabase, audit: a, userId }: { supabase: 
         <>
           <ProviderChecklist key={a.id} auditId={a.id} startedOn={day(a.started_at!)} today={today}
             items={rows.map((i) => ({ id: i.id, updated_at: i.updated_at, sort_order: i.sort_order, section: i.section, question: i.question, result: i.result, evidence_note: i.evidence_note, proposed_level: i.proposed_level, finding_id: i.finding_id, extra: extra(i, true) }))} />
+          <Panel title="Ek soru ekle">
+            <ProviderForm action={addQuestion} submitLabel="Soruyu listeye ekle" okText="Soru listenin sonuna eklendi.">
+              <input type="hidden" name="audit_id" value={a.id} /><Text label="Soru" name="question" required /><Field label="Dayanak (mevzuat maddesi, prosedür veya sözleşme)" name="basis" maxLength={300} required />
+            </ProviderForm>
+          </Panel>
           <Panel title="Gözlem ekle">
             <ProviderForm action={addObservation} submitLabel="Gözlemi kaydet" okText="Gözlem kaydedildi.">
               <input type="hidden" name="audit_id" value={a.id} /><Field label="Başlık" name="title" maxLength={200} required /><Text label="Açıklama" name="description" required />
@@ -156,12 +161,17 @@ export async function ProviderAudit({ supabase, audit: a, userId }: { supabase: 
           <h2 className="mb-2 text-lg font-semibold">Sonuç: {a.status === "yurutuluyor" ? "denetim sürüyor" : auditOutcome((findings.data ?? []).map((f) => f.level))}</h2>
           <p>{s.total} madde: {s.uygun} uygun, {s.uygunsuz} uygun değil, {s.uygulanmaz} uygulanamaz, {s.sorulmadi} sorulmadı. Kanıtı yazılmamış uygun madde: {s.kanitsiz}.</p>
           <details className="mt-2"><summary className="cursor-pointer py-1">Kontrol listesini göster</summary>
-            <ol className="mt-2 space-y-2">
-              {rows.map((i) => (
-                <li key={i.id} className="rounded border p-3"><p className="font-medium">{i.sort_order}. {i.question}</p>
-                  <p>{i.result === "uygunsuz" ? "Uygun değil" : i.result ? CHECKLIST_RESULT_LABEL[i.result] : "Yanıtsız"}{i.evidence_note && `: ${i.evidence_note}`}</p>{extra(i, false)}</li>
-              ))}
-            </ol>
+            {bySection(rows).map((g) => (
+              <div key={g.items[0].id} className="mt-3">
+                {g.title && <h3 className="font-semibold">{g.title}</h3>}
+                <ol className="mt-2 space-y-2">
+                  {g.items.map((i) => (
+                    <li key={i.id} className="rounded border p-3"><p className="font-medium">{i.sort_order}. {i.question}</p>
+                      <p>{i.result === "uygunsuz" ? "Uygun değil" : i.result ? CHECKLIST_RESULT_LABEL[i.result] : "Yanıtsız"}{i.evidence_note && `: ${i.evidence_note}`}</p>{extra(i, false)}</li>
+                  ))}
+                </ol>
+              </div>
+            ))}
           </details>
         </section>
       )}

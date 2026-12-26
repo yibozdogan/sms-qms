@@ -1,5 +1,13 @@
 import { describe, expect, it } from "vitest";
-import { answerSummary, auditOutcome, auditPhase, itemGap, monthIn, planPurposes, remainingText, supportsDecision } from "./audits";
+import { answerSummary, auditOutcome, auditPhase, bySection, itemGap, monthIn, planPurposes, remainingText, supportsDecision } from "./audits";
+
+describe("bySection", () => {
+  it("ardışık maddeleri başlığa göre toplar, sırayı ve bölümsüz maddeyi korur", () => {
+    const items = [{ n: 1, section: "A" }, { n: 2, section: "A" }, { n: 3, section: "B" }, { n: 4, section: null }];
+    expect(bySection(items).map((g) => [g.title, g.items.map((i) => i.n)])).toEqual([["A", [1, 2]], ["B", [3]], [null, [4]]]);
+    expect(bySection([])).toEqual([]);
+  });
+});
 
 describe("auditPhase", () => {
   const a = { status: "planlandi", planned_date: "2027-06-10", original_planned_date: "2027-06-10" } as const;
