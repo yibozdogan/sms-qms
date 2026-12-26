@@ -2,6 +2,7 @@ import Link from "next/link";
 import { formatDate } from "@/lib/format";
 import { istanbulToday } from "@/lib/notifications/dispatch";
 import { AUDIT_ROW_COLUMNS, PHASE_LABEL, PURPOSE_LABEL, auditPhase, monthIn, planPurposes, type AuditRow, type Purpose } from "@/lib/providers/audits";
+import { isMonth, monthTitle, shiftMonth } from "@/lib/providers/calendar";
 import { SERVICE_TYPE_LABEL, SERVICE_TYPES, type RegisterRow } from "@/lib/providers/labels";
 import { auditorsFor } from "../auditors";
 import { AuditTable, PHASE_CLASS } from "../audit-table";
@@ -9,6 +10,7 @@ import { INPUT } from "../fields";
 import { requireFull } from "../session";
 import { ProviderShell } from "../shell";
 import { ResponsiveTable, type Column } from "../table";
+import { MonthView } from "./month-view";
 import { PlanForm } from "./plan-form";
 
 const MONTHS = ["Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki", "Kas", "Ara"];
@@ -31,20 +33,24 @@ async function CalendarContent({ searchParams }: { searchParams: Params }) {
   const { supabase, isDirector } = await requireFull();
   const q = await searchParams;
   const today = istanbulToday();
-  const thisYear = Number(today.slice(0, 4));
-  const year = typeof q.yil === "string" && /^20\d{2}$/.test(q.yil) ? Number(q.yil) : thisYear;
+  const yearly = q.gorunum === "yil";
+  const asked = typeof q.yil === "string" && /^20\d{2}$/.test(q.yil) ? q.yil : today.slice(0, 4);
+  // Yıl görünümünden aya dönünce bu yılsa bugünün ayı, başka yılsa ocak açılır.
+  const month = isMonth(q.ay) ? q.ay : asked === today.slice(0, 4) ? today.slice(0, 7) : `${asked}-01`;
+  const year = yearly ? Number(asked) : Number(month.slice(0, 4));
   const service = SERVICE_TYPES.find((t) => t === q.hizmet);
 
   const audits = () => supabase.from("audits_status").select(AUDIT_ROW_COLUMNS).not("provider_service_id", "is", null);
-  const [register, inYear, open, firstReports, decisions] = await Promise.all([
+  const [register, inYear, open, firstReports, decisions, holidays] = await Promise.all([
     supabase.from("provider_register").select("*").order("name").returns<RegisterRow[]>(),
     // Önceki yılın sonunda planlanıp bu yıl yapılan denetim de görünsün.
     audits().neq("status", "iptal").gte("planned_date", `${year - 1}-07-01`).lte("planned_date", `${year}-12-31`).order("planned_date").returns<AuditRow[]>(),
     audits().not("status", "in", "(raporlandi,iptal)").order("planned_date").returns<AuditRow[]>(),
     supabase.from("audits").select("id, number, provider_service_id, reported_at").eq("purpose", "ilk").eq("status", "raporlandi").order("reported_at").returns<FirstReport[]>(),
     supabase.from("provider_status_events").select("service_id, created_at").order("created_at").returns<{ service_id: string; created_at: string }[]>(),
+    supabase.from("public_holidays").select("day, name").gte("day", `${year}-01-01`).lte("day", `${year}-12-31`).returns<{ day: string; name: string }[]>(),
   ]);
-  const failed = register.error ?? inYear.error ?? open.error ?? firstReports.error ?? decisions.error;
+  const failed = register.error ?? inYear.error ?? open.error ?? firstReports.error ?? decisions.error ?? holidays.error;
   if (failed) {
     console.error("takvim sorgusu başarısız:", failed.message);
     return <p className="text-red-700">Takvim yüklenemedi, sayfayı yenileyin.</p>;
@@ -62,7 +68,9 @@ async function CalendarContent({ searchParams }: { searchParams: Params }) {
   const awaiting = auditable.filter((r) => !r.status && !planned.has(r.id) && reportOf.has(r.id) && Date.parse(reportOf.get(r.id)!.reported_at) > (decidedAt.get(r.id) ?? 0));
   const unplanned = auditable.filter((r) => !planned.has(r.id) && (r.status || !reportOf.has(r.id))).sort((a, b) => (a.next_evaluation_on ?? "9999").localeCompare(b.next_evaluation_on ?? "9999"));
 
-  const url = (patch: Record<string, string>) => `/saglayicilar/takvim?${new URLSearchParams({ yil: String(year), ...(service ? { hizmet: service } : {}), ...patch })}`;
+  const link = (params: Record<string, string>) => `/saglayicilar/takvim?${new URLSearchParams({ ...params, ...(service ? { hizmet: service } : {}) })}`;
+  const view: Record<string, string> = yearly ? { gorunum: "yil", yil: String(year) } : { ay: month };
+  const url = (patch: Record<string, string>) => link({ ...view, ...patch });
   const target = isDirector ? auditable.find((r) => r.id === q.planla) : undefined;
   let plan: { purposes: Purpose[]; errors: Partial<Record<Purpose, string | null>>; auditors: [string, string][] } | null = null;
   if (target) {
@@ -99,11 +107,19 @@ async function CalendarContent({ searchParams }: { searchParams: Params }) {
 
       <section>
         <div className="mb-3 flex flex-wrap items-end gap-3">
-          <Link href={url({ yil: String(year - 1) })} aria-label={`${year - 1} yılı`} className="rounded border px-3 py-2">←</Link>
-          <h2 className="py-2 text-lg font-semibold">{year}</h2>
-          <Link href={url({ yil: String(year + 1) })} aria-label={`${year + 1} yılı`} className="rounded border px-3 py-2">→</Link>
+          {[-1, 0, 1].map((by) => {
+            if (by === 0) return <h2 key={by} className="min-w-32 py-2 text-center text-lg font-semibold">{yearly ? year : monthTitle(month)}</h2>;
+            const to = yearly ? String(year + by) : shiftMonth(month, by);
+            return <Link key={by} href={url(yearly ? { yil: to } : { ay: to })} aria-label={yearly ? `${to} yılı` : monthTitle(to)} className="rounded border px-3 py-2">{by < 0 ? "←" : "→"}</Link>;
+          })}
+          <nav aria-label="Takvim görünümü" className="flex overflow-hidden rounded border">
+            {[{ label: "Ay", on: !yearly, href: link(yearly ? { yil: String(year) } : view) }, { label: "Yıl", on: yearly, href: link({ gorunum: "yil", yil: String(year) }) }].map(({ label, on, href }) => (
+              <Link key={label} href={href} aria-current={on ? "page" : undefined}
+                className={`px-3 py-2 ${on ? "bg-slate-900 text-white" : ""}`}>{label}</Link>
+            ))}
+          </nav>
           <form className="flex items-end gap-2">
-            <input type="hidden" name="yil" value={year} />
+            {yearly ? <><input type="hidden" name="gorunum" value="yil" /><input type="hidden" name="yil" value={year} /></> : <input type="hidden" name="ay" value={month} />}
             <label className="flex flex-col gap-1">Hizmet
               <select name="hizmet" defaultValue={service ?? ""} className={INPUT}>
                 <option value="">Tümü</option>
@@ -115,10 +131,15 @@ async function CalendarContent({ searchParams }: { searchParams: Params }) {
         </div>
         <ul className="mb-3 flex flex-wrap gap-2 text-xs">
           {(["planlandi", "suruyor", "tamamlandi", "gecikti"] as const).map((p) => <li key={p} className={`rounded px-2 py-1 ${PHASE_CLASS[p]}`}>{PHASE_LABEL[p]}</li>)}
-          <li className="rounded border-2 border-amber-700 px-2 py-1">Son ay</li>
+          <li className="rounded border-2 border-amber-700 px-2 py-1">{yearly ? "Son ay" : "Son gün"}</li>
         </ul>
-        {shown.length === 0 && <p className="text-slate-600">Takvimde firma yok.</p>}
-        {shown.length > 0 && (
+        {!yearly && (
+          <MonthView month={month} today={today} holidays={holidays.data ?? []}
+            audits={(inYear.data ?? []).filter((a) => ids.has(a.provider_service_id) && (a.performed_on ?? a.planned_date).startsWith(month))}
+            deadlines={auditable.flatMap((r) => (r.next_evaluation_on?.startsWith(month) ? [{ id: r.id, name: r.name, day: r.next_evaluation_on, href: `/saglayicilar/firmalar/${r.provider_id}?hizmet=${r.id}&sekme=denetimler` }] : []))} />
+        )}
+        {yearly && shown.length === 0 && <p className="text-slate-600">Takvimde firma yok.</p>}
+        {yearly && shown.length > 0 && (
           <table className="hidden w-full table-fixed border-collapse md:table">
             <thead><tr><th scope="col" className="w-48 border p-2 text-left">Firma</th>{MONTHS.map((m) => <th key={m} scope="col" className="border p-1 text-xs">{m}</th>)}</tr></thead>
             <tbody>
@@ -139,7 +160,7 @@ async function CalendarContent({ searchParams }: { searchParams: Params }) {
             </tbody>
           </table>
         )}
-        <ul className="space-y-3 md:hidden">
+        {yearly && <ul className="space-y-3 md:hidden">
           {shown.map((r) => (
             <li key={r.id} className="rounded border p-3">
               <p className="font-medium">{r.name}</p>
@@ -152,7 +173,7 @@ async function CalendarContent({ searchParams }: { searchParams: Params }) {
               </ul>
             </li>
           ))}
-        </ul>
+        </ul>}
       </section>
 
       <section>
