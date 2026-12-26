@@ -3,6 +3,7 @@ import { istanbulToday } from "@/lib/notifications/dispatch";
 import { missingHolidayYears } from "@/lib/providers/labels";
 import { addHoliday, removeHoliday, setupAreas } from "../actions";
 import { Field, Grid, Select } from "../fields";
+import { BlankForm } from "./blank-form";
 import { ProviderForm } from "../provider-form";
 import { requireFull } from "../session";
 import { ProviderShell } from "../shell";
@@ -42,6 +43,11 @@ async function SettingsContent() {
         ) : (
           <ul>{AREAS.map(([code, label]) => <li key={code}>{label}: {areaOf(code)?.manager?.full_name ?? "tanımlı değil"}</li>)}</ul>
         )}
+      </section>
+      <section>
+        <h2 className="mb-3 text-lg font-semibold">Boş F-QM-012</h2>
+        <p className="mb-3">Yazılı denetimde firmaya gönderilen form. <a href="/saglayicilar/form/f-qm-012" className="underline">Güncel formu indir</a></p>
+        {isDirector && <BlankForm />}
       </section>
       <section>
         <h2 className="mb-3 text-lg font-semibold">Resmî tatiller</h2>

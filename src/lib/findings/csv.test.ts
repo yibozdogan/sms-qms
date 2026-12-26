@@ -8,6 +8,7 @@ const base: FindingRow = {
   source: "denetim", area_code: "OPS", owner_name: "Ali", regulation_code: "SHT-OPS", requirement_ref: "Madde 9", repeat_of_number: null,
   extended: false, audit_number: "REP-QM-2026-01",
   escalated_at: "2026-12-27T22:30:00+00:00", effectiveness_due_on: "2027-03-28", effectiveness_result: "etkisiz", follow_up_number: "NCR-2027-04",
+  provider_name: null, awaiting_delivery: false,
 };
 
 describe("findingsCsv", () => {
@@ -25,6 +26,6 @@ describe("findingsCsv", () => {
     expect(line).toContain("Gecikmiş");
   });
   it("yükselme ve etkinlik bilgisini sona ekler", () =>
-    expect(line.endsWith(";28.12.2026;28.03.2027;Etkisiz;NCR-2027-04")).toBe(true));
+    expect(line.endsWith(";28.12.2026;28.03.2027;Etkisiz;NCR-2027-04;")).toBe(true));
   it("tebliğ zamanını İstanbul gününe göre yazar", () => expect(line).toContain(";18.12.2026;"));
 });

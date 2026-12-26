@@ -4,7 +4,7 @@ import { startTransition, useActionState, useRef, type FormEvent, type ReactNode
 import { createClient } from "@/lib/supabase/browser";
 import { EVIDENCE_MAX_BYTES } from "@/lib/audits/evidence";
 import { PROVIDER_BUCKET, providerDocumentPath } from "@/lib/providers/documents";
-import type { ActionState } from "./actions";
+import type { ActionState } from "./action-helpers";
 
 // Dosyalı form: seçilen dosyaları önce özel depoya yükler, sonra yalnız yol ve adlarını sunucu işlemine verir.
 // Yükleme yarıda kalırsa işlem hiç çağrılmaz, belge kaydı oluşmaz. Hata olursa yazılanlar formda kalır.

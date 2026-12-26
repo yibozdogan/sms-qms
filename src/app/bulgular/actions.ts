@@ -76,8 +76,9 @@ export async function createFinding(_prev: ActionState, formData: FormData): Pro
   const ref = field(formData, "ref");
   const auditId = field(formData, "audit_id");
   const itemId = field(formData, "item_id");
+  const relatedId = field(formData, "related_finding_id");
 
-  if ((auditId && !UUID.test(auditId)) || (itemId && !UUID.test(itemId))) return { error: FAILED };
+  if ((auditId && !UUID.test(auditId)) || (itemId && !UUID.test(itemId)) || (relatedId && !UUID.test(relatedId))) return { error: FAILED };
   if (!(SOURCES as readonly string[]).includes(source) || !(LEVELS as readonly string[]).includes(level)) return { error: FAILED };
   if (!UUID.test(areaId)) return { error: "Denetim sahasını seçin." };
   if (!UUID.test(ownerId)) return { error: "Sorumluyu seçin." };
@@ -104,6 +105,7 @@ export async function createFinding(_prev: ActionState, formData: FormData): Pro
       source, level, area_id: areaId, owner_id: ownerId, title, description,
       evidence: evidence || null, due_date: dueDate || null, requirement_id: requirementId,
       ...(auditId ? { audit_id: auditId } : {}),
+      ...(relatedId ? { related_finding_id: relatedId } : {}),
     })
     .select("id")
     .single();

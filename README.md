@@ -103,6 +103,8 @@ Tasarım: `docs/superpowers/specs/2026-12-17-compliance-monitoring-design.md`, k
 
 `/saglayicilar`: P-QM-013 kapsamındaki bakım, simülatör, eğitim, yer hizmeti, FBO ve dispatch sağlayıcıları. Onaylı liste elle düzenlenmez: statüsü Onaylı veya Koşullu olan ve "Yeni hizmet alınmaz" nedeni bulunmayan hizmetler kendiliğinden görünür (`provider_service_blocks`, `provider_service_listed`). Statü kararını Emniyet ve Uyumluluk İzleme Direktörü verir (`decide_provider_status`); operasyona etkisi olan karar aynı gün sorumlu müdüre gider (`decide_provider_operation`). Onay süreleri `run_provider_rules` ile her gün 04:55 UTC'de izlenir; süre dolunca güncel belge için 10 iş günü tanınır. İlk kullanımda Direktör `/saglayicilar/ayarlar` ekranında dört sahanın sorumlusunu ve yılın dini bayramlarını girer. Belgeler özel `provider-documents` deposundadır. F-QM-010 yazdırılabilir sayfa ve CSV olarak alınır.
 
+Modül, Denetim başlığının Tedarikçi denetimi sekmesidir; iç denetimler İç denetim sekmesindedir. Sağlayıcı denetimleri ayrı tabloda değildir: `audits` ve `findings` satırları `provider_service_id` ile hizmete bağlanır. Direktör `/saglayicilar/takvim` ekranında planlar; uygun olmayan yöntemi veritabanı nedeniyle reddeder (`provider_audit_method_error`). Kontrol listesi `/denetim/[id]` sayfasında tek ekranda doldurulur ve kendiliğinden kaydedilir. Madde başka bir ekranda değiştiyse üzerine yazılmaz, kullanıcıya iki yanıt gösterilir. "Denetimi bitir" her "Uygun değil" için bir NCR açar; bulgu süresi firmanın teslim aldığı teyit edilince başlar. Onaylanan F-QM-013 değişmez (`audit_report_revisions`), düzeltme yeni revizyondur. Denetim başlatılabilmesi için sahanın etkin bir kontrol listesi ve yetkili denetçisi olmalıdır (`/denetim/formlar`). Boş F-QM-012 bu depoda tutulmaz; Direktör `/saglayicilar/ayarlar` ekranından özel `provider-forms` deposuna yükler.
+
 ### Kontrol formu soru bankası
 
 Sorular `regulations/checklists/*.json` dosyalarında konu (saha kodu) altında tutulur; her soru birden fazla mevzuat maddesine,
@@ -144,6 +146,7 @@ Kabul testleri: `docs/uat/cm4-soru-bankasi-uat.md`.
 - [ ] SQL Editor'da `show timezone;` sonucu **Europe/Istanbul** (migration `alter database ... set timezone` uygular; yeni bağlantıda doğrulayın).
 - [ ] `select jobname, schedule from cron.job;` içinde `scan-due-items` (`0 5 * * *`, UTC 05:00 = İstanbul 08:00).
 - [ ] Aynı listede `run-provider-rules` (`55 4 * * *`, UTC 04:55 = İstanbul 07:55); Storage'da özel `provider-documents` deposu var.
+- [ ] Storage'da özel `provider-forms` deposu var ve güncel boş F-QM-012 yüklendi.
 - [ ] **PITR veya günlük yedekler** açık; geri yükleme prosedürü: `docs/operasyon/geri-yukleme-ve-tehdit-modeli.md`.
 - [ ] **KVKK kararı** (veri yerleşimi, açık rıza/aydınlatma, veri işleyen sözleşmesi) verildi ve kayda alındı.
 - [ ] Auth > URL Configuration: Site URL ve izinli yönlendirme adresleri `APP_URL` ile uyumlu.

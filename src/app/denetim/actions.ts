@@ -5,7 +5,7 @@ import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { userMessage } from "@/lib/db-error";
 import type { ActionState } from "@/app/bulgular/actions";
-import { AUDIT_TYPES, CHECKLIST_RESULTS, findingFormUrl, needsFinding } from "@/lib/audits/labels";
+import { CHECKLIST_RESULTS, INTERNAL_AUDIT_TYPES, findingFormUrl, needsFinding } from "@/lib/audits/labels";
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
@@ -60,7 +60,7 @@ export async function planAudit(_prev: ActionState, formData: FormData): Promise
   const title = field(formData, "title");
   const date = field(formData, "planned_date");
   const lead = field(formData, "lead_auditor_id");
-  if (!(AUDIT_TYPES as readonly string[]).includes(type)) return { error: FAILED };
+  if (!(INTERNAL_AUDIT_TYPES as readonly string[]).includes(type)) return { error: FAILED };
   if (!UUID.test(areaId) || !UUID.test(lead)) return { error: "Saha ve baş denetçiyi seçin." };
   if (programId && !UUID.test(programId)) return { error: FAILED };
   if (type === "planli" && !programId) return { error: "Planlı denetim bir programa bağlı olmalı." };

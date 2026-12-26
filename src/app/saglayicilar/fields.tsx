@@ -11,8 +11,8 @@ export function Field({ label, ...input }: { label: string } & InputHTMLAttribut
   return <Label text={label}><input {...input} className={INPUT} /></Label>;
 }
 
-export function Text({ label, name, required }: { label: string; name: string; required?: boolean }) {
-  return <Label text={label}><textarea name={name} rows={3} required={required} className={INPUT} /></Label>;
+export function Text({ label, name, required, defaultValue }: { label: string; name: string; required?: boolean; defaultValue?: string }) {
+  return <Label text={label}><textarea name={name} rows={3} required={required} defaultValue={defaultValue} className={INPUT} /></Label>;
 }
 
 export function Select({ label, name, options, defaultValue, required, empty }: {

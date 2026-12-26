@@ -8,23 +8,31 @@ export const AUDIT_TYPE_LABEL: Record<AuditType, string> = {
   takip: "Takip denetimi",
   tedarikci: "Tedarikçi denetimi",
 };
+/** İç denetim ekranından planlanan türler; sağlayıcı denetimi Tedarikçi denetimi sekmesinden planlanır. */
+export const INTERNAL_AUDIT_TYPES = ["planli", "plansiz", "takip"] as const;
 
-export const AUDIT_STATUSES = ["planlandi", "yurutuluyor", "raporlandi", "iptal"] as const;
+export const AUDIT_STATUSES = ["planlandi", "yurutuluyor", "tamamlandi", "onay_bekliyor", "raporlandi", "iptal"] as const;
 export type AuditStatus = (typeof AUDIT_STATUSES)[number];
 export const AUDIT_STATUS_LABEL: Record<AuditStatus, string> = {
   planlandi: "Planlandı",
   yurutuluyor: "Yürütülüyor",
+  tamamlandi: "Rapor yazılıyor",
+  onay_bekliyor: "Rapor onay bekliyor",
   raporlandi: "Raporlandı",
   iptal: "İptal",
 };
 
 export const CHECKLIST_RESULTS = ["uygun", "uygunsuz", "uygulanmaz", "gozlem"] as const;
-export type ChecklistResult = (typeof CHECKLIST_RESULTS)[number];
+/** Sağlayıcı denetiminin yanıtları, CL-QM listelerindeki sırayla. Gözlem ayrı kayıttır. */
+export const PROVIDER_RESULTS = ["uygun", "uygunsuz", "uygulanmaz", "sorulmadi"] as const;
+export type ProviderResult = (typeof PROVIDER_RESULTS)[number];
+export type ChecklistResult = (typeof CHECKLIST_RESULTS)[number] | ProviderResult;
 export const CHECKLIST_RESULT_LABEL: Record<ChecklistResult, string> = {
   uygun: "Uygun",
   uygunsuz: "Uygunsuz",
   uygulanmaz: "Uygulanmaz",
   gozlem: "Gözlem",
+  sorulmadi: "Sorulmadı",
 };
 /** Bu yanıtlar raporlanmadan önce bir bulguya bağlanmalı (report_audit ile aynı kural). */
 export const NEEDS_FINDING: readonly ChecklistResult[] = ["uygunsuz", "gozlem"];

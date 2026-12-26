@@ -1,12 +1,17 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { formatDate } from "@/lib/format";
+import { istanbulToday } from "@/lib/notifications/dispatch";
+import { AUDIT_ROW_COLUMNS, planPurposes, type AuditRow } from "@/lib/providers/audits";
 import {
   DOCUMENT_STATE_LABEL, DOCUMENT_TYPE_LABEL, FREE_DOCUMENT_TYPES, METHOD_LABEL, OPERATION_DECISION_LABEL, SERVICE_TYPES, SERVICE_TYPE_LABEL,
-  decisionOptions, listState, statusLabel, type Method, type ProviderStatus, type RegisterRow,
+  decisionOptions, hasLevel1, listState, statusLabel, type Method, type ProviderStatus, type RegisterRow,
 } from "@/lib/providers/labels";
 import { addDocument, addService, voidDocument } from "../../actions";
-import { Field, FileField, Grid, Panel, Select } from "../../fields";
+import { addFinding, extendInterval, reportTraffic } from "../../audit-actions";
+import { AuditTable } from "../../audit-table";
+import { Field, FileField, Grid, Panel, Select, Text } from "../../fields";
+import { FindingCards, PROVIDER_FINDING_COLUMNS, type ProviderFinding } from "../../finding-cards";
 import { ProviderForm } from "../../provider-form";
 import { ServiceFields } from "../../service-fields";
 import { requireFull } from "../../session";
@@ -15,7 +20,7 @@ import { DecisionForm, OperationForm } from "./decision-form";
 import { GeneralTab, type Check, type Feedback, type Report } from "./general-tab";
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
-const TABS = [["genel", "Genel"], ["belgeler", "Belgeler"], ["gecmis", "Statü geçmişi"]] as const;
+const TABS = [["genel", "Genel"], ["denetimler", "Denetimler"], ["bulgular", "Bulgular"], ["belgeler", "Belgeler"], ["gecmis", "Statü geçmişi"]] as const;
 
 type Event = {
   id: string; old_status: ProviderStatus | null; new_status: ProviderStatus | null; decided_as: string; note: string; article: string; follow_up_on: string | null;
@@ -40,20 +45,25 @@ async function CompanyContent({ params, searchParams }: Props) {
   const row = rows.find((r) => r.id === q.hizmet) ?? rows.find((r) => r.status !== "cikarildi") ?? rows[0];
   const tab = TABS.find(([k]) => k === q.sekme)?.[0] ?? "genel";
 
-  const [checks, reports, feedback, docs, events] = await Promise.all([
+  const [checks, reports, feedback, docs, events, audits, findings] = await Promise.all([
     supabase.from("provider_approval_checks").select("id, approval_id, method, valid, checked_on, note, document_id, approval:provider_approvals!inner(service_id)")
       .eq("approval.service_id", row.id).order("seq", { ascending: false }).returns<Check[]>(),
     supabase.from("provider_reports").select("*").eq("service_id", row.id).order("report_date", { ascending: false }).returns<Report[]>(),
     supabase.from("provider_feedback").select("*").eq("service_id", row.id).order("occurred_on", { ascending: false }).returns<Feedback[]>(),
     supabase.from("provider_documents").select("id, type, revision, document_date, file_name, state, void_reason").eq("service_id", row.id).order("created_at", { ascending: false }).returns<Doc[]>(),
     supabase.from("provider_status_events").select("*, by:profiles!provider_status_events_decided_by_fkey(full_name)").eq("service_id", row.id).order("seq", { ascending: false }).returns<Event[]>(),
+    supabase.from("audits_status").select(AUDIT_ROW_COLUMNS).eq("provider_service_id", row.id).order("planned_date", { ascending: false }).returns<AuditRow[]>(),
+    supabase.from("findings_status").select(PROVIDER_FINDING_COLUMNS).eq("provider_service_id", row.id).order("number", { ascending: false }).returns<ProviderFinding[]>(),
   ]);
-  const failed = [checks, reports, feedback, docs, events].find((r) => r.error);
+  const failed = [checks, reports, feedback, docs, events, audits, findings].find((r) => r.error);
   if (failed?.error) {
     console.error("firma sayfası sorgusu başarısız:", failed.error.message);
     return <p className="text-red-700">Firma yüklenemedi, sayfayı yenileyin.</p>;
   }
 
+  const today = istanbulToday();
+  const auditRows = audits.data ?? [];
+  const reported = auditRows.filter((a) => a.status === "raporlandi").sort((a, b) => b.performed_on!.localeCompare(a.performed_on!));
   const state = listState(row);
   const options = decisionOptions(row);
   const canEdit = row.status !== "cikarildi" && (isDirector || row.manager_id === userId);
@@ -85,7 +95,7 @@ async function CompanyContent({ params, searchParams }: Props) {
       {isDirector && options.length > 0 && (
         <details className="rounded border-2 border-slate-900 p-4" open={!row.status}>
           <summary className="cursor-pointer font-semibold">{row.status ? "Statü kararı ver" : "Onaylı listeye alınsın mı?"}</summary>
-          <div className="mt-3"><DecisionForm key={row.last_event_id ?? row.id} {...base} options={options} /></div>
+          <div className="mt-3">{hasLevel1(row.blocks) && <p className="mb-3 text-slate-700">Açık Seviye 1 bulgu kapanmadan hizmeti sürdüren veya açan karar verilemez.</p>}<DecisionForm key={row.last_event_id ?? row.id} {...base} options={options} audits={reported.map((a) => ({ id: a.id, number: a.number, method: a.method, performed_on: a.performed_on! }))} /></div>
           <p className="mt-2 text-xs text-slate-600">P-QM-013 5.3 ve 5.10</p>
         </details>
       )}
@@ -105,9 +115,51 @@ async function CompanyContent({ params, searchParams }: Props) {
         </>
       )}
 
+      {tab === "denetimler" && (
+        <div className="space-y-4 text-sm">
+          <p>Sonraki denetim en geç: <b>{formatDate(row.next_evaluation_on)}</b>{row.interval_extended && " (24 aya uzatıldı)"}</p>
+          {isDirector && planPurposes(row).length > 0 && <p><Link href={`/saglayicilar/takvim?planla=${row.id}#planla`} className="inline-block rounded bg-slate-900 px-3 py-2 text-white">Denetim planla</Link></p>}
+          <AuditTable rows={auditRows} today={today} empty="Bu hizmet için denetim yok." />
+          {isDirector && row.status === "onayli" && row.approval_state === "otorite_onayli" && reported.length > 0 && !row.interval_extended && (
+            <Panel title="Denetim aralığını 24 aya uzat">
+              <ProviderForm action={extendInterval} submitLabel="Aralığı uzat" okText="Aralık uzatıldı, Sorumlu Müdür bilgilendirildi.">
+                <input type="hidden" name="service_id" value={row.id} />
+                <p>Son denetimde Seviye 1 bulgu ve bugün açık bulgu olmamalıdır (P-QM-007 5.3(3)).</p>
+                <label className="flex items-center gap-2 py-1"><input type="checkbox" name="low_risk" required />Riskin düşük olduğunu değerlendirdim</label>
+                <Text label="Gerekçe" name="reason" required />
+              </ProviderForm>
+            </Panel>
+          )}
+          {canEdit && row.tier === 3 && (
+            <Panel title="Uçuş sayısı 12 ayda 4'e ulaştı">
+              <ProviderForm action={reportTraffic} submitLabel="Direktör'e bildir" okText="Kademe 2 değerlendirme işi açıldı.">
+                <input type="hidden" name="service_id" value={row.id} /><Text label="Uçuş sayısı ve dönemi" name="note" required />
+              </ProviderForm>
+            </Panel>
+          )}
+        </div>
+      )}
+
+      {tab === "bulgular" && (
+        <div className="space-y-4">
+          <FindingCards supabase={supabase} findings={findings.data ?? []} isDirector={isDirector} today={today} empty="Bu hizmette bulgu yok." />
+          {isDirector && row.status !== "cikarildi" && (
+            <Panel title="Denetim dışında bulgu aç">
+              <ProviderForm action={addFinding} submitLabel="Bulguyu aç" okText="Bulgu açıldı.">
+                <input type="hidden" name="service_id" value={row.id} />
+                <Select label="Seviye" name="level" options={[["seviye_1", "Seviye 1"], ["seviye_2", "Seviye 2"], ["gozlem", "Gözlem"]]} empty="Seçin" required />
+                <Field label="Başlık" name="title" maxLength={200} required />
+                <Text label="Açıklama ve kanıt" name="description" required />
+              </ProviderForm>
+            </Panel>
+          )}
+        </div>
+      )}
+
       {tab === "belgeler" && (
         <div className="space-y-4 text-sm">
-          {(docs.data ?? []).length === 0 && <p className="text-slate-600">Belge yok.</p>}
+          {reported.length > 0 && <ul className="space-y-2">{reported.map((a) => <li key={a.id} className="rounded border p-3"><Link href={`/denetim/${a.id}/rapor`} className="underline">{a.number}</Link> Denetim raporu, {formatDate(a.performed_on)}</li>)}</ul>}
+          {(docs.data ?? []).length === 0 && reported.length === 0 && <p className="text-slate-600">Belge yok.</p>}
           <ul className="space-y-2">
             {(docs.data ?? []).map((d) => (
               <li key={d.id} className="space-y-2 rounded border p-3">

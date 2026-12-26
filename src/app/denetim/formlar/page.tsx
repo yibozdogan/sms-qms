@@ -4,6 +4,7 @@ import { redirect } from "next/navigation";
 import { io } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
 import { AppNav } from "@/components/app-nav";
+import { AuditTabs } from "@/components/audit-tabs";
 import { ActionForm } from "@/app/bulgular/action-form";
 import { RefBadges, type RefBadge } from "@/components/ref-badges";
 import { addQuestion, authorizeAuditor, createTemplate, revokeAuditor, toggleQuestion } from "../actions";
@@ -27,7 +28,7 @@ async function FormsContent() {
   if (!user) redirect("/login");
 
   const [areas, templates, auths, people, revisions, isCm] = await Promise.all([
-    supabase.from("audit_areas").select("id, code, name, manager_id").eq("active", true).eq("kind", "ic").order("code"),
+    supabase.from("audit_areas").select("id, code, name, kind, manager_id").eq("active", true).order("code"),
     supabase.from("checklist_templates")
       .select("id, area_id, title, active, authority_codes, items:checklist_template_items(id, sort_order, question, active, question_id, requirement:requirements(ref, revision:regulation_revisions(regulation:regulations(code))), bank:checklist_questions(question, active))")
       .eq("active", true).returns<Template[]>(),
@@ -68,7 +69,7 @@ async function FormsContent() {
           <tbody>
             {(areas.data ?? []).map((a) => (
               <tr key={a.id} className="border-b align-top">
-                <td className="py-2">{a.code} — {a.name}<div className="text-xs text-slate-500">İdari sorumlu: {personName(a.manager_id)} · <Link href="/bulgular/sahalar" className="underline">değiştir</Link></div></td>
+                <td className="py-2">{a.code} — {a.name}<div className="text-xs text-slate-500">İdari sorumlu: {personName(a.manager_id)} · <Link href={a.kind === "saglayici" ? "/saglayicilar/ayarlar" : "/bulgular/sahalar"} className="underline">değiştir</Link></div></td>
                 <td className="py-2">
                   <ul className="space-y-1">
                     {(auths.data ?? []).filter((z) => z.area_id === a.id).map((z) => (
@@ -178,7 +179,7 @@ export default function FormsPage() {
   return (
     <main className="mx-auto w-full max-w-5xl p-6">
       <AppNav />
-      <p className="mb-4 text-sm"><Link href="/denetim" className="hover:underline">← Denetim programı</Link></p>
+      <AuditTabs />
       <h1 className="mb-6 text-2xl font-semibold">Kontrol formları ve denetçiler</h1>
       <Suspense fallback={<p className="text-slate-500">Yükleniyor…</p>}>
         <FormsContent />

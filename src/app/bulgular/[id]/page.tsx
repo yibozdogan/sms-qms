@@ -12,6 +12,10 @@ import {
 import { ActionForm } from "../action-form";
 import { decideExtension, markImplemented, recordEffectiveness, requestExtension, reviewCap, saveCap, verifyFinding } from "../actions";
 import { DUE_CLASS, LEVEL_CLASS } from "../styles";
+import { istanbulToday } from "@/lib/notifications/dispatch";
+import { addFindingDocument, confirmDelivery } from "@/app/saglayicilar/audit-actions";
+import { Field, FileField, Panel } from "@/app/saglayicilar/fields";
+import { ProviderForm } from "@/app/saglayicilar/provider-form";
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const INPUT = "w-full rounded border px-2 py-1";
@@ -26,7 +30,9 @@ type Finding = {
   closed_at: string | null; closure_note: string | null; audit_id: string | null; audit_number: string | null;
   escalated_at: string | null; extension_limit: string | null;
   effectiveness_due_on: string | null; effectiveness_result: EffectivenessResult | null; effectiveness_note: string | null;
-  effectiveness_at: string | null; follow_up_id: string | null; follow_up_number: string | null;
+  effectiveness_at: string | null; follow_up_id: string | null; follow_up_number: string | null; created_at: string;
+  provider_service_id: string | null; provider_id: string | null; provider_name: string | null; delivered_on: string | null; awaiting_delivery: boolean;
+  related_finding_id: string | null; related_number: string | null;
 };
 type Cap = {
   root_cause: string | null; correction: string | null; corrective_action: string | null; preventive_action: string | null;
@@ -80,10 +86,17 @@ async function FindingContent({ params }: { params: Promise<{ id: string }> }) {
     return <p className="text-red-700">Bulgu yüklenemedi.</p>;
   }
   if (!f) notFound();
+  const [{ data: isDirector }, { data: related }, { data: docs }] = await Promise.all([
+    supabase.rpc("has_role", { r: "compliance_manager" }),
+    supabase.from("findings").select("id, number").eq("related_finding_id", id).order("number"),
+    supabase.from("provider_documents").select("id, file_name").eq("finding_id", id).neq("state", "hatali").order("created_at"),
+  ]);
+  const today = istanbulToday();
+  const openedOn = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Istanbul" }).format(new Date(f.created_at));
 
   const name = (pid: string | null) => (people ?? []).find((p) => p.id === pid)?.full_name ?? "-";
   const isOwner = f.owner_id === user.id;
-  const canWriteCap = (isOwner || !!isCm) && f.status === "acik" && (!cap || cap.status === "taslak" || cap.status === "reddedildi");
+  const canWriteCap = (isOwner || !!isCm) && !f.awaiting_delivery && f.status === "acik" && (!cap || cap.status === "taslak" || cap.status === "reddedildi");
   const pending = (extensions ?? []).find((e) => e.decision === "bekliyor");
   const blocker = extensionBlocker({
     source: f.source, level: f.level, status: f.status, due_date: f.due_date, due_status: f.due_status,
@@ -104,7 +117,7 @@ async function FindingContent({ params }: { params: Promise<{ id: string }> }) {
         <span className={`rounded px-2 py-0.5 text-sm ${LEVEL_CLASS[f.level]}`}>{LEVEL_LABEL[f.level]}</span>
         <span className="rounded bg-slate-100 px-2 py-0.5 text-sm">{STATUS_LABEL[f.status]}</span>
         <span className={`rounded px-2 py-0.5 text-sm ${DUE_CLASS[f.due_status]}`}>
-          {f.due_date ? `Vade ${formatDate(f.due_date)}` : DUE_STATUS_LABEL[f.due_status]}
+          {f.awaiting_delivery ? "Teslim teyidi bekleniyor" : f.due_date ? `Vade ${formatDate(f.due_date)}` : DUE_STATUS_LABEL[f.due_status]}
           {f.extended && ` (ilk vade ${formatDate(f.original_due_date)})`}
         </span>
       </div>
@@ -113,6 +126,32 @@ async function FindingContent({ params }: { params: Promise<{ id: string }> }) {
         <p className="mb-4 rounded bg-red-50 p-3 text-sm text-red-800">
           Süresinde kapanmadığı için {dateTime(f.escalated_at)} tarihinde Seviye 2&apos;den Seviye 1&apos;e yükseldi. Yeni süre verilmez.
         </p>
+      )}
+
+      <p className="mb-4 flex flex-wrap gap-4 text-sm">
+        <Link href={`/bulgular/${f.id}/form`} className="underline">F-QM-008 olarak yazdır</Link>
+        {f.provider_service_id && isDirector && <Link href={`/bulgular/yeni?ilgili=${f.id}`} className="underline">MMA&apos;nın kendi eksikliği için iç bulgu aç</Link>}
+      </p>
+      {f.provider_service_id && (
+        <Section title="Hizmet sağlayıcı">
+          <p><Link href={`/saglayicilar/firmalar/${f.provider_id}?hizmet=${f.provider_service_id}&sekme=bulgular`} className="underline">{f.provider_name}</Link></p>
+          {f.delivered_on && <p>Firma {formatDate(f.delivered_on)} tarihinde teslim aldı; süre ertesi gün başladı.</p>}
+          {f.awaiting_delivery && !isDirector && <p>Firmanın teslim aldığını Direktör teyit edince süre başlar.</p>}
+          {f.awaiting_delivery && isDirector && (
+            <ProviderForm action={confirmDelivery} submitLabel="Firma teslim aldı">
+              <input type="hidden" name="finding_id" value={f.id} />
+              <Field label="Teslim tarihi (süre ertesi gün başlar)" name="on" type="date" defaultValue={today} min={openedOn} max={today} required />
+            </ProviderForm>
+          )}
+          {(docs ?? []).map((d) => <p key={d.id}><a href={`/saglayicilar/belge/${d.id}`} className="break-all underline">{d.file_name}</a></p>)}
+          {f.status !== "kapandi" && (isOwner || isDirector) && (
+            <div className="mt-3"><Panel title="Firmanın kök neden veya düzeltici faaliyet belgesini ekle">
+              <ProviderForm action={addFindingDocument} providerId={f.provider_id!} submitLabel="Belgeyi ekle" okText="Belge eklendi.">
+                <input type="hidden" name="finding_id" value={f.id} /><FileField label="Dosya" name="belge" required />
+              </ProviderForm>
+            </Panel></div>
+          )}
+        </Section>
       )}
 
       <Section title="Bulgu">
@@ -136,6 +175,8 @@ async function FindingContent({ params }: { params: Promise<{ id: string }> }) {
               <dd><Link href={`/bulgular/${f.repeat_of_id}`} className="text-red-700 underline">{f.repeat_of_number}</Link></dd>
             </>
           )}
+          {f.related_finding_id && (<><dt className="text-slate-500">Sağlayıcı bulgusu</dt><dd><Link href={`/bulgular/${f.related_finding_id}`} className="underline">{f.related_number}</Link></dd></>)}
+          {(related ?? []).length > 0 && (<><dt className="text-slate-500">İlgili iç bulgu</dt><dd>{related!.map((r) => <Link key={r.id} href={`/bulgular/${r.id}`} className="mr-2 underline">{r.number}</Link>)}</dd></>)}
           <dt className="text-slate-500">Açıklama</dt><dd className="whitespace-pre-line">{f.description}</dd>
           {f.evidence && (<><dt className="text-slate-500">Kanıt</dt><dd className="whitespace-pre-line">{f.evidence}</dd></>)}
           {f.closed_at && (<><dt className="text-slate-500">Kapanış</dt><dd>{dateTime(f.closed_at)} · {f.closure_note}</dd></>)}
