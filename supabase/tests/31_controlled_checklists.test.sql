@@ -41,6 +41,7 @@ create function pg_temp.belge(p_code text, p_rev text, p_on date, n integer defa
     (select jsonb_agg(jsonb_build_object('section', case when i < 3 then 'A. Ortak' else 'B. Hizmete özgü' end, 'basis', 'Dayanak ' || i || '; sözleşme', 'question', p_code || ' soru ' || i || ' Rev.' || p_rev) order by i) from generate_series(1, n) i)) $$;
 create function pg_temp.liste(p_code text, p_rev text) returns uuid language sql security definer as $$ select id from public.checklist_templates where document_code = p_code and document_revision = p_rev $$;
 grant execute on function pg_temp.belge(text, text, date, integer), pg_temp.liste(text, text) to authenticated;
+insert into public.audit_areas (id, code, name, manager_id) values ('c8000000-0000-0000-0000-0000000031e1', 'DENEME-IC', 'Deneme iç saha', 'c8000000-0000-0000-0000-000000000003');
 insert into public.checklist_templates (id, area_id, title, active) select 'c8000000-0000-0000-0000-0000000031a1', id, 'Eski form', false from public.audit_areas where code = 'HS-DSP';
 insert into public.checklist_template_items (template_id, sort_order, question) values ('c8000000-0000-0000-0000-0000000031a1', 1, 'Eski soru');
 update public.checklist_templates set active = true where id = 'c8000000-0000-0000-0000-0000000031a1';
@@ -112,23 +113,26 @@ select throws_ok($$ update public.findings set basis = 'x' where audit_id = pg_t
 select public.submit_provider_report(pg_temp.den('Firma'), pg_temp.rapor('Özet'));
 select results_eq($$ select r->>'checklist', r->'items'->2->>'ref', r->'items'->2->>'section', r->'items'->3->>'ref' from public.provider_report(pg_temp.den('Firma'), null) r $$,
   $$ values ('CL-QM-021 Rev.00 Deneme Listesi', 'Dayanak 3; sözleşme', 'B. Hizmete özgü', 'Sözleşme 4') $$, 'raporda kullanılan revizyon, bölüm ve dayanak yazar');
+select pg_temp.kim(3);
+select is((select count(*)::int from public.findings where audit_id = pg_temp.den('Firma') and basis is not null), 2, 'bulgunun sahibi dayanağı görür');
 
 -- Aynı hizmette aynı madde yeniden UD olursa tekrar eden bulgudur
 select pg_temp.kim(1);
-insert into public.findings (source, area_id, level, title, description, owner_id, basis) select 'ic_denetim', id, 'gozlem', 'Elle', 'Elle', manager_id, 'Uydurma dayanak' from public.audit_areas where kind <> 'saglayici' and manager_id is not null limit 1;
-select is((select count(*)::int from public.findings where basis = 'Uydurma dayanak'), 0, 'istemci bulguya dayanak yazamaz');
+insert into public.findings (source, area_id, level, title, description, owner_id, basis) values ('uygunsuzluk_raporu', 'c8000000-0000-0000-0000-0000000031e1', 'gozlem', 'Elle', 'Elle', 'c8000000-0000-0000-0000-000000000003', 'Uydurma dayanak');
+select results_eq($$ select basis from public.findings where title = 'Elle' and raised_by = 'c8000000-0000-0000-0000-000000000001' $$, $$ values (null::text) $$, 'istemci bulguya dayanak yazamaz');
 reset role;
-insert into public.audits (id, number, title, area_id, provider_service_id, purpose, method, planned_date, lead_auditor_id, status, started_at)
-  select 'c8000000-0000-0000-0000-0000000031d1', 'REP-DENEME', title, area_id, provider_service_id, purpose, method, planned_date, lead_auditor_id, 'yurutuluyor', now() from public.audits where id = pg_temp.den('Firma');
+create temp table birinci as select pg_temp.den('Firma') as id;
+create temp table ikinci (id uuid default 'c8000000-0000-0000-0000-0000000031d1'); insert into ikinci default values;
+-- Planlama kuralları bu denemenin konusu değildir; satır tetikleyicisiz eklenir.
+set local session_replication_role = replica;
+insert into public.audits (id, number, title, area_id, provider_service_id, type, purpose, method, planned_date, lead_auditor_id, unscheduled_reason, status, started_at)
+  select 'c8000000-0000-0000-0000-0000000031d1', 'REP-DENEME', title, area_id, provider_service_id, 'plansiz', 'plansiz', method, planned_date, lead_auditor_id, 'tekrar', 'yurutuluyor', now() from public.audits where id = (select id from birinci);
+set local session_replication_role = origin;
 insert into public.audit_checklist_items (audit_id, sort_order, section, basis, question) values
-  ('c8000000-0000-0000-0000-0000000031d1', 1, 'B', 'Dayanak 3; sözleşme', 'CL-QM-021 soru 3 Rev.00'), ('c8000000-0000-0000-0000-0000000031d1', 2, 'B', 'Başka dayanak', 'CL-QM-021 soru 2 Rev.00');
-select public.insert_provider_finding(pg_temp.svc('Firma'), 'c8000000-0000-0000-0000-0000000031d1', null, 'seviye_2', question, 'Yine yok') from public.audit_checklist_items where audit_id = 'c8000000-0000-0000-0000-0000000031d1' order by sort_order;
-select is((select r.title from public.findings f join public.findings r on r.id = f.repeat_of_id where f.audit_id = 'c8000000-0000-0000-0000-0000000031d1' and f.basis = 'Dayanak 3; sözleşme' and r.audit_id = pg_temp.den('Firma')), 'CL-QM-021 soru 3 Rev.00', 'aynı maddenin bulgusu tekrar sayılır');
-select is((select repeat_of_id from public.findings where audit_id = 'c8000000-0000-0000-0000-0000000031d1' and basis = 'Başka dayanak'), null, 'başka madde tekrar sayılmaz');
-delete from public.findings where audit_id = 'c8000000-0000-0000-0000-0000000031d1'; delete from public.audits where id = 'c8000000-0000-0000-0000-0000000031d1';
-set local role authenticated;
-select pg_temp.kim(3);
-select is((select count(*)::int from public.findings where audit_id = pg_temp.den('Firma') and basis is not null), 2, 'bulgunun sahibi dayanağı görür');
+  ((select id from ikinci), 1, 'B', 'Dayanak 3; sözleşme', 'CL-QM-021 soru 3 Rev.00'), ((select id from ikinci), 2, 'B', 'Başka dayanak', 'CL-QM-021 soru 2 Rev.00');
+select public.insert_provider_finding(pg_temp.svc('Firma'), (select id from ikinci), null, 'seviye_2', question, 'Yine yok') from public.audit_checklist_items where audit_id = (select id from ikinci) order by sort_order;
+select is((select r.title from public.findings f join public.findings r on r.id = f.repeat_of_id where f.audit_id = (select id from ikinci) and f.basis = 'Dayanak 3; sözleşme' and r.audit_id = (select id from birinci)), 'CL-QM-021 soru 3 Rev.00', 'aynı maddenin bulgusu tekrar sayılır');
+select is((select repeat_of_id from public.findings where audit_id = (select id from ikinci) and basis = 'Başka dayanak'), null, 'başka madde tekrar sayılmaz');
 
 -- Bankadan form oluşturma kontrollü listenin yerine geçemez
 reset role;
