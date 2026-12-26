@@ -84,11 +84,14 @@ export default function MfaPage() {
         </div>
       )}
       <form onSubmit={onSubmit} className="space-y-4">
-        <input className="w-full rounded border p-2 tracking-widest" inputMode="numeric" autoComplete="one-time-code" maxLength={6} placeholder="6 haneli kod" value={code} onChange={(e) => setCode(e.target.value)} required />
-        {error && <p className="text-sm text-red-600">{error}</p>}
-        <button className="w-full rounded bg-slate-900 p-2 text-white disabled:opacity-50" type="submit" disabled={submitting}>Doğrula</button>
+        <div>
+          <label htmlFor="mfa-code" className="mb-1 block text-sm font-medium">Doğrulama kodu</label>
+          <input id="mfa-code" className="w-full min-h-11 rounded border p-2 text-base tracking-widest" inputMode="numeric" autoComplete="one-time-code" maxLength={6} placeholder="6 haneli kod" value={code} onChange={(e) => setCode(e.target.value)} required />
+        </div>
+        {error && <p role="alert" className="text-sm text-red-600">{error}</p>}
+        <button className="w-full min-h-11 rounded bg-slate-900 p-2 text-base text-white disabled:opacity-50" type="submit" disabled={submitting}>Doğrula</button>
       </form>
-      <button type="button" onClick={onSignOut} className="mt-4 w-full rounded border p-2 text-sm">Çıkış yap</button>
+      <button type="button" onClick={onSignOut} className="mt-4 w-full min-h-11 rounded border p-2 text-base">Çıkış yap</button>
     </main>
   );
 }

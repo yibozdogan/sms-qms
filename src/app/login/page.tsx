@@ -30,10 +30,16 @@ export default function LoginPage() {
     <main className="mx-auto mt-24 max-w-sm p-6">
       <h1 className="mb-6 text-2xl font-semibold">Giriş</h1>
       <form onSubmit={onSubmit} className="space-y-4">
-        <input className="w-full rounded border p-2" type="email" autoComplete="email" placeholder="E-posta" value={email} onChange={(e) => setEmail(e.target.value)} required />
-        <input className="w-full rounded border p-2" type="password" autoComplete="current-password" placeholder="Şifre" value={password} onChange={(e) => setPassword(e.target.value)} required />
-        {error && <p className="text-sm text-red-600">{error}</p>}
-        <button className="w-full rounded bg-slate-900 p-2 text-white disabled:opacity-50" type="submit" disabled={submitting}>Giriş yap</button>
+        <div>
+          <label htmlFor="email" className="mb-1 block text-sm font-medium">E-posta</label>
+          <input id="email" className="w-full min-h-11 rounded border p-2 text-base" type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} required />
+        </div>
+        <div>
+          <label htmlFor="password" className="mb-1 block text-sm font-medium">Şifre</label>
+          <input id="password" className="w-full min-h-11 rounded border p-2 text-base" type="password" autoComplete="current-password" value={password} onChange={(e) => setPassword(e.target.value)} required />
+        </div>
+        {error && <p role="alert" className="text-sm text-red-600">{error}</p>}
+        <button className="w-full min-h-11 rounded bg-slate-900 p-2 text-base text-white disabled:opacity-50" type="submit" disabled={submitting}>Giriş yap</button>
       </form>
     </main>
   );
