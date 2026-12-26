@@ -36,7 +36,7 @@ async function AreasContent() {
                 <td>{a.name}{!a.active && <span className="ml-2 text-xs text-slate-500">(pasif)</span>}</td>
                 <td>
                   {canEdit ? (
-                    <ActionForm action={setAreaManager} okText="Kaydedildi." className="flex items-center gap-2">
+                    <ActionForm action={setAreaManager} keepValues okText="Kaydedildi." className="flex items-center gap-2">
                       <input type="hidden" name="area_id" value={a.id} />
                       <select name="manager_id" defaultValue={a.manager_id} className={INPUT} aria-label={`${a.code} idari sorumlusu`}>
                         {(people ?? []).map((p) => <option key={p.id} value={p.id}>{p.full_name}</option>)}

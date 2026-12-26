@@ -129,7 +129,7 @@ async function AuditContent({ params }: { params: Promise<{ id: string }> }) {
                   <button type="submit" className={BTN2}>Yeniden planla</button>
                   <span className="w-full text-xs text-slate-500">En geç {formatDate(latestReschedule(a.original_planned_date))} (ilk plandan 3 ay, 9(4)).</span>
                 </ActionForm>
-                <ActionForm action={changeLead} okText="Denetçi değişti." className="flex flex-wrap items-end gap-3">
+                <ActionForm action={changeLead} keepValues okText="Denetçi değişti." className="flex flex-wrap items-end gap-3">
                   <input type="hidden" name="audit_id" value={a.id} />
                   <label className="flex flex-col gap-1">Baş denetçi
                     <select name="lead_auditor_id" className={INPUT} defaultValue={a.lead_auditor_id}>
@@ -190,7 +190,7 @@ async function AuditContent({ params }: { params: Promise<{ id: string }> }) {
                     )}
                   </div>
                   {a.status === "yurutuluyor" && canRun ? (
-                    <ActionForm action={answerItem} okText="Kaydedildi." className="flex flex-wrap items-end gap-3">
+                    <ActionForm action={answerItem} keepValues okText="Kaydedildi." className="flex flex-wrap items-end gap-3">
                       <input type="hidden" name="audit_id" value={a.id} />
                       <input type="hidden" name="item_id" value={i.id} />
                       <label className="flex flex-col gap-1">Sonuç

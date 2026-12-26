@@ -189,7 +189,7 @@ async function FindingContent({ params }: { params: Promise<{ id: string }> }) {
           <p className="mb-3 rounded bg-red-50 p-2 text-red-800">Ret gerekçesi: {cap.review_note}</p>
         )}
         {canWriteCap ? (
-          <ActionForm action={saveCap} okText="Kaydedildi.">
+          <ActionForm action={saveCap} keepValues okText="Kaydedildi.">
             <input type="hidden" name="finding_id" value={f.id} />
             {CAP_LABELS.map(([k, label]) => (
               <label key={k} className="flex flex-col gap-1">{label}
