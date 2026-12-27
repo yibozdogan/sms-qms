@@ -41,6 +41,15 @@ export const OPERATION_DECISION_LABEL: Record<string, string> = {
   aski_kalkar: "Askı kaldırılır",
 };
 
+/** Hizmeti kayıt girildiği an durduran nedenler; aynı kodları provider_incidents ve provider_service_blocks kullanır. */
+export const INCIDENT_LABEL: Record<string, string> = {
+  onay_askida: "Onay askıya alındı",
+  onay_iptal: "Onay iptal edildi",
+  kapsam_disi: "Hizmet onay kapsamı dışına çıktı",
+  erisim_reddi: "Denetime veya SHGM erişimine izin verilmedi",
+  emniyet_olayi: "Ciddi emniyet olayı",
+};
+
 export const DOCUMENT_TYPE_LABEL: Record<string, string> = {
   onay: "Onay / ruhsat",
   teyit: "Onay teyidi",
@@ -80,6 +89,7 @@ export function blockText(block: string, approvals: Approval[]): string {
   if (code === "sozlesme_onayi") return "Sözleşme SHGM onayında";
   if (code === "seviye_1") return "Seviye 1 bulgu açık";
   if (code === "onay_yok") return "Onay belgesi kayıtlı değil";
+  if (code in INCIDENT_LABEL) return INCIDENT_LABEL[code];
   const a = approvals.find((x) => x.id === id);
   const name = a ? `${a.name} (${a.authority})` : "Onay";
   if (code === "onay_gecersiz") return `${name} geçersiz`;
@@ -137,6 +147,12 @@ function statusOptions(r: Pick<RegisterRow, "status" | "approval_state" | "tier"
       return [];
   }
 }
+
+/** provider_suggestions satırı: sistemin önerdiği statü ve yanıt bekleyen bütün nedenler, en ağırı önce. */
+export type Suggestion = {
+  service_id: string; question: string; target: DecisionOption["value"]; urgent: boolean; rejectable: boolean; audit_id: string | null;
+  reasons: { key: string; target: string; reason: string; article: string }[];
+};
 
 /** Dini bayramları girilmemiş yılda iş günü hesabı eksik kalır (tasarım Bölüm 11). */
 export function missingHolidayYears(holidays: { day: string; religious: boolean }[], today: string): number[] {

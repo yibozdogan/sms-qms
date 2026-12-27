@@ -2,12 +2,13 @@ import Link from "next/link";
 import { formatDate } from "@/lib/format";
 import { PHASE_LABEL, PURPOSE_LABEL, auditPhase, type AuditRow } from "@/lib/providers/audits";
 import { WEEKDAYS, monthTitle, monthWeeks } from "@/lib/providers/calendar";
+import type { Deadline } from "@/lib/providers/overview";
 import { PHASE_CLASS } from "../audit-table";
 
-export type Deadline = { id: string; name: string; day: string; href: string };
 type Entry = { key: string; href: string; name: string; kind: string; className: string };
 
-const DEADLINE_CLASS = "border-2 border-amber-700 bg-white text-slate-900";
+/** Son tarih çerçeveli, denetim dolguludur; geçmiş son tarih kırmızı çerçevelidir. */
+export const deadlineClass = (day: string, today: string) => `border-2 bg-white text-slate-900 ${day < today ? "border-red-700" : "border-amber-700"}`;
 
 /** Ay takvimi: denetimler yapıldığı veya planlandığı günde, son tarihler kendi gününde durur. Dar ekranda günlerde renkli işaret, altta liste görünür. */
 export function MonthView({ month, today, audits, deadlines, holidays }: {
@@ -18,7 +19,7 @@ export function MonthView({ month, today, audits, deadlines, holidays }: {
       const phase = auditPhase(a, today);
       return { day: a.performed_on ?? a.planned_date, key: a.id, href: `/denetim/${a.id}`, name: a.title, kind: `${PURPOSE_LABEL[a.purpose]}, ${PHASE_LABEL[phase]}`, className: PHASE_CLASS[phase] };
     }),
-    ...deadlines.map((d) => ({ day: d.day, key: `son-${d.id}`, href: d.href, name: d.name, kind: "Son gün", className: DEADLINE_CLASS })),
+    ...deadlines.map((d) => ({ day: d.day, key: d.key, href: d.href, name: d.firm, kind: `${d.what}${d.day < today ? " (geçti)" : ""}`, className: deadlineClass(d.day, today) })),
   ] satisfies (Entry & { day: string })[], (e) => e.day);
   const holidayOf = new Map(holidays.map((h) => [h.day, h.name]));
   const monthDays = monthWeeks(month).flat().filter((d): d is string => d !== null);

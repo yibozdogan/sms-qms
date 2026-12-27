@@ -3,8 +3,8 @@
 import { useState } from "react";
 import { formatDate } from "@/lib/format";
 import { supportsDecision, type AuditMethod } from "@/lib/providers/audits";
-import { METHOD_LABEL, OPERATION_DECISION_LABEL, type DecisionOption } from "@/lib/providers/labels";
-import { decideOperation, decideStatus } from "../../actions";
+import { METHOD_LABEL, OPERATION_DECISION_LABEL, type DecisionOption, type Suggestion } from "@/lib/providers/labels";
+import { decideOperation, decideStatus, rejectSuggestion } from "../../actions";
 import { Field, FileField, Grid, INPUT, Select, Text } from "../../fields";
 import { ProviderForm } from "../../provider-form";
 
@@ -12,11 +12,14 @@ type Base = { providerId: string; serviceId: string; lastEventId: string | null 
 
 export type ReportedAudit = { id: string; number: string; method: AuditMethod; performed_on: string };
 
-/** Direktör'ün statü kararı: yalnız seçilen kararın gerektirdiği alanlar görünür. audits: hizmetin onaylı raporları, yeni olan önce. */
-export function DecisionForm({ options, audits, ...base }: Base & { options: DecisionOption[]; audits: ReportedAudit[] }) {
-  const [value, setValue] = useState<string>("");
+/** Kişinin ekranda gördüğü nedenler; arada yenisi çıktıysa veritabanı kararı geri çevirir. */
+const Seen = ({ keys }: { keys: string[] }) => keys.map((k) => <input key={k} type="hidden" name="seen" value={k} />);
+
+/** Direktör'ün statü kararı: yalnız seçilen kararın gerektirdiği alanlar görünür. audits: hizmetin onaylı raporları, yeni olan önce. Öneri varsa seçili gelir. seen: ekranda gösterilen bütün nedenler. overdue: süresi geçmiş Seviye 2 bulgu var, koşullu karar takip tarihi ister. */
+export function DecisionForm({ options, audits, suggestion, seen, overdue, ...base }: Base & { options: DecisionOption[]; audits: ReportedAudit[]; suggestion?: Suggestion; seen: string[]; overdue: boolean }) {
+  const [value, setValue] = useState<string>(suggestion?.target ?? "");
   const [impact, setImpact] = useState<string>("");
-  const [auditId, setAuditId] = useState<string>("");
+  const [auditId, setAuditId] = useState<string>(suggestion?.audit_id ?? "");
   const chosen = options.find((o) => o.value === value);
   const usable = audits.filter((a) => supportsDecision(a.method, value));
   const audit = usable.find((a) => a.id === auditId);
@@ -24,6 +27,7 @@ export function DecisionForm({ options, audits, ...base }: Base & { options: Dec
     <ProviderForm action={decideStatus} providerId={base.providerId} submitLabel="Kararı kaydet">
       <input type="hidden" name="service_id" value={base.serviceId} />
       <input type="hidden" name="last_event_id" value={base.lastEventId ?? ""} />
+      <Seen keys={seen} />
       <div role="radiogroup" aria-label="Karar" className="flex flex-wrap gap-x-5 gap-y-2">
         {options.map((o) => (
           <label key={o.value} className="flex items-center gap-2 py-1">
@@ -49,7 +53,7 @@ export function DecisionForm({ options, audits, ...base }: Base & { options: Dec
               <FileField label="Değerlendirme belgesi" name="belge" required />
             </Grid>
           )}
-          {chosen.followUp && <Field label="Takip tarihi (kapatma süresi değildir)" name="follow_up_on" type="date" required />}
+          {(chosen.followUp || (overdue && value === "kosullu")) && <Field label="Takip tarihi (kapatma süresi değildir)" name="follow_up_on" type="date" required />}
           {chosen.impact && (
             <fieldset className="space-y-2 rounded border p-3">
               <legend className="px-1 font-medium">Operasyona etkisi var mı?</legend>
@@ -65,6 +69,17 @@ export function DecisionForm({ options, audits, ...base }: Base & { options: Dec
           <Text label="Gerekçe" name="note" required />
         </>
       )}
+    </ProviderForm>
+  );
+}
+
+export function RejectForm({ serviceId, suggestion }: { serviceId: string; suggestion: Suggestion }) {
+  return (
+    <ProviderForm action={rejectSuggestion} submitLabel="Statü değişmesin">
+      <input type="hidden" name="service_id" value={serviceId} />
+      <Seen keys={suggestion.reasons.map((r) => r.key)} />
+      <p>Yeni bir neden çıkana kadar bu soru yeniden gelmez.</p>
+      <Text label="Gerekçe" name="note" required />
     </ProviderForm>
   );
 }

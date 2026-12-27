@@ -5,7 +5,7 @@ import { istanbulToday } from "@/lib/notifications/dispatch";
 import { AUDIT_ROW_COLUMNS, planPurposes, type AuditRow } from "@/lib/providers/audits";
 import {
   DOCUMENT_STATE_LABEL, DOCUMENT_TYPE_LABEL, FREE_DOCUMENT_TYPES, METHOD_LABEL, OPERATION_DECISION_LABEL, SERVICE_TYPES, SERVICE_TYPE_LABEL,
-  decisionOptions, hasLevel1, listState, statusLabel, type Method, type ProviderStatus, type RegisterRow,
+  decisionOptions, hasLevel1, listState, statusLabel, type Method, type ProviderStatus, type RegisterRow, type Suggestion,
 } from "@/lib/providers/labels";
 import { addDocument, addService, voidDocument } from "../../actions";
 import { addFinding, extendInterval, reportTraffic } from "../../audit-actions";
@@ -16,8 +16,8 @@ import { ProviderForm } from "../../provider-form";
 import { ServiceFields } from "../../service-fields";
 import { requireFull } from "../../session";
 import { ProviderShell } from "../../shell";
-import { DecisionForm, OperationForm } from "./decision-form";
-import { GeneralTab, type Check, type Feedback, type Report } from "./general-tab";
+import { DecisionForm, OperationForm, RejectForm } from "./decision-form";
+import { GeneralTab, type Check, type Feedback, type Incident, type Report } from "./general-tab";
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const TABS = [["genel", "Genel"], ["denetimler", "Denetimler"], ["bulgular", "Bulgular"], ["belgeler", "Belgeler"], ["gecmis", "Statü geçmişi"]] as const;
@@ -28,6 +28,7 @@ type Event = {
   impact_note: string | null; operation_decision: string | null; created_at: string; by: { full_name: string } | null;
 };
 type Doc = { id: string; type: string; revision: string | null; document_date: string | null; file_name: string; state: string; void_reason: string | null };
+type Rejection = { reason_key: string; reason: string; note: string; created_at: string };
 type Props = { params: Promise<{ id: string }>; searchParams: Promise<Record<string, string | string[] | undefined>> };
 
 const day = (ts: string) => new Intl.DateTimeFormat("tr-TR", { dateStyle: "short", timeZone: "Europe/Istanbul" }).format(new Date(ts));
@@ -45,7 +46,7 @@ async function CompanyContent({ params, searchParams }: Props) {
   const row = rows.find((r) => r.id === q.hizmet) ?? rows.find((r) => r.status !== "cikarildi") ?? rows[0];
   const tab = TABS.find(([k]) => k === q.sekme)?.[0] ?? "genel";
 
-  const [checks, reports, feedback, docs, events, audits, findings] = await Promise.all([
+  const [checks, reports, feedback, docs, events, audits, findings, incidents, answers, suggestions, openReasons] = await Promise.all([
     supabase.from("provider_approval_checks").select("id, approval_id, method, valid, checked_on, note, document_id, approval:provider_approvals!inner(service_id)")
       .eq("approval.service_id", row.id).order("seq", { ascending: false }).returns<Check[]>(),
     supabase.from("provider_reports").select("*").eq("service_id", row.id).order("report_date", { ascending: false }).returns<Report[]>(),
@@ -54,8 +55,12 @@ async function CompanyContent({ params, searchParams }: Props) {
     supabase.from("provider_status_events").select("*, by:profiles!provider_status_events_decided_by_fkey(full_name)").eq("service_id", row.id).order("seq", { ascending: false }).returns<Event[]>(),
     supabase.from("audits_status").select(AUDIT_ROW_COLUMNS).eq("provider_service_id", row.id).order("planned_date", { ascending: false }).returns<AuditRow[]>(),
     supabase.from("findings_status").select(PROVIDER_FINDING_COLUMNS).eq("provider_service_id", row.id).order("number", { ascending: false }).returns<ProviderFinding[]>(),
+    supabase.from("provider_incidents").select("*").eq("service_id", row.id).order("occurred_on", { ascending: false }).returns<Incident[]>(),
+    supabase.from("provider_reason_answers").select("reason_key, reason, note, created_at").eq("service_id", row.id).eq("answer", "ret").order("created_at", { ascending: false }).returns<Rejection[]>(),
+    supabase.rpc("provider_suggestions", { p_service: row.id }).returns<Suggestion[]>(),
+    supabase.rpc("provider_open_reasons", { p_service: row.id }).returns<Suggestion["reasons"]>(),
   ]);
-  const failed = [checks, reports, feedback, docs, events, audits, findings].find((r) => r.error);
+  const failed = [checks, reports, feedback, docs, events, audits, findings, incidents, answers, suggestions, openReasons].find((r) => r.error);
   if (failed?.error) {
     console.error("firma sayfası sorgusu başarısız:", failed.error.message);
     return <p className="text-red-700">Firma yüklenemedi, sayfayı yenileyin.</p>;
@@ -66,6 +71,11 @@ async function CompanyContent({ params, searchParams }: Props) {
   const reported = auditRows.filter((a) => a.status === "raporlandi").sort((a, b) => b.performed_on!.localeCompare(a.performed_on!));
   const state = listState(row);
   const options = decisionOptions(row);
+  const suggestion = Array.isArray(suggestions.data) ? suggestions.data[0] : undefined;
+  const reasons = Array.isArray(openReasons.data) ? openReasons.data : [];
+  // Önerinin nedenleri başlığın altındadır; öneri doğurmayan nedenler ayrıca gösterilir, karar hepsini yanıtlar.
+  const others = reasons.filter((r) => !suggestion?.reasons.some((s) => s.key === r.key));
+  const overdue = (findings.data ?? []).some((f) => f.level === "seviye_2" && f.status !== "kapandi" && f.due_date !== null && f.due_date < today);
   const canEdit = row.status !== "cikarildi" && (isDirector || row.manager_id === userId);
   const url = (service: string, key: string) => `/saglayicilar/firmalar/${id}?hizmet=${service}&sekme=${key}`;
   const base = { providerId: row.provider_id, serviceId: row.id, lastEventId: row.last_event_id };
@@ -93,10 +103,13 @@ async function CompanyContent({ params, searchParams }: Props) {
         </section>
       )}
       {isDirector && options.length > 0 && (
-        <details className="rounded border-2 border-slate-900 p-4" open={!row.status}>
-          <summary className="cursor-pointer font-semibold">{row.status ? "Statü kararı ver" : "Onaylı listeye alınsın mı?"}</summary>
-          <div className="mt-3">{hasLevel1(row.blocks) && <p className="mb-3 text-slate-700">Açık Seviye 1 bulgu kapanmadan hizmeti sürdüren veya açan karar verilemez.</p>}<DecisionForm key={row.last_event_id ?? row.id} {...base} options={options} audits={reported.map((a) => ({ id: a.id, number: a.number, method: a.method, performed_on: a.performed_on! }))} /></div>
-          <p className="mt-2 text-xs text-slate-600">P-QM-013 5.3 ve 5.10</p>
+        <details id="karar" className="scroll-mt-4 rounded border-2 border-slate-900 p-4" open={!row.status || suggestion !== undefined}>
+          <summary className="cursor-pointer font-semibold">{suggestion?.question ?? (row.status ? "Statü kararı ver" : "Onaylı listeye alınsın mı?")}</summary>
+          {suggestion && <ul className="mt-3 list-disc space-y-1 pl-5 text-sm">{suggestion.reasons.map((r) => <li key={r.key}>{r.reason} <span className="text-slate-600">({r.article})</span></li>)}</ul>}
+          {others.length > 0 && <div className="mt-3 text-sm"><p>{suggestion ? "Kararınız şu nedenleri de yanıtlar:" : "Kararınız şu nedenleri yanıtlar:"}</p><ul className="list-disc space-y-1 pl-5">{others.map((r) => <li key={r.key}>{r.reason} <span className="text-slate-600">({r.article})</span></li>)}</ul></div>}
+          <div className="mt-3">{hasLevel1(row.blocks) && <p className="mb-3 text-slate-700">Açık Seviye 1 bulgu kapanmadan hizmeti sürdüren veya açan karar verilemez.</p>}<DecisionForm key={`${row.id}:${row.last_event_id}:${reasons.map((r) => r.key).join()}`} {...base} suggestion={suggestion} seen={reasons.map((r) => r.key)} overdue={overdue} options={options} audits={reported.map((a) => ({ id: a.id, number: a.number, method: a.method, performed_on: a.performed_on! }))} /></div>
+          {suggestion?.rejectable && <div className="mt-3"><Panel title="Öneriyi kabul etmiyorum"><RejectForm serviceId={row.id} suggestion={suggestion} /></Panel></div>}
+          <p className="mt-2 text-xs text-slate-600">P-QM-013 5.3 ve 5.10. Karar sizindir; sistem statüyü değiştirmez.</p>
         </details>
       )}
 
@@ -106,7 +119,7 @@ async function CompanyContent({ params, searchParams }: Props) {
 
       {tab === "genel" && (
         <>
-          <GeneralTab row={row} checks={checks.data ?? []} reports={reports.data ?? []} feedback={feedback.data ?? []} isDirector={isDirector} canEdit={canEdit} />
+          <GeneralTab row={row} checks={checks.data ?? []} reports={reports.data ?? []} feedback={feedback.data ?? []} incidents={incidents.data ?? []} isDirector={isDirector} canEdit={canEdit} />
           {isDirector && (
             <Panel title="Bu firmaya başka hizmet ekle">
               <ProviderForm action={addService} submitLabel="Aday olarak kaydet"><input type="hidden" name="provider_id" value={row.provider_id} /><ServiceFields types={[...SERVICE_TYPES]} /></ProviderForm>
@@ -201,6 +214,12 @@ async function CompanyContent({ params, searchParams }: Props) {
               {e.follow_up_on && <p>Takip tarihi: {formatDate(e.follow_up_on)}</p>}
               {e.operation_impact !== null && <p>Operasyona etki: {e.operation_impact ? `var, ${e.impact_note}` : "yok"}</p>}
               <p className="text-slate-600">{e.decided_as === "direktor" ? "Emniyet ve Uyumluluk İzleme Direktörü" : "Sorumlu Müdür"}: {e.by?.full_name ?? "-"}, {e.article} {e.document_id && <a href={`/saglayicilar/belge/${e.document_id}`} className="underline">Belge</a>}</p>
+            </li>
+          ))}
+          {(answers.data ?? []).map((a) => (
+            <li key={a.reason_key} className="rounded border p-3">
+              <p><b>{day(a.created_at)}</b> Öneri kabul edilmedi: {a.reason}</p>
+              <p>{a.note}</p>
             </li>
           ))}
         </ol>

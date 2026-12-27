@@ -18,6 +18,11 @@ export function taskHref({ source_table, source_id }: Task, target?: Target): st
       return "/denetim";
     case "regulation_revisions":
       return `/mevzuat/${source_id}`;
+    case "provider_audit_due":
+      return `/saglayicilar/takvim?planla=${source_id}#planla`;
+    case "provider_quarter":
+      // Kimliğin son bölümü dönemi taşır (open_provider_quarter_report).
+      return `/saglayicilar/rapor${source_id.replace(/^.*-(20\d{2})0{7}([1-4])$|^.*$/, (_, y, q) => (y ? `?donem=${y}-${q}` : ""))}`;
   }
   if (!target) return null;
   if ("findingId" in target) return `/bulgular/${target.findingId}`;
@@ -25,9 +30,9 @@ export function taskHref({ source_table, source_id }: Task, target?: Target): st
   return `/saglayicilar/firmalar/${target.providerId}?hizmet=${target.serviceId}`;
 }
 
-// due_items_finding_guard'ın son hâli (20261226000004 + 20261227000003): bu kaynakların işi elle kapatılamaz.
+// due_items_finding_guard'ın son hâli (20261229000002): bu kaynakların işi elle kapatılamaz.
 export const GUARDED = new Set(["findings", "audits", "finding_effectiveness_checks", "provider_approvals", "provider_status_events",
-  "provider_findings", "provider_audits", "provider_overdue"]);
+  "provider_findings", "provider_audits", "provider_overdue", "provider_suggestions", "provider_audit_due"]);
 
 /** Mevzuat gözden geçirmesi kendi sayfasında kapanır. Kalan işleri (ör. SHGM bildirimi, Kademe 2 değerlendirmesi) sistem kapatmaz, sahibi kapatır. */
 export function closableByHand({ source_table, kind }: Task): boolean {
@@ -53,7 +58,7 @@ export async function resolveTargets(db: SupabaseClient, tasks: Task[]): Promise
     rows("findings", "id", overdue),
     rows("audits", "id", overdue),
   ]);
-  const direct = idsOf("provider_services");
+  const direct = [...idsOf("provider_services"), ...idsOf("provider_suggestions")];
   const services = await rows("provider_services", "id, provider_id", [...direct, ...[...approvals, ...events].map((r) => r.service_id)]);
   const providerOf = new Map(services.map((s) => [s.id, s.provider_id]));
 

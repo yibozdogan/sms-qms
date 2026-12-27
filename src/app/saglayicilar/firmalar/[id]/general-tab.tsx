@@ -1,17 +1,18 @@
 import { formatDate } from "@/lib/format";
-import { APPROVAL_STATE_LABEL, CHECK_METHOD_LABEL, TIER_LABEL, blockText, type RegisterRow } from "@/lib/providers/labels";
-import { addApproval, addFeedback, addReport, checkApproval, objectReport, saveContract } from "../../actions";
+import { APPROVAL_STATE_LABEL, CHECK_METHOD_LABEL, INCIDENT_LABEL, TIER_LABEL, blockText, type RegisterRow } from "@/lib/providers/labels";
+import { addApproval, addFeedback, addIncident, addReport, checkApproval, objectReport, resolveIncident, saveContract } from "../../actions";
 import { Field, FileField, Grid, Panel, Select, Text } from "../../fields";
 import { ProviderForm } from "../../provider-form";
 
 export type Check = { id: string; approval_id: string; method: string; valid: boolean; checked_on: string; note: string | null; document_id: string };
 export type Report = { id: string; organisation: string; title: string; report_date: string; authority_notified_on: string | null; authority_objected_on: string | null; document_id: string };
 export type Feedback = { id: string; occurred_on: string; station: string | null; description: string; assessment: string; document_id: string };
+export type Incident = { id: string; kind: string; occurred_on: string; description: string; document_id: string | null; resolved_at: string | null; resolution_note: string | null; resolution_document_id: string | null };
 
 const Doc = ({ id }: { id: string }) => <a href={`/saglayicilar/belge/${id}`} className="underline">Belge</a>;
 
-export function GeneralTab({ row, checks, reports, feedback, isDirector, canEdit }: {
-  row: RegisterRow; checks: Check[]; reports: Report[]; feedback: Feedback[]; isDirector: boolean; canEdit: boolean;
+export function GeneralTab({ row, checks, reports, feedback, incidents, isDirector, canEdit }: {
+  row: RegisterRow; checks: Check[]; reports: Report[]; feedback: Feedback[]; incidents: Incident[]; isDirector: boolean; canEdit: boolean;
 }) {
   const hidden = <input type="hidden" name="service_id" value={row.id} />;
   const info: [string, string][] = [
@@ -126,6 +127,40 @@ export function GeneralTab({ row, checks, reports, feedback, isDirector, canEdit
                 <FileField label="Rapor" name="belge" required />
               </Grid>
               <label className="flex items-center gap-2"><input type="checkbox" name="findings_access" required />Bulgulara ve düzeltici faaliyetlere erişimimiz var</label>
+            </ProviderForm>
+          </Panel>
+        )}
+      </section>
+
+      <section className="space-y-3">
+        <h3 className="font-semibold">Hizmeti durduran olaylar</h3>
+        {incidents.length === 0 && <p className="text-slate-600">Kayıtlı olay yok.</p>}
+        {incidents.map((i) => (
+          <div key={i.id} className="space-y-2 rounded border p-3">
+            <p><b>{INCIDENT_LABEL[i.kind]}</b>, {formatDate(i.occurred_on)}: {i.description} {i.document_id && <Doc id={i.document_id} />}</p>
+            {i.resolved_at && <p className="text-slate-600">Neden kalktı: {i.resolution_note} {i.resolution_document_id && <Doc id={i.resolution_document_id} />}</p>}
+            {canEdit && isDirector && !i.resolved_at && (
+              <Panel title="Bu neden ortadan kalktı">
+                <ProviderForm action={resolveIncident} providerId={row.provider_id} submitLabel="Kaydet" okText="Kaydedildi.">
+                  <input type="hidden" name="incident_id" value={i.id} />
+                  <Text label="Nasıl kalktı?" name="note" required />
+                  <FileField label="Kanıt" name="belge" required />
+                </ProviderForm>
+              </Panel>
+            )}
+          </div>
+        ))}
+        {canEdit && (
+          <Panel title="Olay ekle">
+            <ProviderForm action={addIncident} providerId={row.provider_id} submitLabel="Kaydet ve hizmeti durdur" okText="Olay kaydedildi, hizmet listeden düştü.">
+              {hidden}
+              <Grid>
+                <Select label="Olay" name="kind" options={Object.entries(INCIDENT_LABEL)} empty="Seçin" required />
+                <Field label="Olay tarihi" name="occurred_on" type="date" required />
+              </Grid>
+              <Text label="Açıklama" name="description" required />
+              <FileField label="Belge (varsa)" name="belge" />
+              <p className="text-xs text-slate-600">Kaydedince hizmet onaylı listeden hemen düşer ve Direktör&apos;e askı kararı sorulur (P-QM-013 5.10).</p>
             </ProviderForm>
           </Panel>
         )}

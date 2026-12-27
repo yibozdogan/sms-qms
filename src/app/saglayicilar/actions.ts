@@ -5,7 +5,7 @@ import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { userMessage } from "@/lib/db-error";
 import { documentFrom } from "@/lib/providers/documents";
-import { DATE, FAILED, UUID, call, onService, pick, text, yesNo, type ActionState } from "./action-helpers";
+import { DATE, FAILED, UUID, call, onRecord, onService, pick, text, yesNo, type ActionState } from "./action-helpers";
 
 export async function setupAreas(form: FormData): Promise<ActionState> {
   const { error, ok } = await call("setup_provider_areas", { p_managers: pick(form, "HS-MRO", "HS-EGT", "HS-YER", "HS-DSP") });
@@ -113,10 +113,22 @@ export async function addFeedback(form: FormData): Promise<ActionState> {
 
 export async function decideStatus(form: FormData): Promise<ActionState> {
   const impact = yesNo(text(form, "impact"));
-  return onService(form, "decide_provider_status", {
+  return onService(form, "decide_provider_suggestion", {
     p: { ...pick(form, "status", "note", "follow_up_on", "method", "evaluated_on", "report_no", "impact_note", "last_event_id", "audit_id"), impact },
-    p_doc: documentFrom(form, "belge"),
+    p_doc: documentFrom(form, "belge"), p_seen: form.getAll("seen"),
   });
+}
+
+export async function rejectSuggestion(form: FormData): Promise<ActionState> {
+  return onService(form, "reject_provider_suggestion", { p_seen: form.getAll("seen"), p_note: text(form, "note") });
+}
+
+export async function addIncident(form: FormData): Promise<ActionState> {
+  return onService(form, "add_provider_incident", { p: pick(form, "kind", "occurred_on", "description"), p_doc: documentFrom(form, "belge") });
+}
+
+export async function resolveIncident(form: FormData): Promise<ActionState> {
+  return onRecord(form, "incident_id", "p_incident", "resolve_provider_incident", { p_note: text(form, "note"), p_doc: documentFrom(form, "belge") });
 }
 
 export async function decideOperation(form: FormData): Promise<ActionState> {

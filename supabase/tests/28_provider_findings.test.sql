@@ -41,6 +41,8 @@ end $$;
 create function pg_temp.bulgu(p_name text, p_level text) returns uuid language sql as $$
   select public.add_provider_finding(pg_temp.svc(p_name), jsonb_build_object('level', p_level, 'title', p_name || ' bulgusu', 'description', 'Açıklama')) $$;
 do $$ declare f regprocedure; begin for f in select oid::regprocedure from pg_proc where pronamespace = pg_my_temp_schema() loop execute format('grant execute on function %s to authenticated', f); end loop; end $$;
+-- Ekran kararı decide_provider_suggestion ile verir; bu dosya altındaki kuralı doğrudan dener.
+grant execute on function public.decide_provider_status(uuid, jsonb, jsonb) to authenticated;
 set local role authenticated;
 select pg_temp.kim(1);
 select public.setup_provider_areas('{"HS-MRO":"c7000000-0000-0000-0000-000000000003","HS-EGT":"c7000000-0000-0000-0000-000000000003","HS-YER":"c7000000-0000-0000-0000-000000000003","HS-DSP":"c7000000-0000-0000-0000-000000000003"}');
@@ -87,11 +89,12 @@ select is(public.provider_service_blocks(pg_temp.svc('Baska')) @> array['onay_yo
 select pg_temp.bulgu('Baska', 'seviye_1');
 select is((select count(*)::int from unnest(public.provider_service_blocks(pg_temp.svc('Baska'))) b where b like 'seviye_1:%'), 1, 'Seviye 1 teslim beklemeden hizmeti durdurur');
 reset role;
-select is((select count(*)::int from public.notifications where recipient_id = 'c7000000-0000-0000-0000-000000000001' and reason = 'provider_decision'), 1, 'Direktör aynı gün bilgilendirilir');
+select is((select count(*)::int from public.notifications n join public.due_items d on d.id = n.due_item_id
+  where n.recipient_id = 'c7000000-0000-0000-0000-000000000001' and n.reason = 'provider_decision' and d.source_id = pg_temp.svc('Baska')), 1, 'Direktör aynı gün bilgilendirilir');
 select is((select count(*)::int from public.notifications where recipient_id = 'c7000000-0000-0000-0000-000000000002'), 0, 'sorumlu müdüre bildirim gitmez');
 set local role authenticated;
 select lives_ok($$ select public.decide_provider_status(pg_temp.svc('Baska'), '{"status":"askida","impact":false,"note":"Seviye 1"}', null) $$, 'Direktör askıya alır');
-select is((select count(*)::int from public.due_items where source_table = 'provider_findings' and kind = 'provider_decision' and state = 'open'), 0, 'karar bekleyen işi kapatır');
+select is((select count(*)::int from public.due_items where source_table = 'provider_suggestions' and source_id = pg_temp.svc('Baska') and state = 'open'), 0, 'karar bekleyen işi kapatır');
 select throws_ok($$ select public.decide_provider_status(pg_temp.svc('Baska'), jsonb_build_object('status', 'kosullu', 'note', 'x', 'last_event_id', (select last_event_id from public.provider_services where id = pg_temp.svc('Baska'))), null) $$,
   '23514', 'Açık Seviye 1 bulgu kapanmadan hizmete açılmaz (P-QM-013 5.9(5))', 'Seviye 1 açıkken hizmete açılmaz');
 
@@ -106,7 +109,7 @@ select public.run_provider_rules(); select public.run_provider_rules(); select p
 -- Yalnız bu testin işleri sayılır; veritabanındaki başka gecikmiş işler sorumlu müdüre gidebilir.
 select is((select count(*)::int from public.notifications n join public.due_items d on d.id = n.due_item_id
   where n.recipient_id = 'c7000000-0000-0000-0000-000000000002' and d.owner_id::text like 'c7000000-%'), 0, 'gecikme sorumlu müdüre bildirilmez');
-select is((select count(*)::int from public.due_items where source_table = 'provider_overdue' and state = 'open' and owner_id = 'c7000000-0000-0000-0000-000000000001'), 1, 'Direktör''e tek karar işi açılır');
+select is((select count(*)::int from public.due_items where source_table = 'provider_suggestions' and source_id = pg_temp.svc('Firma') and title like 'Askıya alınsın mı?%' and state = 'open' and owner_id = 'c7000000-0000-0000-0000-000000000001'), 1, 'Direktör''e tek karar işi açılır');
 
 -- Kapanış ve etkinlik
 set local role authenticated;

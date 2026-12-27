@@ -4,6 +4,13 @@ import { blockText, decisionOptions, listState, missingHolidayYears, type Approv
 const approval: Approval = { id: "a1", name: "Part-145", authority: "EASA", number: "1", scope: null, valid_until: "2027-03-01", required: true };
 const base = { listed: false, status: "kosullu" as const, status_note: "Not", blocks: [] as string[], waived_blocks: [] as string[], approvals: [approval], temporary_measure: false };
 
+describe("blockText", () => {
+  it("hizmeti durduran olayın türünü koddan okur", () => {
+    expect(blockText("erisim_reddi:x1", [approval])).toBe("Denetime veya SHGM erişimine izin verilmedi");
+    expect(blockText("onay_gecersiz:a1", [approval])).toBe("Part-145 (EASA) geçersiz");
+  });
+});
+
 describe("listState", () => {
   it("üç durumu nedeniyle verir", () => {
     expect(listState({ ...base, listed: true })).toEqual({ label: "Onaylı listede", reason: null });

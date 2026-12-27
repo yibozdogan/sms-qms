@@ -12,6 +12,8 @@ describe("taskHref", () => {
     ["provider_audits", "/denetim/s1"],
     ["audit_programs", "/denetim"],
     ["regulation_revisions", "/mevzuat/s1"],
+    ["provider_audit_due", "/saglayicilar/takvim?planla=s1#planla"],
+    ["provider_quarter", "/saglayicilar/rapor"],
   ])("%s kimliği doğrudan sayfaya gider", (table, href) => {
     expect(taskHref(task(table))).toBe(href);
   });
@@ -23,9 +25,14 @@ describe("taskHref", () => {
     ["provider_services", { providerId: "p1", serviceId: "h1" }, "/saglayicilar/firmalar/p1?hizmet=h1"],
     ["provider_approvals", { providerId: "p1", serviceId: "h1" }, "/saglayicilar/firmalar/p1?hizmet=h1"],
     ["provider_status_events", { providerId: "p1", serviceId: "h1" }, "/saglayicilar/firmalar/p1?hizmet=h1"],
+    ["provider_suggestions", { providerId: "p1", serviceId: "h1" }, "/saglayicilar/firmalar/p1?hizmet=h1"],
   ])("%s çözülen kimlikle gider, çözülemezse null", (table, target, href) => {
     expect(taskHref(task(table), target)).toBe(href);
     expect(taskHref(task(table))).toBeNull();
+  });
+
+  it("üç aylık rapor işi kendi dönemini açar", () => {
+    expect(taskHref(task("provider_quarter", "action", "00000000-0000-4000-8000-202600000004"))).toBe("/saglayicilar/rapor?donem=2026-4");
   });
 
   it("bilinmeyen tür ve boş kimlik null döner", () => {
@@ -38,8 +45,8 @@ describe("taskHref", () => {
 describe("closableByHand", () => {
   it("veritabanının yasakladığı kaynaklarda ve düğmesiz türlerde false", () => {
     for (const t of ["findings", "audits", "finding_effectiveness_checks", "provider_approvals", "provider_status_events",
-      "provider_findings", "provider_audits", "provider_overdue"]) expect(closableByHand(task(t))).toBe(false);
-    for (const [t, k] of [["provider_services", "action"], ["provider_services", "provider_decision"], ["audit_programs", "authority_report"]])
+      "provider_findings", "provider_audits", "provider_overdue", "provider_suggestions", "provider_audit_due"]) expect(closableByHand(task(t))).toBe(false);
+    for (const [t, k] of [["provider_services", "action"], ["provider_services", "provider_decision"], ["audit_programs", "authority_report"], ["provider_quarter", "action"]])
       expect(closableByHand(task(t, k))).toBe(true);
     expect(closableByHand(task("regulation_revisions", "regulation_review"))).toBe(false);
   });
