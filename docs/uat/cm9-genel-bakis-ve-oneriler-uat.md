@@ -19,4 +19,6 @@
 | 13 | Personel | `/saglayicilar` açılır | Onaylı liste açılır; Genel bakış menüde görünmez |
 | 14 | Direktör | Denetim takvimi, Ay görünümü açılır | Denetimlerin yanında onay, sözleşme, takip, bulgu ve denetim son günleri kendi gününde çerçeveli kutuyla görünür; geçmiş olan kırmızı çerçevelidir |
 | 15 | Direktör | Yıl düğmesine basılır | Solda planlanan denetimler tarih sırasıyla, üstte 12 ay; denetim kendi ayında günüyle görünür. O yıl denetimi olmayan firmalar sonda ayrı başlık altındadır; işarete basınca ilgili kayıt açılır |
-| 16 | Direktör | Yıl görünümü telefonda açılır | İlk sütun solda sabit kalır, aylar yana kayar, sayfa kaymaz |
+| 16 | Direktör | Askıdaki firmaya Seviye 2 bulgu açılır, "Statü kararı ver" kutusuna bakılır | Bulgu "Kararınız şu nedenleri yanıtlar" altında görünür |
+| 17 | Direktör | Süresi geçmiş Seviye 2 bulgusu olan askıdaki firmada "Askıdan çıksın" seçilir | Takip tarihi zorunlu olarak istenir |
+| 18 | Direktör | Yıl görünümü telefonda açılır | İlk sütun solda sabit kalır, aylar yana kayar, sayfa kaymaz |
