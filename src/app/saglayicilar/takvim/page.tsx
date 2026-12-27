@@ -1,20 +1,21 @@
+import { Fragment } from "react";
 import Link from "next/link";
 import { formatDate } from "@/lib/format";
 import { istanbulToday } from "@/lib/notifications/dispatch";
 import { AUDIT_ROW_COLUMNS, PHASE_LABEL, PURPOSE_LABEL, auditPhase, monthIn, planPurposes, type AuditRow, type Purpose } from "@/lib/providers/audits";
 import { isMonth, monthTitle, shiftMonth } from "@/lib/providers/calendar";
 import { SERVICE_TYPE_LABEL, SERVICE_TYPES, type RegisterRow } from "@/lib/providers/labels";
+import { DEADLINE_SHORT, deadlines, yearRows, type OpenFinding } from "@/lib/providers/overview";
 import { auditorsFor } from "../auditors";
 import { AuditTable, PHASE_CLASS } from "../audit-table";
 import { INPUT } from "../fields";
 import { requireFull } from "../session";
 import { ProviderShell } from "../shell";
 import { ResponsiveTable, type Column } from "../table";
-import { MonthView } from "./month-view";
+import { MonthView, deadlineClass } from "./month-view";
 import { PlanForm } from "./plan-form";
 
 const MONTHS = ["Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki", "Kas", "Ara"];
-type FirstReport = { id: string; number: string; provider_service_id: string; reported_at: string };
 type Params = Promise<Record<string, string | string[] | undefined>>;
 const serviceName = (r: RegisterRow) => `${SERVICE_TYPE_LABEL[r.service_type]}${r.station ? `, ${r.station}` : ""}`;
 
@@ -41,32 +42,31 @@ async function CalendarContent({ searchParams }: { searchParams: Params }) {
   const service = SERVICE_TYPES.find((t) => t === q.hizmet);
 
   const audits = () => supabase.from("audits_status").select(AUDIT_ROW_COLUMNS).not("provider_service_id", "is", null);
-  const [register, inYear, open, firstReports, decisions, holidays] = await Promise.all([
+  const [register, inYear, open, firstReports, holidays, findings] = await Promise.all([
     supabase.from("provider_register").select("*").order("name").returns<RegisterRow[]>(),
     // Önceki yılın sonunda planlanıp bu yıl yapılan denetim de görünsün.
     audits().neq("status", "iptal").gte("planned_date", `${year - 1}-07-01`).lte("planned_date", `${year}-12-31`).order("planned_date").returns<AuditRow[]>(),
     audits().not("status", "in", "(raporlandi,iptal)").order("planned_date").returns<AuditRow[]>(),
-    supabase.from("audits").select("id, number, provider_service_id, reported_at").eq("purpose", "ilk").eq("status", "raporlandi").order("reported_at").returns<FirstReport[]>(),
-    supabase.from("provider_status_events").select("service_id, created_at").order("created_at").returns<{ service_id: string; created_at: string }[]>(),
+    supabase.from("audits").select("provider_service_id").eq("purpose", "ilk").eq("status", "raporlandi").returns<{ provider_service_id: string }[]>(),
     supabase.from("public_holidays").select("day, name").gte("day", `${year}-01-01`).lte("day", `${year}-12-31`).returns<{ day: string; name: string }[]>(),
+    supabase.from("findings_status").select("id, number, provider_service_id, provider_name, due_date").not("provider_service_id", "is", null).neq("status", "kapandi").neq("level", "gozlem").returns<OpenFinding[]>(),
   ]);
-  const failed = register.error ?? inYear.error ?? open.error ?? firstReports.error ?? decisions.error ?? holidays.error;
+  const failed = register.error ?? inYear.error ?? open.error ?? firstReports.error ?? holidays.error ?? findings.error;
   if (failed) {
     console.error("takvim sorgusu başarısız:", failed.message);
     return <p className="text-red-700">Takvim yüklenemedi, sayfayı yenileyin.</p>;
   }
   const rows = (register.data ?? []).filter((r) => !service || r.service_type === service);
   const ids = new Set(rows.map((r) => r.id));
-  const byService = Map.groupBy((inYear.data ?? []).filter((a) => monthIn(year, a.performed_on ?? a.planned_date) !== null), (a) => a.provider_service_id);
   const auditable = rows.filter((r) => planPurposes(r).length > 0);
-  const shown = auditable.filter((r) => r.status || byService.has(r.id));
+  const dates = deadlines(rows, (findings.data ?? []).filter((f) => ids.has(f.provider_service_id)));
+  const shown = yearRows(year, rows, inYear.data ?? [], dates);
+  const firstWithout = shown.findIndex((r) => r.audit === null);
   // Periyodik veya ilk değerlendirmesi planlanmamış kayıtlar, son tarihi yakın olan önce.
   const planned = new Set((open.data ?? []).filter((a) => a.purpose === "ilk" || a.purpose === "periyodik").map((a) => a.provider_service_id));
-  // İlk değerlendirmesi raporlanmış aday plan değil karar bekler. Diziler tarih sıralı: Map'te en yenisi kalır.
-  const reportOf = new Map((firstReports.data ?? []).map((a) => [a.provider_service_id, a]));
-  const decidedAt = new Map((decisions.data ?? []).map((d) => [d.service_id, Date.parse(d.created_at)]));
-  const awaiting = auditable.filter((r) => !r.status && !planned.has(r.id) && reportOf.has(r.id) && Date.parse(reportOf.get(r.id)!.reported_at) > (decidedAt.get(r.id) ?? 0));
-  const unplanned = auditable.filter((r) => !planned.has(r.id) && (r.status || !reportOf.has(r.id))).sort((a, b) => (a.next_evaluation_on ?? "9999").localeCompare(b.next_evaluation_on ?? "9999"));
+  // İlk değerlendirmesi raporlanmış aday plan değil karar bekler; kararı Genel bakış gösterir.
+  const reported = new Set((firstReports.data ?? []).map((a) => a.provider_service_id));
+  const unplanned = auditable.filter((r) => !planned.has(r.id) && (r.status || !reported.has(r.id))).sort((a, b) => (a.next_evaluation_on ?? "9999").localeCompare(b.next_evaluation_on ?? "9999"));
 
   const link = (params: Record<string, string>) => `/saglayicilar/takvim?${new URLSearchParams({ ...params, ...(service ? { hizmet: service } : {}) })}`;
   const view: Record<string, string> = yearly ? { gorunum: "yil", yil: String(year) } : { ay: month };
@@ -131,70 +131,58 @@ async function CalendarContent({ searchParams }: { searchParams: Params }) {
         </div>
         <ul className="mb-3 flex flex-wrap gap-2 text-xs">
           {(["planlandi", "suruyor", "tamamlandi", "gecikti"] as const).map((p) => <li key={p} className={`rounded px-2 py-1 ${PHASE_CLASS[p]}`}>{PHASE_LABEL[p]}</li>)}
-          <li className="rounded border-2 border-amber-700 px-2 py-1">{yearly ? "Son ay" : "Son gün"}</li>
+          <li className="rounded border-2 border-amber-700 px-2 py-1">Son tarih: denetim, onay, sözleşme, takip, bulgu</li>
+          <li className="rounded border-2 border-red-700 px-2 py-1">Son tarihi geçti</li>
         </ul>
         {!yearly && (
           <MonthView month={month} today={today} holidays={holidays.data ?? []}
             audits={(inYear.data ?? []).filter((a) => ids.has(a.provider_service_id) && (a.performed_on ?? a.planned_date).startsWith(month))}
-            deadlines={auditable.flatMap((r) => (r.next_evaluation_on?.startsWith(month) ? [{ id: r.id, name: r.name, day: r.next_evaluation_on, href: `/saglayicilar/firmalar/${r.provider_id}?hizmet=${r.id}&sekme=denetimler` }] : []))} />
+            deadlines={dates.filter((d) => d.day.startsWith(month))} />
         )}
-        {yearly && shown.length === 0 && <p className="text-slate-600">Takvimde firma yok.</p>}
+        {yearly && shown.length === 0 && <p className="text-slate-600">Bu yıl denetim veya son tarih yok.</p>}
         {yearly && shown.length > 0 && (
-          <table className="hidden w-full table-fixed border-collapse md:table">
-            <thead><tr><th scope="col" className="w-48 border p-2 text-left">Firma</th>{MONTHS.map((m) => <th key={m} scope="col" className="border p-1 text-xs">{m}</th>)}</tr></thead>
-            <tbody>
-              {shown.map((r) => (
-                <tr key={r.id} className="align-top">
-                  <th scope="row" className="break-words border p-2 text-left font-normal">{r.name}<span className="block text-xs text-slate-600">{serviceName(r)}</span></th>
-                  {MONTHS.map((m, i) => {
-                    const last = monthIn(year, r.next_evaluation_on) === i;
-                    return (
-                      <td key={m} className={`p-1 ${last ? "border-2 border-amber-700" : "border"}`}>
-                        {last && <span className="sr-only">Son ay: en geç {formatDate(r.next_evaluation_on)}</span>}
-                        <div className="space-y-1">{(byService.get(r.id) ?? []).filter((a) => monthIn(year, a.performed_on ?? a.planned_date) === i).map((a) => <Chip key={a.id} audit={a} today={today} />)}</div>
-                      </td>
-                    );
-                  })}
-                </tr>
-              ))}
-            </tbody>
-          </table>
+          // Dar ekranda sayfa değil tablo kayar; denetim sütunu solda sabit kalır.
+          <div role="region" aria-label={`${year} yıl takvimi`} tabIndex={0} className="relative overflow-x-auto">
+            <table className="w-full min-w-[48rem] table-fixed border-collapse">
+              <thead><tr><th scope="col" className="sticky left-0 z-10 shadow-[1px_0_0_#cbd5e1] w-32 border bg-white p-2 text-left sm:w-44">Planlanan denetim</th>{MONTHS.map((m) => <th key={m} scope="col" className="border p-1 text-xs">{m}</th>)}</tr></thead>
+              <tbody>
+                {shown.map(({ key, service: r, audit, dates: marks }, n) => (
+                  <Fragment key={key}>
+                    {n === firstWithout && (
+                      <tr><th scope="colgroup" colSpan={13} className="border bg-slate-50 p-2 text-left text-xs"><span className="sticky left-2">Bu yıl planlanmış denetimi olmayanlar</span></th></tr>
+                    )}
+                    <tr className="align-top">
+                      <th scope="row" className="sticky left-0 z-10 shadow-[1px_0_0_#cbd5e1] break-words border bg-white p-2 text-left font-normal">
+                        {audit ? <Link href={`/denetim/${audit.id}`} className="underline">{r.name}</Link> : r.name}
+                        <span className="block text-xs text-slate-600">{serviceName(r)}</span>
+                        {audit && <span className="block text-xs text-slate-600">{PURPOSE_LABEL[audit.purpose]}, {audit.number}</span>}
+                      </th>
+                      {MONTHS.map((m, i) => (
+                        <td key={m} className="border p-0.5">
+                          <div className="space-y-1">
+                            {audit && monthIn(year, audit.performed_on ?? audit.planned_date) === i && <Chip audit={audit} today={today} />}
+                            {marks.filter((d) => monthIn(year, d.day) === i).map((d) => (
+                              <Link key={d.key} href={d.href} title={`${formatDate(d.day)} ${d.what}`} aria-label={`${formatDate(d.day)} ${d.what}${d.day < today ? ", geçti" : ""}`}
+                                className={`block rounded py-0.5 text-center text-xs ${deadlineClass(d.day, today)}`}>
+                                {d.day.slice(8, 10)}<span className="block">{DEADLINE_SHORT[d.kind]}</span>
+                              </Link>
+                            ))}
+                          </div>
+                        </td>
+                      ))}
+                    </tr>
+                  </Fragment>
+                ))}
+              </tbody>
+            </table>
+          </div>
         )}
-        {yearly && <ul className="space-y-3 md:hidden">
-          {shown.map((r) => (
-            <li key={r.id} className="rounded border p-3">
-              <p className="font-medium">{r.name}</p>
-              <p className="text-slate-600">{serviceName(r)}. En geç: {formatDate(r.next_evaluation_on)}</p>
-              <ul className="mt-2 space-y-1">
-                {(byService.get(r.id) ?? []).map((a) => {
-                  const phase = auditPhase(a, today);
-                  return <li key={a.id}><Link href={`/denetim/${a.id}`} className="underline">{formatDate(a.performed_on ?? a.planned_date)} {PURPOSE_LABEL[a.purpose]}</Link> <span className={`rounded px-2 py-0.5 text-xs ${PHASE_CLASS[phase]}`}>{PHASE_LABEL[phase]}</span></li>;
-                })}
-              </ul>
-            </li>
-          ))}
-        </ul>}
       </section>
 
       <section>
         <h2 className="mb-3 text-lg font-semibold">Yapılacak denetimler</h2>
         <AuditTable rows={(open.data ?? []).filter((a) => ids.has(a.provider_service_id))} today={today} empty="Planlanmış denetim yok." />
       </section>
-      {awaiting.length > 0 && (
-        <section>
-          <h2 className="mb-3 text-lg font-semibold">Karar bekleyenler</h2>
-          <ul className="space-y-2">
-            {awaiting.map((r) => {
-              const report = reportOf.get(r.id)!;
-              return (
-                <li key={r.id}>
-                  <Link href={`/saglayicilar/firmalar/${r.provider_id}?hizmet=${r.id}`} className="underline">{r.name}</Link>, {serviceName(r)}: ilk değerlendirme raporu onaylandı (<Link href={`/denetim/${report.id}/rapor`} className="underline">{report.number}</Link>), onaylı liste kararı bekleniyor.
-                </li>
-              );
-            })}
-          </ul>
-        </section>
-      )}
       <section>
         <h2 className="mb-3 text-lg font-semibold">Henüz planlanmayanlar</h2>
         <ResponsiveTable rows={unplanned} columns={columns} empty="Planlanmamış denetim yok." />
