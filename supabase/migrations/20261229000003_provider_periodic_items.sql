@@ -21,7 +21,8 @@ begin
     if r.wanted and director is not null then
       insert into public.due_items (kind, title, source_table, source_id, owner_id, due_date)
       select 'audit', r.title, 'provider_audit_due', r.id, director, r.due_on
-       where not exists (select 1 from public.due_items d where d.source_table = 'provider_audit_due' and d.source_id = r.id and d.state = 'open');
+      on conflict (source_table, source_id) where state = 'open' and source_table in ('provider_suggestions', 'provider_audit_due')
+      do update set owner_id = excluded.owner_id where due_items.owner_id <> excluded.owner_id;
     end if;
   end loop;
 end $$;
@@ -32,6 +33,14 @@ begin
   perform public.sync_provider_audit_plan_items(new.provider_service_id);
   return null;
 end $$;
+create or replace function public.provider_audit_due_changed()
+returns trigger language plpgsql security definer set search_path = public, pg_temp as $$
+begin
+  perform public.sync_provider_audit_plan_items(new.id);
+  return null;
+end $$;
+create trigger audit_plan_sync after update of status, interval_audit_id, service_started_on on public.provider_services
+  for each row execute function public.provider_audit_due_changed();
 create trigger audit_plan_sync_insert after insert on public.audits
   for each row when (new.provider_service_id is not null) execute function public.provider_audit_plan_changed();
 create trigger audit_plan_sync_update after update of status on public.audits
@@ -51,9 +60,9 @@ begin
      or not exists (select 1 from public.provider_status_events e where (e.created_at at time zone 'Europe/Istanbul')::date < date_trunc('quarter', today)::date) then
     return;
   end if;
-  -- Kaynağın tek kaydı yoktur; kimlik alanı boş bırakılamadığı için rastgeledir, bağlantı kaynak türünden kurulur.
+  -- Kaynağın tek kaydı yoktur; kimliğin son bölümü dönemi taşır (2026 4. çeyrek: 202600000004), bağlantı buradan kurulur.
   insert into public.due_items (kind, title, source_table, source_id, owner_id, due_date)
-  values ('action', title_, 'provider_quarter', gen_random_uuid(), manager, today + 14);
+  values ('action', title_, 'provider_quarter', ('00000000-0000-4000-8000-' || to_char(starts, 'YYYY') || '0000000' || to_char(starts, 'Q'))::uuid, manager, today + 14);
 end $$;
 
 create or replace function public.run_provider_rules()
@@ -82,5 +91,5 @@ begin
   return n;
 end $$;
 
-revoke execute on function public.sync_provider_audit_plan_items(uuid), public.provider_audit_plan_changed(), public.open_provider_quarter_report() from public, anon, authenticated, service_role;
+revoke execute on function public.sync_provider_audit_plan_items(uuid), public.provider_audit_plan_changed(), public.provider_audit_due_changed(), public.open_provider_quarter_report() from public, anon, authenticated, service_role;
 select public.sync_provider_audit_plan_items();

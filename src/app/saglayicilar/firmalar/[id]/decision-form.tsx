@@ -13,10 +13,10 @@ type Base = { providerId: string; serviceId: string; lastEventId: string | null 
 export type ReportedAudit = { id: string; number: string; method: AuditMethod; performed_on: string };
 
 /** Kişinin ekranda gördüğü nedenler; arada yenisi çıktıysa veritabanı kararı geri çevirir. */
-const Seen = ({ suggestion }: { suggestion?: Suggestion }) => suggestion?.reasons.map((r) => <input key={r.key} type="hidden" name="seen" value={r.key} />);
+const Seen = ({ keys }: { keys: string[] }) => keys.map((k) => <input key={k} type="hidden" name="seen" value={k} />);
 
-/** Direktör'ün statü kararı: yalnız seçilen kararın gerektirdiği alanlar görünür. audits: hizmetin onaylı raporları, yeni olan önce. Öneri varsa seçili gelir. */
-export function DecisionForm({ options, audits, suggestion, ...base }: Base & { options: DecisionOption[]; audits: ReportedAudit[]; suggestion?: Suggestion }) {
+/** Direktör'ün statü kararı: yalnız seçilen kararın gerektirdiği alanlar görünür. audits: hizmetin onaylı raporları, yeni olan önce. Öneri varsa seçili gelir. seen: ekranda gösterilen bütün nedenler. overdue: süresi geçmiş Seviye 2 bulgu var, koşullu karar takip tarihi ister. */
+export function DecisionForm({ options, audits, suggestion, seen, overdue, ...base }: Base & { options: DecisionOption[]; audits: ReportedAudit[]; suggestion?: Suggestion; seen: string[]; overdue: boolean }) {
   const [value, setValue] = useState<string>(suggestion?.target ?? "");
   const [impact, setImpact] = useState<string>("");
   const [auditId, setAuditId] = useState<string>(suggestion?.audit_id ?? "");
@@ -27,7 +27,7 @@ export function DecisionForm({ options, audits, suggestion, ...base }: Base & { 
     <ProviderForm action={decideStatus} providerId={base.providerId} submitLabel="Kararı kaydet">
       <input type="hidden" name="service_id" value={base.serviceId} />
       <input type="hidden" name="last_event_id" value={base.lastEventId ?? ""} />
-      <Seen suggestion={suggestion} />
+      <Seen keys={seen} />
       <div role="radiogroup" aria-label="Karar" className="flex flex-wrap gap-x-5 gap-y-2">
         {options.map((o) => (
           <label key={o.value} className="flex items-center gap-2 py-1">
@@ -53,7 +53,7 @@ export function DecisionForm({ options, audits, suggestion, ...base }: Base & { 
               <FileField label="Değerlendirme belgesi" name="belge" required />
             </Grid>
           )}
-          {chosen.followUp && <Field label="Takip tarihi (kapatma süresi değildir)" name="follow_up_on" type="date" required />}
+          {(chosen.followUp || (overdue && value === "kosullu")) && <Field label="Takip tarihi (kapatma süresi değildir)" name="follow_up_on" type="date" required />}
           {chosen.impact && (
             <fieldset className="space-y-2 rounded border p-3">
               <legend className="px-1 font-medium">Operasyona etkisi var mı?</legend>
@@ -77,7 +77,7 @@ export function RejectForm({ serviceId, suggestion }: { serviceId: string; sugge
   return (
     <ProviderForm action={rejectSuggestion} submitLabel="Statü değişmesin">
       <input type="hidden" name="service_id" value={serviceId} />
-      <Seen suggestion={suggestion} />
+      <Seen keys={suggestion.reasons.map((r) => r.key)} />
       <p>Yeni bir neden çıkana kadar bu soru yeniden gelmez.</p>
       <Text label="Gerekçe" name="note" required />
     </ProviderForm>

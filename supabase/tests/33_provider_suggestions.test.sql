@@ -1,5 +1,5 @@
 begin;
-select plan(47);
+select plan(61);
 set local timezone = 'Europe/Istanbul';
 insert into auth.users (id, email) values
   ('cb000000-0000-0000-0000-000000000001', 'dir@oneri.test'), ('cb000000-0000-0000-0000-000000000002', 'sm@oneri.test'),
@@ -44,7 +44,7 @@ create function pg_temp.oneri(p_name text) returns text language sql security de
   select r.question || ' ' || r.target || ' ' || (select string_agg(split_part(j->>'key', ':', 1), ',' order by n) from jsonb_array_elements(r.reasons) with ordinality x (j, n))
     from public.provider_suggestion_rows(pg_temp.svc(p_name)) r $$;
 create function pg_temp.anahtar(p_name text) returns text[] language sql security definer as $$
-  select array(select j->>'key' from public.provider_suggestion_rows(pg_temp.svc(p_name)) r, jsonb_array_elements(r.reasons) j) $$;
+  select array(select r.key from public.provider_open_reasons(pg_temp.svc(p_name)) r) $$;
 create function pg_temp.is_sayisi(p_name text) returns integer language sql security definer as $$
   select count(*)::int from public.due_items where source_table = 'provider_suggestions' and source_id = pg_temp.svc(p_name) and state = 'open' $$;
 create function pg_temp.karar(p_name text, p jsonb) returns void language sql as $$
@@ -207,6 +207,81 @@ select pg_temp.hizmet('Denetim', 'onaysiz');
 select pg_temp.gecmis('Denetim', 'onayli', public.istanbul_today() - 700, 'yerinde');
 select pg_temp.tara();
 select is(pg_temp.oneri('Denetim'), null, 'geciken denetim statü önerisi doğurmaz (K4)');
+
+-- Bağımsız incelemede çıkan durumlar
+select pg_temp.hizmet(x, 'onaysiz') from unnest(array['Gizli', 'Yeniden', 'Mudur', 'Devir']) x;
+select pg_temp.gecmis(x, 'onayli', public.istanbul_today() - 30, 'yerinde') from unnest(array['Gizli', 'Yeniden', 'Mudur', 'Devir']) x;
+create function pg_temp.olay(p_name text) returns void language sql as $$
+  select public.add_provider_incident(pg_temp.svc(p_name), jsonb_build_object('kind', 'emniyet_olayi', 'occurred_on', public.istanbul_today(), 'description', 'Uydurma'), null) $$;
+create function pg_temp.olay_kalkti(p_name text) returns void language sql as $$
+  select public.resolve_provider_incident((select id from public.provider_incidents where service_id = pg_temp.svc(p_name) and resolved_at is null), 'Kalktı', pg_temp.dosya(p_name)) $$;
+
+-- Öneri doğurmayan neden de görülmeden yanıtlanmaz.
+select pg_temp.olay('Gizli');
+select pg_temp.karar('Gizli', '{"status":"askida"}');
+select pg_temp.bulgu('Gizli', 'seviye_2');
+select pg_temp.vade('Gizli', public.istanbul_today() - 1);
+select is((select array_agg(split_part(key, ':', 1) order by key) from public.provider_open_reasons(pg_temp.svc('Gizli'))), array['gecikme', 'seviye_2'], 'askıdayken çıkan nedenler karardan önce görünür');
+select throws_ok($$ select public.decide_provider_suggestion(pg_temp.svc('Gizli'), jsonb_build_object('status', 'askida', 'note', 'x', 'impact', false, 'last_event_id', (select last_event_id from public.provider_services where id = pg_temp.svc('Gizli'))), null, '{}') $$,
+  '23514', 'Siz bakarken yeni bir neden eklendi; sayfayı yenileyin', 'öneri doğurmayan neden görülmeden karar kaydedilmez');
+select pg_temp.olay_kalkti('Gizli');
+select throws_ok($$ select pg_temp.karar('Gizli', '{"status":"kosullu"}') $$, '23514', 'Koşullu devam için ileri bir takip tarihi girin', 'süresi geçmiş bulguyla askıdan çıkış takip tarihi ister');
+select throws_ok($$ select public.decide_provider_status(pg_temp.svc('Gizli'), '{}', null) $$, '42501', null, 'görülen neden denetimi atlanamaz');
+select pg_temp.kim(3);
+select is((select count(*)::int from public.provider_reason_answers) + (select count(*)::int from public.provider_open_reasons(pg_temp.svc('Gizli'))), 0, 'saha direktörü yanıtlanmış nedenleri de görmez');
+select pg_temp.kim(1);
+
+-- Önce koşullu devam denen nedenle sonradan alınan askı.
+select pg_temp.olay('Yeniden');
+select pg_temp.karar('Yeniden', jsonb_build_object('status', 'kosullu', 'follow_up_on', public.istanbul_today() + 20));
+select pg_temp.karar('Yeniden', '{"status":"askida"}');
+select pg_temp.dun('Yeniden');
+select pg_temp.olay_kalkti('Yeniden');
+select is(pg_temp.oneri('Yeniden'), 'Askıdan çıksın mı? kosullu aski_kalkti', 'daha önce yanıtlanmış nedenle alınan askının kalkması da sorulur');
+
+-- Nedenler kalktıktan sonra Sorumlu Müdür'ün kararı.
+select pg_temp.olay('Mudur');
+select pg_temp.karar('Mudur', '{"status":"askida","impact":true,"impact_note":"x"}');
+select pg_temp.dun('Mudur');
+select pg_temp.olay_kalkti('Mudur');
+select pg_temp.kim(2);
+select public.decide_provider_operation(pg_temp.svc('Mudur'), 'karar_surer', 'x', (select last_event_id from public.provider_services where id = pg_temp.svc('Mudur')), null);
+select pg_temp.kim(1);
+select is(pg_temp.oneri('Mudur'), 'Askıdan çıksın mı? kosullu aski_kalkti', 'Sorumlu Müdür''ün kararı öneriyi düşürmez');
+
+-- Yönetici olmayanın kaydı, açık önerinin başlığını değiştirebilir; görev koruması kaydı geri çevirmez.
+select pg_temp.hizmet('Saha', 'onaysiz');
+select pg_temp.gecmis('Saha', 'onayli', public.istanbul_today() - 30, 'yerinde');
+select pg_temp.bulgu('Saha', 'seviye_2');
+select pg_temp.kim(3);
+select lives_ok($$ select pg_temp.olay('Saha') $$, 'açık öneri varken saha direktörü olay ekler');
+select throws_ok($$ update public.due_items set title = 'x' where owner_id = 'cb000000-0000-0000-0000-000000000003' $$, '42501', null, 'görevin başlığını elle değiştiremez');
+select pg_temp.kim(1);
+
+-- Direktör değişince iş yenisine geçer; ikinci açık iş açılamaz.
+select pg_temp.olay('Devir');
+reset role;
+delete from public.user_roles where user_id = 'cb000000-0000-0000-0000-000000000001';
+insert into public.user_roles (user_id, role) values ('cb000000-0000-0000-0000-000000000005', 'compliance_manager');
+-- Günlük tarama oturumsuz çalışır.
+select set_config('request.jwt.claims', '', true);
+select pg_temp.tara();
+select is((select owner_id from public.due_items where source_table = 'provider_suggestions' and source_id = pg_temp.svc('Devir') and state = 'open'), 'cb000000-0000-0000-0000-000000000005'::uuid, 'açık iş yeni Direktör''e geçer');
+select is((select count(*)::int from public.notifications n join public.due_items d on d.id = n.due_item_id where d.source_id = pg_temp.svc('Devir') and n.recipient_id = 'cb000000-0000-0000-0000-000000000005'), 1, 'yeni Direktör bilgilendirilir');
+select throws_ok($$ insert into public.due_items (kind, title, source_table, source_id, owner_id, due_date) values ('provider_decision', 'x', 'provider_suggestions', pg_temp.svc('Devir'), 'cb000000-0000-0000-0000-000000000005', public.istanbul_today()) $$, '23505', null, 'hizmetin ikinci açık karar işi olamaz');
+select is((select count(*)::int from public.audit_log where table_name = 'provider_reason_answers' and new_data->>'service_id' = pg_temp.svc('Mudur')::text) > 0, true, 'yanıtlar denetim izine yazılır');
+
+-- Hatalı işaretlenen teyit belgesi öneriyi aynı anda değiştirir.
+delete from public.user_roles where user_id = 'cb000000-0000-0000-0000-000000000005';
+insert into public.user_roles (user_id, role) values ('cb000000-0000-0000-0000-000000000001', 'compliance_manager');
+set local role authenticated;
+select pg_temp.kim(1);
+select pg_temp.hizmet('Belge', 'otorite_onayli');
+select pg_temp.onay('Belge', public.istanbul_today() + 300);
+select pg_temp.gecmis('Belge', 'onayli', public.istanbul_today() - 30, 'yerinde');
+select public.check_provider_approval((select id from public.provider_approvals where service_id = pg_temp.svc('Belge')), 'otorite_sitesi', false, 'x', pg_temp.dosya('Belge'));
+select public.void_provider_document((select k.document_id from public.provider_approval_checks k join public.provider_approvals a on a.id = k.approval_id where a.service_id = pg_temp.svc('Belge')), 'Yanlış dosya');
+select is(pg_temp.is_sayisi('Belge'), 0, 'dayanağı hatalı çıkan öneri aynı anda kapanır');
 
 select * from finish();
 rollback;

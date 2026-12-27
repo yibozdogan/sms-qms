@@ -32,6 +32,8 @@ create function pg_temp.degerlendirme(p_status text, p_method text) returns json
 
 do $$ declare f regprocedure; begin for f in select oid::regprocedure from pg_proc where pronamespace = pg_my_temp_schema() loop execute format('grant execute on function %s to authenticated', f); end loop; end $$;
 
+-- Ekran kararı decide_provider_suggestion ile verir; bu dosya altındaki kuralı doğrudan dener.
+grant execute on function public.decide_provider_status(uuid, jsonb, jsonb) to authenticated;
 set local role authenticated;
 select pg_temp.kim(1);
 select public.setup_provider_areas('{"HS-MRO":"c5000000-0000-0000-0000-000000000003","HS-EGT":"c5000000-0000-0000-0000-000000000003","HS-YER":"c5000000-0000-0000-0000-000000000003","HS-DSP":"c5000000-0000-0000-0000-000000000003"}');

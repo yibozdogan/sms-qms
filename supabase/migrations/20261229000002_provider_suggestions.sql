@@ -1,7 +1,11 @@
 -- Statü önerileri (tasarım Bölüm 5). Sistem statüyü değiştirmez: nedeni ve maddesiyle önerir, Direktör karar verir veya gerekçeyle reddeder.
 -- Neden, kayıtlardan her seferinde yeniden hesaplanır; yanıtlanan nedenin anahtarı saklanır ve aynı neden bir daha sorulmaz.
 
+-- Direktör karar verirken geçerli olan nedenler. Askının kayıtlı bir nedenle alınıp alınmadığı buradan anlaşılır.
+alter table public.provider_status_events add column reason_keys text[] not null default '{}';
+
 create table public.provider_reason_answers (
+  id uuid not null unique default gen_random_uuid(),
   service_id uuid not null references public.provider_services (id),
   reason_key text not null,
   target text not null,
@@ -20,15 +24,17 @@ revoke all on public.provider_reason_answers from anon;
 revoke insert, update, delete, truncate on public.provider_reason_answers from authenticated;
 create policy provider_reason_answers_aal2 on public.provider_reason_answers as restrictive for all to authenticated using (public.is_aal2()) with check (public.is_aal2());
 create policy provider_reason_answers_active on public.provider_reason_answers as restrictive for all to authenticated using (public.is_active_user()) with check (public.is_active_user());
-create policy provider_reason_answers_select on public.provider_reason_answers for select to authenticated using (public.can_see_provider_service(service_id));
+create policy provider_reason_answers_select on public.provider_reason_answers for select to authenticated using (public.is_manager());
 select public.enable_server_timestamps('public.provider_reason_answers');
+select public.enable_audit('public.provider_reason_answers');
 
 -- Bugün geçerli bütün nedenler; statüye ve verilmiş yanıtlara bakmaz. Anahtar, nedeni doğuran kaydı taşır: yeni kayıt yeni anahtardır.
 create or replace function public.provider_reasons(p_service uuid)
 returns table (key text, target text, urgent boolean, reason text, article text, audit_id uuid)
 language sql stable security definer set search_path = public, pg_temp as $$
   with s as (
-    select x.*, e.created_at as decided_at, e.follow_up_on,
+    -- Sorumlu Müdür'ün operasyon kararı nedenleri yanıtlamaz; ölçü Direktör'ün son kararıdır.
+    select x.*, (select max(k.created_at) from public.provider_status_events k where k.service_id = x.id and k.decided_as = 'direktor') as decided_at, e.follow_up_on,
            (select max((k.created_at at time zone 'Europe/Istanbul')::date) from public.provider_status_events k
              where k.service_id = x.id and k.old_status = 'askida' and k.new_status = 'kosullu') as lifted_on
       from public.provider_services x left join public.provider_status_events e on e.id = x.last_event_id where x.id = p_service),
@@ -100,8 +106,9 @@ language sql stable security definer set search_path = public, pg_temp as $$
   select 'aski_kalkti:' || extract(epoch from c.at)::bigint, 'kosullu', false, 'Bütün askı nedenleri kalktı', 'P-QM-013 5.10', null
     from s cross join cleared c
    where s.status = 'askida' and c.at > s.decided_at and not exists (select 1 from suspending) and not exists (select 1 from blocks)
-     and exists (select 1 from public.provider_reason_answers k join public.provider_status_events e on e.id = k.event_id
-                  where k.service_id = s.id and k.target = 'askida' and e.new_status = 'askida' and (e.created_at at time zone 'Europe/Istanbul')::date >= s.status_on)
+     and exists (select 1 from public.provider_status_events e, unnest(e.reason_keys) k
+                  where e.service_id = s.id and e.decided_as = 'direktor' and e.new_status = 'askida' and (e.created_at at time zone 'Europe/Istanbul')::date >= s.status_on
+                    and k ~ '^(seviye_1|gecikme|kayit|onay_gecersiz|onay_belge):')
   union all
   select 'aski_90:' || s.status_on, 'cikarildi', false, '90 gündür askıda, askı tarihi ' || to_char(s.status_on, 'DD.MM.YYYY'), 'P-QM-013 5.10', null
     from s where s.status = 'askida' and s.status_on <= public.istanbul_today() - 90
@@ -163,6 +170,18 @@ language sql stable security definer set search_path = public, pg_temp as $$
   select r.* from public.provider_suggestion_rows(p_service) r where public.is_manager();
 $$;
 
+-- Yanıtlanmamış bütün nedenler: bugünkü statüden ağır olmadığı için öneri doğurmayanlar da karardan önce ekranda görünür.
+create or replace function public.provider_open_reasons(p_service uuid)
+returns table (key text, target text, reason text, article text)
+language sql stable security definer set search_path = public, pg_temp as $$
+  select r.key, r.target, r.reason, r.article from public.provider_reasons(p_service) r
+   where public.is_manager() and not exists (select 1 from public.provider_reason_answers k where k.service_id = p_service and k.reason_key = r.key);
+$$;
+
+-- Aynı anda çalışan iki işlem ikinci bir açık iş açamaz.
+create unique index due_items_one_open_provider_item on public.due_items (source_table, source_id)
+  where state = 'open' and source_table in ('provider_suggestions', 'provider_audit_due');
+
 -- Önerileri Görevlerim'e taşır: hizmet başına tek açık iş. Aynı gün yeniden çalışması ikinci iş veya bildirim üretmez.
 create or replace function public.sync_provider_suggestions(p_service uuid default null)
 returns void language plpgsql security definer set search_path = public, pg_temp as $$
@@ -190,9 +209,13 @@ begin
     if item.id is null then
       insert into public.due_items (kind, title, source_table, source_id, owner_id, due_date)
       values ('provider_decision', r.title, 'provider_suggestions', r.service_id, director, case when r.urgent then today else today + 7 end)
+      on conflict (source_table, source_id) where state = 'open' and source_table in ('provider_suggestions', 'provider_audit_due') do nothing
       returning * into item;
-    elsif item.title <> r.title then
-      update public.due_items set title = r.title, due_date = case when r.urgent then least(due_date, today) else due_date end where id = item.id;
+      if item.id is null then continue; end if;
+    elsif item.title <> r.title or item.owner_id <> director or (r.urgent and item.due_date > today) then
+      -- Direktör değiştiyse iş yenisine geçer.
+      update public.due_items set title = r.title, owner_id = director, due_date = case when r.urgent then least(due_date, today) else due_date end
+       where id = item.id returning * into item;
     else
       continue;
     end if;
@@ -226,10 +249,20 @@ create trigger suggestion_sync after update of status on public.audits
   for each row when (new.provider_service_id is not null and new.status = 'raporlandi') execute function public.provider_suggestion_changed();
 create trigger suggestion_sync after insert on public.provider_approvals for each row execute function public.provider_suggestion_changed();
 create trigger suggestion_sync after insert on public.provider_approval_checks for each row execute function public.provider_suggestion_changed();
+create trigger suggestion_sync after update of state on public.provider_documents for each row execute function public.provider_suggestion_changed();
 create trigger suggestion_sync after insert on public.provider_feedback for each row execute function public.provider_suggestion_changed();
 create trigger suggestion_sync after insert or update on public.provider_incidents for each row execute function public.provider_suggestion_changed();
 create trigger suggestion_sync after insert on public.provider_reason_answers
   for each row when (new.answer = 'ret') execute function public.provider_suggestion_changed();
+
+create or replace function public.provider_event_reasons()
+returns trigger language plpgsql security definer set search_path = public, pg_temp as $$
+begin
+  new.reason_keys := array(select r.key from public.provider_reasons(new.service_id) r order by r.key);
+  return new;
+end $$;
+create trigger provider_event_reasons before insert on public.provider_status_events
+  for each row when (new.decided_as = 'direktor') execute function public.provider_event_reasons();
 
 -- Direktör'ün kararı o anda geçerli bütün nedenleri yanıtlar. Karar kaydı statü değişmeden önce yazılır; nedenler eski statüye göredir.
 create or replace function public.provider_decision_closes_items()
@@ -241,11 +274,11 @@ begin
   return null;
 end $$;
 
--- Ekranın gördüğü nedenlerle karar: arada yeni neden çıktıysa kişi onu görmeden yanıtlamış olmaz.
+-- Ekranın gördüğü nedenlerle karar: kişi görmediği bir nedeni yanıtlamış olmaz.
 create or replace function public.assert_reasons_seen(p_service uuid, p_seen text[])
 returns void language plpgsql stable security definer set search_path = public, pg_temp as $$
 begin
-  if exists (select 1 from public.provider_suggestion_rows(p_service) r, jsonb_array_elements(r.reasons) j where (j->>'key') <> all (coalesce(p_seen, '{}'))) then
+  if exists (select 1 from public.provider_open_reasons(p_service) r where r.key <> all (coalesce(p_seen, '{}'))) then
     raise exception 'Siz bakarken yeni bir neden eklendi; sayfayı yenileyin' using errcode = '23514';
   end if;
 end $$;
@@ -264,7 +297,9 @@ declare
   r record;
 begin
   perform public.provider_service_for_edit(p_service, true);
-  perform public.assert_reasons_seen(p_service, p_seen);
+  if exists (select 1 from public.provider_suggestion_rows(p_service) x, jsonb_array_elements(x.reasons) j where (j->>'key') <> all (coalesce(p_seen, '{}'))) then
+    raise exception 'Siz bakarken yeni bir neden eklendi; sayfayı yenileyin' using errcode = '23514';
+  end if;
   select * into r from public.provider_suggestion_rows(p_service);
   if r.service_id is null then
     raise exception 'Bekleyen öneri yok; sayfayı yenileyin' using errcode = '23514';
@@ -278,6 +313,17 @@ begin
   insert into public.provider_reason_answers (service_id, reason_key, target, reason, answer, note, answered_by)
   select p_service, j->>'key', j->>'target', j->>'reason', 'ret', btrim(p_note), auth.uid() from jsonb_array_elements(r.reasons) j;
 end $$;
+
+-- Süresi geçmiş Seviye 2 varken hizmete açan her karar takip tarihi ister; yoksa bulgu bir daha sorulmadan kalırdı (P-QM-013 5.10).
+do $do$
+declare
+  src text := pg_get_functiondef('public.decide_provider_status(uuid, jsonb, jsonb)'::regprocedure);
+  old_ text := $$if target = 'kosullu' and s.status in ('onayli', 'kosullu') then$$;
+begin
+  if (length(src) - length(replace(src, old_, ''))) / length(old_) <> 1 then raise exception 'decide_provider_status beklenen metni içermiyor'; end if;
+  execute replace(src, old_, $$if target = 'kosullu' and (s.status in ('onayli', 'kosullu') or exists (select 1 from public.findings f
+      where f.provider_service_id = s.id and f.level = 'seviye_2' and f.status <> 'kapandi' and f.due_date < public.istanbul_today())) then$$);
+end $do$;
 
 -- Seviye 1 ve süresi geçen bulgu artık ayrı karar işi açmaz; ikisi de öneridir. Teslim teyidi işi aynen kalır.
 create or replace function public.findings_provider_items()
@@ -311,6 +357,21 @@ begin
   select 'action', format('%s planlandığı gün yapılmadı: tarihi değiştirin (%s)', a.number, a.title), 'provider_overdue', a.id, director, today
     from public.audits a where a.provider_service_id is not null and a.status = 'planlandi' and a.planned_date < today
      and not exists (select 1 from public.due_items d where d.source_table = 'provider_overdue' and d.source_id = a.id and d.due_date > a.planned_date);
+end $$;
+
+-- Sistemin kendi güncellemesi (ör. saha direktörünün eklediği olayın öneriyi değiştirmesi) kişinin yetkisine takılmaz;
+-- istemciden gelen doğrudan değişiklik eskisi gibi yalnız yöneticiye açıktır.
+create or replace function public.due_items_owner_guard()
+returns trigger language plpgsql security invoker set search_path = public, pg_temp as $$
+begin
+  if current_user not in ('authenticated', 'anon') or auth.uid() is null or public.is_manager() then
+    return new;
+  end if;
+  if (new.kind, new.title, new.source_table, new.source_id, new.owner_id, new.due_date) is distinct from (old.kind, old.title, old.source_table, old.source_id, old.owner_id, old.due_date)
+     or (new.state is distinct from old.state and not (old.state = 'open' and new.state = 'done')) then
+    raise exception 'Yalnızca yönetici vade, sorumlu veya içerik değiştirebilir' using errcode = '42501';
+  end if;
+  return new;
 end $$;
 
 create or replace function public.due_items_finding_guard()
@@ -354,12 +415,14 @@ do $$
 declare
   fn text;
 begin
-  foreach fn in array array['provider_suggestions(uuid)', 'decide_provider_suggestion(uuid, jsonb, jsonb, text[])', 'reject_provider_suggestion(uuid, text[], text)'] loop
+  foreach fn in array array['provider_suggestions(uuid)', 'provider_open_reasons(uuid)', 'decide_provider_suggestion(uuid, jsonb, jsonb, text[])', 'reject_provider_suggestion(uuid, text[], text)'] loop
     execute format('revoke execute on function public.%s from public, anon, service_role', fn);
     execute format('grant execute on function public.%s to authenticated', fn);
   end loop;
   foreach fn in array array['provider_reasons(uuid)', 'provider_status_rank(text)', 'provider_suggestion_rows(uuid)', 'sync_provider_suggestions(uuid)',
-                            'provider_suggestion_changed()', 'assert_reasons_seen(uuid, text[])'] loop
+                            'provider_suggestion_changed()', 'assert_reasons_seen(uuid, text[])', 'provider_event_reasons()',
+                            -- Karar yalnız görülen nedenleri denetleyen decide_provider_suggestion üzerinden verilir.
+                            'decide_provider_status(uuid, jsonb, jsonb)'] loop
     execute format('revoke execute on function public.%s from public, anon, authenticated, service_role', fn);
   end loop;
 end $$;

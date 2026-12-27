@@ -1,5 +1,5 @@
 begin;
-select plan(9);
+select plan(11);
 set local timezone = 'Europe/Istanbul';
 insert into auth.users (id, email) values
   ('cc000000-0000-0000-0000-000000000001', 'dir@ceyrek.test'), ('cc000000-0000-0000-0000-000000000002', 'sm@ceyrek.test'),
@@ -59,6 +59,9 @@ grant execute on function pg_temp.isler(text) to authenticated;
 select public.run_provider_rules(), public.run_provider_rules();
 select results_eq($$ select source_id, due_date, owner_id from public.due_items where source_table = 'provider_audit_due' and state = 'open' and owner_id::text like 'cc000000-%' $$,
   $$ select pg_temp.svc('Yakin'), public.provider_audit_due(pg_temp.svc('Yakin')), 'cc000000-0000-0000-0000-000000000001'::uuid $$, 'son tarihine 90 gün kalan denetim Direktör''e tek iş olur');
+update public.provider_services set status = 'askida' where id = pg_temp.svc('Yakin');
+select is(pg_temp.isler('provider_audit_due'), 0, 'hizmet askıya alınınca planlama işi aynı anda kapanır');
+update public.provider_services set status = 'onayli' where id = pg_temp.svc('Yakin');
 set local role authenticated;
 select pg_temp.kim(1);
 select throws_ok($$ update public.due_items set state = 'done' where source_table = 'provider_audit_due' $$, '42501', 'Sağlayıcı işleri firma sayfasından yönetilir', 'iş elle kapatılmaz');
@@ -75,6 +78,7 @@ delete from public.due_items where source_table = 'provider_quarter';
 set local session_replication_role = origin;
 select public.run_provider_rules(), public.run_provider_rules();
 select is(pg_temp.isler('provider_quarter'), 1, 'rapor işi bir kez açılır');
+select is((select right(source_id::text, 12) from public.due_items where source_table = 'provider_quarter'), to_char(date_trunc('quarter', public.istanbul_today()) - interval '3 months', 'YYYY"0000000"Q'), 'iş kendi dönemini taşır');
 select results_eq($$ select owner_id, due_date from public.due_items where source_table = 'provider_quarter' $$, $$ values ('cc000000-0000-0000-0000-000000000002'::uuid, public.istanbul_today() + 14) $$, 'iş sorumlu müdüre gider');
 set local role authenticated;
 select pg_temp.kim(2);

@@ -22,10 +22,10 @@ const CELL = "border border-slate-500 p-2 align-top";
 // Karar ile hizmet arasında iki bağ vardır (service_id ve hizmetin last_event_id'si); hangisi olduğu yazılır.
 const service = (fkey: string) => `service:provider_services!${fkey}!inner(scope, provider:service_providers!inner(name))`;
 
-function Table({ head, rows }: { head: string[]; rows: { key: string; cells: React.ReactNode[] }[] }) {
+function Table({ label, head, rows }: { label: string; head: string[]; rows: { key: string; cells: React.ReactNode[] }[] }) {
   if (rows.length === 0) return <p>Kayıt yok.</p>;
   return (
-    <div className="overflow-x-auto print:overflow-visible">
+    <div role="region" aria-label={label} tabIndex={0} className="overflow-x-auto print:overflow-visible">
       <table className="w-full border-collapse text-left text-xs">
         <thead><tr>{head.map((h) => <th key={h} scope="col" className={`${CELL} bg-slate-100`}>{h}</th>)}</tr></thead>
         <tbody>{rows.map((r) => <tr key={r.key} className="break-inside-avoid">{r.cells.map((c, i) => <td key={head[i]} className={CELL}>{c}</td>)}</tr>)}</tbody>
@@ -43,7 +43,9 @@ async function ReportContent({ searchParams }: { searchParams: Params }) {
   const from = `${q.from}T00:00:00+03:00`;
   const to = `${q.to}T23:59:59.999+03:00`;
   const [findings, events, rejections] = await Promise.all([
-    supabase.from("findings_status").select("id, number, title, level, due_date, closed_at, provider_name, owner_name").not("provider_service_id", "is", null).neq("level", "gozlem").lt("due_date", q.to).returns<Finding[]>(),
+    supabase.from("findings_status").select("id, number, title, level, due_date, closed_at, provider_name, owner_name").not("provider_service_id", "is", null).neq("level", "gozlem").lt("due_date", q.to)
+      // Dönemden önce kapananlar rapora girmez.
+      .or(`closed_at.is.null,closed_at.gte."${from}"`).order("due_date").returns<Finding[]>(),
     supabase.from("provider_status_events").select(`id, old_status, new_status, decided_as, note, article, follow_up_on, operation_impact, impact_note, operation_decision, created_at, ${service("provider_status_events_service_id_fkey")}`)
       .gte("created_at", from).lte("created_at", to).order("seq").returns<Event[]>(),
     supabase.from("provider_reason_answers").select(`reason_key, reason, note, created_at, ${service("provider_reason_answers_service_id_fkey")}`).eq("answer", "ret").gte("created_at", from).lte("created_at", to).order("created_at").returns<Rejection[]>(),
@@ -71,12 +73,12 @@ async function ReportContent({ searchParams }: { searchParams: Params }) {
       </header>
       <section className="space-y-2">
         <h2 className="font-semibold">Süresinde kapatılamayan bulgular ({late.length})</h2>
-        <Table head={["Bulgu", "Firma", "Seviye", "Son gün", "Gecikme", "Durum"]} rows={late.map((f) => ({ key: f.id, cells: [
+        <Table label="Süresinde kapatılamayan bulgular" head={["Bulgu", "Firma", "Seviye", "Son gün", "Gecikme", "Durum"]} rows={late.map((f) => ({ key: f.id, cells: [
           <>{f.number}<span className="block">{f.title}</span></>, f.provider_name ?? "-", LEVEL_LABEL[f.level], formatDate(f.due_date), `${f.late} gün`, f.closed_on ? `${formatDate(f.closed_on)} tarihinde kapandı` : "Açık"] }))} />
       </section>
       <section className="space-y-2">
         <h2 className="font-semibold">Statü kararları ({events.data?.length ?? 0})</h2>
-        <Table head={["Tarih", "Firma", "Karar", "Gerekçe", "Operasyona etki"]} rows={(events.data ?? []).map((e) => ({ key: e.id, cells: [
+        <Table label="Statü kararları" head={["Tarih", "Firma", "Karar", "Gerekçe", "Operasyona etki"]} rows={(events.data ?? []).map((e) => ({ key: e.id, cells: [
           formatDate(istanbulDay(e.created_at)), name(e.service),
           <>{statusLabel(e.old_status)} → {statusLabel(e.new_status)}<span className="block text-slate-600">{e.decided_as === "direktor" ? "Direktör" : "Sorumlu Müdür"}{e.operation_decision && `: ${OPERATION_DECISION_LABEL[e.operation_decision]}`}</span></>,
           <>{e.note}{e.follow_up_on && <span className="block">Takip tarihi: {formatDate(e.follow_up_on)}</span>}</>,
@@ -84,7 +86,7 @@ async function ReportContent({ searchParams }: { searchParams: Params }) {
       </section>
       <section className="space-y-2">
         <h2 className="font-semibold">Kabul edilmeyen öneriler ({rejections.data?.length ?? 0})</h2>
-        <Table head={["Tarih", "Firma", "Öneri nedeni", "Gerekçe"]} rows={(rejections.data ?? []).map((r) => ({ key: `${r.created_at}:${r.reason_key}`, cells: [formatDate(istanbulDay(r.created_at)), name(r.service), r.reason, r.note] }))} />
+        <Table label="Kabul edilmeyen öneriler" head={["Tarih", "Firma", "Öneri nedeni", "Gerekçe"]} rows={(rejections.data ?? []).map((r) => ({ key: `${r.created_at}:${r.reason_key}`, cells: [formatDate(istanbulDay(r.created_at)), name(r.service), r.reason, r.note] }))} />
       </section>
     </article>
   );

@@ -21,7 +21,8 @@ export function taskHref({ source_table, source_id }: Task, target?: Target): st
     case "provider_audit_due":
       return `/saglayicilar/takvim?planla=${source_id}#planla`;
     case "provider_quarter":
-      return "/saglayicilar/rapor";
+      // Kimliğin son bölümü dönemi taşır (open_provider_quarter_report).
+      return `/saglayicilar/rapor${source_id.replace(/^.*-(20\d{2})0{7}([1-4])$|^.*$/, (_, y, q) => (y ? `?donem=${y}-${q}` : ""))}`;
   }
   if (!target) return null;
   if ("findingId" in target) return `/bulgular/${target.findingId}`;

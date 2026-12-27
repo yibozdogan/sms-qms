@@ -31,6 +31,10 @@ describe("taskHref", () => {
     expect(taskHref(task(table))).toBeNull();
   });
 
+  it("üç aylık rapor işi kendi dönemini açar", () => {
+    expect(taskHref(task("provider_quarter", "action", "00000000-0000-4000-8000-202600000004"))).toBe("/saglayicilar/rapor?donem=2026-4");
+  });
+
   it("bilinmeyen tür ve boş kimlik null döner", () => {
     expect(taskHref(task("bilinmeyen"))).toBeNull();
     expect(taskHref(task("toString"))).toBeNull();
